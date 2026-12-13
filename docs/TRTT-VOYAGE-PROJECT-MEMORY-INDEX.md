@@ -1,6 +1,6 @@
 # TRTT Voyage Project Memory Index — Public Curated Edition
 
-**Snapshot date:** 2026-12-13  
+**Snapshot date:** 2026-12-13
 **Purpose:** help authorized assistants and collaborators find stable project decisions without exposing private conversations or sensitive personal data.
 
 ## Source hierarchy
