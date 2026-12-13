@@ -106,7 +106,7 @@ These are responsibility boundaries, not live implementation claims. Verify curr
 - Update this README when a stable, Owner-approved rule or responsibility changes. Keep detailed and sensitive material in the appropriate source document; never paste raw chat logs or private data here.
 - This operating brief is curated and may not contain every conversation or every project detail. **Always verify current facts and read the linked authoritative document when the task depends on it.**
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRUTH BEFORE HYPE · EVIDENCE BEFORE CLAIMS · OWNER MERGES.**
 
 ---
