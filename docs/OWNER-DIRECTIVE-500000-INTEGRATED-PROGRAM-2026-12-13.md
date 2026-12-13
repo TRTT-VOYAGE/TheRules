@@ -1,8 +1,9 @@
-# Owner Directive — 500,000 Integrated Triggers
+# Owner Directive — 1,000,000 Integrated Triggers
 
 **Owner:** Abu Taher · TRTT Voyage
 **Issued:** 2026-12-13
-**Program target:** **500,000 meaningful triggers**. This is a long-range target, not a completion claim or permission to manufacture work.
+**Program target:** **1,000,000 meaningful triggers**. This is a long-range target, not a completion claim or permission to manufacture work.
+**Delivery standard:** ClientFlow first; production-grade, secure, maintainable code only. No demo-only completion claims. A feature is live only after deployment and real-service verification.
 **Priority:** TRTT-CLIENTFLOW → DR-DK SOVEREIGN AI OS → Blog / Publishing.
 
 ## Trigger contract
