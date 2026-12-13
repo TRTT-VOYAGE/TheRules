@@ -1,8 +1,8 @@
 # Owner Directive — 500,000 Integrated Triggers
 
-**Owner:** Abu Taher · TRTT Voyage  
-**Issued:** 2026-12-13  
-**Program target:** **500,000 meaningful triggers**. This is a long-range target, not a completion claim or permission to manufacture work.  
+**Owner:** Abu Taher · TRTT Voyage
+**Issued:** 2026-12-13
+**Program target:** **500,000 meaningful triggers**. This is a long-range target, not a completion claim or permission to manufacture work.
 **Priority:** TRTT-CLIENTFLOW → DR-DK SOVEREIGN AI OS → Blog / Publishing.
 
 ## Trigger contract
@@ -61,5 +61,5 @@ AI may inspect, plan, implement within scope, test and prepare PRs. **Abu Taher 
 ## Evidence
 Use **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER** accurately. A diagram is not implementation; a PR is not a merge; a merge is not a deployment; a deployment is not proof of correct live behavior.
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRUTH BEFORE HYPE · OWNER MERGES.**
