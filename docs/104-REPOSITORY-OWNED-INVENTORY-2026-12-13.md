@@ -1,7 +1,7 @@
 # TRTT-VOYAGE Owned Repository Inventory — 2026-12-13
 
-**Source:** GitHub repository search `user:TRTT-VOYAGE fork:false`, page 1 (100) and page 2 (4).  
-**Observed result:** 104 non-fork repositories.  
+**Source:** GitHub repository search `user:TRTT-VOYAGE fork:false`, page 1 (100) and page 2 (4).
+**Observed result:** 104 non-fork repositories.
 **Use:** portfolio routing only. Verify each repository's current owner, visibility, default branch, archive status, code, licences, PRs and checks before any change.
 
 This is not a claim that all 104 repositories are equally maintained, production-ready, or eligible for automatic changes. Third-party code imported into a repository still requires provenance and licence review.
@@ -120,6 +120,6 @@ This is not a claim that all 104 repositories are equally maintained, production
 5. **Private repositories:** metadata-only unless explicitly needed and authorized; never publish their contents.
 
 ## Status
-Inventory query: **PASS** for 104 non-fork search results at snapshot time.  
-Per-repository code, licence, security and workflow audits: **NOT TESTED**.  
+Inventory query: **PASS** for 104 non-fork search results at snapshot time.
+Per-repository code, licence, security and workflow audits: **NOT TESTED**.
 Automatic rollout across all repositories: **NOT STARTED**.
