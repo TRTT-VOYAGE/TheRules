@@ -68,3 +68,15 @@ Read these source repositories/files as needed; verify current paths and access 
 
 ## Memory boundaries
 This index is not a full export of ChatGPT memory, private chats, personal records or every file in every repository. It intentionally excludes family details, private contact/payment data, credentials, customer records and private vault contents. Source links are navigation aids, not proof that all sources have been read or synchronized. Update additively when an Owner-approved stable decision changes.
+
+
+## Current affiliate link memory — 2026-12-13
+- TRTT Voyage Travelpayouts marker: `787950`.
+- Travelpayouts TRS identifier: `606759`.
+- Current canonical registry: [43 Travelpayouts destinations + 6 Amazon product links](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/trtt-control/owner-approved-affiliates-2026-12-13.json).
+- Preserve every supplied short URL and full `tp.media` tracking URL exactly; do not reconstruct, normalize, or replace a partner slug. Use the locale-specific Kiwi links only for their named region.
+- Amazon owner-supplied picks: Unknown books, Hot Wheels Sprint Circuit, Jellycat Bagel Gift, Christmas Puzzle 100 Pieces, Exploding Kittens Drawing Game, and Customers are the Answer to Everything. Their exact URLs live in the canonical registry.
+- Blogger live-link loader: `TRTT-Voyage-Publishing-Website/trtt-control/trtt-loader.js`; it must load the current main-branch V106 assets with a cache-version bump. Do not pin the live loader to an older commit than the current affiliate runtime.
+- Source-level investigation found PR #213 had merged the updated V106 affiliate catalog, but the Blogger loader remained pinned to an older SHA. This likely explains why Blogger continued serving stale destinations. Follow-up fix PR updates the loader and V106 catalog; live browser/click attribution still requires verification.
+- Follow-up PR: [Blogger affiliate live loader refresh](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pulls?q=is%3Apr+is%3Aopen+affiliate+loader).
+- Never claim affiliate redirects or commissions are verified until tested in the live site and partner dashboard.
