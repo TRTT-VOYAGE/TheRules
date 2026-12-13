@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
-<title id="title">TRTT Voyage 500K Mission Map</title>
-<desc id="desc">A visual map of the 500,000 trigger programme, prioritizing ClientFlow, with independent Publishing and OS-AI responsibilities and public-only repository discovery.</desc>
+<title id="title">TRTT Voyage 1M Mission Map</title>
+<desc id="desc">A visual map of the 1,000,000 trigger programme, prioritizing ClientFlow, with independent Publishing and OS-AI responsibilities and public-only repository discovery.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#20284B"/></linearGradient>
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
@@ -16,10 +16,10 @@
 <rect width="1200" height="760" rx="28" fill="url(#bg)"/>
 <path d="M36 116H1164" stroke="#394568" stroke-width="2"/>
 <text x="64" y="66" class="sub">TRTT VOYAGE · THE RULES</text>
-<text x="64" y="108" class="h">THE 500K MISSION MAP</text>
+<text x="64" y="108" class="h">THE 1M MISSION MAP</text>
 <rect x="64" y="146" width="1072" height="210" rx="24" fill="#141B36" stroke="#D6A542" stroke-width="2"/>
 <text x="600" y="190" text-anchor="middle" class="small">OWNER PROGRAMME TARGET · NOT A COMPLETION CLAIM</text>
-<text x="600" y="300" text-anchor="middle" class="num" filter="url(#glow)">500,000</text>
+<text x="600" y="300" text-anchor="middle" class="num" filter="url(#glow)">1,000,000</text>
 <text x="600" y="337" text-anchor="middle" class="label">TRIGGERS · EVIDENCE-LED DELIVERY</text>
 <text x="64" y="408" class="small">THREE INDEPENDENT RESPONSIBILITY DOMAINS</text>
 <rect x="64" y="438" width="336" height="188" rx="18" class="card" stroke="#D6A542"/>
