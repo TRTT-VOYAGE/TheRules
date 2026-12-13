@@ -54,19 +54,18 @@ The publishing pipeline prioritizes original, useful CRM news and guides: CRM fu
 ### 04 · 500,000-trigger execution discipline
 Every trigger needs a stable ID, scope, owning repository, dependency, status and evidence link. Use **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER** honestly. Do not invent numbering allocations or mark a trigger complete because a plan or README exists. AI prepares scoped feature branches and PRs; the Owner reviews and merges. No direct default-branch changes, self-merge, secret exposure or paid commitments.
 
-### 05 · Permanent memory through visual README anchors
-The three diagrams below are durable visual reminders of the programme. Keep their source SVGs version-controlled and update them with the rules; never rely on chat memory alone.
+### 05 · Permanent memory through two 500K README diagrams
+
+The diagrams below summarize the programme target and the evidence-controlled delivery process. They are visual governance aids—not proof that the target or any production gate is complete. Source SVGs are version-controlled in this repository.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/02-clientflow.svg" alt="TRTT ClientFlow — first priority, production SaaS" width="100%">
+<img src="assets/brand/500k-mission-map.svg" alt="TRTT Voyage 500K Mission Map: ClientFlow first, independent Publishing and OS-AI responsibilities, public-only discovery" width="100%">
 <br><br>
-<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/05-github-seo-spider-web.svg" alt="Public repository Spider Web — private repositories excluded" width="100%">
-<br><br>
-<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/diamond-gitops-headless-mantra.svg" alt="Automated GitOps and headless AI-powered content pipeline" width="100%">
+<img src="assets/brand/500k-execution-evidence.svg" alt="500K Execution and Evidence: intake, inspection, blueprint, Owner authorization, implementation, tests, pull request, Owner merge and post-merge verification" width="100%">
 </div>
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
-**500,000 TRIGGERS · CLIENTFLOW FIRST · PUBLIC SPIDER WEB · CRM-LED GROWTH**
+**500,000 TRIGGERS · CLIENTFLOW FIRST · PUBLIC SPIDER WEB · EVIDENCE BEFORE CLAIMS**
 
 ## Repository Sovereignty & Three-Pillar Delivery
 
