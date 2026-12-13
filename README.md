@@ -36,11 +36,11 @@
 
 </div>
 
-## 500,000-Trigger Mission · Public Spider Web · ClientFlow SaaS
+## 1,000,000-Trigger Mission · Public Spider Web · ClientFlow SaaS
 
-**OWNER TARGET: 500,000 TRIGGERS · FIRST PRODUCT: TRTT-CLIENTFLOW · PUBLIC NETWORK ONLY**
+**OWNER TARGET: 1,000,000 TRIGGERS · FIRST PRODUCT: TRTT-CLIENTFLOW · PUBLIC NETWORK ONLY**
 
-This is the current operating mission for the TRTT Voyage public ecosystem. It supersedes the obsolete 100-trigger freeze. The 500,000 figure is a programme target—not a claim that 500,000 tasks are complete. No allocation split or completion count may be invented.
+This is the current operating mission for the TRTT Voyage public ecosystem. It supersedes the obsolete 100-trigger freeze. The 1,000,000 figure is a programme target—not a claim that 1,000,000 tasks are complete. No allocation split or completion count may be invented.
 
 ### 01 · ClientFlow first — build a real SaaS
 TRTT-CLIENTFLOW is the first delivery priority. The goal is a sellable production SaaS, not a landing-page demo. Build and verify authentication, tenant isolation, persistent CRM data, sales pipelines, roles/permissions, onboarding, billing, privacy/security, automated tests, deployment, monitoring and recovery. Each gate must have code-level and real-service evidence. Until all required gates pass, report the exact remaining work and do not claim “100% SaaS”.
@@ -51,21 +51,21 @@ Eligible **public** repositories form a discovery and collaboration network thro
 ### 03 · CRM news — earn search traffic and customers
 The publishing pipeline prioritizes original, useful CRM news and guides: CRM fundamentals, lead capture, customer follow-up, sales pipelines, small-business workflows, automation, comparisons and practical implementation. Every article should satisfy a real search intent, use accurate SEO metadata, link to related TRTT Voyage content and provide a clear, honest path to the ClientFlow page/signup. Track Google impressions/clicks, qualified visits, signups and paid conversions. Traffic and sales are measured—not promised.
 
-### 04 · 500,000-trigger execution discipline
+### 04 · 1,000,000-trigger execution discipline
 Every trigger needs a stable ID, scope, owning repository, dependency, status and evidence link. Use **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER** honestly. Do not invent numbering allocations or mark a trigger complete because a plan or README exists. AI prepares scoped feature branches and PRs; the Owner reviews and merges. No direct default-branch changes, self-merge, secret exposure or paid commitments.
 
-### 05 · Permanent memory through two 500K README diagrams
+### 05 · Permanent memory through two 1M README diagrams
 
 The diagrams below summarize the programme target and the evidence-controlled delivery process. They are visual governance aids—not proof that the target or any production gate is complete. Source SVGs are version-controlled in this repository.
 
 <div align="center">
-<img src="assets/brand/500k-mission-map.svg" alt="TRTT Voyage 500K Mission Map: ClientFlow first, independent Publishing and OS-AI responsibilities, public-only discovery" width="100%">
+<img src="assets/brand/500k-mission-map.svg" alt="TRTT Voyage 1M Mission Map: ClientFlow first, independent Publishing and OS-AI responsibilities, public-only discovery" width="100%">
 <br><br>
-<img src="assets/brand/500k-execution-evidence.svg" alt="500K Execution and Evidence: intake, inspection, blueprint, Owner authorization, implementation, tests, pull request, Owner merge and post-merge verification" width="100%">
+<img src="assets/brand/500k-execution-evidence.svg" alt="1M Execution and Evidence: intake, inspection, blueprint, Owner authorization, implementation, tests, pull request, Owner merge and post-merge verification" width="100%">
 </div>
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
-**500,000 TRIGGERS · CLIENTFLOW FIRST · PUBLIC SPIDER WEB · EVIDENCE BEFORE CLAIMS**
+**1,000,000 TRIGGERS · CLIENTFLOW FIRST · PUBLIC SPIDER WEB · EVIDENCE BEFORE CLAIMS**
 
 ## Repository Sovereignty & Three-Pillar Delivery
 
@@ -201,7 +201,7 @@ These are responsibility boundaries, not live implementation claims. Verify curr
 
 ### Operating limits and continuity
 
-- **Current trigger programme: 500,000 total triggers.** This is the latest explicit Owner target and supersedes the obsolete 100-trigger freeze. Do not silently substitute 100, 1,000 or 100,000, invent a workstream allocation, or claim triggers are completed without a durable GitHub record and evidence.
+- **Current trigger programme: 1,000,000 total triggers.** This is the latest explicit Owner target and supersedes the obsolete 100-trigger freeze. Do not silently substitute 100, 1,000 or 100,000, invent a workstream allocation, or claim triggers are completed without a durable GitHub record and evidence.
 - Trigger numbering, ownership, scope, dependencies, completion evidence and progress must be tracked in the designated trigger register / task records. A target is not a completed trigger; report exact completed, active, blocked and unverified counts only from inspected records.
 - **Public Spider-Web boundary:** connect and index eligible public repositories only. Explicitly exclude the 104 private repositories from public directories, SVGs, README links, metadata exports, crawler inputs and public automation. Never disclose their names, URLs, code, dependency details or existence-specific business information. Reconcile the public allowlist against live GitHub visibility before each portfolio-wide run.
 - **First product priority — TRTT-CLIENTFLOW:** make ClientFlow a genuine, sellable, production-grade multi-tenant SaaS. Work in evidence-backed gates: secure authentication; tenant isolation and authorization; CRM contacts/companies/deals and workflow persistence; backend/API and database; onboarding; billing/subscription lifecycle; auditability, backups and recovery; privacy/security; automated tests; production deployment and monitoring. Do not call it 100% SaaS until each required gate is implemented, tested and verified in the real deployed service.
@@ -5757,6 +5757,6 @@ These six official hub artwork previews link directly to the corresponding hub's
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
 ## Canonical operating references
-- [500,000 Integrated Trigger Owner Directive](docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md)
+- [1,000,000 Integrated Trigger Owner Directive](docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md)
 - [AI Operating Method — GitOps & Headless Pipeline](docs/AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md)
 - [Concise Visual-First Repository README Standard](docs/104-REPOSITORY-OPERATIONAL-README-STANDARD.md)
