@@ -242,6 +242,24 @@ A commit is not a test. A Pull Request is not a merge. A merge is not a deployme
 - A public fork is not automatic permission for every commercial use. A missing or unclear license is a blocker until reviewed.
 - Do not claim that splitting repositories prevents copying or guarantees intellectual-property protection.
 
+### Fork Owner Respect & Original Creator Attribution
+
+TRTT-VOYAGE respects every GitHub user, repository owner, original creator and contributor. We are GitHub lovers: we value the people who build, share, maintain and improve open-source software.
+
+**A Fork is a relationship to another creator's work—not ownership of that creator's identity or history.**
+
+For every repository forked from another owner:
+
+- Never remove the original owner's name, username, organization, project identity, acknowledgements, contributor credits, or links from the upstream README.
+- Never delete, rewrite, conceal, or replace the original owner's work or attribution in order to make the project appear to be TRTT-VOYAGE's original creation.
+- Preserve the upstream README and its attribution content. Add TRTT-VOYAGE's introduction, changes, screenshots, roadmap or maintenance notes in a clearly separate section, without overwriting the original creator's material.
+- Keep applicable copyright notices, license files, contributor records, and upstream repository links intact.
+- Clearly label the fork, identify the original owner and source repository, and describe TRTT-VOYAGE's modifications accurately.
+- If a legitimate legal, security, accessibility or upstream-maintenance reason requires changing README content, do not silently erase attribution: retain a traceable copy or history, document the reason, and comply with the applicable license and the owner's instructions.
+- If the upstream license or terms do not permit the intended reuse, do not proceed merely because GitHub allows a fork.
+
+**TRTT-VOYAGE's commitment:** “As a GitHub lover, TRTT-VOYAGE always looks at other GitHub users with respect. We honor original owners, creators and contributors, and give credit where it is due.”
+
 ## Key Standards & Documents
 
 - [GitHub Usage Policy](TRTT-VOYAGE-GITHUB-USAGE-POLICY.md)
