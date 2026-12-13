@@ -91,6 +91,12 @@
 - [THINKING-ROOM---TRTT-VOYAGE](https://github.com/TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE)
 - [AI-Hallucination-Fact-Check-Gatekeeper](https://github.com/TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper)
 
+- [TRTT-AIOS-FACTORY-CONTROL-PLANE](https://github.com/TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE)
+- [trtt-proofdesk](https://github.com/TRTT-VOYAGE/trtt-proofdesk)
+- [trtt-motherbox-survival](https://github.com/TRTT-VOYAGE/trtt-motherbox-survival)
+- [TRTT-VOYAGE-NEWS-BOT-BACKUP-787950](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950)
+- [TRTT-VOYAGE-WEBSITE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE)
+
 ## 2. Public repositories missing README.md (2)
 
 - [trtt-news-bot](https://github.com/TRTT-VOYAGE/trtt-news-bot)
