@@ -30,11 +30,11 @@ const dashboardBuilder = read("scripts/build-pages-dashboard.mjs");
 assert.ok(agents.includes("docs/OWNER-MEMORY-AND-GITHUB-RULES.md"));
 assert.ok(agents.includes("ponytail/SKILL.md"));
 assert.ok(agents.includes("ui-ux-pro-max/SKILL.md"));
-assert.ok(ownerRules.includes("T-0 through T-99"));
+assert.ok(ownerRules.includes("150,000 integrated triggers"));
 assert.ok(ownerRules.includes("AI prepares PRs; Owner reviews and merges"));
 assert.ok(ownerRules.includes("Never self-approve, merge, delete branches"));
 assert.ok(readme.includes("Vanilla HTML, CSS and JavaScript"));
-assert.ok(readme.includes("T-0 through T-99"));
+assert.ok(readme.includes("150,000 integrated triggers"));
 assert.ok(readme.toLowerCase().includes("custom permission license, not an osi-approved open-source license"));
 assert.ok(license.includes("Third-party code, text, assets, fonts,"));
 assert.ok(security.includes("not** a penetration-test report"));
@@ -102,6 +102,6 @@ assert.ok(pagesWorkflow.includes("verify-governance.mjs"));
 assert.ok(pagesWorkflow.includes("Checkout source for post-deploy verification"));
 assert.ok(pagesWorkflow.includes("scripts/verify-published-pages.mjs"));
 
-console.log("PASS: owner authority, trigger freeze, stack lock, custom-license boundary, Dependabot coverage, immutable Action pins, portal semantics, accessibility hooks, responsive rules and current delivery-state consistency.");
+console.log("PASS: owner authority, 150k integrated trigger model, stack lock, custom-license boundary, Dependabot coverage, immutable Action pins, portal semantics, accessibility hooks, responsive rules and current delivery-state consistency.");
 
 assert.ok(contributionGenerator.includes("process.env.PROFILE_READ_TOKEN || process.env.GITHUB_TOKEN"));
