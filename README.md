@@ -138,6 +138,29 @@ The main responsibilities are intentionally separated:
 
 This map describes intended project responsibilities. Confirm implementation, access, test and deployment status from each repository before relying on it. Private archives and confidential source material are intentionally excluded from this public directory.
 
+## Six Featured Projects — Priority Blueprint
+
+This is TheRules' governance-side reference for the six-project priority showcase published in the [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-). The sequence mirrors the merged [Spider Web PR #15](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/pull/15). It is a navigation and responsibility blueprint—not a ranking of code quality, a production-readiness certification, or proof that every capability is live.
+
+| Priority | Project | Primary responsibility | Boundary and evidence rule |
+|---:|---|---|---|
+| 01 · Flagship | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Governed software factory: GitOps orchestration, repository intake, quality gates, testing, repair workflows and evidence. | Builds and maintains products; it is not the customer-facing CRM. Verify each automation and workflow in the repository before claiming it runs. |
+| 02 · Customer product | [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | Customer-facing CRM product: interface, customer and business workflows, domain logic and product experience. | Owns CRM runtime and product behavior. Do not move customer data or CRM runtime into AI-OS. Product readiness requires current tests and deployment evidence. |
+| 03 · Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, travel and news experience; content operations, organic discovery and publishing handoff. | A repository, draft or commit does not prove a post is published, indexed, receiving traffic or converting customers. |
+| 04 · Repository network | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public-facing repository map, project discovery and evidence-led navigation across the TRTT Voyage ecosystem. | A directory or showcase is not proof of a running crawler, complete audit or verified SEO result. |
+| 05 · Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Constitution, Owner authority, GitHub workflow, privacy, security, licensing, attribution and contribution standards. | Governance defines how work should be done; it does not prove another repository follows the rules until checked. |
+| 06 · Founder profile | [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) | Public founder identity and project-profile destination. | A profile link is not a product capability or a substitute for repository-level technical evidence. |
+
+**Showcase and profile-pin clarification:** this priority sequence controls the order of the Spider Web website showcase and this README reference only. It does not change GitHub profile pins, repository settings, deployment configuration or production systems. Profile pins are managed separately by the account owner.
+
+## 104-Repository Blueprint — Portfolio Progress
+
+The current inventory snapshot recorded **104 repositories marked `fork:false`** in GitHub repository search: **89 Public** and **15 Private**. The public Owner's Repository Directory below lists the 89 public repository names. The 15 private repository names and their confidential details are intentionally not exposed in this public README.
+
+**Blueprint status:** the 104-repository portfolio blueprint is **IN PROGRESS**, not complete. The current public directory is an inventory/navigation baseline; each repository still needs a verified role, project relationship, dependency/provenance review, current status and admission decision before it can be called a complete blueprint. GitHub's `fork:false` metadata does not prove that every line of code was personally authored by the Owner. Do not interpret the inventory count as 104 completed products, active services or production-ready modules.
+
+The intended next documentation layers are: (1) repository role and product/factory/blog allocation, (2) dependency and integration map, (3) source provenance and licence review, and (4) evidence-backed status and next action. Private-repository details belong in an access-controlled source, not this public directory.
+
 ## Owner's Repository Directory
 
 <details>
