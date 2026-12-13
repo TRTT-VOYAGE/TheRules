@@ -31,6 +31,7 @@ TheRules defines the principles, responsibilities and change-control standards t
 | Understand how changes are delivered | [GitOps Workflow](#gitops-workflow) |
 | Learn how status and evidence are reported | [Truth & Evidence Standard](#truth--evidence-standard) |
 | Review security, privacy and source reuse | [Trust, Privacy & Provenance](#trust-privacy--provenance) |
+| Review the 104-repository, six-hub GitOps architecture | [104-Repository Six-Hub GitOps Blueprint](docs/104-REPOSITORY-SIX-HUB-GITOPS-BLUEPRINT.md) |
 | Read detailed standards and preserved blueprints | [Master Website Navigation](#master-website-navigation--outside-to-inside) |
 
 ## AI Operating Memory — Read Before Every Task
