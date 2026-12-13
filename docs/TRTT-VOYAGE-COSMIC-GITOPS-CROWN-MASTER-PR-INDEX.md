@@ -1,8 +1,8 @@
 # TRTT Voyage Cosmic GitOps Crown — Master Adoption & PR Index
 
-**Snapshot date:** 2026-12-13  
-**Owner:** Abu Taher  
-**Governance repository:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
+**Snapshot date:** 2026-12-13
+**Owner:** Abu Taher
+**Governance repository:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)
 **Canonical blueprint:** [104-Repository Brand & Six-Hub Adoption Blueprint](./TRTT-VOYAGE-COSMIC-GITOPS-CROWN-104-REPOSITORY-BRAND-ADOPTION-BLUEPRINT.md)
 
 ## Purpose
@@ -73,5 +73,5 @@ Recheck live metadata before any future action. Do not initialize, rename, chang
 
 ---
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRTT Voyage — TRUTH BEFORE HYPE · EVIDENCE BEFORE CLAIMS · OWNER MERGES.**
