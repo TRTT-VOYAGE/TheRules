@@ -60,6 +60,151 @@ The main responsibilities are intentionally separated:
 
 This map describes intended project responsibilities. Confirm implementation, access, test and deployment status from each repository before relying on it. Private archives and confidential source material are intentionally excluded from this public directory.
 
+## Owner's Repository Directory
+
+<details>
+<summary><strong>Browse 89 public repositories by category</strong> · 104 non-fork repositories found
+</summary>
+
+> **Inventory snapshot: 13 December 2026.** GitHub repository search returned 104 repositories marked `fork:false` under this account: 89 Public and 15 Private. Private repository names are intentionally omitted from this public directory. The `fork:false` label is GitHub repository metadata; it does not independently prove that every line of code was personally authored by the Owner.
+>
+> Categories are navigation labels based on repository names and known project roles. They do not certify code quality, completeness, ownership permissions, maintenance, or production readiness.
+<details>
+<summary><strong>AI-OS, GitOps & Agents</strong> (22)</summary>
+
+- [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
+- [TRTT-AIOS-FACTORY-CONTROL-PLANE](https://github.com/TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE)
+- [TRTT-AIOS-QUALITY-GATES](https://github.com/TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES)
+- [TRTT-AIOS-BLUEPRINT-ENGINE](https://github.com/TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE)
+- [TRTT-AIOS-REPOSITORY-REGISTRY](https://github.com/TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY)
+- [TRTT-AIOS-GITOPS-ENGINE](https://github.com/TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE)
+- [TRTT-VOYAGE-AGENT-WORK](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK)
+- [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
+- [TRTT-GitHub-Studio](https://github.com/TRTT-VOYAGE/TRTT-GitHub-Studio)
+- [trtt-local-ai-model-runner](https://github.com/TRTT-VOYAGE/trtt-local-ai-model-runner)
+- [trtt-ai-model-framework](https://github.com/TRTT-VOYAGE/trtt-ai-model-framework)
+- [trtt-github-gitops-pr-governance](https://github.com/TRTT-VOYAGE/trtt-github-gitops-pr-governance)
+- [trtt-text-to-diagram-flowchart-engine](https://github.com/TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine)
+- [TRTT-ASHEN-TOKEN-PROOF](https://github.com/TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF)
+- [DR-DK-CORE-KERNEL](https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL)
+- [TRTT-Spider-Agent-Engine](https://github.com/TRTT-VOYAGE/TRTT-Spider-Agent-Engine)
+- [Mobile-GitHub-Trigger-Console](https://github.com/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console)
+- [AI-Hallucination-Fact-Check-Gatekeeper](https://github.com/TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper)
+- [TRTT-VOYAGE-animated-computing-machine](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine)
+- [potential-octo-computing-machine](https://github.com/TRTT-VOYAGE/potential-octo-computing-machine)
+- [TRTT-VOYAGE-urban-octo-lamp](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp)
+- [trtt-telegram-bot-miniapp-platform](https://github.com/TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform)
+
+</details>
+<details>
+<summary><strong>Spider Web, SEO & Discovery</strong> (16)</summary>
+
+- [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-)
+- [TRTT-Spider-API-Directory](https://github.com/TRTT-VOYAGE/TRTT-Spider-API-Directory)
+- [trtt-schema-markup-generator](https://github.com/TRTT-VOYAGE/trtt-schema-markup-generator)
+- [TRTT-Spider-Project-Directory](https://github.com/TRTT-VOYAGE/TRTT-Spider-Project-Directory)
+- [TRTT-Spider-Web-Framework](https://github.com/TRTT-VOYAGE/TRTT-Spider-Web-Framework)
+- [trtt-website-sitemap-robots-manager](https://github.com/TRTT-VOYAGE/trtt-website-sitemap-robots-manager)
+- [TRTT-Spider-Graph-Engine](https://github.com/TRTT-VOYAGE/TRTT-Spider-Graph-Engine)
+- [TRTT-Spider-SEO-Portal](https://github.com/TRTT-VOYAGE/TRTT-Spider-SEO-Portal)
+- [TRTT-Spider-GitHub-Insights](https://github.com/TRTT-VOYAGE/TRTT-Spider-GitHub-Insights)
+- [TRTT-Spider-Repo-Standards](https://github.com/TRTT-VOYAGE/TRTT-Spider-Repo-Standards)
+- [TRTT-Spider-Knowledge-Library](https://github.com/TRTT-VOYAGE/TRTT-Spider-Knowledge-Library)
+- [TRTT-Spider-DOM-Parser](https://github.com/TRTT-VOYAGE/TRTT-Spider-DOM-Parser)
+- [trtt-google-search-console-insights](https://github.com/TRTT-VOYAGE/trtt-google-search-console-insights)
+- [trtt-seo-technical-audit-engine](https://github.com/TRTT-VOYAGE/trtt-seo-technical-audit-engine)
+- [trtt-ai-web-crawler-data-extractor](https://github.com/TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor)
+- [trtt-free-api-directory](https://github.com/TRTT-VOYAGE/trtt-free-api-directory)
+
+</details>
+<details>
+<summary><strong>ClientFlow, CRM & Business</strong> (10)</summary>
+
+- [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW)
+- [TRTT-VOYAGE-CRM](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-CRM)
+- [trtt-erp-crm-business-platform](https://github.com/TRTT-VOYAGE/trtt-erp-crm-business-platform)
+- [DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW)
+- [TRTT-BUSINESS-OS](https://github.com/TRTT-VOYAGE/TRTT-BUSINESS-OS)
+- [TRTT-BANGLADESH-PAYMENT-HUB](https://github.com/TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB)
+- [TRTT-VOYAGE-APPS](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-APPS)
+- [Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub)
+- [TRTT-VOYAGE-SOFTWEAR](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR)
+- [trtt-deals-hub](https://github.com/TRTT-VOYAGE/trtt-deals-hub)
+
+</details>
+<details>
+<summary><strong>Blog, Websites & Publishing</strong> (11)</summary>
+
+- [TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE)
+- [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website)
+- [trtt-blogger-publishing-automation](https://github.com/TRTT-VOYAGE/trtt-blogger-publishing-automation)
+- [trtt-headless-content-publishing-pipeline](https://github.com/TRTT-VOYAGE/trtt-headless-content-publishing-pipeline)
+- [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER)
+- [TRTT-VOYAGE-WEBSITE](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE)
+- [news-automation](https://github.com/TRTT-VOYAGE/news-automation)
+- [trtt-news-bot](https://github.com/TRTT-VOYAGE/trtt-news-bot)
+- [TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML)
+- [trtt-legacy](https://github.com/TRTT-VOYAGE/trtt-legacy)
+- [TRTT-VOYAGE-NEWS-BOT-BACKUP-787950](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950)
+
+</details>
+<details>
+<summary><strong>Developer Tools, Frameworks & Learning</strong> (9)</summary>
+
+- [TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100)
+- [trtt-bootstrap-responsive-web-framework](https://github.com/TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework)
+- [trtt-tailwind-css-design-framework](https://github.com/TRTT-VOYAGE/trtt-tailwind-css-design-framework)
+- [trtt-nextjs-web-application-framework](https://github.com/TRTT-VOYAGE/trtt-nextjs-web-application-framework)
+- [trtt-react-ui-component-library](https://github.com/TRTT-VOYAGE/trtt-react-ui-component-library)
+- [trtt-python-django-backend-framework](https://github.com/TRTT-VOYAGE/trtt-python-django-backend-framework)
+- [trtt-free-programming-learning-platform](https://github.com/TRTT-VOYAGE/trtt-free-programming-learning-platform)
+- [trtt-free-programming-books-library](https://github.com/TRTT-VOYAGE/trtt-free-programming-books-library)
+- [TRTT-VoyageKit-](https://github.com/TRTT-VOYAGE/TRTT-VoyageKit-)
+
+</details>
+<details>
+<summary><strong>Travel, Affiliate & Commerce</strong> (6)</summary>
+
+- [TRTT-VOYAGE-Travelpayout](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout)
+- [trtt-travel-affiliate-link-manager](https://github.com/TRTT-VOYAGE/trtt-travel-affiliate-link-manager)
+- [TRTT-VOYAGE-AFFILIATE-COMPASS](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS)
+- [TRTT-VOYAGE-AMAZON](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AMAZON)
+- [TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-)
+- [Affiliate-Offer-Truth-Verifier](https://github.com/TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier)
+
+</details>
+<details>
+<summary><strong>Security, Privacy & Evidence</strong> (10)</summary>
+
+- [trtt-proofdesk](https://github.com/TRTT-VOYAGE/trtt-proofdesk)
+- [Privacy-Ownership-Controls](https://github.com/TRTT-VOYAGE/Privacy-Ownership-Controls)
+- [Zero-Trust-Secret-Backup-Guardian](https://github.com/TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian)
+- [TRTT-VOYAGE-Decision-Evidence-Logs](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs)
+- [TRTT-EvidenceLedger](https://github.com/TRTT-VOYAGE/TRTT-EvidenceLedger)
+- [Immutable-Audit-Trail-Changelog-Vault](https://github.com/TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault)
+- [DR-DK-MEMORY-VAULT](https://github.com/TRTT-VOYAGE/DR-DK-MEMORY-VAULT)
+- [TRTT-VOYAGE-DIAMOND-MEMORY-DIARY](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY)
+- [TRTTcontributions](https://github.com/TRTT-VOYAGE/TRTTcontributions)
+- [trtt-gitops-evidence-ledger](https://github.com/TRTT-VOYAGE/trtt-gitops-evidence-ledger)
+
+</details>
+<details>
+<summary><strong>Tools, Infrastructure & Experiments</strong> (1)</summary>
+
+- [trtt-motherbox-survival](https://github.com/TRTT-VOYAGE/trtt-motherbox-survival)
+
+</details>
+<details>
+<summary><strong>Portfolio, Governance & Community</strong> (4)</summary>
+
+- [TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+- [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)
+- [THINKING-ROOM---TRTT-VOYAGE](https://github.com/TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE)
+- [TRTT-VOYAGE-DIAMOND-GIFT-STUDIO](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO)
+
+</details>
+</details>
+
 ## GitOps Workflow
 
 Every governed change follows the same human-led path:
