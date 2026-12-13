@@ -5657,10 +5657,28 @@ Rollout status: this standard defines the target contract. Individual repository
 
 ---
 
-## Human-Led AI Philosophy
+## TRTT Voyage Diamond Hub Gallery
 
-> The world uses AI to build websites like a worker; I keep ChatGPT 6 👑💎 on GitHub like a diamond.
->
+Five coordinated visual identities for the TRTT Voyage operating hubs:
+
+### DR-DK SOVEREIGN AI OS — FACTORY
+
+![DR-DK SOVEREIGN AI OS — FACTORY](assets/brand/hub-identities/01-sovereign-ai-os.svg)
+
+### TRTT CLIENTFLOW — PRODUCT
+
+![TRTT CLIENTFLOW — PRODUCT](assets/brand/hub-identities/02-clientflow.svg)
+
+### TRTT VOYAGE PUBLISHING — EDITORIAL
+
+![TRTT VOYAGE PUBLISHING — EDITORIAL](assets/brand/hub-identities/03-publishing.svg)
+
+### BLOGGER THEME DESIGN — PRESENTATION
+
+![BLOGGER THEME DESIGN — PRESENTATION](assets/brand/hub-identities/04-blogger-theme.svg)
+
+### GITHUB SEO SPIDER WEB — DISCOVERY
+
+![GITHUB SEO SPIDER WEB — DISCOVERY](assets/brand/hub-identities/05-github-seo-spider-web.svg)
+
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
-
-This is the TRTT Voyage operating philosophy: the human Owner sets the vision, makes decisions and retains authority; AI assists with research, engineering and execution; GitHub preserves the code, review history and verifiable evidence of the work.
