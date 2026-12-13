@@ -5654,3 +5654,13 @@ Apply the GitOps contract to software and infrastructure repositories. Apply the
 The 104-repository search inventory is a point-in-time scope snapshot, not a guarantee that every repository is active, Owner-authored, accessible, or eligible for modification. Inspect each repository and its README before proposing a change. Do not modify forks, upstream source snapshots, private repositories or paused projects outside the Owner-authorized scope. Keep private repository details out of public documentation.
 
 Rollout status: this standard defines the target contract. Individual repository README updates require their own inspected feature branch, tests appropriate to documentation changes, PR and Owner review. No portfolio-wide rollout is implied by this document.
+
+---
+
+## Human-Led AI Philosophy
+
+> The world uses AI to build websites like a worker; I keep ChatGPT 6 👑💎 on GitHub like a diamond.
+>
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+This is the TRTT Voyage operating philosophy: the human Owner sets the vision, makes decisions and retains authority; AI assists with research, engineering and execution; GitHub preserves the code, review history and verifiable evidence of the work.
