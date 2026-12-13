@@ -5654,3 +5654,31 @@ Apply the GitOps contract to software and infrastructure repositories. Apply the
 The 104-repository search inventory is a point-in-time scope snapshot, not a guarantee that every repository is active, Owner-authored, accessible, or eligible for modification. Inspect each repository and its README before proposing a change. Do not modify forks, upstream source snapshots, private repositories or paused projects outside the Owner-authorized scope. Keep private repository details out of public documentation.
 
 Rollout status: this standard defines the target contract. Individual repository README updates require their own inspected feature branch, tests appropriate to documentation changes, PR and Owner review. No portfolio-wide rollout is implied by this document.
+
+---
+
+## TRTT Voyage Diamond Hub Gallery
+
+Five coordinated visual identities for the TRTT Voyage operating hubs:
+
+### DR-DK SOVEREIGN AI OS — FACTORY
+
+![DR-DK SOVEREIGN AI OS — FACTORY](assets/brand/hub-identities/01-sovereign-ai-os.svg)
+
+### TRTT CLIENTFLOW — PRODUCT
+
+![TRTT CLIENTFLOW — PRODUCT](assets/brand/hub-identities/02-clientflow.svg)
+
+### TRTT VOYAGE PUBLISHING — EDITORIAL
+
+![TRTT VOYAGE PUBLISHING — EDITORIAL](assets/brand/hub-identities/03-publishing.svg)
+
+### BLOGGER THEME DESIGN — PRESENTATION
+
+![BLOGGER THEME DESIGN — PRESENTATION](assets/brand/hub-identities/04-blogger-theme.svg)
+
+### GITHUB SEO SPIDER WEB — DISCOVERY
+
+![GITHUB SEO SPIDER WEB — DISCOVERY](assets/brand/hub-identities/05-github-seo-spider-web.svg)
+
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
