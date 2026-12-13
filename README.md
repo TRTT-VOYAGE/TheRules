@@ -189,6 +189,72 @@ The current inventory snapshot recorded **104 repositories marked `fork:false`**
 
 The intended next documentation layers are: (1) repository role and product/factory/blog allocation, (2) dependency and integration map, (3) source provenance and licence review, and (4) evidence-backed status and next action. Private-repository details belong in an access-controlled source, not this public directory.
 
+## 104-Repository Workflow Blueprint
+
+The 104-repository portfolio is operated as one governed network, not as 104 automatically merged codebases. See the [complete 104-Repository Workflow Operating Blueprint](docs/104-REPOSITORY-WORKFLOW-OPERATING-BLUEPRINT.md) for hub workflows, supporting-repository routing, per-repository inventory fields, dependency mapping, admission gates, delivery phases and completion criteria. The current documented inventory baseline is 104 repositories marked fork:false (89 Public and 15 Private). Public names may be listed here; private names, URLs, source details and business information remain in access-controlled records. Reconfirm live metadata before any repository-specific action.
+
+**Universal workflow:** INTAKE → INVENTORY → CLASSIFY → INSPECT → DEPENDENCY MAP → ADMISSION REVIEW → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → DIFF REVIEW → PR → READ-BACK → OWNER MERGE → POST-MERGE VERIFY. Deployment, production publishing, repository settings and paid commitments require separate explicit Owner authorization.
+
+| Workflow hub | Repositories routed here by responsibility | Required workflow and boundary |
+|---|---|---|
+| 1. DR-DK SOVEREIGN AI OS — Factory | AI-OS, GitOps, agent, quality-gate, blueprint, registry and orchestration modules | Inventory and classify first; inspect repository instructions, permissions and workflows; run only approved checks; prepare scoped branches/PRs with evidence. Never store CRM customer data here or execute unknown source automatically. |
+| 2. TRTT-CLIENTFLOW — CRM product | CRM, ERP/CRM, customer workflow, business operations and approved product modules | Inspect current product architecture and data contracts; prioritize customer-facing CRM behavior; validate authentication, authorization, privacy, migrations and tests; keep CRM runtime and customer data in ClientFlow's approved boundary. |
+| 3. TRTT Voyage Publishing Website — Editorial | News, travel content, editorial workspace, SEO content and publishing handoff modules | Research → source/provenance check → fact/quality check → draft → editorial review → Owner approval → publishing handoff → post-publication measurement. A draft or commit is not proof of publication, indexing, traffic or revenue. |
+| 4. Blogger Theme Design Center — Presentation | Blogger XML theme, design tokens, responsive layout, navigation, menu and visual assets | Inspect the existing theme; validate XML and responsive behavior; preserve Blogger compatibility; prepare theme changes as PRs. Owner approval is required before installing or changing the live theme. |
+| 5. GitHub SEO Spider Web — Registry and discovery | Repository catalogue, project map, public discovery, SEO evidence and registry-facing tools | Maintain privacy-safe links, categories, ownership/provenance references and verified status. A directory is not proof of a running crawler or a completed SEO audit. |
+| 6. TheRules — Constitution | Governance, policy, Owner authority, security, privacy, licensing, attribution and contribution standards | Maintain the operating constitution and link to authoritative policies. TheRules is README/documentation governance, not a runtime engine; it does not certify implementation elsewhere. |
+
+### Supporting repository workflow
+
+Repositories outside the six hubs remain independent source projects unless a documented reason and Owner-approved design says otherwise. Route them by verified function, not by repository name alone:
+
+- **Developer tools, frameworks and learning resources:** inspect language/framework fit, licence, maintenance and tests; use as a reference or candidate module only when a real product/factory gap is demonstrated.
+- **Travel, affiliate and commerce:** route editorial content and discovery to Publishing; route approved customer, lead and transaction workflows to ClientFlow; verify affiliate disclosures, offer accuracy and service terms.
+- **Security, privacy, evidence and backup:** preserve least privilege and data minimization; keep secrets and private records out of public repositories; define retention, restore and audit ownership before integration.
+- **Infrastructure, utilities and experiments:** keep isolated until purpose, safety, maintenance and product value are verified; never execute unreviewed scripts or workflows.
+- **Portfolio, profile and community repositories:** maintain accurate identity, documentation and navigation; do not treat profile or showcase repositories as product runtime.
+
+The public Owner's Repository Directory above remains the discoverable public inventory. Its category labels are routing hints, not proof that every listed repository has passed technical inspection. The 15 private repositories are governed by the same workflow but are intentionally not named or described here.
+
+### Required record for each of the 104 repositories
+
+Maintain one controlled inventory record per repository with: stable repository ID; canonical name and visibility; default branch and archived/fork status; primary purpose and one accountable hub; current Owner-approved state; source/upstream and licence; dependency producers and consumers; data/API contracts; last inspected commit and date; tests/build/workflow evidence; security and privacy constraints; migration/admission decision; open PR or blocker; next action; and Owner authorization reference. Unknown fields stay UNKNOWN or NOT VERIFIED.
+
+### Admission decisions
+
+- **KEEP-SOURCE:** preserve the repository independently; no code copied.
+- **REFERENCE-ONLY:** use a link or permitted documentation reference; no source import.
+- **MODULE-CANDIDATE:** a real gap exists but technical, licence or dependency review remains.
+- **APPROVED-FOR-MIGRATION:** only the exact module, source, target and scope approved by the Owner may move through a PR.
+- **BLOCKED:** missing access, unclear licence/provenance, security concern, incompatible architecture or insufficient evidence.
+- **REJECTED:** no meaningful target fit or unacceptable risk/cost.
+
+A fork is not automatic permission for commercial reuse. Preserve upstream attribution and notices. No migration quota, bulk copy, mass rename, repository transfer, deletion, archive, public/private visibility change, or empty-repository creation is authorized by this blueprint.
+
+### Portfolio delivery phases
+
+1. **Baseline:** reconcile the 104-record search snapshot with live metadata; keep private details in restricted inventory.
+2. **README contract:** each active repository explains purpose, status, architecture, setup, tests, licence/provenance, dependencies, security and next action.
+3. **Classification:** assign one primary responsibility and any secondary consumers; record uncertainty rather than guessing.
+4. **Dependency map:** identify upstream producers, downstream consumers, interfaces, data ownership, version constraints and failure boundaries.
+5. **Admission review:** assess purpose, provenance, licence, security, architecture, quality, dependencies and maintenance cost.
+6. **Pilot:** choose one high-value, low-risk task; inspect the target repository and open PRs; implement the smallest complete change on a feature branch.
+7. **Verification:** run relevant tests, inspect the complete diff, read back changed files and attach evidence to one coherent PR.
+8. **Owner review:** wait for Abu Taher to review and merge. The assistant never self-merges.
+9. **Post-merge:** verify the merged commit and tests; separately obtain authorization and evidence for deployment or live publishing.
+10. **Maintenance:** recheck stale dependencies, upstream changes, security advisories, workflow failures and README accuracy.
+
+### Product priority and cross-hub handoffs
+
+ClientFlow is the first customer-product priority. DR-DK OS-AI supplies governed repository intake, quality checks and PR preparation; it does not replace ClientFlow's runtime. Publishing and the Blogger Theme Center remain separate audience-acquisition and presentation workstreams. Spider Web provides discovery and portfolio visibility. TheRules governs all six. Supporting repositories contribute only after the admission gate.
+
+### Readiness and evidence
+
+Do not assign a repository a completion percentage from a README, plan, inventory entry or documentation PR. Report each capability as PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, TODO or WAITING FOR OWNER, with the exact commit, command, workflow run, test output or service evidence. A successful CI run proves only the checks that actually ran.
+
+**Portfolio outcome:** every repository has a known purpose, accountable route, provenance, dependency record, current evidence and next action—while source history, privacy, original creator rights and Owner control remain intact.
+
+
 ## Owner's Repository Directory
 
 <details>
