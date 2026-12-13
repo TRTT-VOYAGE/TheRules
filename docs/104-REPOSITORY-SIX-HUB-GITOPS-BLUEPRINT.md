@@ -1,8 +1,8 @@
 # 104-Repository Portfolio & Six-Hub GitOps Blueprint
 
-**Status:** PROPOSED ARCHITECTURE — OWNER REVIEW REQUIRED  
-**Governance:** TheRules  
-**Owner:** Abu Taher  
+**Status:** PROPOSED ARCHITECTURE — OWNER REVIEW REQUIRED
+**Governance:** TheRules
+**Owner:** Abu Taher
 **Prepared:** 2026-12-13
 
 ## 1. Purpose
@@ -197,5 +197,5 @@ Review and approve or revise:
 
 ---
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRTT Voyage — Truth before hype; evidence before claims.**
