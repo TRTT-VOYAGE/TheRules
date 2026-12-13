@@ -3809,7 +3809,7 @@ These are the Owner's named TRTT Voyage project repositories. Private repositori
 - [Contribution Guide](CONTRIBUTING.md)
 - [License and attribution terms](LICENSE)
 
-**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current program trigger range: **T-000 through T-999** under the explicit 2026-12-13 Owner directive. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
+**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current program: **100,000 integrated ClientFlow + OS-AI triggers**, with 1–100 meaningful tasks per trigger and a 250-commit hard ceiling, never a quota. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
 
 ### Voluntary support and Bangladesh payment options
 
