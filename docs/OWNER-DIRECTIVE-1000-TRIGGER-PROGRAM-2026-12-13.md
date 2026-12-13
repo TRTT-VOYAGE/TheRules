@@ -1,7 +1,7 @@
 # Owner Directive — 100,000-Trigger Integrated ClientFlow + OS-AI Program
 
-**Owner:** Abu Taher — Founder / Owner, TRTT Voyage  
-**Directive date:** 2026-12-13  
+**Owner:** Abu Taher — Founder / Owner, TRTT Voyage
+**Directive date:** 2026-12-13
 **Program status:** Authorized for scoped inspection, implementation, testing, documentation and review-ready PR preparation. This directive does not authorize protected production actions.
 
 ## 1. Active program
@@ -52,5 +52,5 @@ OS-AI engineering, GitOps, tests, security, documentation and headless publishin
 
 Use only: PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, TODO and WAITING FOR OWNER. A successful API write is not a test; a PR is not a merge; a merge is not a deployment; a plan is not a live integration.
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRUTH BEFORE HYPE · OWNER MERGES.**
