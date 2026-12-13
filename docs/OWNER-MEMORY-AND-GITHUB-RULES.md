@@ -35,7 +35,7 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - This documentation task does not authorize protected operations.
 
 ## 4. Trigger counter — latest Owner directive
-**CURRENT OWNER DIRECTIVE (2026-12-13): 150,000 integrated triggers across the 104-repository non-fork portfolio.** Each trigger contains 1–100 meaningful tasks; up to 250 meaningful commits is a hard ceiling, never a quota. Priority order: ClientFlow, DR-DK SOVEREIGN AI OS, Blog. Preserve historical trigger IDs; reconcile the authoritative ledger before assigning new IDs. No artificial/empty/duplicate commits or contribution farming. See [Owner Directive — 150,000 Integrated Program](OWNER-DIRECTIVE-150000-INTEGRATED-PROGRAM-2026-12-13.md), [AI Operating Method](AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md), [Project Memory Index](TRTT-VOYAGE-PROJECT-MEMORY-INDEX.md), and [104-Repository Inventory](104-REPOSITORY-OWNED-INVENTORY-2026-12-13.md).
+**CURRENT OWNER DIRECTIVE (2026-12-13): 500,000 integrated triggers across the 104-repository portfolio snapshot.** Each trigger is one verifiable work unit, normally 1–5 meaningful tasks (maximum 10); commits have no quota. Priority order: ClientFlow, DR-DK SOVEREIGN AI OS, Blog. Preserve historical trigger IDs; reconcile the authoritative ledger before assigning new IDs. No artificial/empty/duplicate commits or contribution farming. See [Owner Directive — 500,000 Integrated Program](OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md), [AI Operating Method](AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md), [Project Memory Index](TRTT-VOYAGE-PROJECT-MEMORY-INDEX.md), and [104-Repository Inventory](104-REPOSITORY-OWNED-INVENTORY-2026-12-13.md).
 
 
 ## 5. Truth and evidence
