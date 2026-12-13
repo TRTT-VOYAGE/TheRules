@@ -1,0 +1,61 @@
+# 104-Repository Operational README Standard
+
+**Status:** Operating standard proposal for repository-specific README preparation. It is not proof that every repository has been audited or updated.
+
+## 1. Purpose
+Give DR-DK SOVEREIGN AI OS and human maintainers a reliable, concise contract for understanding each repository, routing work safely, verifying changes and keeping public claims truthful.
+
+## 2. Required README sections
+Every active repository should contain the applicable parts of this contract:
+1. **Identity & role** — canonical repository name, purpose, system role and Owner/maintainer where appropriate.
+2. **Mission & scope** — what belongs here and what explicitly does not.
+3. **Current capability status** — IMPLEMENTED, PARTIAL, PLANNED, NOT TESTED or BLOCKED, backed by evidence.
+4. **Code Overview** — architecture, key directories, entrypoints, data boundaries and important modules.
+5. **Inputs & outputs** — expected inputs, generated outputs, formats, ownership and data sensitivity.
+6. **Setup & usage** — supported environment, exact install/run commands and configuration requirements, when applicable.
+7. **Tests & quality gates** — exact checks, expected outcomes and known gaps.
+8. **Dependencies & provenance** — upstream sources, third-party packages/services, dependency boundaries and attribution.
+9. **GitOps workflow** — inspect, plan, feature branch, implement, test, diff/read-back, PR, Owner review/merge and post-merge verification.
+10. **Headless content workflow** — only for repositories handling research, editorial content, media, SEO or publishing; keep draft, approval and publication states separate.
+11. **Security & privacy** — secrets, personal data, access, retention and safe public disclosure.
+12. **Owner approval boundaries** — merge, deploy, publish, paid services, production settings, secrets, migrations and destructive actions.
+13. **Evidence & limitations** — commit/PR links, test results, verification dates and explicit NOT TESTED/NOT VERIFIED statements.
+
+## 3. Shared GitOps contract
+- Inspect current repository metadata, default branch, existing branches/PRs, workflows, tests and working tree before changing files.
+- Create a focused feature branch; do not write directly to the default branch.
+- Make the smallest coherent change and preserve source provenance.
+- Run relevant tests and security/quality checks; do not invent results.
+- Review the full diff and read back changed files before opening a PR.
+- A PR is ready for Owner review; the assistant does not merge it.
+- After Owner merge, verify the merged commit and resulting files.
+
+## 4. Shared evidence vocabulary
+- PASS: exact check ran and passed.
+- FAIL: exact check ran and failed.
+- NOT TESTED: check was not run.
+- NOT VERIFIED: evidence is insufficient to confirm the claim.
+- BLOCKED: a named permission, decision, credential or dependency prevents progress.
+- PLANNED: described future work, not implemented.
+A README statement, diagram, mock, branch or workflow file alone does not prove a live capability.
+
+## 5. Headless content contract
+For content repositories, use: source intake → research → fact verification → draft → media/provenance review → SEO/accessibility review → editorial review → explicit Owner approval → publishing handoff → platform read-back → measurement. PUBLISHED requires verified platform evidence. AI may prepare content but cannot self-approve or bypass Owner authorization.
+
+## 6. Role-specific tailoring
+- **AI-OS / orchestration:** inventory, policy routing, dependency mapping, tests, security gates, PR preparation and evidence; no implicit cross-repository write permission.
+- **CRM / product:** product domain, data contracts, user workflows, privacy, integration status and runtime boundaries.
+- **Publishing / editorial:** sources, content states, editorial checks, SEO, media provenance and publishing handoff.
+- **Theme / presentation:** design tokens, templates, responsive/accessibility checks, widget/layout preservation and live-install boundary.
+- **Registry / discovery:** verified metadata, canonical links, upstream relationships, privacy filtering and freshness.
+- **Governance / policy:** authority, policies, approvals, security, privacy, provenance and change control.
+- **Backup / archive / learning / third-party snapshot:** retention, restore/read-only boundaries, source attribution and actual intended use; do not label as active runtime without evidence.
+
+## 7. Admission and scope gates for the 104-repository inventory
+The search result user:TRTT-VOYAGE fork:false returned 104 repositories in the current inventory snapshot. Before touching any repository, confirm current owner/access, visibility, default branch, fork/upstream state, active/paused/archive role, README presence, existing open work and whether the repository is eligible for changes. Private identifiers and contents must never be copied into public README files.
+
+## 8. Completion record for each README PR
+Each PR should state repository role, changed sections, why they apply, files changed, checks actually run, test status, limitations, privacy review and any Owner decision required. A repository counts as updated only after the PR exists; it counts as merged only after Owner merge and read-back verification.
+
+## 9. Explicit non-goals
+This standard does not perform license changes, duplicate cleanup, repository renames, mass creation, deployment, publication, secret changes, cross-repository automation or automatic merges. Those require separate scope and Owner authorization.
