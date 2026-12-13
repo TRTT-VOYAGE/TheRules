@@ -189,9 +189,15 @@ The current inventory snapshot recorded **104 repositories marked `fork:false`**
 
 The intended next documentation layers are: (1) repository role and product/factory/blog allocation, (2) dependency and integration map, (3) source provenance and licence review, and (4) evidence-backed status and next action. Private-repository details belong in an access-controlled source, not this public directory.
 
+## 104-Repository Licence & Rights Blueprint
+
+The [104-Repository Licence & Rights Blueprint](docs/104-REPOSITORY-LICENCE-AND-RIGHTS-BLUEPRINT.md) defines evidence-based licence classification, preservation of existing upstream licences, handling of repositories without a licence file, and a gradual Owner-reviewed protection plan for no more than six designated core-code repositories. It does **not** add or replace licence files, approve code reuse, or expose private repository details. The latest Owner-stated planning figure is 19 Private repositories; reconcile all counts against live metadata before repository-level action.
+
+**Rule:** keep valid existing licences; do not bulk-add new licences; missing or unclear licence means rights are NOT VERIFIED, not “free to use”; preserve Fork notices and upstream terms; Owner approves any core-code licence change.
+
 ## 104-Repository Workflow Blueprint
 
-The 104-repository portfolio is operated as one governed network, not as 104 automatically merged codebases. See the [complete 104-Repository Workflow Operating Blueprint](docs/104-REPOSITORY-WORKFLOW-OPERATING-BLUEPRINT.md) for hub workflows, supporting-repository routing, per-repository inventory fields, dependency mapping, admission gates, delivery phases and completion criteria. The current documented inventory baseline is 104 repositories marked fork:false (89 Public and 15 Private). Public names may be listed here; private names, URLs, source details and business information remain in access-controlled records. Reconfirm live metadata before any repository-specific action.
+The 104-repository portfolio is operated as one governed network, not as 104 automatically merged codebases. See the [complete 104-Repository Workflow Operating Blueprint](docs/104-REPOSITORY-WORKFLOW-OPERATING-BLUEPRINT.md) for hub workflows, supporting-repository routing, per-repository inventory fields, dependency mapping, admission gates, delivery phases and completion criteria. A prior metadata snapshot recorded 104 repositories marked fork:false (89 Public and 15 Private); this is historical, not a reconciled live count. The latest Owner-stated planning figure is 19 Private repositories. Public names may be listed here; private names, URLs, source details and business information remain in access-controlled records. Reconcile current metadata before any repository-specific action.
 
 **Universal workflow:** INTAKE → INVENTORY → CLASSIFY → INSPECT → DEPENDENCY MAP → ADMISSION REVIEW → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → DIFF REVIEW → PR → READ-BACK → OWNER MERGE → POST-MERGE VERIFY. Deployment, production publishing, repository settings and paid commitments require separate explicit Owner authorization.
 
