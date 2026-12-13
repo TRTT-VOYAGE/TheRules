@@ -1,5 +1,118 @@
 <div align="center">
 
+<img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — TheRules Constitution and Public Handbook" width="100%">
+
+# THE RULES · TRTT VOYAGE
+
+### Truth · Code · Respect · Love · Contribution
+
+**The public constitution, governance handbook and project directory for TRTT Voyage.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+[Open TheRules Portal](https://trtt-voyage.github.io/TheRules/) · [GitHub Repository](https://github.com/TRTT-VOYAGE/TheRules) · [GitHub Usage Policy](TRTT-VOYAGE-GITHUB-USAGE-POLICY.md)
+
+</div>
+
+---
+
+## What TheRules Is
+
+TheRules defines the principles, responsibilities and change-control standards that guide work across the TRTT Voyage ecosystem. It helps people understand who decides, how work is reviewed, how third-party material is respected, and what evidence is required before a project is described as complete.
+
+**TheRules is a governance source—not proof that every linked project, integration, automation or deployment is implemented.** Each repository remains responsible for its own code, tests, security controls, license and release evidence.
+
+## Start Here
+
+| If you want to… | Start with… |
+|---|---|
+| Understand the mission and core principles | [TheRules Constitution](#the-rules-constitution) |
+| See the main project responsibilities | [Project Map](#trtt-voyage-project-map) |
+| Understand how changes are delivered | [GitOps Workflow](#gitops-workflow) |
+| Learn how status and evidence are reported | [Truth & Evidence Standard](#truth--evidence-standard) |
+| Review security, privacy and source reuse | [Trust, Privacy & Provenance](#trust-privacy--provenance) |
+| Read detailed standards and preserved blueprints | [Master Website Navigation](#master-website-navigation--outside-to-inside) |
+
+## TheRules Constitution
+
+Our work is guided by five public commitments:
+
+1. **Truth:** state what is known, unknown, tested and untested.
+2. **Code:** build useful things and keep changes inspectable.
+3. **Respect:** treat people, users and original creators fairly.
+4. **Love:** put human dignity, care and responsibility before growth.
+5. **Contribution:** make meaningful improvements; never manufacture activity or credit.
+
+**Mission:** BROTHERHOOD · VISION · INNOVATION · TRUTH
+
+## TRTT Voyage Project Map
+
+The main responsibilities are intentionally separated:
+
+| Project | Responsibility | Boundary |
+|---|---|---|
+| [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Constitution, governance, policies and public project navigation | Defines standards; does not replace repository-level controls |
+| [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Software factory, governed GitOps, repository checks, test orchestration and evidence | Builds and maintains products; it is not the customer-facing CRM |
+| [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | Customer-facing CRM product and its product workflows | Owns CRM features, UI, domain logic and customer-facing behavior |
+| [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial website, news, SEO and publishing experience | Public content and publishing changes require their own review and release evidence |
+| [TRTT Blogger Theme Design Center](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML theme, responsive design, layout and navigation work | Theme source and validation are not proof that a theme is installed or live |
+| [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Repository/site discovery map and SEO evidence blueprint | A registry or blueprint is not proof of a running crawler or completed audit |
+
+This map describes intended project responsibilities. Confirm implementation, access, test and deployment status from each repository before relying on it. Private archives and confidential source material are intentionally excluded from this public directory.
+
+## GitOps Workflow
+
+Every governed change follows the same human-led path:
+
+`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → READ-BACK → OWNER REVIEW → OWNER MERGE → POST-MERGE VERIFY`
+
+- Work on a focused feature branch; do not make governed changes directly on the default branch.
+- Make the smallest complete change and preserve unrelated history.
+- Run relevant checks and inspect the complete diff.
+- Read changed files back from GitHub before reporting completion.
+- The assistant may prepare work and Pull Requests. **Abu Taher, Founder / Owner, reviews and merges.**
+- Merge, release, deployment, live publishing, DNS, permissions and paid commitments each require their own explicit Owner authorization.
+
+## Truth & Evidence Standard
+
+| Status | Meaning |
+|---|---|
+| **PASS** | The named check ran and its result was inspected. |
+| **FAIL** | The named check ran and failed. |
+| **NOT TESTED** | The check was not run. |
+| **NOT VERIFIED** | Reliable evidence is missing or insufficient. |
+| **BLOCKED** | A specific dependency, permission or decision prevents progress. |
+| **TODO** | Work remains. |
+| **WAITING FOR OWNER** | An explicit Owner decision or approval is required. |
+
+A commit is not a test. A Pull Request is not a merge. A merge is not a deployment. A deployment is not proof of correct live behavior. Never invent test results, traffic, customers, revenue, security certification or production readiness.
+
+## Trust, Privacy & Provenance
+
+- Never commit passwords, tokens, private keys, recovery codes or customer secrets.
+- Keep private personal information, customer data and confidential source material out of public repositories.
+- Use least-privilege access and preserve security controls.
+- Before reusing third-party code, inspect its license, provenance, dependencies, maintenance and intended-use permissions.
+- Preserve original copyright and license notices; identify upstream projects and describe actual modifications.
+- A public fork is not automatic permission for every commercial use. A missing or unclear license is a blocker until reviewed.
+- Do not claim that splitting repositories prevents copying or guarantees intellectual-property protection.
+
+## Key Standards & Documents
+
+- [GitHub Usage Policy](TRTT-VOYAGE-GITHUB-USAGE-POLICY.md)
+- [Contributing Guide](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Owner Memory & GitHub Operating Rules](docs/OWNER-MEMORY-AND-GITHUB-RULES.md)
+- [Design System Master](docs/design-system/MASTER.md)
+- [Owner-designated Repository Inventory](docs/OWNER-14-REPOSITORY-INVENTORY.md)
+
+<details>
+<summary><strong>Preserved founder notes and earlier architecture context</strong></summary>
+
+The following opening material is retained for historical continuity. The current operational workflow and truth standard are defined in the sections above.
+
+<div align="center">
+
 <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/Dont%20Belive%20chatgpt6.jpg" alt="Dont Believe ChatGPT-6 — Owner training photo" width="100%">
 
 <img src="How%20to%20train%20chatgpt6.jpeg" alt="How to train ChatGPT-6" width="100%">
@@ -179,43 +292,11 @@ Do not claim that forks are prevented, private repositories are uncopyable, or t
 
 ---
 
-## Start Here
 
-Welcome to **TheRules**, the governance and documentation home for TRTT Voyage. This page is the front door: use the navigation below to find the project network, working standards, repository index and preserved source material.
 
-| I want to… | Go to |
-|---|---|
-| Understand the mission and operating principles | [The Vision](#the-vision) |
-| Explore products and platform responsibilities | [Featured Projects](#featured-projects) |
-| Read engineering, security and GitOps standards | [Standards & Governance](#standards--governance) |
-| Browse the 251-entry repository inventory | [Repository Directory](#repository-directory) |
-| Find social channels and support links | [Community](#community) |
-| Access original blueprints and historical material | [Preserved Documentation Archive](#preserved-documentation-archive) |
+</details>
 
-## Featured Projects
-
-The portfolio below follows the Owner-designated 14-repository inventory. Visibility labels are transcribed from the 11 Dec 2026 owner-provided inventory; they are not a live permission check.
-
-| # | Repository | Portfolio area / documented purpose | Visibility in inventory |
-|---:|---|---|---|
-| 01 | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Sovereign AI, orchestration and governed GitOps | Public |
-| 02 | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Publishing and editorial website | Public |
-| 03 | [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-) | Founder command and coordination hub | Public |
-| 04 | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Constitution, governance and standards | Public |
-| 05 | [DR-DK-SAAS-NEW](https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW) | SaaS product portfolio | Public |
-| 06 | [DK-IDEAS-GODOWN](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) | Private ideas and research warehouse | Private |
-| 07 | [TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-) | Learning journey | Public |
-| 08 | [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) | Founder profile repository | Public |
-| 09 | [TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING--PRIVATE-VAULT) | Private archive / vault | Private |
-| 10 | [TRTT-VOYAGE-ALL-BACK-UP](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP) | Private backup repository | Private |
-| 11 | [TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100) | Python learning and exercises | Public |
-| 12 | [TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE) | Main TRTT Voyage website hub | Public |
-| 13 | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Read-only public-site discovery and SEO evidence workflow | Public |
-| 14 | [Private-Algorithm-Free-Utility-Hub](https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub) | Public utility tools | Public |
-
-[Open the source inventory and its verification limits](docs/OWNER-14-REPOSITORY-INVENTORY.md).
-
-*This is the Owner-designated 14-project portfolio, not a claim of independently verified legal ownership, admin permissions, deployment, audit completion or production readiness. Customer repositories are excluded and remain untouched.*
+---
 
 ## Master Website Navigation · Outside to Inside
 
