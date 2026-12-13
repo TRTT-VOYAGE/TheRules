@@ -2076,7 +2076,7 @@ English (en) is the canonical source language. The planned launch set is English
 5. Abu Taher reviews and merges. AI does not self-approve or merge.
 6. Verify post-merge behavior before claiming deployment or live status.
 
-Use only evidence-backed labels: **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER**. The active coordinated program contains 150,000 integrated triggers across the 104-repository non-fork portfolio; each trigger has 1–100 meaningful tasks and a 250-commit ceiling, never a quota. ClientFlow, OS-AI and Blog are developed together; the Owner reviews and merges.
+Use only evidence-backed labels: **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER**. The active coordinated program contains 500,000 integrated triggers across the 104-repository portfolio snapshot; each trigger is one independently verifiable work unit, normally 1–5 meaningful tasks (maximum 10), with no commit quota. ClientFlow, OS-AI and Blog are developed together; the Owner reviews and merges.
 
 ## Current Product Boundary
 
