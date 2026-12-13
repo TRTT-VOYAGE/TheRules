@@ -169,6 +169,6 @@ A successful API write is not a test. A PR is not a merge. A merge is not a depl
 
 ### 11.8 Memory maintenance and exclusions
 - Keep this document append-only in spirit: add dated decisions and corrections; preserve historical context rather than silently rewriting it.
-- Distinguish current Owner directives from superseded historical plans. The integrated 100,000-trigger program in Section 4 is the current directive unless the Owner explicitly changes it.
+- Distinguish current Owner directives from superseded historical plans. The 150,000-trigger integrated program in Section 4 is the current directive unless the Owner explicitly changes it.
 - Do not publish raw conversation transcripts, private account information, family details, health information, credentials, tokens, private repository contents or personal secrets.
 - Do not claim this snapshot contains every past conversation or every item in the Owner's ChatGPT memory. It captures the currently available, project-relevant and public-safe context only.
