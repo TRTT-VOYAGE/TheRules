@@ -1,7 +1,7 @@
 # Owner Directive — 150,000 Integrated Triggers Across TRTT Voyage
 
-**Owner:** Abu Taher · Founder / Owner  
-**Date:** 2026-12-13  
+**Owner:** Abu Taher · Founder / Owner
+**Date:** 2026-12-13
 **Program:** 150,000 integrated triggers across the verified TRTT-VOYAGE non-fork repository portfolio.
 
 ## Mission and priority
@@ -52,5 +52,5 @@ AI may inspect, plan, implement within the program scope, test, document and pre
 ## Evidence language
 Use PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, TODO and WAITING FOR OWNER only when each label matches evidence. A PR is not a merge; a merge is not a deployment; a workflow success is not a security certification; a local preview is not a live site.
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRUTH BEFORE HYPE · OWNER MERGES.**
