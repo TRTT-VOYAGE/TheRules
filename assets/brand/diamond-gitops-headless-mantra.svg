@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
+  <title id="title">TRTT Voyage — Diamond GitOps and Headless AI Content Mantra</title>
+  <desc id="desc">A deep navy and diamond-blue visual with royal-gold accents, expressing truth-first GitOps, human ownership, AI assistance, and a reviewed headless content pipeline.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1024"/>
+      <stop offset="0.55" stop-color="#14264A"/>
+      <stop offset="1" stop-color="#07152D"/>
+    </linearGradient>
+    <linearGradient id="diamond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.5" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D6A542"/>
+      <stop offset="0.5" stop-color="#FFE7A3"/>
+      <stop offset="1" stop-color="#B77991"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#9CCBFF" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1440" height="560" rx="34" fill="url(#bg)"/>
+  <rect width="1440" height="560" rx="34" fill="url(#grid)"/>
+  <rect x="18" y="18" width="1404" height="524" rx="26" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <g opacity=".18" fill="none" stroke="#67E8F9" stroke-width="2">
+    <path d="M0 430L270 160L430 320L650 100"/>
+    <path d="M1440 90L1230 300L1090 160L900 350"/>
+  </g>
+  <g transform="translate(1280 105)" filter="url(#glow)">
+    <path d="M0 -58L58 0L0 58L-58 0Z" fill="none" stroke="#67E8F9" stroke-width="5"/>
+    <path d="M0 -36L36 0L0 36L-36 0Z" fill="none" stroke="#D6A542" stroke-width="3"/>
+    <path d="M0 -15L15 0L0 15L-15 0Z" fill="#FFFFFF"/>
+  </g>
+  <text x="720" y="82" text-anchor="middle" fill="#D6A542" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="6">TRTT VOYAGE  /  THE RULES</text>
+  <text x="720" y="158" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="1">DIAMOND OPERATING MANTRA</text>
+  <text x="720" y="204" text-anchor="middle" fill="#BFEFFF" font-family="Arial,sans-serif" font-size="23">Truth before hype. Evidence before claims.</text>
+  <g transform="translate(120 252)">
+    <rect width="570" height="142" rx="18" fill="#101F3D" stroke="#60A5FA" stroke-width="2"/>
+    <path d="M34 34L56 12L78 34L56 56Z" fill="none" stroke="#67E8F9" stroke-width="3"/>
+    <text x="98" y="43" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="23" font-weight="700">AUTOMATED GITOPS</text>
+    <text x="34" y="88" fill="#DCEBFF" font-family="Arial,sans-serif" font-size="18">Inspect → Plan → Branch → Test</text>
+    <text x="34" y="117" fill="#DCEBFF" font-family="Arial,sans-serif" font-size="18">Review diff → PR → Owner merges</text>
+  </g>
+  <g transform="translate(750 252)">
+    <rect width="570" height="142" rx="18" fill="#101F3D" stroke="#D6A542" stroke-width="2"/>
+    <path d="M34 34L56 12L78 34L56 56Z" fill="none" stroke="#D6A542" stroke-width="3"/>
+    <text x="98" y="43" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="23" font-weight="700">HEADLESS AI CONTENT</text>
+    <text x="34" y="88" fill="#DCEBFF" font-family="Arial,sans-serif" font-size="18">Source → Verify → Editorial review</text>
+    <text x="34" y="117" fill="#DCEBFF" font-family="Arial,sans-serif" font-size="18">Owner approval → Publish handoff</text>
+  </g>
+  <rect x="120" y="423" width="1200" height="72" rx="16" fill="#0B142A" stroke="url(#gold)" stroke-width="1.5"/>
+  <text x="720" y="453" text-anchor="middle" fill="#FFE7A3" font-family="Arial,sans-serif" font-size="19" font-weight="700">HUMAN LEADS  ·  AI ASSISTS  ·  GITHUB PROVES</text>
+  <text x="720" y="480" text-anchor="middle" fill="#BFEFFF" font-family="Arial,sans-serif" font-size="17">Automate repeatable work. Keep decisions, quality and truth under human control.</text>
+  <text x="720" y="526" text-anchor="middle" fill="#D6A542" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">BROTHERHOOD  ·  VISION  ·  INNOVATION  ·  TRUTH</text>
+</svg>
