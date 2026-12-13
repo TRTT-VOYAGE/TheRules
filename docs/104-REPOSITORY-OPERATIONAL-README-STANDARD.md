@@ -5,21 +5,19 @@
 ## 1. Purpose
 Give DR-DK SOVEREIGN AI OS and human maintainers a reliable, concise contract for understanding each repository, routing work safely, verifying changes and keeping public claims truthful.
 
-## 2. Required README sections
-Every active repository should contain the applicable parts of this contract:
-1. **Identity & role** — canonical repository name, purpose, system role and Owner/maintainer where appropriate.
-2. **Mission & scope** — what belongs here and what explicitly does not.
-3. **Current capability status** — IMPLEMENTED, PARTIAL, PLANNED, NOT TESTED or BLOCKED, backed by evidence.
-4. **Code Overview** — architecture, key directories, entrypoints, data boundaries and important modules.
-5. **Inputs & outputs** — expected inputs, generated outputs, formats, ownership and data sensitivity.
-6. **Setup & usage** — supported environment, exact install/run commands and configuration requirements, when applicable.
-7. **Tests & quality gates** — exact checks, expected outcomes and known gaps.
-8. **Dependencies & provenance** — upstream sources, third-party packages/services, dependency boundaries and attribution.
-9. **GitOps workflow** — inspect, plan, feature branch, implement, test, diff/read-back, PR, Owner review/merge and post-merge verification.
-10. **Headless content workflow** — only for repositories handling research, editorial content, media, SEO or publishing; keep draft, approval and publication states separate.
-11. **Security & privacy** — secrets, personal data, access, retention and safe public disclosure.
-12. **Owner approval boundaries** — merge, deploy, publish, paid services, production settings, secrets, migrations and destructive actions.
-13. **Evidence & limitations** — commit/PR links, test results, verification dates and explicit NOT TESTED/NOT VERIFIED statements.
+## 2. Required README shape — concise and visual-first
+Every active repository should have a short, role-specific README that acts as a doorway, not a long manual:
+1. **Visual identity:** one banner/SVG or compact architecture diagram.
+2. **Purpose:** one sentence naming the repository's real responsibility and boundary.
+3. **Status:** evidence-backed badges only; no fake counters or decorative PASS badges.
+4. **Core scope:** 3–6 bullets describing what belongs here and what does not.
+5. **Code map:** key folders/entrypoints and a compact architecture sketch where useful.
+6. **Run & test:** exact supported commands, only when applicable.
+7. **Trust:** licence/provenance, dependencies, security/privacy and Owner approval boundaries.
+8. **Docs:** links to detailed guides in docs/; avoid repeating manuals in README.
+9. **Evidence:** PR/commit/check links and explicit NOT TESTED/NOT VERIFIED gaps.
+
+Use the smallest layout that explains the repository. Tailor it to its role; never paste identical boilerplate across unrelated repositories.
 
 ## 3. Shared GitOps contract
 - Inspect current repository metadata, default branch, existing branches/PRs, workflows, tests and working tree before changing files.
