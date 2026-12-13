@@ -1,10 +1,10 @@
 # 104-Repository Licence & Rights Blueprint
 
-**Status:** PROPOSED POLICY BLUEPRINT — OWNER REVIEW REQUIRED  
-**Owner:** Abu Taher  
-**Governance source:** TheRules README and GitHub Usage Policy  
-**Portfolio planning baseline:** 104 repositories; the latest Owner-stated planning figure is 19 Private repositories. A prior GitHub metadata snapshot recorded 104 repositories marked `fork:false`, with 89 Public and 15 Private. These are different-time snapshots and must not be presented as one reconciled live count.  
-**Core-code constraint:** no more than six designated core-code repositories, subject to live inventory and Owner confirmation.  
+**Status:** PROPOSED POLICY BLUEPRINT — OWNER REVIEW REQUIRED
+**Owner:** Abu Taher
+**Governance source:** TheRules README and GitHub Usage Policy
+**Portfolio planning baseline:** 104 repositories; the latest Owner-stated planning figure is 19 Private repositories. A prior GitHub metadata snapshot recorded 104 repositories marked `fork:false`, with 89 Public and 15 Private. These are different-time snapshots and must not be presented as one reconciled live count.
+**Core-code constraint:** no more than six designated core-code repositories, subject to live inventory and Owner confirmation.
 **Prepared:** 2026-12-13
 
 ## 1. Purpose
@@ -155,5 +155,5 @@ Until those checks are completed, portfolio-wide licence status remains **NOT VE
 
 ---
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRUTH BEFORE HYPE · RESPECT ORIGINAL CREATORS · OWNER APPROVES.**
