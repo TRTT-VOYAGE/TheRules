@@ -137,7 +137,7 @@ These are responsibility boundaries, not live implementation claims. Verify curr
 
 ### Operating limits and continuity
 
-- **Current Owner directive (2026-12-13):** 1,000 total triggers for the coordinated ClientFlow + OS-AI program, **T-000 through T-999**: 800 ClientFlow product triggers and 200 OS-AI orchestration/integration triggers. This explicit directive supersedes the prior 100-trigger freeze for this program. Commits must be meaningful; no artificial ten-commit quota. See [Owner Directive — 1,000-Trigger Program](docs/OWNER-DIRECTIVE-1000-TRIGGER-PROGRAM-2026-12-13.md).
+- **Current Owner directive (2026-12-13):** 100,000 triggers in one integrated ClientFlow + OS-AI program. Each trigger contains 1–100 meaningful tasks and may use up to 250 meaningful commits as a hard ceiling, never a quota. Both are developed together; no fixed 80/20 split. The Owner reviews and merges. Historical trigger records remain historical. See [Owner Directive — 100,000-Trigger Integrated Program](docs/OWNER-DIRECTIVE-1000-TRIGGER-PROGRAM-2026-12-13.md).
 - Keep work small, complete, reviewable and relevant to the repository. Do not manufacture commits or contributions.
 - Do not ask the Owner to repeat facts already present in accessible records. Ask one focused question only when a missing decision blocks safe execution.
 - Update this README when a stable, Owner-approved rule or responsibility changes. Keep detailed and sensitive material in the appropriate source document; never paste raw chat logs or private data here.
@@ -2076,7 +2076,7 @@ English (en) is the canonical source language. The planned launch set is English
 5. Abu Taher reviews and merges. AI does not self-approve or merge.
 6. Verify post-merge behavior before claiming deployment or live status.
 
-Use only evidence-backed labels: **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER**. The active coordinated program is **T-000 through T-999** under the 2026-12-13 Owner directive; historical records remain historical.
+Use only evidence-backed labels: **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER**. The active coordinated program contains 100,000 triggers; each trigger has 1–100 meaningful tasks and a 250-commit ceiling, never a quota. ClientFlow and OS-AI are developed together; the Owner reviews and merges.
 
 ## Current Product Boundary
 
@@ -2212,7 +2212,7 @@ This directory lists public repositories designated for public discovery. Privat
 - [Third-party provenance and dependency register](docs/THIRD-PARTY-PROVENANCE-AND-DEPENDENCY-REGISTER.md)
 - [Quality & Readiness 10-Gate Scorecard](docs/QUALITY-AND-READINESS-RUBRIC-V1.md)
 
-**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current program trigger range: **T-000 through T-999** under the explicit 2026-12-13 Owner directive. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
+**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current program: **100,000 integrated ClientFlow + OS-AI triggers**, with 1–100 meaningful tasks per trigger and a 250-commit hard ceiling, never a quota. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
 
 ### Voluntary support and Bangladesh payment options
 
