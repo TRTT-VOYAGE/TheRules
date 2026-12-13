@@ -14,6 +14,12 @@
 
 <div align="center">
 
+<img src="assets/brand/diamond-gitops-headless-mantra.svg" alt="Diamond GitOps and Headless AI Content Mantra — Human leads, AI assists, GitHub proves" width="100%">
+
+</div>
+
+<div align="center">
+
 ### #Automated_GitOps_&_AI-Driven_Workflow
 ### #Headless_AI-Powered_Content_Pipeline
 
