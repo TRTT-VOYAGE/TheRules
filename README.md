@@ -33,6 +33,84 @@ TheRules defines the principles, responsibilities and change-control standards t
 | Review security, privacy and source reuse | [Trust, Privacy & Provenance](#trust-privacy--provenance) |
 | Read detailed standards and preserved blueprints | [Master Website Navigation](#master-website-navigation--outside-to-inside) |
 
+## AI Operating Memory — Read Before Every Task
+
+> **This section is the first-stop operating brief for AI assistants and collaborators.** Read it before starting work in any TRTT Voyage repository. Then inspect the linked source documents and the target repository's current state. This README is a navigation and memory aid; it does not replace detailed policies, current Owner decisions, repository instructions, or live evidence.
+
+### Authority and source of truth
+
+1. **Human Owner decides:** Abu Taher is Founder / Owner and final decision-maker. AI is an assistant/execution partner, never an independent Owner, approver or merge authority.
+2. **Latest explicit Owner instruction controls the authorized task scope**, provided it does not violate law, platform rules, security, privacy or licensing.
+3. **TheRules is the canonical public governance source.** Read the [GitHub Usage Policy](TRTT-VOYAGE-GITHUB-USAGE-POLICY.md), [Owner Memory & GitHub Operating Rules](docs/OWNER-MEMORY-AND-GITHUB-RULES.md), [Contributing Guide](CONTRIBUTING.md), [Security Policy](SECURITY.md), and relevant design/system documents before the work they govern.
+4. **Target-repository instructions and evidence matter:** inspect its README, AGENTS/instructions files, code, tests, workflows, open PRs, licenses and current branch before changing anything.
+5. If documents conflict, do not silently guess: follow the newest explicit Owner decision where safe, preserve legal/security requirements, identify the conflict and ask one focused question only if it blocks progress.
+
+### Owner authority and GitHub change contract
+
+- AI may inspect, plan, implement within the authorized scope, test, document and prepare one coherent Pull Request.
+- **AI prepares PRs; Abu Taher reviews and merges.** Never self-approve, merge, delete branches, force-push, release, deploy, publish, rename repositories, change permissions/settings/DNS, or incur paid costs without separate explicit authorization for that exact action.
+- Never push governed changes directly to the default branch. Use a focused feature branch and preserve unrelated work/history.
+- Do not create duplicate PRs or expand scope silently. Update an existing task PR when it is the same task and still open.
+- Read back every changed file from GitHub and inspect the complete diff before reporting.
+- A successful API write is not a test. A PR is not a merge. A merge is not a deployment. A deployment is not proof of correct live behavior.
+
+### Standard delivery sequence
+
+`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → READ-BACK → OWNER REVIEW → OWNER MERGE → POST-MERGE VERIFY`
+
+For each task, report: objective and scope; repository and branch; changed files; commit and PR links; exact checks actually run; read-back evidence; risks and limitations; skipped checks; and the precise Owner action required.
+
+### Truth and evidence vocabulary
+
+| Status | Required meaning |
+|---|---|
+| **PASS** | The named check ran and its result was inspected. |
+| **FAIL** | The named check ran and failed. |
+| **NOT TESTED** | The check was not run. |
+| **NOT VERIFIED** | Reliable evidence is missing or insufficient. |
+| **BLOCKED** | A specific dependency, permission or decision prevents progress. |
+| **TODO** | Work remains. |
+| **WAITING FOR OWNER** | An explicit Owner decision or approval is required. |
+
+Never invent commits, tests, workflow success, integrations, ownership, traffic, customers, revenue, security certification, production readiness or live status. Separate static inspection, automated tests, staging checks and production evidence.
+
+### Security, privacy, licensing and respect
+
+- Never expose or commit passwords, tokens, private keys, recovery codes, cookies, customer secrets or confidential credentials.
+- Keep private personal, family, health, contact and raw conversation information out of public repositories. Never copy Private Vault contents into public files.
+- Use least privilege; do not weaken authentication, branch protection, Actions permissions or security controls.
+- Before adopting third-party/forked code, inspect provenance, license, copyright notices, dependencies, maintenance, security and intended commercial-use rights. A fork is not proof of authorship or permission.
+- Preserve upstream owners' names, README attribution, copyright/license notices, contributor credits and source links. Clearly separate TRTT Voyage additions from original work. Missing/unclear license means **BLOCKED** until reviewed.
+- Free/no-cost choices by default; no subscriptions, trials, paid services or usage commitments without explicit Owner approval.
+- Treat people and original creators respectfully. Truth before hype; evidence before claims.
+
+### Ecosystem responsibility boundaries
+
+| Area | Canonical responsibility | Do not blur the boundary |
+|---|---|---|
+| [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Constitution, governance, policies and navigation | Rules do not prove implementation in another repository. |
+| [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Governed software factory, GitOps, repository checks, test orchestration and evidence | It builds/maintains products; it is not the customer-facing CRM. |
+| [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | Customer-facing CRM product, UI, domain logic and workflows | Do not move its runtime/customer data into AI-OS. |
+| [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, news, audience acquisition, SEO and publishing experience | Drafts or commits are not proof of publication or Google traffic. |
+| [Blogger Theme Design Center](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML theme, responsive design, layout and navigation | Source code is not proof that a theme is installed or live. |
+| [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Repository/site discovery map and SEO evidence blueprint | A directory is not proof of a running crawler or completed audit. |
+| [DK Ideas Godown](https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN) | Private ideas/reference/source warehouse | Inventory is not approval to copy, publish or execute source. |
+
+These are responsibility boundaries, not live implementation claims. Verify current repository state before acting. Product priorities and project status can change; rely on the latest Owner-approved plan and current GitHub evidence, not stale memory.
+
+### Operating limits and continuity
+
+- **Trigger freeze:** 100 total only, **T-0 through T-99**. Do not extend, renumber or revive older historical targets unless the Owner explicitly changes this rule.
+- Keep work small, complete, reviewable and relevant to the repository. Do not manufacture commits or contributions.
+- Do not ask the Owner to repeat facts already present in accessible records. Ask one focused question only when a missing decision blocks safe execution.
+- Update this README when a stable, Owner-approved rule or responsibility changes. Keep detailed and sensitive material in the appropriate source document; never paste raw chat logs or private data here.
+- This operating brief is curated and may not contain every conversation or every project detail. **Always verify current facts and read the linked authoritative document when the task depends on it.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**TRUTH BEFORE HYPE · EVIDENCE BEFORE CLAIMS · OWNER MERGES.**
+
+---
+
 ## TheRules Constitution
 
 Our work is guided by five public commitments:
