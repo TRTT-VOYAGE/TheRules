@@ -5755,3 +5755,8 @@ These six official hub artwork previews link directly to the corresponding hub's
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## Canonical operating references
+- [500,000 Integrated Trigger Owner Directive](docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md)
+- [AI Operating Method — GitOps & Headless Pipeline](docs/AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md)
+- [Concise Visual-First Repository README Standard](docs/104-REPOSITORY-OPERATIONAL-README-STANDARD.md)
