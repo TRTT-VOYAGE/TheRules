@@ -1,9 +1,9 @@
 # 104-Repository Workflow Operating Blueprint
 
-**Status:** PROPOSED OPERATING BLUEPRINT — OWNER REVIEW REQUIRED  
-**Governance source:** TheRules README and GitHub Usage Policy  
-**Owner:** Abu Taher  
-**Inventory baseline:** 104 repositories marked fork:false; prior visibility snapshot 89 Public / 15 Private  
+**Status:** PROPOSED OPERATING BLUEPRINT — OWNER REVIEW REQUIRED
+**Governance source:** TheRules README and GitHub Usage Policy
+**Owner:** Abu Taher
+**Inventory baseline:** 104 repositories marked fork:false; prior visibility snapshot 89 Public / 15 Private
 **Prepared:** 2026-12-13
 
 ## 1. Purpose and boundaries
@@ -201,5 +201,5 @@ Until then, status remains **PROPOSED / IN PROGRESS**. This document is a bluepr
 
 ---
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRUTH BEFORE HYPE · EVIDENCE BEFORE CLAIMS · OWNER MERGES.**
