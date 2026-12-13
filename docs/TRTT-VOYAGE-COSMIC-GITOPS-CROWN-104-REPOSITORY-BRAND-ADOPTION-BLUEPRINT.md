@@ -1,8 +1,8 @@
 # TRTT Voyage Cosmic GitOps Crown — 104-Repository Brand & Six-Hub Adoption Blueprint
 
-**Status:** PROPOSED — OWNER REVIEW REQUIRED  
-**Owner:** Abu Taher  
-**Brand reference:** `TRTT Voyage_ Cosmic GitOps Crown.png` in DR-DK SOVEREIGN AI OS  
+**Status:** PROPOSED — OWNER REVIEW REQUIRED
+**Owner:** Abu Taher
+**Brand reference:** `TRTT Voyage_ Cosmic GitOps Crown.png` in DR-DK SOVEREIGN AI OS
 **Scope:** The 104-repository non-fork inventory only; all fork repositories are excluded.
 
 ## 1. Brand reference and intent
@@ -11,8 +11,8 @@ The Cosmic GitOps Crown artwork is the master visual reference for the TRTT Voya
 
 ![TRTT Voyage Cosmic GitOps Crown — master brand reference](https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png)
 
-**Brand promise:** TRTT Voyage. Brotherhood • Vision • Innovation • Truth.  
-**Operating mantra:** HUMAN LEADS. AI ASSISTS. GITHUB PROVES.  
+**Brand promise:** TRTT Voyage. Brotherhood • Vision • Innovation • Truth.
+**Operating mantra:** HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 **Truth rule:** the artwork and visual system communicate identity; they do not certify implementation, quality, security, production readiness, or integration.
 
 ## 2. Scope and inventory safeguards
@@ -137,5 +137,5 @@ The initiative may be called complete only when:
 
 ---
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRTT Voyage — TRUTH BEFORE HYPE · EVIDENCE BEFORE CLAIMS · OWNER MERGES.**
