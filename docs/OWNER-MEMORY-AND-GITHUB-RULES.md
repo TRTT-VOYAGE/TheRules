@@ -35,9 +35,9 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - This documentation task does not authorize protected operations.
 
 ## 4. Trigger counter — latest Owner directive
-**FREEZE: 100 total triggers only — T-0 through T-99.** No T-100 or higher. Do not extend, renumber, restart or reopen counting unless the Owner explicitly changes this rule.
+**CURRENT OWNER DIRECTIVE (2026-12-13): 1,000 total triggers — T-000 through T-999 — for the coordinated ClientFlow + OS-AI program.** This explicit directive supersedes the prior 100-trigger freeze for this program. Do not extend beyond T-999 without a later explicit Owner decision. Allocation: 800 ClientFlow product triggers and 200 OS-AI orchestration/integration triggers. Both tracks proceed in parallel. ClientFlow remains the customer-facing product source of truth; OS-AI is the governed software factory/control plane and must not become a runtime dependency or hold customer data. Trigger IDs represent atomic, testable work packages. Commits must represent meaningful changes; do not manufacture a fixed number of commits per trigger.
 
-This 2026-12-09 directive supersedes older historical proposals mentioning 149/150, 220, 250 or another target. Preserve historical records as history; do not treat them as current instructions.
+Historical trigger records and prior 100-trigger instructions remain preserved as history; do not silently renumber or rewrite completed historical work. See the Owner Directive — 1,000-Trigger Program for the current allocation and PR model.
 
 ## 5. Truth and evidence
 - **PASS:** named check ran and evidence was read back.
