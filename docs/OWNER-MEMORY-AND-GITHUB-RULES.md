@@ -35,9 +35,8 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - This documentation task does not authorize protected operations.
 
 ## 4. Trigger counter — latest Owner directive
-**CURRENT OWNER DIRECTIVE (2026-12-13): 1,000 total triggers — T-000 through T-999 — for the coordinated ClientFlow + OS-AI program.** This explicit directive supersedes the prior 100-trigger freeze for this program. Do not extend beyond T-999 without a later explicit Owner decision. Allocation: 800 ClientFlow product triggers and 200 OS-AI orchestration/integration triggers. Both tracks proceed in parallel. ClientFlow remains the customer-facing product source of truth; OS-AI is the governed software factory/control plane and must not become a runtime dependency or hold customer data. Trigger IDs represent atomic, testable work packages. Commits must represent meaningful changes; do not manufacture a fixed number of commits per trigger.
+**CURRENT OWNER DIRECTIVE (2026-12-13): 100,000 triggers in one integrated ClientFlow + DR-DK SOVEREIGN AI OS program.** Each trigger contains 1–100 meaningful tasks; up to 250 meaningful commits is a hard ceiling, never a quota. Both ClientFlow product work and OS-AI engineering proceed together; no fixed 80/20 split. Preserve historical trigger records without silently renumbering them. No artificial tasks, empty commits, duplicate work or contribution farming. See the Owner Directive — 100,000-Trigger Integrated Program.
 
-Historical trigger records and prior 100-trigger instructions remain preserved as history; do not silently renumber or rewrite completed historical work. See the Owner Directive — 1,000-Trigger Program for the current allocation and PR model.
 
 ## 5. Truth and evidence
 - **PASS:** named check ran and evidence was read back.
@@ -170,6 +169,6 @@ A successful API write is not a test. A PR is not a merge. A merge is not a depl
 
 ### 11.8 Memory maintenance and exclusions
 - Keep this document append-only in spirit: add dated decisions and corrections; preserve historical context rather than silently rewriting it.
-- Distinguish current Owner directives from superseded historical plans. The trigger freeze in Section 4 remains the active rule unless the Owner explicitly changes it.
+- Distinguish current Owner directives from superseded historical plans. The integrated 100,000-trigger program in Section 4 is the current directive unless the Owner explicitly changes it.
 - Do not publish raw conversation transcripts, private account information, family details, health information, credentials, tokens, private repository contents or personal secrets.
 - Do not claim this snapshot contains every past conversation or every item in the Owner's ChatGPT memory. It captures the currently available, project-relevant and public-safe context only.
