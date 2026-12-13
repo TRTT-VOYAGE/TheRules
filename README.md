@@ -1,5 +1,14 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png" alt="TRTT Voyage Cosmic GitOps Crown — shared brand identity and six-hub operating network" width="100%" />
+
+<h2>TRTT VOYAGE · COSMIC GITOPS CROWN</h2>
+<p><strong>ONE BRAND · SIX OPERATIONAL HUBS · TRUTH BEFORE HYPE</strong></p>
+
+</div>
+
+<div align="center">
+
 <img src="assets/brand/trtt-voyage-the-rules-banner.svg" alt="TRTT Voyage — TheRules Constitution and Public Handbook" width="100%">
 
 # THE RULES · TRTT VOYAGE
