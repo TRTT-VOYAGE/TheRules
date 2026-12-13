@@ -1,75 +1,56 @@
-# Owner Directive — 1,000-Trigger ClientFlow + OS-AI Program
+# Owner Directive — 100,000-Trigger Integrated ClientFlow + OS-AI Program
 
 **Owner:** Abu Taher — Founder / Owner, TRTT Voyage  
 **Directive date:** 2026-12-13  
-**Program status:** Authorized to plan and execute scoped work through review-ready pull requests. This document does not authorize merge, production deployment, paid services, secret creation, live customer-data migration, or publication.
+**Program status:** Authorized for scoped inspection, implementation, testing, documentation and review-ready PR preparation. This directive does not authorize protected production actions.
 
-## 1. Superseding Owner decision
+## 1. Active program
 
-The Owner's explicit 2026-12-13 instruction changes the prior 100-trigger freeze for this coordinated program. The active program contains exactly **1,000 trigger IDs: T-000 through T-999**. No T-1000 or higher is included unless the Owner issues a later explicit directive.
+The active integrated program contains **100,000 triggers**. Each trigger contains **1–100 meaningful tasks**, according to its objective and acceptance criteria. A trigger may use up to **250 meaningful commits as a hard ceiling**, never as a quota.
 
-- **800 ClientFlow product triggers:** T-000–T-799.
-- **200 OS-AI orchestration/integration triggers:** T-800–T-999.
-- Both workstreams proceed in parallel, with ClientFlow as the primary product outcome and OS-AI as the governed software factory/control plane.
+ClientFlow and DR-DK SOVEREIGN AI OS are developed together as one integrated program. Do not treat them as disconnected programs or impose a fixed 80/20 allocation. Every trigger must state the relevant product, factory, integration, quality, security, documentation and evidence work that it actually requires.
 
-This is a program-specific, explicit Owner override of the previous T-0–T-99 freeze. Historical trigger records remain historical and must not be silently renumbered.
+Historical trigger records and superseded plans remain historical. Do not silently renumber completed work or invent a new numbering convention without recording it in the active ledger.
 
 ## 2. Repository responsibility boundaries
 
 - `TRTT-VOYAGE/TRTT-CLIENTFLOW` owns the customer-facing product, CRM/ERP/Smart Invoice domain logic, UI, data contracts, migrations, tests and runtime behavior.
-- `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` owns governed repository intake, GitOps orchestration, quality gates, test coordination, evidence and integration governance. It must not become a ClientFlow runtime dependency or store customer business data.
-- `TRTT-VOYAGE/TheRules` owns this program's governance and Owner-authority rules.
+- `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` owns governed repository intake, GitOps orchestration, quality gates, test coordination, evidence and integration governance. It must not become a ClientFlow runtime dependency or hold customer business data.
+- `TRTT-VOYAGE/TheRules` owns public governance and Owner-authority rules.
 
 ## 3. Trigger and commit rules
 
-A trigger is a bounded work package with:
+Every trigger must define:
 - one clear objective;
-- affected repository/path(s);
-- acceptance criteria;
-- dependencies and risk classification;
-- relevant tests/checks;
+- affected repository and paths;
+- 1–100 bounded tasks;
+- acceptance criteria and dependencies;
+- risk classification and relevant tests/checks;
 - evidence and final status.
 
-A trigger is not complete because a document or commit exists. It is complete only when its acceptance criteria are met and evidence is read back.
+A trigger is not complete because a document or commit exists. It is complete only when acceptance criteria are met and evidence is read back.
 
-Commits must represent meaningful, reviewable changes. **There is no fixed ten-commit quota per trigger.** Do not split work into artificial commits, create empty commits, or manufacture contribution activity. One trigger may require one or more meaningful commits according to the actual change.
+Commits must represent meaningful, reviewable changes. The 250-commit ceiling is not a target. Do not split work artificially, create empty commits, duplicate work or manufacture contribution activity.
 
-## 4. Pull-request model
+## 4. Integrated GitOps and PR model
 
-GitHub pull requests are repository-scoped; one PR cannot contain changes from multiple repositories. Therefore:
-- prepare a ClientFlow product PR for ClientFlow changes;
-- prepare an OS-AI master/orchestration PR for OS-AI changes and cross-repository program tracking;
-- prepare a TheRules governance PR for this directive and trigger-rule alignment.
-
-The OS-AI master PR may index companion PRs and evidence, but it does not replace them. Keep PRs coherent and avoid duplicate or unrelated changes.
+GitHub pull requests are repository-scoped; one PR cannot contain changes from multiple repositories. Prepare coherent PRs in the repository that owns each change and link companion PRs from the integrated master record. Inspect existing open PRs before creating duplicates. For old PRs, inspect the diff, changed files, checks, conflicts, overlap and current relevance before recommending merge.
 
 ## 5. Owner authority and protected actions
 
-AI may inspect, plan, implement within this authorized scope, test, document and prepare PRs. **Abu Taher reviews and merges.** No self-approval, merge, branch deletion, force-push, release, production deployment, paid service, secret creation, production integration, live customer-data migration, repository settings change or public publishing without separate explicit authorization for that exact action.
+AI may inspect, plan, implement within the authorized scope, test, document and prepare PRs. **Abu Taher reviews and merges.** AI must not claim it will merge or self-merge. No self-approval, merge, branch deletion, force-push, release, production deployment, paid service, secret creation, production integration, live customer-data migration, repository settings change or public publishing without separate explicit authorization for that exact action.
 
-Existing open PRs must remain untouched unless the Owner separately authorizes work on them. Do not close or merge them as part of this program.
+## 6. Outcome focus
 
-## 6. Initial allocation
+The two primary owner-facing outcomes are:
+1. verified GitHub contribution activity that follows GitHub's actual eligibility rules and contains no artificial activity;
+2. measurable ClientFlow SaaS progress toward a secure, usable, revenue-capable product.
 
-| Workstream | Trigger range | Count |
-|---|---:|---:|
-| ClientFlow identity, organization, authentication and tenancy | T-000–T-099 | 100 |
-| ClientFlow CRM core and customer lifecycle | T-100–T-199 | 100 |
-| ClientFlow pipeline, tasks, calendar and collaboration | T-200–T-299 | 100 |
-| ClientFlow ERP foundations and operational records | T-300–T-399 | 100 |
-| ClientFlow Smart Invoice and finance foundations | T-400–T-499 | 100 |
-| ClientFlow localization, accessibility and experience | T-500–T-599 | 100 |
-| ClientFlow integrations, import/export and notifications | T-600–T-699 | 100 |
-| ClientFlow quality, security, privacy, release and onboarding | T-700–T-799 | 100 |
-| OS-AI repository intake, dependency mapping and GitOps orchestration | T-800–T-899 | 100 |
-| OS-AI test orchestration, evidence, governance and release controls | T-900–T-999 | 100 |
-| **Total** | **T-000–T-999** | **1,000** |
-
-Detailed trigger acceptance criteria are expanded in controlled batches before execution. This allocation is a roadmap, not a claim that 1,000 triggers are already implemented.
+OS-AI engineering, GitOps, tests, security, documentation and headless publishing support these outcomes and must be evidenced accurately.
 
 ## 7. Evidence vocabulary
 
-Use only: PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, TODO, and WAITING FOR OWNER. A successful API write is not a test; a PR is not a merge; a merge is not a deployment; a plan is not a live integration.
+Use only: PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, TODO and WAITING FOR OWNER. A successful API write is not a test; a PR is not a merge; a merge is not a deployment; a plan is not a live integration.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
 **TRUTH BEFORE HYPE · OWNER MERGES.**
