@@ -68,6 +68,39 @@ The three diagrams below are durable visual reminders of the programme. Keep the
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **500,000 TRIGGERS · CLIENTFLOW FIRST · PUBLIC SPIDER WEB · CRM-LED GROWTH**
 
+## Repository Sovereignty & Three-Pillar Delivery
+
+**Priority order: 1) TRTT-CLIENTFLOW · 2) TRTT Voyage Blog/Publishing · 3) DR-DK SOVEREIGN AI OS.** These three workstreams are coordinated under the same two operating principles, but each repository keeps its own responsibility.
+
+### Non-negotiable repository ownership
+- Every repository owns and maintains its own application, source code, configuration, tests, documentation, release process and operational data according to its declared role.
+- No repository may absorb, duplicate, privately host, or take ownership of another repository's application or unrelated workload merely for convenience.
+- Cross-repository collaboration happens through explicit, minimal interfaces: versioned APIs/contracts, documented events, approved packages, public-safe registry metadata, and verified links. Keep source-of-truth code and runtime data in the owning repository.
+- DR-DK SOVEREIGN AI OS may orchestrate GitOps, quality gates, task routing and evidence collection; it must not become the storage home or runtime owner of ClientFlow or the Blog application.
+- ClientFlow owns the CRM product and customer data. The Blog/Publishing repositories own editorial content, theme/presentation and publishing workflows according to their individual roles. AI-OS owns the governed automation/factory capabilities.
+- A shared capability is allowed only when its owner, interface, versioning, license, security boundary and maintenance responsibility are explicitly documented. Otherwise, keep it local to its owning repository.
+- The 104 private repositories remain excluded from public discovery and public artifacts.
+
+### Mandatory execution order — blueprint before code
+For every trigger and every repository task, follow this sequence:
+1. **INTAKE:** identify the outcome, constraints and acceptance criteria.
+2. **REPOSITORY INSPECTION:** verify repository identity, visibility, owner instructions, existing code, branches, open PRs, license, dependencies and tests.
+3. **RESPONSIBILITY ROUTING:** assign the task to the one repository that owns the affected application or capability. Record any dependency on another repository without moving its code or workload.
+4. **BLUEPRINT:** document architecture, file/module boundaries, data ownership, interfaces, dependency direction, security/privacy, licensing, test plan, rollback and measurable acceptance criteria.
+5. **OWNER AUTHORIZATION:** obtain approval where scope, publishing, deployment, permissions, sensitive data or cost requires it.
+6. **IMPLEMENTATION:** only then begin scoped code changes on a feature branch in the owning repository.
+7. **VERIFY & PR:** run relevant tests, inspect the diff, read back changed files, record evidence and prepare one coherent PR for Owner review.
+8. **OWNER MERGE & POST-MERGE CHECK:** wait for the Owner to merge, then verify the resulting behavior separately.
+
+**Do not generate or commit implementation code before the inspection, responsibility assignment and blueprint gates are complete.** A trigger is a work item, not permission to skip these gates. If ownership or architecture is unclear, stop at **BLOCKED / BLUEPRINT REQUIRED** rather than placing code in the wrong repository.
+
+### Shared operating principles
+- **#Automated_GitOps_&_AI-Driven_Workflow** governs repository inspection, task routing, feature branches, tests, PRs, evidence and Owner-controlled merges.
+- **#Headless_AI-Powered_Content_Pipeline** governs source/provenance checks, fact validation, editorial quality, approval, publishing handoff and measurement.
+- Neither principle overrides repository sovereignty, security, privacy, licensing or Owner authority.
+
+---
+
 These two principles guide how AI assists across TRTT Voyage:
 
 - **Automated GitOps & AI-driven workflow:** inspect the real repository state; plan the smallest safe change; work on a feature branch; run relevant checks; prepare one coherent PR; read back the diff and evidence; wait for the Owner to merge. Use least privilege, preserve provenance, and never claim an automation works until it has been tested.
