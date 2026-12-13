@@ -137,7 +137,7 @@ These are responsibility boundaries, not live implementation claims. Verify curr
 
 ### Operating limits and continuity
 
-- **Current Owner directive (2026-12-13):** 150,000 integrated triggers across the 104-repository non-fork portfolio; 1–100 meaningful tasks per trigger; 250 meaningful commits as a hard ceiling, never a quota. Priority order: ClientFlow → OS-AI → Blog. See [150,000-Trigger Owner Directive](docs/OWNER-DIRECTIVE-150000-INTEGRATED-PROGRAM-2026-12-13.md), [AI Operating Method](docs/AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md), [Project Memory Index](docs/TRTT-VOYAGE-PROJECT-MEMORY-INDEX.md), [104-Repository Inventory](docs/104-REPOSITORY-OWNED-INVENTORY-2026-12-13.md).
+- **Current Owner directive (2026-12-13):** 500,000 integrated triggers across the 104-repository portfolio snapshot; one independently verifiable work unit per trigger, normally 1–5 tasks (maximum 10); no commit quota. Priority order: ClientFlow → OS-AI → Blog. See [500,000-Trigger Owner Directive](docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md), [AI Operating Method](docs/AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md), [Project Memory Index](docs/TRTT-VOYAGE-PROJECT-MEMORY-INDEX.md), [104-Repository Inventory](docs/104-REPOSITORY-OWNED-INVENTORY-2026-12-13.md).
 - Keep work small, complete, reviewable and relevant to the repository. Do not manufacture commits or contributions.
 - Do not ask the Owner to repeat facts already present in accessible records. Ask one focused question only when a missing decision blocks safe execution.
 - Update this README when a stable, Owner-approved rule or responsibility changes. Keep detailed and sensitive material in the appropriate source document; never paste raw chat logs or private data here.
