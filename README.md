@@ -2212,7 +2212,7 @@ This directory lists public repositories designated for public discovery. Privat
 - [Third-party provenance and dependency register](docs/THIRD-PARTY-PROVENANCE-AND-DEPENDENCY-REGISTER.md)
 - [Quality & Readiness 10-Gate Scorecard](docs/QUALITY-AND-READINESS-RUBRIC-V1.md)
 
-**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current program: **150,000 integrated triggers across the 104-repository non-fork portfolio**, with 1–100 meaningful tasks per trigger and a 250-commit hard ceiling, never a quota. Priorities: ClientFlow → OS-AI → Blog. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
+**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current program: **500,000 integrated triggers across the 104-repository portfolio snapshot**; each trigger is one independently verifiable work unit, normally 1–5 meaningful tasks (maximum 10), with no commit quota. Priorities: ClientFlow → OS-AI → Blog. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
 
 ### Voluntary support and Bangladesh payment options
 
@@ -3809,7 +3809,7 @@ These are the Owner's named TRTT Voyage project repositories. Private repositori
 - [Contribution Guide](CONTRIBUTING.md)
 - [License and attribution terms](LICENSE)
 
-**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current program: **150,000 integrated triggers across the 104-repository non-fork portfolio**, with 1–100 meaningful tasks per trigger and a 250-commit hard ceiling, never a quota. Priorities: ClientFlow → OS-AI → Blog. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
+**Core operating rules:** Truth before hype; prove work with code, tests, commits and readable evidence; no cheating or false PASS/LIVE claims; respect people and original creators; conduct honest business; free/no-cost first; protect privacy and secrets; AI prepares work and pull requests, while Abu Taher—the human Owner—reviews and merges. Current program: **500,000 integrated triggers across the 104-repository portfolio snapshot**; each trigger is one independently verifiable work unit, normally 1–5 meaningful tasks (maximum 10), with no commit quota. Priorities: ClientFlow → OS-AI → Blog. The Owner alone authorizes merges, releases, deployments, paid commitments and other protected actions.
 
 ### Voluntary support and Bangladesh payment options
 
