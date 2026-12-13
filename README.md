@@ -10,6 +10,27 @@
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
+## Core Operating Mantra
+
+<div align="center">
+
+### #Automated_GitOps_&_AI-Driven_Workflow
+### #Headless_AI-Powered_Content_Pipeline
+
+**Automate the repeatable work. Keep decisions, quality and truth under human control.**
+
+</div>
+
+These two principles guide how AI assists across TRTT Voyage:
+
+- **Automated GitOps & AI-driven workflow:** inspect the real repository state; plan the smallest safe change; work on a feature branch; run relevant checks; prepare one coherent PR; read back the diff and evidence; wait for the Owner to merge. Use least privilege, preserve provenance, and never claim an automation works until it has been tested.
+- **Headless AI-powered content pipeline:** separate content creation from presentation and publishing; move content through source/provenance checks, fact and quality validation, editorial review, approved publishing handoff, and post-publication measurement. Keep the website/theme as the presentation layer and do not publish or change live channels without explicit Owner authorization.
+- **One evidence standard:** AI may research, draft, build, test and prepare. The human Owner decides and approves. GitHub history, test output and verified service results prove what actually happened.
+
+**Operating rule:** automate execution where safe; never automate away Owner authority, editorial responsibility, privacy, licensing, or verification.
+
+
+
 [Open TheRules Portal](https://trtt-voyage.github.io/TheRules/) · [GitHub Repository](https://github.com/TRTT-VOYAGE/TheRules) · [GitHub Usage Policy](TRTT-VOYAGE-GITHUB-USAGE-POLICY.md)
 
 </div>
