@@ -23,6 +23,10 @@ Before changing code, read this file and the relevant project rules in `README.m
 
 Before substantive work, also read `docs/OWNER-MEMORY-AND-GITHUB-RULES.md`.
 - Abu Taher is the human Owner; AI agents are workers and prepare PRs. Owner reviews and merges.
-- Current trigger freeze is T-0 through T-99 only; this supersedes older conflicting trigger-count proposals.
+- Current Owner directive: 150,000 integrated triggers across the TRTT-VOYAGE non-fork portfolio; 1–100 meaningful tasks per trigger; 250 commits is a ceiling, not a quota. Preserve the historical trigger ledger and reconcile before assigning new IDs.
+- Read `docs/OWNER-DIRECTIVE-150000-INTEGRATED-PROGRAM-2026-12-13.md`, `docs/AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md` and `docs/TRTT-VOYAGE-PROJECT-MEMORY-INDEX.md` before substantive work.
+- Priorities: ClientFlow website/product, DR-DK SOVEREIGN AI OS, and Blog/second-generation theme. Public progress display belongs in ClientFlow website UI, not only README.
+- Never expose personal phone/payment identifiers, customer data, secrets, private conversations or private vault contents publicly.
+- AI prepares PRs; Owner reviews and merges. No fake live indicators or fake PASS.
 - Keep TheRules on Vanilla HTML + CSS + JavaScript. Follow the required UI/UX and Ponytail skills above.
 - Keep private personal data and secrets out of public content. Report only evidence-backed statuses.
