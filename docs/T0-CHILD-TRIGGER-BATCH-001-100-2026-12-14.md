@@ -5,7 +5,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — 14 IMPLEMENTED; 12 TESTED; 0 BLOCKED; 74 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. The 100 Child Work Units are defined; no child unit is merged or verified.
+**Register status:** IN PROGRESS — 13 IMPLEMENTED; 32 TESTED; 0 BLOCKED; 55 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -73,38 +73,38 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-022 | Specify the immutable relationship between Programme ID, Owner batch ID and child slot ID. | WU-014, WU-016 | Valid relationship rules and mismatch rejection cases are documented and tested. [Relationship contract and test results](T0-WU-022-IDENTITY-RELATIONSHIP-CONTRACT-AND-TESTS-2026-12-14.md); observed 2026-12-14T11:31:49.614Z. | TESTED |
 | T-0/WU-023 | Define allocation rules for unassigned child slots. | WU-016, WU-022 | Unassigned slots have no Programme ID and never count as completed work. [Allocation rules](T0-WU-023-UNASSIGNED-CHILD-SLOT-ALLOCATION-RULES-2026-12-14.md); observed 2026-12-14T11:33:32.480Z. **NOT TESTED:** documentation contract only. | IMPLEMENTED |
 | T-0/WU-024 | Define non-reuse rules for cancelled Programme Trigger IDs. | WU-021 | Cancellation fixture preserves the ID and prevents reassignment. [Non-reuse policy](T0-WU-024-CANCELLED-PROGRAMME-ID-NON-REUSE-RULES-2026-12-14.md); observed 2026-12-14T11:33:56.925Z. **NOT TESTED:** documentation contract only. | IMPLEMENTED |
-| T-0/WU-025 | Define sequence allocation atomicity requirements. | WU-021 | Concurrency contract specifies collision-free allocation and failure behaviour. [Atomicity requirements](T0-WU-025-SEQUENCE-ALLOCATION-ATOMICITY-REQUIREMENTS-2026-12-14.md); observed 2026-12-14. **NOT TESTED:** documentation contract only. | IMPLEMENTED |
+| T-0/WU-025 | Define sequence allocation atomicity requirements. | WU-021 |Concurrency contract specifies collision-free allocation and failure behaviour. [Atomicity requirements](T0-WU-025-SEQUENCE-ALLOCATION-ATOMICITY-REQUIREMENTS-2026-12-14.md); observed 2026-12-14. **NOT TESTED:** documentation contract only. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-026 | Define record versioning and forward-compatibility policy. | WU-021 | Version bump, migration and unsupported-version behaviour are documented. [Versioning policy](T0-WU-026-RECORD-VERSIONING-FORWARD-COMPATIBILITY-POLICY-2026-12-14.md); **NOT TESTED:** documentation contract only. | IMPLEMENTED |
-| T-0/WU-027 | Define repository and path scope canonicalization. | WU-008, WU-021 | Case, separators, traversal and repository identity rules have positive/negative fixtures. | PLANNED |
-| T-0/WU-028 | Define dependency reference validation. | WU-021 | Unknown, duplicate, self-referential and cyclic dependencies are rejected or explicitly handled. | PLANNED |
-| T-0/WU-029 | Define batch manifest reconciliation for exactly 100 slots. | WU-023 | A manifest accounts for all 100 positions as assigned or unassigned with no duplicates. | PLANNED |
-| T-0/WU-030 | Define registry import/export integrity rules. | WU-021, WU-029 | Export/import preserves IDs, states, dependencies and evidence references with checksum verification. | PLANNED |
+| T-0/WU-027 | Define repository and path scope canonicalization. | WU-008, WU-021 |Case, separators, traversal and repository identity rules have positive/negative fixtures. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-028 | Define dependency reference validation. | WU-021 |Unknown, duplicate, self-referential and cyclic dependencies are rejected or explicitly handled. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-029 | Define batch manifest reconciliation for exactly 100 slots. | WU-023 |A manifest accounts for all 100 positions as assigned or unassigned with no duplicates. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-030 | Define registry import/export integrity rules. | WU-021, WU-029 |Export/import preserves IDs, states, dependencies and evidence references with checksum verification. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 
 ### Track D — Lifecycle, event ledger and idempotency
 
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Initial status |
 |---|---|---|---|---|
-| T-0/WU-031 | Specify the allowed lifecycle transition graph. | WU-021 | Every allowed and forbidden transition has a table-driven test case. | PLANNED |
-| T-0/WU-032 | Enforce evidence requirements for TESTED, PR-READY, MERGED and VERIFIED. | WU-031 | State cannot advance without the exact required evidence type and reference. | PLANNED |
-| T-0/WU-033 | Specify append-only event record fields and canonical event identity. | WU-031 | Event schema includes actor, prior/next state, timestamp, authorization and evidence. | PLANNED |
-| T-0/WU-034 | Specify event immutability and tamper-detection strategy. | WU-033 | Alteration is detectable in a synthetic chain-integrity test. | PLANNED |
-| T-0/WU-035 | Define stable idempotency key derivation. | WU-021, WU-033 | Same immutable intent yields the same key; changed intent cannot silently reuse it. | PLANNED |
-| T-0/WU-036 | Test duplicate command replay semantics. | WU-035 | Repeated identical commands return one logical result and create no duplicate side effect. | PLANNED |
+| T-0/WU-031 | Specify the allowed lifecycle transition graph. | WU-021 |Every allowed and forbidden transition has a table-driven test case. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-032 | Enforce evidence requirements for TESTED, PR-READY, MERGED and VERIFIED. | WU-031 |State cannot advance without the exact required evidence type and reference. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-033 | Specify append-only event record fields and canonical event identity. | WU-031 |Event schema includes actor, prior/next state, timestamp, authorization and evidence. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-034 | Specify event immutability and tamper-detection strategy. | WU-033 |Alteration is detectable in a synthetic chain-integrity test. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-035 | Define stable idempotency key derivation. | WU-021, WU-033 |Same immutable intent yields the same key; changed intent cannot silently reuse it. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-036 | Test duplicate command replay semantics. | WU-035 |Repeated identical commands return one logical result and create no duplicate side effect. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-037 | Test conflicting payload reuse under one idempotency key. | WU-035 | Conflicting payload is rejected and leaves the original record unchanged. | PLANNED |
-| T-0/WU-038 | Specify atomic event append and concurrent transition handling. | WU-033 | Competing transitions produce one accepted transition or an explicit conflict. | PLANNED |
-| T-0/WU-039 | Specify current-state projection rebuild from event history. | WU-033 | Rebuild from a fixture event log matches the expected current-state view. | PLANNED |
-| T-0/WU-040 | Define event retention, archival and audit retrieval rules. | WU-034, WU-039 | Retention policy preserves auditability and documents retrieval/restore procedures. | PLANNED |
+| T-0/WU-038 | Specify atomic event append and concurrent transition handling. | WU-033 |Competing transitions produce one accepted transition or an explicit conflict. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-039 | Specify current-state projection rebuild from event history. | WU-033 |Rebuild from a fixture event log matches the expected current-state view. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-040 | Define event retention, archival and audit retrieval rules. | WU-034, WU-039 |Retention policy preserves auditability and documents retrieval/restore procedures. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 
 ### Track E — Queue, claims and execution checkpoints
 
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Initial status |
 |---|---|---|---|---|
-| T-0/WU-041 | Define queue admission validation for owner, repository and path scope. | WU-008, WU-031 | Unauthorized or malformed requests fail closed in a fixture suite. | PLANNED |
-| T-0/WU-042 | Define deterministic queue ordering and tie-breaking. | WU-041 | Same admitted input set produces the same order and reproducible explanation. | PLANNED |
-| T-0/WU-043 | Define atomic task claim and lease semantics. | WU-038, WU-041 | Concurrent claim contract permits only one active owner per task. | PLANNED |
-| T-0/WU-044 | Define lease expiry and safe task reclamation. | WU-043 | Expired claim can be recovered without duplicating an accepted side effect. | PLANNED |
-| T-0/WU-045 | Define execution checkpoint record fields. | WU-021, WU-033 | Checkpoint captures branch, SHA, completed step, next step, checks and blocker. | PLANNED |
-| T-0/WU-046 | Define restart/resume behaviour from a saved checkpoint. | WU-045 | Synthetic restart resumes at the next incomplete step and preserves prior evidence. | PLANNED |
+| T-0/WU-041 | Define queue admission validation for owner, repository and path scope. | WU-008, WU-031 |Unauthorized or malformed requests fail closed in a fixture suite. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-042 | Define deterministic queue ordering and tie-breaking. | WU-041 |Same admitted input set produces the same order and reproducible explanation. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-043 | Define atomic task claim and lease semantics. | WU-038, WU-041 |Concurrent claim contract permits only one active owner per task. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-044 | Define lease expiry and safe task reclamation. | WU-043 |Expired claim can be recovered without duplicating an accepted side effect. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-045 | Define execution checkpoint record fields. | WU-021, WU-033 |Checkpoint captures branch, SHA, completed step, next step, checks and blocker. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
+| T-0/WU-046 | Define restart/resume behaviour from a saved checkpoint. | WU-045 |Synthetic restart resumes at the next incomplete step and preserves prior evidence. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-047 | Define bounded retry policy and retry budget. | WU-036, WU-046 | Retry exhaustion pauses safely and never changes status to PASS. | PLANNED |
 | T-0/WU-048 | Define dead-letter and manual-review handling. | WU-047 | Terminal failures retain payload/evidence references and require authorized re-entry. | PLANNED |
 | T-0/WU-049 | Define manual ChatGPT execution boundary and session handoff. | WU-045 | Documentation clearly states interaction-bound execution; no background wake-up is implied. | PLANNED |
