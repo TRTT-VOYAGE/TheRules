@@ -103,12 +103,12 @@ The open-PR endpoint and open-issue endpoint each returned an empty list for all
 | T11-AC-04 — open PR/issue checks | **PASS — endpoints returned 0/0 for all six** |
 | T11-AC-05 — status context classification | **PASS — all six accurately classified PENDING / NOT VERIFIED** |
 | T11-AC-06 — licence metadata and rights boundary | **PASS — metadata recorded; rights remain NOT VERIFIED; one no-licence blocker** |
-| T11-AC-07 — feature-branch evidence and read-back | **TODO — complete after commit and GitHub read-back** |
+| T11-AC-07 — feature-branch evidence and read-back | **PASS — both files fetched back from the PR branch and inspected** |
 
 This batch extends the historical inventory by six entries only. It does not validate the remaining inventory, establish source ownership, approve fork reuse, or certify any target repository as secure, buildable, deployable or production-ready.
 
 ## 8. Conclusion
 
-**T-11 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED.** The final feature-branch read-back gate remains pending until this file and the master ledger update are fetched back. Licence rights, source/security review and runtime readiness remain **NOT TESTED / NOT VERIFIED**; `assembly-and-c` reuse remains **BLOCKED** pending licence clarification.
+**T-11 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED.** The final feature-branch read-back gate is **PASS**: this report and the master ledger update were fetched back from the PR branch and inspected. Licence rights, source/security review and runtime readiness remain **NOT TESTED / NOT VERIFIED**; `assembly-and-c` reuse remains **BLOCKED** pending licence clarification.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
