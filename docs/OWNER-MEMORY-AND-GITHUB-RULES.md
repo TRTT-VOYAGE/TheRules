@@ -40,12 +40,16 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 
 The Owner's 2026-12-13 directive supersedes the earlier 2026-12-09 100-trigger freeze (T-0 through T-99). Preserve the earlier freeze as historical context; do not apply it as the current limit. The current trigger contract is defined in [Owner Directive — 1,000,000 Integrated Triggers](OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md).
 
-- One trigger = one independently verifiable work unit with a clear outcome, repository scope, acceptance criteria and evidence.
-- Normal size: 1–5 meaningful tasks; hard maximum: 10 tasks. Split larger work only when independently reviewable.
-- Commits and repeated QA checks are implementation/evidence details, not quotas or separate triggers by default.
-- Preserve historical IDs and reconcile the authoritative ledger before assigning new IDs. Never reset or silently renumber.
+- **Programme Trigger:** one independently verifiable work unit with a distinct outcome, repository scope, acceptance criteria and evidence. The long-range programme target remains **1,000,000 Programme Triggers**.
+- **Owner Trigger:** one command/batch envelope from the Owner. One Owner Trigger contains exactly **100 Child Work Unit slots**; it is not itself 100 completed outcomes.
+- **Child Work Unit:** a separately identified, bounded task inside an Owner Trigger batch. Count it as completed only after its acceptance criteria and evidence are verified. Empty, duplicate, artificial or merely planned work never counts.
+- **Arithmetic:** 1,000,000 Programme Triggers ÷ 100 Child Work Units per Owner Trigger = **10,000 Owner Trigger batches** at full programme completion. Track the three counters separately; never conflate them.
+- Use IDs in the form `T-0/WU-001` through `T-0/WU-100` for the first Owner batch, then continue sequentially without resetting or renumbering.
+- Normal Child Work Unit size: 1–5 meaningful tasks; hard maximum: 10 tasks. Split only when independently reviewable.
+- Commits and repeated QA checks are implementation/evidence details, not quotas or separate work units by default.
 - No duplicate tasks, empty commits, artificial contribution activity, unnecessary code or inflated counts.
 - Report planned, inspected, implemented, tested, merged and verified separately. Never infer completion from a plan, README, SVG, branch or PR.
+- The previous T-0 through T-99 freeze is historical and superseded by the Owner's 2026-12-14 batch clarification.
 
 ## 5. Truth and evidence
 - **PASS:** named check ran and evidence was read back.
@@ -178,6 +182,6 @@ A successful API write is not a test. A PR is not a merge. A merge is not a depl
 
 ### 11.8 Memory maintenance and exclusions
 - Keep this document append-only in spirit: add dated decisions and corrections; preserve historical context rather than silently rewriting it.
-- Distinguish current Owner directives from superseded historical plans. The trigger freeze in Section 4 remains the active rule unless the Owner explicitly changes it.
+- Distinguish current Owner directives from superseded historical plans. Apply the latest Owner Trigger batch rules and mandatory six-repository set; do not revive superseded trigger freezes.
 - Do not publish raw conversation transcripts, private account information, family details, health information, credentials, tokens, private repository contents or personal secrets.
 - Do not claim this snapshot contains every past conversation or every item in the Owner's ChatGPT memory. It captures the currently available, project-relevant and public-safe context only.
