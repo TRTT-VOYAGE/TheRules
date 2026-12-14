@@ -1,9 +1,9 @@
 # T-1/WU-001 — Scope and Boundary Definition
 
-**Owner batch:** `T-1`  
-**Child Work Unit:** `T-1/WU-001`  
-**Status:** IMPLEMENTED — governance definition recorded; **NOT TESTED**  
-**Date:** 2026-12-14  
+**Owner batch:** `T-1`
+**Child Work Unit:** `T-1/WU-001`
+**Status:** IMPLEMENTED — governance definition recorded; **NOT TESTED**
+**Date:** 2026-12-14
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 
 ## Purpose
