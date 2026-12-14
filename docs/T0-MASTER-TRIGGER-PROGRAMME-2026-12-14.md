@@ -156,3 +156,21 @@ The Owner explicitly issued `T-1`. Its independent 100-slot register is now crea
 - T-1 work must follow its dependency map and the existing six-repository evidence/permission boundary. TheRules remains the only write-authorized repository.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 13. T-2 Owner Trigger Batch — GitOps + Headless Content Pipeline
+
+The Owner issued a new T-2 batch for the two named workflows. This is distinct from historical architecture PR #183:
+
+- [T-2 Child Trigger Batch 001–100 Register](T2-OWNER-TRIGGER-BATCH-001-100-2026-12-14.md)
+- [T-2/WU-001 Scope and Boundary](T2-WU-001-SCOPE-AND-BOUNDARY-2026-12-14.md)
+- IDs: `T-2/WU-001` through `T-2/WU-100`.
+- Current state: **99 PLANNED; 0 INSPECTED; 1 IMPLEMENTED (NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED**.
+- WU-001 is a documentation-only scope and boundary artifact. It does not implement a GitOps runner, content ingestion service, translation engine, scheduler, database, publishing integration or background worker.
+- T-2 covers repository audit and PR governance, cross-repository evidence contracts, content intake/provenance, bilingual editorial QA, SEO/publishing readiness, security, runtime gaps and synthetic test planning.
+- TheRules remains the only write-authorized repository; the other five mandatory repositories remain read-only inspection/reporting targets.
+- No GitHub Actions, merge, deployment, external publication, paid service or always-on runtime was introduced or claimed.
+- T-0 and T-1 remain separate active batches. Their accounting is unchanged.
+- Historical T-2 PR #183 remains an architecture blueprint only; it is not this new batch.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
