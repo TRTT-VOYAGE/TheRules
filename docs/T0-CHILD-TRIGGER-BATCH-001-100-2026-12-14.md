@@ -5,7 +5,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — WU-001 and WU-002 are IMPLEMENTED; no child unit is yet claimed tested, merged or verified.
+**Register status:** IN PROGRESS — 11 IMPLEMENTED; 10 TESTED; 2 BLOCKED; 77 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -71,7 +71,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 |---|---|---|---|---|
 | T-0/WU-021 | Specify canonical Programme Trigger record serialization. | WU-011 | Equivalent records serialize deterministically under a documented field/order policy. [Canonicalization profile and test](T0-WU-021-CANONICAL-RECORD-SERIALIZATION-2026-12-14.md); observed 2026-12-14T11:30:54.531Z. | TESTED |
 | T-0/WU-022 | Specify the immutable relationship between Programme ID, Owner batch ID and child slot ID. | WU-014, WU-016 | Valid relationship rules and mismatch rejection cases are documented and tested. [Relationship contract and test results](T0-WU-022-IDENTITY-RELATIONSHIP-CONTRACT-AND-TESTS-2026-12-14.md); observed 2026-12-14T11:31:49.614Z. | TESTED |
-| T-0/WU-023 | Define allocation rules for unassigned child slots. | WU-016 | Unassigned slots have no Programme ID and never count as completed work. | PLANNED |
+| T-0/WU-023 | Define allocation rules for unassigned child slots. | WU-016, WU-022 | Unassigned slots have no Programme ID and never count as completed work. [Allocation rules](T0-WU-023-UNASSIGNED-CHILD-SLOT-ALLOCATION-RULES-2026-12-14.md); observed 2026-12-14T11:33:32.480Z. **NOT TESTED:** documentation contract only. | IMPLEMENTED |
 | T-0/WU-024 | Define non-reuse rules for cancelled Programme Trigger IDs. | WU-021 | Cancellation fixture preserves the ID and prevents reassignment. | PLANNED |
 | T-0/WU-025 | Define sequence allocation atomicity requirements. | WU-021 | Concurrency contract specifies collision-free allocation and failure behaviour. | PLANNED |
 | T-0/WU-026 | Define record versioning and forward-compatibility policy. | WU-021 | Version bump, migration and unsupported-version behaviour are documented. | PLANNED |
@@ -202,9 +202,9 @@ A status may advance only when its acceptance condition is met and evidence is l
 | Measure | Count | Interpretation |
 |---|---:|---|
 | Defined Child Work Units | 100 | All 100 have a bounded outcome and acceptance condition. |
-| PLANNED | 78 | Remaining units await dependency-ordered execution. |
+| PLANNED | 77 | Remaining units await dependency-ordered execution. |
 | INSPECTED | 0 | No unit is currently held at the inspection-only state. |
-| IMPLEMENTED | 10 | WU-001 programme index; WU-002 identity/permission inventory; WU-003 default-branch SHA snapshot; WU-004 open-PR snapshot; WU-005 open-issue snapshot; WU-006 commit-status snapshot; WU-007 role reconciliation; WU-008 authorization matrix; WU-009 governance drift register; WU-010 evidence snapshot template. |
+| IMPLEMENTED | 11 | WU-001 programme index; WU-002–010 six-repository baseline, role/permission/drift records and evidence template; WU-023 unassigned slot allocation rules (NOT TESTED). |
 | TESTED | 10 | WU-011 schema meta-validation PASS; WU-012 sequence boundaries PASS; WU-013 invalid sequence boundaries rejected; WU-014 Owner batch ID boundaries PASS; WU-016 child slot boundaries PASS; WU-018 unknown properties rejected; WU-019 required fields/identifiers rejected; WU-020 format/approval cases executed; WU-021 deterministic serialization PASS; WU-022 identity relationship tests PASS at contract level. |
 | PR-READY | 0 | No child delivery is independently PR-ready yet. |
 | MERGED | 0 | No child unit is merged by this register. |
@@ -228,6 +228,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 10/100 implemented; 10/100 tested; 2/100 blocked; 0/100 merged; 0/100 verified.**
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 11/100 implemented; 10/100 tested; 2/100 blocked; 0/100 merged; 0/100 verified.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
