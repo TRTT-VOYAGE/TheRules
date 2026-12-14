@@ -1,14 +1,14 @@
 # Cosmic Falcon Diamond — One Engine / 104 Page Experience Blueprint
 
-**Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED  
-**Owner / final decision-maker:** Abu Taher  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Programme context:** 1,000,000 independently verifiable Programme Trigger target  
-**Design target:** one shared Cosmic Engine serving up to 104 individually branded GitHub Pages  
+**Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED
+**Owner / final decision-maker:** Abu Taher
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Programme context:** 1,000,000 independently verifiable Programme Trigger target
+**Design target:** one shared Cosmic Engine serving up to 104 individually branded GitHub Pages
 **Artwork:** [Cosmic Falcon Diamond SVG](../assets/brand/cosmic-falcon-diamond-engine.svg)
 
-> **FALCON VISION. DIAMOND ENGINE. ONE COSMIC UNIVERSE.**  
+> **FALCON VISION. DIAMOND ENGINE. ONE COSMIC UNIVERSE.**
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
 This document records the Owner's direction: use a falcon, not an eagle; make the diamond the visitor's first interaction; then reveal the site's own theme and content. The design ambition is exceptional craft, speed, clarity and transparent contribution—not unsupported claims about competitors or unverified production status.
