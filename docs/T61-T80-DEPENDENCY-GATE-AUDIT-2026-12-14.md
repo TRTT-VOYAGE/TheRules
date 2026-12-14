@@ -36,12 +36,12 @@ This clears the named prerequisite gate for WU-061–WU-080. It does **not** mea
 |---|---|---|---|
 | WU-061 | Evidence reference types and URL validation | WU-011, WU-032 | READY — prerequisite WU-032 tested; own work not started |
 | WU-062 | Evidence freshness and observation timestamp policy | WU-061 | READY — upstream gate cleared; own work not started |
-| WU-063 | Per-child evidence ledger format | WU-010, WU-061 | BLOCKED — WU-061 blocked |
+| WU-063 | Per-child evidence ledger format | WU-010, WU-061 | NOT STARTED — implement after WU-061 |
 | WU-064 | Batch-level roll-up rules | WU-029, WU-063 | READY — WU-029 tested; WU-063 remains to be implemented |
 | WU-065 | Registry/GitHub discrepancy detection | WU-063 | READY — upstream gate cleared; own work not started |
 | WU-066 | Merge verification from GitHub source of truth | WU-032, WU-065 | READY — upstream gate cleared; own work not started |
 | WU-067 | Post-merge acceptance verification | WU-066 | READY — upstream gate cleared; own work not started |
-| WU-068 | Failure and blocker reporting format | WU-063 | BLOCKED — WU-063 blocked |
+| WU-068 | Failure and blocker reporting format | WU-063 | NOT STARTED — implement after WU-063 |
 | WU-069 | Deterministic audit report generation | WU-064 | READY — upstream gate cleared; own work not started |
 | WU-070 | Portfolio progress metrics without double counting | WU-064, WU-069 | NOT STARTED — dependencies are available; execute in register order |
 
@@ -49,16 +49,16 @@ This clears the named prerequisite gate for WU-061–WU-080. It does **not** mea
 
 | Child unit | Defined outcome | Required dependencies | Gate result |
 |---|---|---|---|
-| WU-071 | Synthetic 100-record correctness profile | WU-011, WU-029 | BLOCKED — WU-029 PLANNED |
+| WU-071 | Synthetic 100-record correctness profile | WU-011, WU-029 | READY — both prerequisites tested; own work not started |
 | WU-072 | Synthetic 1K/10K registry growth profiles | WU-071 | NOT STARTED — execute after WU-071 |
 | WU-073 | Synthetic 100K/1M partitioned dataset profiles | WU-072 | NOT STARTED — execute after WU-072 |
-| WU-074 | Cross-partition lookup/index correctness | WU-073 | BLOCKED — WU-073 blocked |
+| WU-074 | Cross-partition lookup/index correctness | WU-073 | NOT STARTED — execute after WU-073 |
 | WU-075 | Concurrent allocation stress tests | WU-025, WU-038 | READY — WU-025 and WU-038 reference tests pass |
 | WU-076 | Concurrent claim stress tests | WU-043 | READY — WU-043 reference test passes |
 | WU-077 | Crash-at-write / crash-after-ack failure injection | WU-038, WU-046 | READY — WU-038 and WU-046 reference tests pass |
 | WU-078 | Backup/restore acceptance test | WU-040, WU-073 | NOT STARTED — execute after WU-073 |
-| WU-079 | Long-run soak measurement plan | WU-072, WU-077 | BLOCKED — upstream units blocked |
-| WU-080 | Capacity claim release gate | WU-073–WU-079 | BLOCKED — upstream units blocked |
+| WU-079 | Long-run soak measurement plan | WU-072, WU-077 | NOT STARTED — execute after WU-072 and WU-077 |
+| WU-080 | Capacity claim release gate | WU-073–WU-079 | NOT STARTED — execute after WU-073–WU-079 |
 
 ## Safe next execution order
 
@@ -75,7 +75,7 @@ These are prerequisites already named by the Owner's register, not permission to
 - The canonical Child Work Unit register remains unchanged; no PLANNED unit is silently promoted or relabelled as completed.
 - No code, schema, fixtures, Actions workflow, production system or other repository was changed.
 - No merge, deployment, publication, branch deletion or force-push was performed.
-- GitHub Actions evidence observed before this report: Repository Quality workflow and its required policy/whitespace check succeeded on head `6ef530b247dd8ccda4cfa4bbe0bae397e5dc7415`. This does not validate any future commit.
+- An earlier Repository Quality workflow succeeded on head `6ef530b247dd8ccda4cfa4bbe0bae397e5dc7415`; that result predates this recheck. The current head's workflow must be checked separately and is not inferred from the earlier pass.
 
 **WU-061–WU-080 STATUS: PREREQUISITE GATE CLEARED; DOWNSTREAM IMPLEMENTATION AND ACCEPTANCE NOT YET STARTED.**
 
