@@ -54,6 +54,16 @@ The publishing pipeline prioritizes original, useful CRM news and guides: CRM fu
 ### 04 · 1,000,000-trigger execution discipline
 Every trigger needs a stable ID, scope, owning repository, dependency, status and evidence link. Use **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER** honestly. Do not invent numbering allocations or mark a trigger complete because a plan or README exists. AI prepares scoped feature branches and PRs; the Owner reviews and merges. No direct default-branch changes, self-merge, secret exposure or paid commitments.
 
+### 06 · 104-Repository Spider Web — one merge authority
+
+TheRules is the only merge-authorized repository under the current programme rule. The other repositories remain independent and read-only for fleet audits until the Owner explicitly changes that boundary. One GitHub PR cannot span multiple repositories.
+
+<div align="center">
+<img src="assets/brand/104-repository-spider-web.svg" alt="104 repository spider web: TheRules single merge-authorized control plane, six responsibility hubs, independent read-only repository fleet and evidence gates" width="100%">
+</div>
+
+[Open the 104-Repository Spider Web Execution Contract](docs/104-REPOSITORY-SPIDER-WEB-EXECUTION-CONTRACT.md) · [Existing Six-Hub Blueprint](docs/104-REPOSITORY-SIX-HUB-GITOPS-BLUEPRINT.md)
+
 ### 05 · Permanent memory through two 1M README diagrams
 
 The diagrams below summarize the programme target and the evidence-controlled delivery process. They are visual governance aids—not proof that the target or any production gate is complete. Source SVGs are version-controlled in this repository.
