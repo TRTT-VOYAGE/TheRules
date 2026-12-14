@@ -34,10 +34,18 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - Separate approval is required for merge, release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments.
 - This documentation task does not authorize protected operations.
 
-## 4. Trigger counter — latest Owner directive
-**FREEZE: 100 total triggers only — T-0 through T-99.** No T-100 or higher. Do not extend, renumber, restart or reopen counting unless the Owner explicitly changes this rule.
+## 4. Trigger programme — latest Owner directive
 
-This 2026-12-09 directive supersedes older historical proposals mentioning 149/150, 220, 250 or another target. Preserve historical records as history; do not treat them as current instructions.
+**CURRENT TARGET: 1,000,000 meaningful triggers.** This is a long-range programme target, not a completion claim, fixed allocation, quota, or permission to manufacture work.
+
+The Owner's 2026-12-13 directive supersedes the earlier 2026-12-09 100-trigger freeze (T-0 through T-99). Preserve the earlier freeze as historical context; do not apply it as the current limit. The current trigger contract is defined in [Owner Directive — 1,000,000 Integrated Triggers](OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md).
+
+- One trigger = one independently verifiable work unit with a clear outcome, repository scope, acceptance criteria and evidence.
+- Normal size: 1–5 meaningful tasks; hard maximum: 10 tasks. Split larger work only when independently reviewable.
+- Commits and repeated QA checks are implementation/evidence details, not quotas or separate triggers by default.
+- Preserve historical IDs and reconcile the authoritative ledger before assigning new IDs. Never reset or silently renumber.
+- No duplicate tasks, empty commits, artificial contribution activity, unnecessary code or inflated counts.
+- Report planned, inspected, implemented, tested, merged and verified separately. Never infer completion from a plan, README, SVG, branch or PR.
 
 ## 5. Truth and evidence
 - **PASS:** named check ran and evidence was read back.
