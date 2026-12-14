@@ -29,3 +29,68 @@
 This is a shared presentation standard, not permission to edit every repository. Apply it only after repository-specific Owner authorization and through that repository's own reviewable change.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Ten independent Diamond King idea SVGs
+
+These ten standalone SVGs are preserved as separate files. They are concept maps and planning references, not proof that the pictured systems are already implemented. During future Owner-approved trigger work, select and adapt only the ideas that fit each repository; preserve existing SVGs and project history.
+
+### 01. Sovereign Spider Web — portfolio routing and evidence architecture.
+
+![Sovereign Spider Web — portfolio routing and evidence architecture.](assets/ideas/01-sovereign-spider-web.svg)
+
+[Open SVG source](assets/ideas/01-sovereign-spider-web.svg)
+
+### 02. One Owner Trigger / 100 work units — bounded, auditable execution.
+
+![One Owner Trigger / 100 work units — bounded, auditable execution.](assets/ideas/02-one-hundred-work-units.svg)
+
+[Open SVG source](assets/ideas/02-one-hundred-work-units.svg)
+
+### 03. Six-repository guardrail — mandatory reporting with least-privilege boundaries.
+
+![Six-repository guardrail — mandatory reporting with least-privilege boundaries.](assets/ideas/03-six-repository-guardrail.svg)
+
+[Open SVG source](assets/ideas/03-six-repository-guardrail.svg)
+
+### 04. Living README archive — identity, visuals, quick start, evidence and history.
+
+![Living README archive — identity, visuals, quick start, evidence and history.](assets/ideas/04-living-readme-archive.svg)
+
+[Open SVG source](assets/ideas/04-living-readme-archive.svg)
+
+### 05. Evidence ledger — trace every claim to a commit, test and source.
+
+![Evidence ledger — trace every claim to a commit, test and source.](assets/ideas/05-evidence-ledger.svg)
+
+[Open SVG source](assets/ideas/05-evidence-ledger.svg)
+
+### 06. Human-led AI GitOps — inspect, implement, test, PR and owner merge.
+
+![Human-led AI GitOps — inspect, implement, test, PR and owner merge.](assets/ideas/06-human-led-ai-gitops.svg)
+
+[Open SVG source](assets/ideas/06-human-led-ai-gitops.svg)
+
+### 07. Modular ERP + CRM — future business capability map.
+
+![Modular ERP + CRM — future business capability map.](assets/ideas/07-modular-erp-crm.svg)
+
+[Open SVG source](assets/ideas/07-modular-erp-crm.svg)
+
+### 08. Headless content pipeline — research through governed distribution.
+
+![Headless content pipeline — research through governed distribution.](assets/ideas/08-headless-content-pipeline.svg)
+
+[Open SVG source](assets/ideas/08-headless-content-pipeline.svg)
+
+### 09. Zero-cost automation — free/native-first design with quota limits.
+
+![Zero-cost automation — free/native-first design with quota limits.](assets/ideas/09-zero-cost-automation.svg)
+
+[Open SVG source](assets/ideas/09-zero-cost-automation.svg)
+
+### 10. Idea to noble proof — turn ambition into useful, evidenced contribution.
+
+![Idea to noble proof — turn ambition into useful, evidenced contribution.](assets/ideas/10-idea-to-noble-proof.svg)
+
+[Open SVG source](assets/ideas/10-idea-to-noble-proof.svg)
