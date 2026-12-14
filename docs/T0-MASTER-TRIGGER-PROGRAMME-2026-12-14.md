@@ -336,6 +336,6 @@ T-12 continues the canonical historical repository inventory in source order aft
 - Only TheRules files are added to the existing consolidated PR branch. All six inventory targets remained read-only; no source or assets were copied or modified.
 - T-12 is one Child Trigger; it is not a 100-slot parent batch and does not change any deferred scale decision.
 
-**T-12 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; GITHUB READ-BACK PENDING.**
+**T-12 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; GITHUB READ-BACK PASS — REPORT AND LEDGER FETCHED BACK AND INSPECTED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
