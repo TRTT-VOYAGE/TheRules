@@ -25,5 +25,6 @@ Before substantive work, also read `docs/OWNER-MEMORY-AND-GITHUB-RULES.md`.
 - Abu Taher is the human Owner; AI agents are workers and prepare PRs. Owner reviews and merges.
 - The earlier T-0 through T-99 freeze is historical and superseded by the current Owner Trigger batch protocol in `docs/T0-OWNER-TRIGGER-100-UNIT-BATCH-PROTOCOL.md`.
 - One Owner Trigger authorizes a batch of 100 distinct child work units; the programme target and Owner-batch counter are tracked separately. Never count planned or incomplete work as completed.
+- Every Owner Trigger must include evidence/status rows for all six mandatory repositories listed in `docs/T0-OWNER-TRIGGER-100-UNIT-BATCH-PROTOCOL.md`; inclusion does not grant write permission.
 - Keep TheRules on Vanilla HTML + CSS + JavaScript. Follow the required UI/UX and Ponytail skills above.
 - Keep private personal data and secrets out of public content. Report only evidence-backed statuses.
