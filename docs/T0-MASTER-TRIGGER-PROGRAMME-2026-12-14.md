@@ -201,3 +201,21 @@ The Owner issued `T-4` as the next Child Trigger, implementing the machine-reada
 **T-4 STATUS: IMPLEMENTED — LOCAL VALIDATION PASS; GITHUB READ-BACK INSPECTED; POST-UPLOAD EXECUTION NOT TESTED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+
+## 16. T-5 Child Trigger — Post-Upload T-4 Verification
+
+The Owner confirmed T-5 as: verify the fetched-back T-4 files, rerun validation, and record evidence in PR #185.
+
+- [T-5 post-upload validation record](T5-CHILD-TRIGGER-POST-UPLOAD-VALIDATION-2026-12-14.md)
+- All four T-4 files were fetched from the PR head branch and inspected.
+- The fetched UTF-8 bytes for the JSON Schema, fixtures and validator were independently reconstructed as Git blobs; their computed Git blob SHA-1 values matched the GitHub-reported blob SHAs exactly.
+- The fetched-back validator was executed against the fetched-back schema and fixtures using Python 3.13.5 and jsonschema 4.26.0.
+- Execution result: **PASS** — exit code 0; two valid fixtures accepted and five invalid fixtures rejected; Draft 2020-12 schema check passed.
+- This is local post-upload execution of the GitHub-fetched bytes. CI, GitHub Actions, production runtime, deployment and publishing remain **NOT TESTED / NOT CLAIMED**.
+- T-5 changes only TheRules files on the existing consolidated PR branch. No merge or deployment was performed.
+
+**T-5 STATUS: TESTED — POST-UPLOAD READ-BACK VALIDATION PASS; OWNER REVIEW REQUIRED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
