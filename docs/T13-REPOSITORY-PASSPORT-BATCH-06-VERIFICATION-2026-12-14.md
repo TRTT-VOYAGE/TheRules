@@ -85,12 +85,12 @@ Open PR and open issue searches were performed separately for each repository. T
 | T13-AC-04 — open PR / issue searches | **PASS** — 0 open PRs and 0 open issues for each repository |
 | T13-AC-05 — commit status contexts | **OBSERVED** — empty for all six; CI **NOT VERIFIED** |
 | T13-AC-06 — licence metadata boundary | **PASS** — API values recorded; legal reuse rights **NOT VERIFIED** |
-| T13-AC-07 — feature-branch evidence/read-back | **PENDING** — report and ledger must be fetched back after commit |
+| T13-AC-07 — feature-branch evidence/read-back | **PASS** — report and master ledger fetched back from the PR branch and inspected |
 
 Source-tree review, dependency analysis, security scanning, workflows, tests, builds, runtime, deployment and operational health are **NOT TESTED**. This report does not certify the repositories as safe, buildable, deployable, legally reusable or production-ready.
 
 ## 8. Conclusion
 
-**T-13 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED.** Open PR/issue searches returned zero for all six. Status contexts were empty and CI remains **NOT VERIFIED**. Legal reuse rights and all source/security/runtime checks remain **NOT TESTED / NOT VERIFIED**. GitHub read-back will be recorded only after both changed files are fetched back and inspected.
+**T-13 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; GITHUB READ-BACK PASS.** Open PR/issue searches returned zero for all six. Status contexts were empty and CI remains **NOT VERIFIED**. Legal reuse rights and all source/security/runtime checks remain **NOT TESTED / NOT VERIFIED**. GitHub read-back: **PASS** — this report and the master ledger were fetched back from the PR branch and inspected; both have zero trailing-whitespace lines.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
