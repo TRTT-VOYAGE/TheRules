@@ -78,4 +78,38 @@ These are **documented roles**, not verified live runtime dependencies. No API, 
 
 **T-1 batch status: IN PROGRESS.** Only one meaningful work unit is assigned; the remaining 99 slots are intentionally unassigned pending evidence-backed task admission.
 
+
+
+## 6. Fresh GitHub snapshot refresh — 2026-12-14
+
+This addendum records a fresh per-repository query performed after the initial audit text above. It supersedes conflicting older open-PR counts and the older TheRules main-branch SHA in Section 2. Other prior source-inspection notes remain historical evidence and were not re-run as part of this refresh.
+
+| Repository | Fresh main SHA | Visibility / default branch / archived | Fresh open PR count | Fresh open issue count | Fresh combined status |
+|---|---|---|---:|---:|---|
+| `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website` | `3f7cefbdbe77c01332496dc40cbfdeb42ece4637` | public / main / false | 0 | 0 | Vercel = failure |
+| `TRTT-VOYAGE/ABU-TAHER` | `bddf43b652cff68ad17d8fe68000e798b490af42` | public / main / false | 0 | 0 | no contexts — NOT VERIFIED |
+| `TRTT-VOYAGE/TRTT-CLIENTFLOW` | `20c6516793d6a10378bfa32d473eefc92636c950` | public / main / false | 0 | 0 | no contexts — NOT VERIFIED |
+| `TRTT-VOYAGE/TheRules` | `cb31d56326300e0d80872a46706bc6afb3e61c1c` | public / main / false | 1 | 0 | no contexts — NOT VERIFIED |
+| `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` | `20248539771c315edd163df1bac7a6688508f8fd` | public / main / false | 0 | 9 | no contexts — NOT VERIFIED |
+| `TRTT-VOYAGE/GitHub-SEO-Spider-Web-` | `943a5e08a8334c2e88ebcb001b4dd71a3ea8c06a` | public / main / false | 0 | 0 | no contexts — NOT VERIFIED |
+
+### Refreshed PR and issue details
+
+- TheRules has one open PR: [#185 — docs: restart T-0 with one consolidated Trigger master PR](https://github.com/TRTT-VOYAGE/TheRules/pull/185). At refresh time: OPEN, merged=false, mergeable=true; head branch `trigger/t0-master-consolidation-2026-12-14`; head SHA `4aece7945cefa29a3655cad8227f44227b7204ee`. This is the existing consolidated PR, not a new PR.
+- DR-DK OS-AI has nine open Daily SaaS Factory issue records: [#584](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/584), [#576](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/576), [#537](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/537), [#527](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/527), [#518](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/518), [#470](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/470), [#399](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/399), [#268](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/268), [#248](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/issues/248).
+- The six repositories all returned admin-level linked-account permissions in repository metadata. This does not grant project write authorization: only TheRules remains write-authorized; the other five remain read-only.
+- Publishing Website Vercel failure is confirmed only as a reported status context on its captured SHA. Root cause and whether a later deployment supersedes it remain NOT INVESTIGATED.
+- Empty status-context arrays on the other five repositories remain NOT VERIFIED, not PASS.
+
+### T-1 child-unit evidence mapping
+
+- `T-1/WU-001`: scope/boundary definition and six-repository baseline report recorded; baseline remains PARTIAL / NOT TESTED because this is not a full source/security/runtime audit.
+- `T-1/WU-011`–`T-1/WU-016`: six repository identities, visibility, default branch and archive state refreshed.
+- `T-1/WU-017`: six default-branch commit SHAs captured.
+- `T-1/WU-021`–`T-1/WU-026`: open PR searches performed across all six repositories.
+- `T-1/WU-027`–`T-1/WU-030`: open issue searches performed for Publishing Website, ABU-TAHER, TRTT-CLIENTFLOW and TheRules. OS-AI and SEO Spider Web issue searches were also performed and are recorded above, but the current register has no separate child slots for those two issue inventories; do not silently count them as separate completed units.
+- `T-1/WU-031`–`T-1/WU-036`: combined commit status queried for all six captured SHAs.
+- `T-1/WU-037`: empty status arrays classified as NOT VERIFIED, not PASS.
+- No build, test, deployment, merge or cross-repository write was performed by this refresh.
+
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
