@@ -1,0 +1,128 @@
+# T-0 — Master Trigger Programme Restart & Consolidated PR Charter
+
+**Owner:** Abu Taher  
+**Governance repository:** `TRTT-VOYAGE/TheRules`  
+**Restart date:** 2026-12-14  
+**Programme target:** 1,000,000 distinct, independently verifiable Programme Triggers  
+**Owner batch model:** 100 Child Work Unit slots per Owner Trigger  
+**Current phase:** T-0 consolidation charter — implementation and fleet completion NOT VERIFIED
+
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 1. Why T-0 is being restarted
+
+The Owner requested that future Trigger work be prepared in one consolidated Pull Request rather than creating a separate PR for every Trigger. This document establishes the single-PR operating model for work that belongs in this governance repository.
+
+T-0's original governance blueprint remains part of Git history and is not being rewritten or misrepresented. This restart creates a current master entry point that reconciles the already-merged T-0 through T-3 artifacts and defines how subsequent work will accumulate in one long-lived feature branch and one Owner-reviewed PR.
+
+## 2. Existing verified GitHub history
+
+The following repository-scoped PRs are historical records and remain merged. They are not reopened or duplicated:
+
+| Trigger | PR | Subject | Recorded merge commit | Current meaning |
+|---|---:|---|---|---|
+| T-0 | [#181](https://github.com/TRTT-VOYAGE/TheRules/pull/181) | 100-slot Owner Trigger governance protocol | `cd6d8e1100e75638e0837e158986405a6135af70` | Governance blueprint merged; 100 child outcomes are not thereby complete |
+| T-1 | [#182](https://github.com/TRTT-VOYAGE/TheRules/pull/182) | Six-repository baseline audit | `26420c194150125fe5ba29ce6ffeb9e0da469068` | Historical baseline; refresh required before relying on it as current |
+| T-2 | [#183](https://github.com/TRTT-VOYAGE/TheRules/pull/183) | One-million Trigger engine architecture | `a517bf29f8073d86c5f95d0424d3816ce56e41e4` | Architecture and capacity plan; no million-scale runtime proven |
+| T-3 | [#184](https://github.com/TRTT-VOYAGE/TheRules/pull/184) | Programme Trigger registry contract | `cb31d56326300e0d80872a46706bc6afb3e61c1c` | Contract and JSON Schema added; schema not yet machine-validated and registry not implemented |
+
+These records establish prior work only. A merged documentation PR is not evidence that a runtime, deployment, integration, test suite or million-trigger capacity exists.
+
+## 3. One Master PR operating model
+
+1. Maintain one long-lived feature branch from `main` for the consolidated Trigger programme in TheRules.
+2. Add subsequent TheRules Trigger work to that branch in dependency order; do not open a new PR for each Trigger.
+3. Keep each Trigger and Child Work Unit independently identifiable in the master ledger, with its own scope, dependency, acceptance criteria, evidence and status.
+4. Before requesting Owner review, read back every changed file, inspect the complete cumulative diff against the current base, and run all applicable checks that are available and authorized.
+5. Keep the single Master PR open until the agreed TheRules scope is complete and reviewable. The Owner decides whether and when to merge.
+6. Do not silently force-push, rewrite protected history, or close/merge other PRs to manufacture a one-PR history.
+
+**Repository boundary:** A GitHub PR can change only one repository at a time. This Master PR covers TheRules. If the Owner later authorizes source changes in another repository, that repository requires its own repository-scoped PR; the master ledger must link it as a child delivery rather than falsely claiming one PR spans multiple repositories.
+
+## 4. Programme counters and identity rules
+
+Keep three counters separate:
+
+- **Programme Trigger:** one distinct, bounded, independently verifiable outcome; programme target 1,000,000.
+- **Owner Trigger:** one explicit Owner-issued batch; 100 child slots.
+- **Child Work Unit:** one numbered slot within an Owner batch.
+
+The arithmetic 1,000,000 / 100 = 10,000 Owner batches applies only if all 100 slots in every batch are assigned distinct Programme Triggers. Unassigned slots do not count as planned, implemented, tested, merged or verified work.
+
+Use the existing T-3 namespaces and schema as the current proposed contract:
+- Programme ID: `TRTT-P##########`
+- Owner batch ID: `TRTT-O#####`
+- Child slot ID: `TRTT-O#####-WU###`
+
+Do not allocate or claim IDs as completed merely because they appear in a plan. The registry remains NOT IMPLEMENTED until a real persistence implementation is authorized, built and tested.
+
+## 5. T-0 master work ledger
+
+Only bounded work with a distinct outcome is admitted. Remaining slots stay unassigned until a real task and acceptance test are identified.
+
+| Work item | Bounded outcome | Current status | Evidence / next gate |
+|---|---|---|---|
+| T0-MASTER/WU-001 | Reconcile T-0 through T-3 history into one authoritative master entry point | IN PROGRESS | This document; verify full PR diff and read-back |
+| T0-MASTER/WU-002 | Refresh the mandatory six-repository metadata, commit, PR, issue and status baseline | PLANNED | New read-only inspection required; historical T-1 snapshot is stale |
+| T0-MASTER/WU-003 | Machine-validate the T-3 Draft 2020-12 schema and add positive/negative fixtures | PLANNED | No validator or fixture suite has yet been run |
+| T0-MASTER/WU-004 | Reconcile T-2/T-3 architecture and registry requirements into a testable implementation backlog | PLANNED | Must preserve OS-AI read-only boundary unless Owner separately authorizes a change |
+| T0-MASTER/WU-005 | Define and execute a bounded synthetic registry/replay/recovery test, if it can be done without paid services or unauthorized runtime changes | PLANNED | No benchmark or capacity claim until measured evidence exists |
+| T0-MASTER/WU-006–100 | No distinct bounded outcome assigned | UNASSIGNED | Do not invent filler work |
+
+These work items are a new consolidation ledger, not a claim that the historical T-1, T-2 or T-3 batch IDs have been renamed or completed under T-0.
+
+## 6. Mandatory six-repository evidence boundary
+
+Every Owner Trigger batch must include a fresh evidence row for all six repositories:
+
+1. `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`
+2. `TRTT-VOYAGE/ABU-TAHER`
+3. `TRTT-VOYAGE/TRTT-CLIENTFLOW`
+4. `TRTT-VOYAGE/TheRules`
+5. `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS`
+6. `TRTT-VOYAGE/GitHub-SEO-Spider-Web-`
+
+Record each repository's identity/visibility, inspected default-branch SHA and timestamp, open PR/issue counts, status contexts, relevant task or `NO CHANGE REQUIRED`, dependencies, evidence URL and truthful status. If inaccessible, mark `INACCESSIBLE`; empty status contexts are not PASS.
+
+**Permission boundary remains unchanged:** TheRules is the only currently merge-authorized repository. The other five are read-only inspection/reporting targets. Mandatory inclusion is not write authorization. Any additional repository change requires explicit Owner authorization and a separate PR in that repository.
+
+## 7. Engineering and cost constraints
+
+- No GitHub Actions for this programme unless the Owner explicitly changes that rule.
+- Prefer GitHub-native and other zero-monetary-cost options; do not imply unlimited API quotas, compute or 24/7 execution.
+- No paid hosting, paid APIs, paid automation dependencies or secrets added by this charter.
+- No production worker, scheduler, automatic ChatGPT wake-up, database, deployment or cross-repository runtime is claimed.
+- Reuse and audit existing OS-AI work rather than duplicating it. The OS-AI repository remains read-only under the current authorization boundary.
+- Never mark a work item TESTED without actual test output, MERGED without GitHub-confirmed merge evidence, or VERIFIED without post-merge acceptance evidence.
+
+## 8. Required status vocabulary
+
+Use precise states: `PLANNED`, `INSPECTED`, `IMPLEMENTED`, `TESTED`, `PR-READY`, `MERGED`, `VERIFIED`, `BLOCKED`, `NOT TESTED`, `NOT VERIFIED`, `WAITING FOR OWNER`, and `UNASSIGNED`.
+
+A status must be supported by a source, commit SHA, PR, test output, read-back or dated audit observation. A missing check is not a passing check.
+
+## 9. Master PR acceptance gates
+
+The consolidated PR may be presented as ready only when:
+
+- The master ledger accurately distinguishes historical merged PRs from current work.
+- All changed files are fetched back from GitHub and compared with the intended content.
+- The full cumulative diff is reviewed against the current `main` base.
+- Applicable schema validation, fixtures, tests and whitespace checks have actually run; unavailable or unrun checks are explicitly marked NOT TESTED.
+- All six mandatory repository evidence rows are refreshed for the current batch, with permission boundaries respected.
+- No unrelated file is deleted, no history is rewritten, and no unverified live/production/capacity claim is introduced.
+- The PR remains open for Owner review; the AI does not merge it.
+
+## 10. Current truthful state
+
+- T-0 original governance blueprint: **MERGED** in PR #181.
+- T-1 baseline report: **MERGED** in PR #182; historical snapshot, refresh required.
+- T-2 architecture blueprint: **MERGED** in PR #183; runtime and capacity **NOT VERIFIED**.
+- T-3 registry contract and schema: **MERGED** in PR #184; machine validation **NOT TESTED**, runtime registry **NOT IMPLEMENTED**.
+- New T-0 master consolidation: **IN PROGRESS** on a single feature branch.
+- One consolidated Master PR: **NOT YET OPENED**.
+- One-million Programme Trigger execution: **NOT VERIFIED**.
+- GitHub Actions: **NOT USED** for this consolidation.
+- Merge and deployment: **WAITING FOR OWNER / NOT AUTHORIZED**.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
