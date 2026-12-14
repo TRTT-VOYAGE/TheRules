@@ -52,6 +52,10 @@ Do not create filler tasks to reach 100. If a meaningful unit cannot be identifi
 
 ## Mandatory six-repository set — every Owner Trigger
 
+![Six mandatory repositories required in every Owner Trigger](assets/mandatory-six-repositories-per-trigger.svg)
+
+
+
 Every Owner Trigger batch and its report must include a current evidence row for all six Owner-designated public repositories below. No batch may omit one:
 
 1. `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`
