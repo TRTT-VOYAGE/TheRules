@@ -42,7 +42,7 @@ All six repositories resolved to owner `TRTT-VOYAGE`, visibility `public`, defau
 
 ## 3. Verified repository roles and declared relationships
 
-The six README files and applicable `AGENTS.md` files were read. They describe the following intended responsibility boundaries:
+The README opening/operational sections and available `AGENTS.md` files were inspected. They describe the following intended responsibility boundaries:
 
 - TheRules — canonical governance and sole merge-authorized repository.
 - DR-DK SOVEREIGN AI OS — factory/orchestration and governance control plane.
