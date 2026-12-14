@@ -63,7 +63,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-017 | Add invalid Child Work Unit slot fixtures for slots 000 and 101. | WU-011 | Both out-of-range slots are rejected. [Fixture results and range blocker](T0-WU-017-INVALID-CHILD-SLOT-FIXTURES-AND-RANGE-BLOCKER-2026-12-14.md); observed 2026-12-14T11:27:41.621Z. **BLOCKED:** schema permits 000 and 101; Owner authorization required for schema-path change. | BLOCKED |
 | T-0/WU-018 | Test rejection of unknown top-level and evidence properties. | WU-011 | Negative fixtures prove `additionalProperties:false` at both levels. [Negative fixtures and results](T0-WU-018-UNKNOWN-PROPERTY-REJECTION-FIXTURES-2026-12-14.md); observed 2026-12-14T11:28:14.072Z. | TESTED |
 | T-0/WU-019 | Test required fields, empty acceptance criteria and malformed identifiers. | WU-011 | Each invalid fixture fails for the intended missing/invalid field. [Negative test report](T0-WU-019-REQUIRED-FIELD-AND-IDENTIFIER-NEGATIVE-TESTS-2026-12-14.md); observed 2026-12-14T11:28:42.880Z. | TESTED |
-| T-0/WU-020 | Review schema format checks and conditional approval rules. | WU-011 | URI/date-time and high-risk approval cases are tested; validator format behaviour is documented. | PLANNED |
+| T-0/WU-020 | Review schema format checks and conditional approval rules. | WU-011 | URI/date-time and high-risk approval cases are tested; validator format behaviour is documented. [Test report and contract gap](T0-WU-020-FORMAT-AND-CONDITIONAL-APPROVAL-TESTS-2026-12-14.md); observed 2026-12-14T11:30:01.347Z. | TESTED |
 
 ### Track C — Registry record and allocation semantics
 
@@ -202,10 +202,10 @@ A status may advance only when its acceptance condition is met and evidence is l
 | Measure | Count | Interpretation |
 |---|---:|---|
 | Defined Child Work Units | 100 | All 100 have a bounded outcome and acceptance condition. |
-| PLANNED | 81 | Remaining units await dependency-ordered execution. |
+| PLANNED | 80 | Remaining units await dependency-ordered execution. |
 | INSPECTED | 0 | No unit is currently held at the inspection-only state. |
 | IMPLEMENTED | 10 | WU-001 programme index; WU-002 identity/permission inventory; WU-003 default-branch SHA snapshot; WU-004 open-PR snapshot; WU-005 open-issue snapshot; WU-006 commit-status snapshot; WU-007 role reconciliation; WU-008 authorization matrix; WU-009 governance drift register; WU-010 evidence snapshot template. |
-| TESTED | 7 | WU-011 schema meta-validation PASS; WU-012 valid sequence boundaries PASS; WU-013 invalid sequence boundaries rejected; WU-014 Owner batch ID boundaries PASS; WU-016 child slot boundaries PASS; WU-018 unknown properties rejected; WU-019 required fields and identifiers rejected as expected. |
+| TESTED | 8 | WU-011 schema meta-validation PASS; WU-012 valid sequence boundaries PASS; WU-013 invalid sequence boundaries rejected; WU-014 Owner batch ID boundaries PASS; WU-016 child slot boundaries PASS; WU-018 unknown properties rejected; WU-019 required fields/identifiers rejected; WU-020 format and approval cases executed (contract gap recorded). |
 | PR-READY | 0 | No child delivery is independently PR-ready yet. |
 | MERGED | 0 | No child unit is merged by this register. |
 | VERIFIED | 0 | No post-merge verification is claimed. |
@@ -228,6 +228,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 10/100 implemented; 7/100 tested; 2/100 blocked; 0/100 merged; 0/100 verified.**
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 10/100 implemented; 8/100 tested; 2/100 blocked; 0/100 merged; 0/100 verified.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
