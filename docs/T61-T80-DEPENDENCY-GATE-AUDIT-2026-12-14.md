@@ -1,9 +1,9 @@
 # T-61–T-80 Dependency Gate Audit
 
-**Date:** 2026-12-14  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Audited branch:** `trigger/t0-master-consolidation-2026-12-14`  
+**Date:** 2026-12-14
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Audited branch:** `trigger/t0-master-consolidation-2026-12-14`
 **Audited head:** `6ef530b247dd8ccda4cfa4bbe0bae397e5dc7415`
 
 ## Result
