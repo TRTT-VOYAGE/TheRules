@@ -47,7 +47,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-006 | Capture commit status/check contexts for the six inspected default-branch SHAs. | WU-003 | Exact contexts and conclusions recorded; empty contexts are NOT VERIFIED, never PASS. [Status snapshot](T0-WU-006-SIX-REPOSITORY-COMMIT-STATUS-SNAPSHOT-2026-12-14.md); observed 2026-12-14T11:18:39.982Z. | IMPLEMENTED |
 | T-0/WU-007 | Reconcile repository roles against actual README/AGENTS instructions. | WU-002 | Each role is labelled documented, observed or verified; unsupported runtime edges are excluded. [Role reconciliation](T0-WU-007-SIX-REPOSITORY-ROLE-INSTRUCTION-RECONCILIATION-2026-12-14.md); observed 2026-12-14T11:19:31.282Z. | IMPLEMENTED |
 | T-0/WU-008 | Create a repository/path authorization matrix for the first batch. | WU-002 | Every proposed read/write path has an explicit permission result and owner basis. [Authorization matrix](T0-WU-008-REPOSITORY-PATH-AUTHORIZATION-MATRIX-2026-12-14.md); observed 2026-12-14T11:20:06.607Z. | IMPLEMENTED |
-| T-0/WU-009 | Record known governance drift without changing read-only repositories. | WU-007 | 100K/1M and obsolete T-0..T-99 conflicts are cited with owner-controlled remediation paths. | PLANNED |
+| T-0/WU-009 | Record known governance drift without changing read-only repositories. | WU-007 | 100K/1M and obsolete T-0..T-99 conflicts are cited with owner-controlled remediation paths. [Drift register](T0-WU-009-GOVERNANCE-DRIFT-AND-OWNER-REMEDIATION-2026-12-14.md); observed 2026-12-14T11:21:09.666Z. | IMPLEMENTED |
 | T-0/WU-010 | Define a repeatable six-repository evidence snapshot format. | WU-002–006 | A reusable record template includes SHA, time, PRs, issues, statuses, scope, dependency and evidence URL. | PLANNED |
 
 ### Track B — Identity and schema correctness
@@ -202,9 +202,9 @@ A status may advance only when its acceptance condition is met and evidence is l
 | Measure | Count | Interpretation |
 |---|---:|---|
 | Defined Child Work Units | 100 | All 100 have a bounded outcome and acceptance condition. |
-| PLANNED | 92 | Remaining units await dependency-ordered execution. |
+| PLANNED | 91 | Remaining units await dependency-ordered execution. |
 | INSPECTED | 0 | No unit is currently held at the inspection-only state. |
-| IMPLEMENTED | 8 | WU-001 programme index; WU-002 identity/permission inventory; WU-003 default-branch SHA snapshot; WU-004 open-PR snapshot; WU-005 open-issue snapshot; WU-006 commit-status snapshot; WU-007 role reconciliation; WU-008 authorization matrix. |
+| IMPLEMENTED | 9 | WU-001 programme index; WU-002 identity/permission inventory; WU-003 default-branch SHA snapshot; WU-004 open-PR snapshot; WU-005 open-issue snapshot; WU-006 commit-status snapshot; WU-007 role reconciliation; WU-008 authorization matrix; WU-009 governance drift register. |
 | TESTED | 0 | No test execution is claimed. |
 | PR-READY | 0 | No child delivery is independently PR-ready yet. |
 | MERGED | 0 | No child unit is merged by this register. |
@@ -228,6 +228,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 8/100 implemented; 0/100 tested; 0/100 merged; 0/100 verified.**
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 9/100 implemented; 0/100 tested; 0/100 merged; 0/100 verified.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
