@@ -320,3 +320,22 @@ The Owner directed work to begin at T-11. To preserve the established T-9/T-10 s
 **T-11 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; GITHUB READ-BACK PASS — BOTH FILES FETCHED AND INSPECTED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 23. T-12 Child Trigger — Repository Passport Reconciliation · Batch 05
+
+T-12 continues the canonical historical repository inventory in source order after T-11, reconciling entries #14–#19 against live GitHub metadata. All six target repositories remained read-only.
+
+- [T-12 Batch 05 verification record](T12-REPOSITORY-PASSPORT-BATCH-05-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; entries #14–#19 at lines 1034–1039.
+- Identity/core metadata: **PASS — 6/6 exact repository names and owner; all public, `archived=false`, `fork=true`; six distinct repository IDs; API-reported parent, default branch and branch HEAD SHA captured.**
+- Open PR and open issue searches returned **0/0 for each of the six repositories**.
+- Commit status endpoints returned empty status-context lists for all six default-branch HEADs. Empty lists are not PASS; CI evidence is **NOT VERIFIED**.
+- Licence API metadata captured: GPL-3.0, MIT, NOASSERTION, no licence object, Apache-2.0 and CC0-1.0. File-level provenance, licence scope, compatibility and commercial-use rights remain **NOT TESTED / NOT VERIFIED**. `NOASSERTION` and missing licence metadata are not licence grants.
+- Source-tree, dependency, security, workflow, tests, build, runtime, deployment and operational-health reviews remain **NOT TESTED**.
+- Only TheRules files are added to the existing consolidated PR branch. All six inventory targets remained read-only; no source or assets were copied or modified.
+- T-12 is one Child Trigger; it is not a 100-slot parent batch and does not change any deferred scale decision.
+
+**T-12 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; GITHUB READ-BACK PENDING.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
