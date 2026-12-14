@@ -39,3 +39,10 @@ This checks the three-digit shape but does not enforce the numeric range 001 thr
 **Required Owner decision:** authorize a specific schema-path change in TheRules, or approve an alternative contract that enforces slot range 001–100. Until then, WU-017 remains **BLOCKED**.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Addendum — remediation completed on 2026-12-14
+
+The original blocker above is preserved as historical evidence of the defect. The schema range patterns were subsequently corrected and the affected boundary cases were re-run with Python `jsonschema 4.26.0` using Draft 2020-12 validators. All four relevant cases for this unit now match their expected outcomes. See [T-0/WU-015 and WU-017 Schema Range Remediation](T0-WU-015-017-SCHEMA-RANGE-REMEDIATION-2026-12-14.md).
+
+**Current status: TESTED — the original range defect is corrected. Full schema regression remains NOT TESTED.**
