@@ -267,3 +267,19 @@ T-8 independently recomputed the normalized-block SHA-256 fingerprints in the ex
 **T-8 STATUS: TESTED — 150/150 SHA-256 FINGERPRINTS MATCH; 7/7 REPOSITORY PASSPORT SAMPLE IDENTITIES RECONCILED; FULL SEMANTIC, LEGAL AND PASSPORT REVIEW REMAIN OPEN.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 20. T-9 Child Trigger — Repository Passport Reconciliation · Batch 02
+
+T-9 reconciled six additional first-party directory entries against live GitHub repository metadata. The canonical Archive and all six target repositories remained read-only.
+
+- [T-9 Batch 02 verification evidence](T9-REPOSITORY-PASSPORT-BATCH-02-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; first-party project directory lines 90–109.
+- Identity and core metadata: **PASS — 6/6 exact repository names and owner; all public, `main` default branch, `archived=false`, `fork=false`; six distinct repository IDs.**
+- Connector permission snapshot: **OBSERVED — admin and push true for all six** at query time; this is integration permission metadata, not public write access or authorization to change repositories.
+- License metadata: five `NOASSERTION`, one response with no license object. Reuse rights remain **NOT VERIFIED**.
+- Source tree, workflows, dependencies, tests, security, runtime, deployment and full passport fields remain **NOT TESTED / TODO**.
+- Only an additive report was added to TheRules on the existing PR branch. No Archive source or target repository was modified.
+
+**T-9 STATUS: TESTED — 6/6 FIRST-PARTY REPOSITORY IDENTITIES AND CORE LIVE METADATA RECONCILED; LICENSE, SOURCE, SECURITY, RUNTIME AND FULL-PASSPORT REVIEW REMAIN OPEN.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
