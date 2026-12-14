@@ -357,3 +357,20 @@ T-13 continues the canonical historical repository inventory in source order aft
 **T-13 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; GITHUB READ-BACK PASS — REPORT AND LEDGER FETCHED BACK AND INSPECTED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 25. T-14 Child Trigger — Repository Passport Reconciliation · Batch 07
+
+T-14 continues the canonical historical repository inventory after T-13, reconciling entries #26–#31 against live GitHub repository metadata. All six target repositories remained read-only.
+
+- [T-14 Batch 07 verification record](T14-REPOSITORY-PASSPORT-BATCH-07-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; entries #26–#31 at lines 1046–1051.
+- Identity/core metadata: **PASS — 6/6 exact repository names and owner; all public, `archived=false`, `fork=true`; six distinct repository IDs; API-reported parent, default branch and branch HEAD SHA captured.**
+- Open PR and open issue endpoints returned **0/0 for each of the six repositories**.
+- Commit status endpoints returned empty status-context lists for all six default-branch HEADs. Empty lists are not PASS; CI evidence is **NOT VERIFIED**.
+- Licence API metadata captured: MIT, MIT, MIT, GPL-3.0, no licence object, no licence object. File-level provenance, licence scope, compatibility and commercial-use rights remain **NOT TESTED / NOT VERIFIED**. Missing licence metadata is not a licence grant; reuse of `build-your-own-x` and `c-note` is **BLOCKED** pending rights clarification.
+- Source-tree, dependency, security, workflow, tests, build, runtime, deployment and operational-health reviews remain **NOT TESTED**.
+- Only TheRules files are added to the existing consolidated PR branch. All six inventory targets remained read-only; no source or assets were copied or modified.
+
+**T-14 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; OPEN PR/ISSUE LISTS EMPTY; CI NOT VERIFIED; RIGHTS REVIEW INCOMPLETE.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
