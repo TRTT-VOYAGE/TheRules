@@ -11,7 +11,7 @@
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 > **TRTT VOYAGE — BROTHERHOOD · VISION · INNOVATION · TRUTH**
 
-## 1. Executive design inten
+## 1. Executive design intent
 
 Create one recognizable TRTT Voyage experience across three connected public surfaces without turning them into one application or moving ownership between repositories:
 
@@ -172,7 +172,7 @@ The Blogger Theme Design Center owns Blogger XML/theme presentation. Theme chang
 
 The Vercel website is the primary web presentation surface for the Publishing Website workstream, subject to live project/repository inspection. It should connect editorial discovery and relevant product journeys without taking ownership of ClientFlow's CRM runtime or Blogger's theme code.
 
-### Page and navigation blueprin
+### Page and navigation blueprint
 
 - **Home:** concise TRTT Voyage identity, current editorial highlights, clear pathways into the Blog and verified product destinations.
 - **News / Blog index:** searchable/filterable editorial cards with category, date and clear content labels.
@@ -195,7 +195,7 @@ The Vercel website is the primary web presentation surface for the Publishing We
 
 Before any future implementation, inspect the actual Vercel project, connected repository, build settings, domains, environment-variable names (never values), deployment logs/status and preview workflow. Resolve the current ERROR deployment state and project live=false condition before any claim of production readiness. Do not change project settings, secrets, DNS, domains, billing, production deployment or traffic routing without separate explicit Owner approval. A GitHub PR or preview deployment is not proof of production correctness.
 
-## 7. Cross-surface journey and navigation contrac
+## 7. Cross-surface journey and navigation contract
 
 Intended public journey:
 
@@ -263,7 +263,8 @@ A criterion without its evidence is **NOT TESTED**, **NOT VERIFIED**, **BLOCKED*
 - **Brand flattening:** mitigated by shared tokens plus repository-specific identity and layouts.
 - **Ownership drift:** mitigated by explicit responsibility map and repository-local implementation.
 - **False integration claims:** mitigated by requiring interface/runtime evidence for every claimed connection.
-- **Vercel readiness:** current project live flag is false and recent production deployments are ERROR; resolve and verify before presenting it as live.\n- **Live-site disruption:** mitigated by preview-first review and separate Owner approval for production changes.
+- **Vercel readiness:** current project live flag is false and recent production deployments are ERROR; resolve and verify before presenting it as live.
+- **Live-site disruption:** mitigated by preview-first review and separate Owner approval for production changes.
 - **Scope inflation:** no migration, code copy, new SaaS feature, paid service, deployment, DNS, account-setting change or content publication is included.
 
 ## 12. Owner decision record
@@ -286,5 +287,7 @@ A criterion without its evidence is **NOT TESTED**, **NOT VERIFIED**, **BLOCKED*
 - [104-Repository Six-Hub GitOps Blueprint](104-REPOSITORY-SIX-HUB-GITOPS-BLUEPRINT.md)
 - [104-Repository Spider Web Execution Contract](104-REPOSITORY-SPIDER-WEB-EXECUTION-CONTRACT.md)
 - [Cosmic GitOps Crown Brand Adoption Blueprint](TRTT-VOYAGE-COSMIC-GITOPS-CROWN-104-REPOSITORY-BRAND-ADOPTION-BLUEPRINT.md)
+- [Cosmic Falcon Diamond — One Engine / 104 Page Experience Blueprint](COSMIC-FALCON-DIAMOND-104-PAGES-ENGINE-BLUEPRINT-2026-12-14.md)
+- [Cosmic Falcon Diamond master SVG](../assets/brand/cosmic-falcon-diamond-engine.svg)
 
 **TRUTH BEFORE HYPE · OWNER REVIEWS AND MERGES.**
