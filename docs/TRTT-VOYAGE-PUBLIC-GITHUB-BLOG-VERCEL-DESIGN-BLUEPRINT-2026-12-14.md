@@ -1,0 +1,277 @@
+# TRTT Voyage — Public GitHub, Blog & Vercel Experience Design Blueprint
+
+**Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED  
+**Owner / final decision-maker:** Abu Taher  
+**Governance source:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
+**Review PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
+**Prepared:** 2026-12-14  
+**Scope:** Public-facing GitHub identity and eligible public repositories, TRTT Voyage Blog/Blogger presentation, and the Vercel-hosted TRTT Voyage website.  
+**Delivery rule:** Blueprint first. No target-repository edits, theme installation, live publication, Vercel configuration change, deployment, DNS change or production cutover is authorized by this document.
+
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+> **TRTT VOYAGE — BROTHERHOOD · VISION · INNOVATION · TRUTH**
+
+## 1. Executive design intent
+
+Create one recognizable TRTT Voyage experience across three connected public surfaces without turning them into one application or moving ownership between repositories:
+
+1. **Public GitHub presence:** a coherent, truthful presentation of eligible public repositories, profile surfaces, project READMEs and the public Spider Web discovery experience.
+2. **TRTT Voyage Blog:** a readable editorial experience with clear categories, article navigation, source/provenance, SEO metadata and an honest path to relevant TRTT Voyage products.
+3. **Vercel-hosted website:** the primary responsive web experience, with clear navigation, editorial discovery, product pathways and evidence-backed status.
+
+The result should feel like one brand family while each surface retains its own purpose, source code, data, runtime, release process and repository ownership. This is a design blueprint, not a claim that the three surfaces have already been redesigned or integrated.
+
+## 2. Source-of-truth hierarchy and reconciled scope
+
+Apply these sources in this order when requirements conflict:
+
+1. The current Owner-approved rules and decisions in **TheRules**.
+2. The latest Owner directive and **docs/OWNER-MEMORY-AND-GITHUB-RULES.md**.
+3. The canonical **docs/design-system/MASTER.md** for shared visual tokens and TheRules UI constraints.
+4. Existing role-specific blueprints and repository-local instructions.
+5. This document as the coordinated design plan for the three public surfaces.
+
+### Public GitHub scope and privacy firewall
+
+- The recorded 104-repository non-fork inventory is a historical snapshot of **89 Public and 15 Private** repositories. It is not a current live inventory guarantee.
+- This design scope includes only repositories whose current GitHub metadata confirms they are public, owned by the TRTT-VOYAGE account, and eligible under the non-fork/provenance rules.
+- **Exclude all private repositories completely** from public lists, diagrams, README navigation, screenshots, search indexes, public registries, metadata, examples and design mockups. Do not reveal private names, URLs, source, relationships or identifying details.
+- Exclude forks, upstream mirrors and third-party snapshots from bulk branding. Review them separately for provenance and licence before any proposed reuse.
+- Recheck visibility, owner, fork status, archived state and default branch immediately before any future repository-specific work. If uncertain, exclude and mark **NOT VERIFIED**.
+- The historical 89-public figure must not be presented as a current verified count without a fresh dated metadata audit.
+
+### Repository sovereignty
+
+- **TheRules:** governance, visual governance references, privacy, licensing and approval rules.
+- **GitHub SEO Spider Web:** public repository discovery, safe catalogue and verified public relationship links.
+- **Publishing Website:** editorial content, SEO, content lifecycle and publishing handoff; its Vercel-hosted web experience remains within its own product boundary.
+- **Blogger Theme Design Center:** Blogger XML theme, widgets, layout, responsive navigation and theme validation.
+- **TRTT-CLIENTFLOW:** customer-facing CRM product and customer data; it is a separate product destination, not a blog feature or a data store for the website.
+- **DR-DK SOVEREIGN AI OS:** governed orchestration and evidence collection; it does not become the owner of the Blog, website or ClientFlow runtime.
+
+A link between repositories or websites is navigation, not proof of an API, data flow, deployment or automated integration.
+
+## 3. Shared brand and design language
+
+Use the existing TRTT Voyage identity and canonical design tokens. Do not invent a competing palette or replace a repository's legitimate product identity.
+
+### Core brand anchors
+
+- Cosmic GitOps Crown artwork as the master brand reference, where appropriate and accessible.
+- **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+- **BROTHERHOOD · VISION · INNOVATION · TRUTH**
+- Truth before hype; clear evidence and lifecycle labels.
+
+### Shared color tokens
+
+| Token | Value | Use |
+|---|---|---|
+| Royal Navy | #11152D | Core brand canvas |
+| Deep Canvas | #0B0E1C | Dark background |
+| Gold | #D6A542 | Restrained brand emphasis |
+| Rose | #E98BAF | Editorial/identity accent |
+| Rosewood | #B77991 | Secondary accent |
+| Cyber Cyan | #67E8F9 | Links, active information, focus |
+| Sky Blue | #87CEEB | Supporting identity accent |
+| Royal Purple | #7851A9 | Innovation accent |
+| Peace White | #FFFFFF | Clear surfaces and contrast |
+| Kathali Rose Pink | #E8A0BF | Optional family identity accent |
+| Piyaji Rose | #C98AA7 | Optional family identity accent |
+| Crown Gold | #FFD700 | Rare highlight only |
+
+Use semantic status text alongside color. Green means verified success only. Never communicate PASS/FAIL through color alone.
+
+### Typography and layout baseline
+
+- Use the existing Design System typography direction: Space Grotesk for display and DM Sans for body, subject to availability/licensing and each platform's actual capabilities.
+- Comfortable reading size, clear hierarchy, generous whitespace and restrained card use.
+- Mobile-first, content-first layouts. Avoid oversized hero graphics that push useful content below the fold.
+- Keep shared brand elements consistent, but do not force identical page structures on GitHub, an editorial blog and a product website.
+
+## 4. Surface A — Public GitHub design
+
+### Desired experience
+
+A visitor should quickly understand what TRTT Voyage is, which public projects are real, what each repository owns, how projects relate, and what is currently verified.
+
+### Profile and public entry surfaces
+
+- Present the Owner's public identity and TRTT Voyage mission accurately, without unsupported job titles, product claims, metrics or contribution claims.
+- Use one consistent brand header/visual lockup, concise mission statement and clear navigation to the public Spider Web, Blog, website and ClientFlow where those destinations are verified.
+- Keep personal profile content, organization identity and product claims distinct; do not imply that every repository is a production product.
+- Provide accessible text alternatives for banners and SVGs; keep important information in text, not image-only graphics.
+
+### Eligible public repository README pattern
+
+Each eligible repository gets a tailored README, not a copied template that misstates its role:
+
+1. Compact brand lockup and exact repository name.
+2. One-sentence purpose and verified lifecycle status.
+3. What exists now / partial / planned.
+4. Repository-specific architecture and responsibility boundary.
+5. Setup, usage and exact test commands where applicable.
+6. Licence, provenance, dependencies, security and contribution notes.
+7. Public six-hub navigation where relevant, with the current repository identified.
+8. Evidence links, known limitations and next Owner decision.
+
+Archives, experiments, backups and reference-only repositories must remain labelled honestly. Do not make them look like active products for visual consistency.
+
+### Public Spider Web design
+
+- Organize public repositories by verified role/hub and searchable categories.
+- Show only verified public repository names and public-safe metadata.
+- Show relationship edges only when source, target, relationship type and evidence are recorded. Unknown edges remain **UNKNOWN** or **UNVERIFIED**.
+- Separate repository directory coverage from implementation, integration, SEO audit and production status.
+- Provide useful filters/search, compact repository cards or rows, visible status labels, last-verified dates and accessible keyboard navigation.
+- Do not publish a private-repository inventory or infer a private project from public link patterns.
+
+## 5. Surface B — TRTT Voyage Blog design
+
+### Editorial goals
+
+Make articles easy to discover, read, trust and navigate. Editorial quality and source accuracy take priority over decorative effects or affiliate placement.
+
+### Information architecture
+
+- Clear primary navigation: Home, News/Articles, verified editorial categories, About, Contact and relevant product links.
+- Category and tag pages with meaningful descriptions and useful internal links.
+- Article page with title, author/editor attribution where known, publication/update dates, category, reading experience, source/provenance notes and related articles.
+- Search and archive navigation that work on mobile.
+- A restrained footer with policy, contact and verified social/product links.
+
+Only include categories, destinations and business claims supported by the actual editorial catalogue. Do not fabricate author credentials, reviews, ratings, prices or publication dates.
+
+### Article reading experience
+
+- Readable line length, clear heading structure, accessible images and descriptive alt text.
+- Distinguish editorial content, sponsored/affiliate links and calls to action.
+- Preserve canonical URLs, structured metadata, breadcrumbs and internal linking where supported.
+- Avoid intrusive popups, deceptive buttons, excessive ads, layout shift and autoplay.
+- Bengali and English content should have clear language metadata and a deliberate translation/review workflow; machine translation must not be presented as human-reviewed unless it is.
+
+### Blogger theme boundary
+
+The Blogger Theme Design Center owns Blogger XML/theme presentation. Theme changes must be prepared and validated separately from editorial content and separately from the Vercel website. A theme file in GitHub is not proof that it is installed or live on Blogger. Preserve the current live theme and posts until the Owner explicitly approves installation/cutover.
+
+## 6. Surface C — Vercel-hosted TRTT Voyage website design
+
+### Role
+
+The Vercel website is the primary web presentation surface for the Publishing Website workstream, subject to live project/repository inspection. It should connect editorial discovery and relevant product journeys without taking ownership of ClientFlow's CRM runtime or Blogger's theme code.
+
+### Page and navigation blueprint
+
+- **Home:** concise TRTT Voyage identity, current editorial highlights, clear pathways into the Blog and verified product destinations.
+- **News / Blog index:** searchable/filterable editorial cards with category, date and clear content labels.
+- **Article detail:** focused reading layout, metadata, source/provenance, related content and non-deceptive CTA.
+- **About:** mission, editorial principles, project boundaries and truthful ownership information.
+- **Contact / policies:** only verified contact routes and required privacy/legal pages.
+- **ClientFlow pathway:** a clear, accurate product link or CTA when the destination is verified; do not imply CRM functionality runs inside the Publishing Website.
+- **Public GitHub / Spider Web pathway:** link to the public project map and relevant repositories without exposing private project data.
+
+### Visual and interaction rules
+
+- Shared TRTT Voyage brand tokens with a surface-specific editorial layout.
+- Responsive navigation that remains usable on touch screens and keyboard.
+- Clear hierarchy between editorial stories, product promotion and utility navigation.
+- Accessible focus states, semantic landmarks, descriptive link text, reduced-motion support and sufficient contrast.
+- Optimize image dimensions, font loading, layout stability and page weight.
+- Preserve SEO fundamentals: unique titles/descriptions, canonical URLs, indexability, structured data only when accurate, sitemap and robots directives aligned to actual content.
+
+### Vercel operational boundary
+
+Before any future implementation, inspect the actual Vercel project, connected repository, build settings, domains, environment-variable names (never values), deployment status and preview workflow. Do not change project settings, secrets, DNS, domains, billing, production deployment or traffic routing without separate explicit Owner approval. A GitHub PR or preview deployment is not proof of production correctness.
+
+## 7. Cross-surface journey and navigation contract
+
+Intended public journey:
+
+**Public GitHub / Spider Web → TRTT Voyage Website → Blog Article → relevant verified product or information destination**
+
+The reverse navigation should remain easy: Blog and website footers can link to the public GitHub/Spider Web and About page.
+
+Rules:
+
+- Use canonical HTTPS URLs and verify every destination before publishing a link.
+- Label external destinations clearly.
+- Do not create a circular maze of links or duplicate the same navigation block everywhere.
+- Keep CRM sign-up/customer data flows inside ClientFlow's approved product architecture.
+- Do not imply single sign-on, shared database, live API integration or automated publishing unless independently tested.
+
+## 8. Delivery sequence and gates
+
+The overall programme priority remains **ClientFlow → OS-AI → Blog/Publishing**. This design initiative coordinates the public-facing design surfaces; it does not silently reorder product delivery priority.
+
+| Phase | Work | Required output | Gate |
+|---|---|---|---|
+| 0 — Baseline | Verify public repository eligibility, live site identity, Blog platform/theme, Vercel project association and existing design assets | Dated inventory and source/evidence map | Unknown ownership or visibility = BLOCKED |
+| 1 — Brand system | Reconcile tokens, logo/brand assets, typography, spacing, status labels and accessibility rules | Shared brand contract with per-surface adaptations | TheRules design-system alignment |
+| 2 — GitHub public UX | Profile/entry design, eligible README pattern, Spider Web information architecture and privacy review | Public GitHub design spec and sample layouts | Private/fork exclusion proven |
+| 3 — Blog UX | Navigation, category/archive, article template, language and editorial labels | Blog information architecture and responsive wireframe/spec | Publishing and Blogger ownership clear |
+| 4 — Vercel UX | Sitemap, page templates, content/product journeys, responsive and SEO requirements | Vercel website design spec and page inventory | Connected repository/project verified |
+| 5 — Cross-surface QA | Link integrity, responsive, keyboard, contrast, content accuracy, SEO and privacy review | Test matrix and defect list | No unresolved critical/high issue |
+| 6 — Owner decision | Review design options, scope, priorities and any implementation boundary | Owner decision record | WAITING FOR OWNER before target-repo changes |
+| 7 — Implementation (separate authorization) | Scoped work in each owning repository | Separate repository-specific PRs and evidence | No cross-repository PR fiction; Owner merges |
+
+## 9. Acceptance criteria — what “design complete” means
+
+A design package may be called **DESIGN REVIEW READY** only when all applicable criteria below have inspectable artifacts:
+
+| ID | Acceptance criterion | Evidence required |
+|---|---|---|
+| D-01 | Public-only GitHub scope | Dated metadata snapshot; every included repository confirmed public and eligible |
+| D-02 | Private-repository privacy | Explicit exclusion check for public pages, screenshots, diagrams, registries and links |
+| D-03 | Repository sovereignty | Responsibility map for GitHub discovery, Publishing, Blogger theme, ClientFlow and OS-AI |
+| D-04 | Shared brand consistency | Token/asset references to TheRules design system; no competing palette |
+| D-05 | GitHub UX | Profile/entry, README pattern and Spider Web information architecture |
+| D-06 | Blog UX | Sitemap, navigation, category/archive and article-page specification |
+| D-07 | Vercel UX | Verified project/repository association, sitemap and page-template specification |
+| D-08 | Cross-surface journeys | Canonical link map and no unsupported integration claims |
+| D-09 | Responsive design | Layout specifications and QA at 360, 390, 768, 1024 and 1440 px |
+| D-10 | Accessibility | Keyboard, focus, semantic structure, contrast, alt text and reduced-motion review |
+| D-11 | Content and SEO | Metadata, canonical/indexability, language, provenance and content accuracy checks |
+| D-12 | Operational safety | No unauthorized target-repo write, theme installation, publication, Vercel setting change or deployment |
+| D-13 | Owner approval | Explicit Owner decision recorded before implementation |
+| D-14 | Read-back and evidence | Exact document/design artifact paths, commit SHA, checks and review status |
+
+A criterion without its evidence is **NOT TESTED**, **NOT VERIFIED**, **BLOCKED** or **TODO** as appropriate—not PASS.
+
+## 10. Trigger and status mapping
+
+- Existing **T-85 — Publishing Website Trigger Instruction Reconciliation** is limited to reconciling Publishing Website instructions and conflicts. It is **not** the complete GitHub + Blog + Vercel visual-design trigger.
+- This document does not invent a new T-number or WU ID. A canonical Programme Trigger / Child Work Unit assignment must be reconciled against the authoritative current ledger before work is counted.
+- Current status of this document: **BLUEPRINT DRAFTED / OWNER REVIEW REQUIRED**.
+- GitHub read-back of this document and PR checks must be recorded after it is added to the review branch.
+- No target surface is claimed redesigned, tested, deployed, published or live by this blueprint.
+
+## 11. Risks and explicit non-goals
+
+- **Privacy leakage:** mitigated by public-visibility checks and complete private-repository exclusion.
+- **Brand flattening:** mitigated by shared tokens plus repository-specific identity and layouts.
+- **Ownership drift:** mitigated by explicit responsibility map and repository-local implementation.
+- **False integration claims:** mitigated by requiring interface/runtime evidence for every claimed connection.
+- **Live-site disruption:** mitigated by preview-first review and separate Owner approval for production changes.
+- **Scope inflation:** no migration, code copy, new SaaS feature, paid service, deployment, DNS, account-setting change or content publication is included.
+
+## 12. Owner decision record
+
+**Decision required:** approve, revise or reject the proposed coordinated design direction and phase order.
+
+**Owner:** Abu Taher  
+**Decision:** WAITING FOR OWNER  
+**Date:** NOT RECORDED  
+**Approved implementation scope:** NONE — separate authorization required
+
+---
+
+## References
+
+- [TheRules — canonical governance](https://github.com/TRTT-VOYAGE/TheRules)
+- [Owner Memory & GitHub Rules](OWNER-MEMORY-AND-GITHUB-RULES.md)
+- [Owner Directive — 1,000,000 Integrated Triggers](OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md)
+- [Design System Master](design-system/MASTER.md)
+- [104-Repository Six-Hub GitOps Blueprint](104-REPOSITORY-SIX-HUB-GITOPS-BLUEPRINT.md)
+- [104-Repository Spider Web Execution Contract](104-REPOSITORY-SPIDER-WEB-EXECUTION-CONTRACT.md)
+- [Cosmic GitOps Crown Brand Adoption Blueprint](TRTT-VOYAGE-COSMIC-GITOPS-CROWN-104-REPOSITORY-BRAND-ADOPTION-BLUEPRINT.md)
+
+**TRUTH BEFORE HYPE · OWNER REVIEWS AND MERGES.**
