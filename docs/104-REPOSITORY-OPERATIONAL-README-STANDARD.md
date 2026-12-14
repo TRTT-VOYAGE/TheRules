@@ -72,3 +72,16 @@ The README is the repository's visual gateway, not an empty placeholder and not 
 - Reuse the Family Diamond design tokens where applicable, while keeping each repository's actual role, product identity and architecture distinct.
 - Preserve useful existing README content and links. Move long-form material into verified documentation destinations rather than deleting it.
 - A shared standard is not blanket write authorization. Each repository requires its own inspection, explicit scope authorization, feature branch, repository-specific PR and Owner review.
+
+## 11. Repository autonomy and shared-service boundaries
+
+The 104-repository inventory is a collection of distinct projects, not a pool of files that a small central group may absorb. Each repository retains its own project identity, purpose, README, source files, commit history, issues, pull requests, releases and maintainer/Owner approval boundaries, subject to the actual GitHub permissions and repository settings.
+
+- **No default centralization:** the six designated core repositories may provide shared governance, registry, design, automation, publishing, security or other platform services only where their actual roles are verified. They do not automatically own, replace or absorb the work of the other repositories.
+- **Repository-local ownership:** project-specific code, content, assets, data contracts and decisions stay in the repository where they belong unless an explicitly reviewed architecture decision authorizes a move.
+- **Integration before transfer:** prefer documented links, versioned packages, APIs, workflow calls or other explicit interfaces when repositories need to cooperate. An integration does not transfer ownership of the source repository's files or history.
+- **No silent migration or deletion:** copying, moving, consolidating, archiving, renaming or deleting repository assets requires a written scope, source/destination mapping, provenance and impact review, plus explicit Owner authorization. Preserve history where feasible and record any unavoidable loss.
+- **Inventory is evidence-bound:** the 104 count is a dated inventory snapshot, not proof that all repositories remain active, accessible, public or eligible for changes. Revalidate each repository before work; do not invent the identities or responsibilities of the six core repositories.
+- **Independent change control:** each repository gets its own inspection, least-privilege authorization, focused branch/PR, checks and Owner review. A central README standard or central service is not cross-repository write permission.
+
+**Principle:** 104 repositories, 104 distinct identities, shared intelligence through explicit interfaces — no forced ownership or blanket consolidation.
