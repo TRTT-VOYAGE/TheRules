@@ -1,10 +1,10 @@
 # T-0 — Master Trigger Programme Restart & Consolidated PR Charter
 
-**Owner:** Abu Taher  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Restart date:** 2026-12-14  
-**Programme target:** 1,000,000 distinct, independently verifiable Programme Triggers  
-**Owner batch model:** 100 Child Work Unit slots per Owner Trigger  
+**Owner:** Abu Taher
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Restart date:** 2026-12-14
+**Programme target:** 1,000,000 distinct, independently verifiable Programme Triggers
+**Owner batch model:** 100 Child Work Unit slots per Owner Trigger
 **Current phase:** T-0 consolidation charter — implementation and fleet completion NOT VERIFIED
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -120,7 +120,7 @@ The consolidated PR may be presented as ready only when:
 - T-2 architecture blueprint: **MERGED** in PR #183; runtime and capacity **NOT VERIFIED**.
 - T-3 registry contract and schema: **MERGED** in PR #184; machine validation **NOT TESTED**, runtime registry **NOT IMPLEMENTED**.
 - New T-0 master consolidation: **IN PROGRESS** on a single feature branch.
-- One consolidated Master PR: **NOT YET OPENED**.
+- One consolidated Master PR: **OPEN** as PR #185; not merged.
 - One-million Programme Trigger execution: **NOT VERIFIED**.
 - GitHub Actions: **NOT USED** for this consolidation.
 - Merge and deployment: **WAITING FOR OWNER / NOT AUTHORIZED**.
