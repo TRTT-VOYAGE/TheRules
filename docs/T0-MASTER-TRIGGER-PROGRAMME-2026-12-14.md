@@ -148,7 +148,9 @@ The Owner explicitly issued `T-1`. Its independent 100-slot register is now crea
 
 - [T-1 Child Trigger Batch 001–100 Register](T1-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md)
 - IDs: `T-1/WU-001` through `T-1/WU-100`.
-- Initial state: **100 PLANNED; 0 INSPECTED; 0 IMPLEMENTED; 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED**.
+- Current state: **74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (both NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED**.
+- Initial scope and six-repository baseline: [WU-001 scope/boundary](T1-WU-001-SCOPE-AND-BOUNDARY-2026-12-14.md) and [six-repository baseline report](T1-SIX-REPOSITORY-BASELINE-AUDIT-2026-12-14.md).
+- Fresh evidence includes all six repository identities, default-branch SHAs, open PR/issue searches and combined status contexts. Publishing Website Vercel is FAILURE; OS-AI has 9 open issues; TheRules PR #185 remains OPEN.
 - T-0 remains IN PROGRESS and its register/accounting is unchanged. T-1 does not close, skip or relabel T-0 work.
 - Historical PR #182 was an earlier T-1 baseline-audit artifact; it is not this new 100-child Owner batch.
 - T-1 work must follow its dependency map and the existing six-repository evidence/permission boundary. TheRules remains the only write-authorized repository.
