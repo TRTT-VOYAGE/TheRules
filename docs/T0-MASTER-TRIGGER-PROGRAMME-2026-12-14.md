@@ -141,4 +141,16 @@ The Owner has explicitly started the first 100-child batch. The detailed registe
 
 **T-0 first-batch definition status: 100/100 defined. Execution is in progress; 24 units have evidence-backed implementation/test states (14 IMPLEMENTED, 10 TESTED), 2 are blocked, and no unit is merged or verified. WU-023–026 are documentation-only and NOT TESTED.**
 
+
+## 12. T-1 Owner Trigger Batch
+
+The Owner explicitly issued `T-1`. Its independent 100-slot register is now created on the existing Master PR #185 branch:
+
+- [T-1 Child Trigger Batch 001–100 Register](T1-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md)
+- IDs: `T-1/WU-001` through `T-1/WU-100`.
+- Initial state: **100 PLANNED; 0 INSPECTED; 0 IMPLEMENTED; 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED**.
+- T-0 remains IN PROGRESS and its register/accounting is unchanged. T-1 does not close, skip or relabel T-0 work.
+- Historical PR #182 was an earlier T-1 baseline-audit artifact; it is not this new 100-child Owner batch.
+- T-1 work must follow its dependency map and the existing six-repository evidence/permission boundary. TheRules remains the only write-authorized repository.
+
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
