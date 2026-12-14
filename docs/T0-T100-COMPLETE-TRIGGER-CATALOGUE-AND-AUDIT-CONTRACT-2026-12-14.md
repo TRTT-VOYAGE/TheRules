@@ -1,10 +1,10 @@
 # T-0 to T-100 — Complete Trigger Catalogue & Audit Contract
 
-**Owner:** Abu Taher  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Review PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Branch:** `trigger/t0-master-consolidation-2026-12-14`  
-**Catalogue purpose:** list every historical T-number from T-0 through T-100 and define its wake-up condition, child execution and GitHub proof.  
+**Owner:** Abu Taher
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Review PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Branch:** `trigger/t0-master-consolidation-2026-12-14`
+**Catalogue purpose:** list every historical T-number from T-0 through T-100 and define its wake-up condition, child execution and GitHub proof.
 **Status:** DOCUMENTATION CATALOGUE — NOT A CLAIM THAT 101 AUTOMATED TRIGGERS ARE RUNNING.
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
