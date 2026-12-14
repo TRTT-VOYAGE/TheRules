@@ -1,12 +1,12 @@
 # T-1 — Owner Trigger Batch 002: 100 Child Work Unit Register
 
-**Owner batch:** `T-1`  
-**Owner:** Abu Taher  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Programme target:** 1,000,000 independently verifiable Programme Triggers  
-**Batch model:** 100 distinct Child Work Unit slots  
-**Register state:** STARTED — 100 defined; 100 PLANNED; 0 INSPECTED; 0 IMPLEMENTED; 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.  
+**Owner batch:** `T-1`
+**Owner:** Abu Taher
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Programme target:** 1,000,000 independently verifiable Programme Triggers
+**Batch model:** 100 distinct Child Work Unit slots
+**Register state:** STARTED — 100 defined; 100 PLANNED; 0 INSPECTED; 0 IMPLEMENTED; 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
 **Date:** 2026-12-14
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
