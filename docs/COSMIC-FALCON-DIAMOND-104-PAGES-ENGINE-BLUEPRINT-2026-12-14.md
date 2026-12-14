@@ -11,7 +11,7 @@
 > **FALCON VISION. DIAMOND ENGINE. ONE COSMIC UNIVERSE.**
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-This document records the Owner's direction: use a falcon, not an eagle; make the diamond the visitor's first interaction; then reveal the site's own theme and content. The design ambition is exceptional craft, speed, clarity and transparent contribution—not unsupported claims about competitors or unverified production status.
+This document records the Owner's clarified visual architecture: **Falcon is the Face; Diamond is the Heart.** The Falcon represents the public identity. The Diamond with its orbital rings is the independent Engine core and the visitor's primary entrance interaction. After activation, reveal the Page's own theme and content. This is a blueprint only; no runtime or live behavior is claimed.
 
 ## 1. The central decision
 
@@ -30,8 +30,9 @@ Build **one reusable engine**, not 104 separately maintained designs.
 ### Stage A — Cosmic entrance
 
 - Deep-space canvas using the approved Family Diamond / TRTT palette.
-- A distinctive falcon silhouette in flight, with the diamond at the visual centre.
-- Subtle orbital geometry, stars and restrained light; no noisy particle storm or obstructive effects.
+- The Diamond Heart is the primary focal point: a luminous blue faceted diamond surrounded by clean orbital rings.
+- The Falcon remains a separate identity/Face treatment; it must not replace the diamond as the Engine's centre.
+- Subtle cosmic depth and restrained light; no noisy particle storm or obstructive effects.
 - A short, clear instruction: **“Click the Diamond to enter.”**
 
 ### Stage B — Diamond activation
@@ -45,7 +46,7 @@ Build **one reusable engine**, not 104 separately maintained designs.
 
 ### Stage C — Living theme reveal
 
-- The entrance resolves into the Page's own configured theme and content.
+- The Diamond Heart activation resolves into the Page's own configured theme and content.
 - The central diamond may transition into a compact brand mark; the Falcon remains a recognisable motif.
 - Orbit/rotation is subtle and purposeful. The reading surface remains stable.
 - Navigation, article text, repository information and calls to action remain immediately usable.
@@ -61,6 +62,53 @@ Show a compact **How this was made** / **Contribution & Evidence** panel where a
 - Tests and deployment state, using exact evidence-backed labels.
 
 Do not claim that a person concealed AI use or misrepresented authorship without specific evidence. Publish our own provenance honestly and let verifiable records speak for themselves.
+
+
+## 2A. Diamond Heart — live visual behaviour specification
+
+**Identity split is mandatory:**
+- **FALCON = FACE:** the recognizable public brand/personality layer. It may appear in the site identity, header, or introductory brand treatment.
+- **DIAMOND = HEART:** the central Engine visualization. The Heart is a blue faceted diamond with orbital rings; it is not an eagle/falcon illustration and does not need a crown.
+- The Diamond remains the visual and interaction centre. Falcon artwork must not obscure, replace, or compete with it.
+
+### Motion layers
+
+1. **Diamond core:** slow, continuous rotation around its own axis (or a visually equivalent faceted shimmer where true 3D would be too costly); restrained cyan/blue glow and subtle facet highlights.
+2. **Orbital rings:** at least three independently animated rings with distinct radii, tilt angles, speeds and directions. Adjacent rings should rotate in opposite directions to create depth without visual noise.
+3. **Trigger nodes:** small square/rounded-square markers travel along selected ring paths. Their motion is derived from a bounded visual sample, not one DOM element per Programme Trigger.
+4. **Activity state:** node glow may reflect a real, evidence-backed state (for example verified, in progress, blocked). Unknown or missing state must remain neutral—not green/PASS.
+5. **Fallback:** if animation, configuration or data fails, show a static Diamond and readable status text. The visitor must still be able to enter and use the Page.
+
+### Trigger-node rendering budget
+
+- Default visual budget: **50–100 visible nodes**, configurable downward for low-powered devices. This is a rendering limit, not a count of all existing triggers.
+- Use Canvas 2D for a bounded node field or a small number of CSS/SVG elements where that is simpler and measurably performant. Do not create one DOM node per programme trigger.
+- Node positions are computed from ring geometry and time; reuse a fixed pool of visual nodes. Do not allocate a million objects, timers, event listeners or DOM elements.
+- The visual sample must not imply that every trigger is currently running. A node is a visualization of a selected record/state, not proof of execution.
+- On small screens or constrained devices, reduce visible nodes, blur/glow work and animation frequency before reducing text legibility or disabling navigation.
+
+### Counter truth contract
+
+The display format is:
+
+`Verified: V / Target: 1,000,000`
+
+- `V` is calculated only from unique Programme Trigger records whose required acceptance evidence has been checked and whose status is explicitly verified under TheRules.
+- Planned, drafted, duplicate, failed, untested, merely committed, or merely merged work does not increment `V`.
+- The target is a programme target, not a live count and not proof of completion.
+- The visible 50–100 nodes are a representative animation sample. They are **not** the full trigger inventory and must never be added to the counter.
+- The UI must show the data's `as of` time and link to its evidence/source when available. If no trustworthy source is connected, display **Counter: NOT VERIFIED** rather than a fabricated number.
+- A future data adapter must define uniqueness, evidence requirements, freshness, pagination/completeness and failure behavior before the counter is called live. No data provider or automatic update mechanism is selected or implemented by this blueprint.
+
+### Performance and accessibility gates
+
+- Prefer transform/opacity animation and a bounded Canvas/SVG workload; avoid layout-triggering animation and unbounded particle effects.
+- Pause or substantially reduce decorative animation when the tab is hidden, when the visitor requests reduced motion, or when device constraints require it.
+- `prefers-reduced-motion: reduce` must provide a calm static/low-motion Diamond and readable ring/node state.
+- Diamond activation is a semantic button operable by touch, Enter and Space, with a visible focus state and accessible name.
+- Provide Skip Intro / Enter Site; never force visitors to wait for an animation or data request.
+- Do not use flashing effects, autoplay audio or animation as the only way to communicate status.
+- The animation must never block the page's actual content, navigation or controls.
 
 ## 3. Shared engine architecture
 
@@ -179,6 +227,8 @@ This blueprint is being added to the existing TheRules PR branch only.
 
 - [x] Falcon, not eagle, is the selected visual identity.
 - [x] Diamond-first entrance and post-click theme reveal are specified.
+- [x] Falcon Face and Diamond Heart are separate visual responsibilities.
+- [x] Three-layer motion, bounded 50–100 node rendering budget and evidence-only counter semantics are specified.
 - [x] One central engine / 104 distinct Page adapters is the target architecture.
 - [x] Per-Page identity, content and ownership remain independent.
 - [x] Accessible keyboard, reduced-motion and skip paths are required.
@@ -189,6 +239,7 @@ This blueprint is being added to the existing TheRules PR branch only.
 - [ ] 104 Page inventory and eligibility: NOT VERIFIED.
 - [ ] Shared asset hosting and release mechanism: NOT IMPLEMENTED.
 - [ ] Engine code and Page adapters: NOT IMPLEMENTED.
+- [ ] Diamond/ring/node animation runtime and verified counter data adapter: NOT IMPLEMENTED.
 - [ ] Cross-browser, accessibility and performance tests: NOT TESTED.
 - [ ] Production rollout and live status: NOT AUTHORIZED / NOT LIVE.
 
