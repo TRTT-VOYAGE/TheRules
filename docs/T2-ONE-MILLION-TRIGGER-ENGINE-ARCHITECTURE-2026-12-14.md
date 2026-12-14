@@ -1,10 +1,10 @@
 # T-2 — One-Million Trigger Engine Architecture & Capacity Blueprint
 
-**Date:** 2026-12-14  
-**Owner:** Abu Taher  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** BLUEPRINT IN PROGRESS · NO ENGINE IMPLEMENTATION CLAIMED  
-**Programme target:** 1,000,000 meaningful Programme Triggers  
+**Date:** 2026-12-14
+**Owner:** Abu Taher
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Status:** BLUEPRINT IN PROGRESS · NO ENGINE IMPLEMENTATION CLAIMED
+**Programme target:** 1,000,000 meaningful Programme Triggers
 **Operating rule:** HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
 ## 1. T-2 objective and scope
