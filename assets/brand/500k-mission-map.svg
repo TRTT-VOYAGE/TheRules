@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">TRTT Voyage 1M Mission Map</title>
+<desc id="desc">A visual map of the 1,000,000 trigger programme, prioritizing ClientFlow, with independent Publishing and OS-AI responsibilities and public-only repository discovery.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#20284B"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#B8F4FF"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .h{font:700 42px Arial,sans-serif;fill:#fff;letter-spacing:1px}.sub{font:600 18px Arial,sans-serif;fill:#B9C6E8;letter-spacing:3px}
+    .num{font:800 104px Arial,sans-serif;fill:#FFD700}.label{font:700 22px Arial,sans-serif;fill:#fff}
+    .body{font:400 18px Arial,sans-serif;fill:#DCE5FF}.small{font:700 15px Arial,sans-serif;fill:#AAB8DE;letter-spacing:1.5px}
+    .card{fill:#171E3B;stroke:#46527B;stroke-width:2}.line{stroke:#7787B9;stroke-width:2;fill:none}
+  </style>
+</defs>
+<rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+<path d="M36 116H1164" stroke="#394568" stroke-width="2"/>
+<text x="64" y="66" class="sub">TRTT VOYAGE · THE RULES</text>
+<text x="64" y="108" class="h">THE 1M MISSION MAP</text>
+<rect x="64" y="146" width="1072" height="210" rx="24" fill="#141B36" stroke="#D6A542" stroke-width="2"/>
+<text x="600" y="190" text-anchor="middle" class="small">OWNER PROGRAMME TARGET · NOT A COMPLETION CLAIM</text>
+<text x="600" y="300" text-anchor="middle" class="num" filter="url(#glow)">1,000,000</text>
+<text x="600" y="337" text-anchor="middle" class="label">TRIGGERS · EVIDENCE-LED DELIVERY</text>
+<text x="64" y="408" class="small">THREE INDEPENDENT RESPONSIBILITY DOMAINS</text>
+<rect x="64" y="438" width="336" height="188" rx="18" class="card" stroke="#D6A542"/>
+<rect x="64" y="438" width="336" height="8" rx="4" fill="url(#gold)"/>
+<text x="88" y="486" class="small">PRIORITY 01 · PRODUCT</text>
+<text x="88" y="527" class="label">TRTT-CLIENTFLOW</text>
+<text x="88" y="563" class="body">Build a genuinely sellable</text><text x="88" y="590" class="body">production-grade CRM SaaS.</text>
+<rect x="432" y="438" width="336" height="188" rx="18" class="card" stroke="#E98BAF"/>
+<rect x="432" y="438" width="336" height="8" rx="4" fill="#E98BAF"/>
+<text x="456" y="486" class="small">PUBLISHING · EDITORIAL</text>
+<text x="456" y="527" class="label">TRTT VOYAGE BLOG</text>
+<text x="456" y="563" class="body">Owns content, themes and</text><text x="456" y="590" class="body">the publishing pipeline.</text>
+<rect x="800" y="438" width="336" height="188" rx="18" class="card" stroke="#67E8F9"/>
+<rect x="800" y="438" width="336" height="8" rx="4" fill="#67E8F9"/>
+<text x="824" y="486" class="small">GOVERNANCE · ORCHESTRATION</text>
+<text x="824" y="527" class="label">DR-DK SOVEREIGN AI OS</text>
+<text x="824" y="563" class="body">Owns governed automation,</text><text x="824" y="590" class="body">GitOps and evidence routing.</text>
+<rect x="64" y="654" width="1072" height="66" rx="14" fill="#20294A" stroke="#46527B"/>
+<text x="600" y="681" text-anchor="middle" class="label" font-size="18">PUBLIC DISCOVERY ONLY · EXCLUDE ALL 104 PRIVATE REPOSITORIES</text>
+<text x="600" y="705" text-anchor="middle" class="small">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
+</svg>

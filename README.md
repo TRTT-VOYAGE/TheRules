@@ -36,6 +36,70 @@
 
 </div>
 
+## 1,000,000-Trigger Mission · Public Spider Web · ClientFlow SaaS
+
+**OWNER TARGET: 1,000,000 TRIGGERS · FIRST PRODUCT: TRTT-CLIENTFLOW · PUBLIC NETWORK ONLY**
+
+This is the current operating mission for the TRTT Voyage public ecosystem. It supersedes the obsolete 100-trigger freeze. The 1,000,000 figure is a programme target—not a claim that 1,000,000 tasks are complete. No allocation split or completion count may be invented.
+
+### 01 · ClientFlow first — build a real SaaS
+TRTT-CLIENTFLOW is the first delivery priority. The goal is a sellable production SaaS, not a landing-page demo. Build and verify authentication, tenant isolation, persistent CRM data, sales pipelines, roles/permissions, onboarding, billing, privacy/security, automated tests, deployment, monitoring and recovery. Each gate must have code-level and real-service evidence. Until all required gates pass, report the exact remaining work and do not claim “100% SaaS”.
+
+### 02 · Public repositories — one connected Spider Web
+Eligible **public** repositories form a discovery and collaboration network through a maintained registry, role-based links, verified dependency edges and status evidence. Keep repositories independent; do not bulk-merge code or assume all public repos are production products. **Exclude the 104 private repositories completely** from public crawling, indexes, diagrams, READMEs, SVGs, links and metadata. No private names, URLs, code or internal relationships may leak into public artifacts. Check visibility before indexing.
+
+### 03 · CRM news — earn search traffic and customers
+The publishing pipeline prioritizes original, useful CRM news and guides: CRM fundamentals, lead capture, customer follow-up, sales pipelines, small-business workflows, automation, comparisons and practical implementation. Every article should satisfy a real search intent, use accurate SEO metadata, link to related TRTT Voyage content and provide a clear, honest path to the ClientFlow page/signup. Track Google impressions/clicks, qualified visits, signups and paid conversions. Traffic and sales are measured—not promised.
+
+### 04 · 1,000,000-trigger execution discipline
+Every trigger needs a stable ID, scope, owning repository, dependency, status and evidence link. Use **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER** honestly. Do not invent numbering allocations or mark a trigger complete because a plan or README exists. AI prepares scoped feature branches and PRs; the Owner reviews and merges. No direct default-branch changes, self-merge, secret exposure or paid commitments.
+
+### 05 · Permanent memory through two 1M README diagrams
+
+The diagrams below summarize the programme target and the evidence-controlled delivery process. They are visual governance aids—not proof that the target or any production gate is complete. Source SVGs are version-controlled in this repository.
+
+<div align="center">
+<img src="assets/brand/500k-mission-map.svg" alt="TRTT Voyage 1M Mission Map: ClientFlow first, independent Publishing and OS-AI responsibilities, public-only discovery" width="100%">
+<br><br>
+<img src="assets/brand/500k-execution-evidence.svg" alt="1M Execution and Evidence: intake, inspection, blueprint, Owner authorization, implementation, tests, pull request, Owner merge and post-merge verification" width="100%">
+</div>
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+**1,000,000 TRIGGERS · CLIENTFLOW FIRST · PUBLIC SPIDER WEB · EVIDENCE BEFORE CLAIMS**
+
+## Repository Sovereignty & Three-Pillar Delivery
+
+**Priority order: 1) TRTT-CLIENTFLOW · 2) TRTT Voyage Blog/Publishing · 3) DR-DK SOVEREIGN AI OS.** These three workstreams are coordinated under the same two operating principles, but each repository keeps its own responsibility.
+
+### Non-negotiable repository ownership
+- Every repository owns and maintains its own application, source code, configuration, tests, documentation, release process and operational data according to its declared role.
+- No repository may absorb, duplicate, privately host, or take ownership of another repository's application or unrelated workload merely for convenience.
+- Cross-repository collaboration happens through explicit, minimal interfaces: versioned APIs/contracts, documented events, approved packages, public-safe registry metadata, and verified links. Keep source-of-truth code and runtime data in the owning repository.
+- DR-DK SOVEREIGN AI OS may orchestrate GitOps, quality gates, task routing and evidence collection; it must not become the storage home or runtime owner of ClientFlow or the Blog application.
+- ClientFlow owns the CRM product and customer data. The Blog/Publishing repositories own editorial content, theme/presentation and publishing workflows according to their individual roles. AI-OS owns the governed automation/factory capabilities.
+- A shared capability is allowed only when its owner, interface, versioning, license, security boundary and maintenance responsibility are explicitly documented. Otherwise, keep it local to its owning repository.
+- The 104 private repositories remain excluded from public discovery and public artifacts.
+
+### Mandatory execution order — blueprint before code
+For every trigger and every repository task, follow this sequence:
+1. **INTAKE:** identify the outcome, constraints and acceptance criteria.
+2. **REPOSITORY INSPECTION:** verify repository identity, visibility, owner instructions, existing code, branches, open PRs, license, dependencies and tests.
+3. **RESPONSIBILITY ROUTING:** assign the task to the one repository that owns the affected application or capability. Record any dependency on another repository without moving its code or workload.
+4. **BLUEPRINT:** document architecture, file/module boundaries, data ownership, interfaces, dependency direction, security/privacy, licensing, test plan, rollback and measurable acceptance criteria.
+5. **OWNER AUTHORIZATION:** obtain approval where scope, publishing, deployment, permissions, sensitive data or cost requires it.
+6. **IMPLEMENTATION:** only then begin scoped code changes on a feature branch in the owning repository.
+7. **VERIFY & PR:** run relevant tests, inspect the diff, read back changed files, record evidence and prepare one coherent PR for Owner review.
+8. **OWNER MERGE & POST-MERGE CHECK:** wait for the Owner to merge, then verify the resulting behavior separately.
+
+**Do not generate or commit implementation code before the inspection, responsibility assignment and blueprint gates are complete.** A trigger is a work item, not permission to skip these gates. If ownership or architecture is unclear, stop at **BLOCKED / BLUEPRINT REQUIRED** rather than placing code in the wrong repository.
+
+### Shared operating principles
+- **#Automated_GitOps_&_AI-Driven_Workflow** governs repository inspection, task routing, feature branches, tests, PRs, evidence and Owner-controlled merges.
+- **#Headless_AI-Powered_Content_Pipeline** governs source/provenance checks, fact validation, editorial quality, approval, publishing handoff and measurement.
+- Neither principle overrides repository sovereignty, security, privacy, licensing or Owner authority.
+
+---
+
 These two principles guide how AI assists across TRTT Voyage:
 
 - **Automated GitOps & AI-driven workflow:** inspect the real repository state; plan the smallest safe change; work on a feature branch; run relevant checks; prepare one coherent PR; read back the diff and evidence; wait for the Owner to merge. Use least privilege, preserve provenance, and never claim an automation works until it has been tested.
@@ -137,7 +201,12 @@ These are responsibility boundaries, not live implementation claims. Verify curr
 
 ### Operating limits and continuity
 
-- **Trigger freeze:** 100 total only, **T-0 through T-99**. Do not extend, renumber or revive older historical targets unless the Owner explicitly changes this rule.
+- **Current trigger programme: 1,000,000 total triggers.** This is the latest explicit Owner target and supersedes the obsolete 100-trigger freeze. Do not silently substitute 100, 1,000 or 100,000, invent a workstream allocation, or claim triggers are completed without a durable GitHub record and evidence.
+- Trigger numbering, ownership, scope, dependencies, completion evidence and progress must be tracked in the designated trigger register / task records. A target is not a completed trigger; report exact completed, active, blocked and unverified counts only from inspected records.
+- **Public Spider-Web boundary:** connect and index eligible public repositories only. Explicitly exclude the 104 private repositories from public directories, SVGs, README links, metadata exports, crawler inputs and public automation. Never disclose their names, URLs, code, dependency details or existence-specific business information. Reconcile the public allowlist against live GitHub visibility before each portfolio-wide run.
+- **First product priority — TRTT-CLIENTFLOW:** make ClientFlow a genuine, sellable, production-grade multi-tenant SaaS. Work in evidence-backed gates: secure authentication; tenant isolation and authorization; CRM contacts/companies/deals and workflow persistence; backend/API and database; onboarding; billing/subscription lifecycle; auditability, backups and recovery; privacy/security; automated tests; production deployment and monitoring. Do not call it 100% SaaS until each required gate is implemented, tested and verified in the real deployed service.
+- **Spider-Web architecture:** public repositories remain independently owned and maintain their own licenses, README, tests and release lifecycle. Connect them through a public-safe registry, role labels, dependency edges, canonical links and evidence/status metadata—not by merging unrelated codebases or assuming every public repository is a product. Keep the 104 private repositories outside this public network.
+- **CRM-led publishing and acquisition:** prioritize useful, original CRM articles (customer relationship management, sales pipeline, lead management, follow-up automation, small-business CRM, CRM comparisons and practical workflows). Each article should answer a real search intent, include accurate SEO title/description/keywords and relevant internal links, and guide readers naturally to the ClientFlow product page or signup. Measure impressions, clicks, qualified visits, signups and paid conversions; never fabricate traffic, ranking, customers or revenue.
 - Keep work small, complete, reviewable and relevant to the repository. Do not manufacture commits or contributions.
 - Do not ask the Owner to repeat facts already present in accessible records. Ask one focused question only when a missing decision blocks safe execution.
 - Update this README when a stable, Owner-approved rule or responsibility changes. Keep detailed and sensitive material in the appropriate source document; never paste raw chat logs or private data here.
@@ -5686,3 +5755,8 @@ These six official hub artwork previews link directly to the corresponding hub's
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## Canonical operating references
+- [1,000,000 Integrated Trigger Owner Directive](docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md)
+- [AI Operating Method — GitOps & Headless Pipeline](docs/AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md)
+- [Concise Visual-First Repository README Standard](docs/104-REPOSITORY-OPERATIONAL-README-STANDARD.md)
