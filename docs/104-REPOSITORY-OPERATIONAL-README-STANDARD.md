@@ -60,7 +60,6 @@ Each PR should state repository role, changed sections, why they apply, files ch
 ## 9. Explicit non-goals
 This standard does not perform license changes, duplicate cleanup, repository renames, mass creation, deployment, publication, secret changes, cross-repository automation or automatic merges. Those require separate scope and Owner authorization.
 
-
 ## 10. README visual system and Diamond preservation
 
 The README is the repository's visual gateway, not an empty placeholder and not a substitute for the full documentation set. Apply the [Diamond-first README Visual System](TRTT-VOYAGE-DIAMOND-README-STANDARD.md) together with this operational contract.
@@ -73,4 +72,3 @@ The README is the repository's visual gateway, not an empty placeholder and not 
 - Reuse the Family Diamond design tokens where applicable, while keeping each repository's actual role, product identity and architecture distinct.
 - Preserve useful existing README content and links. Move long-form material into verified documentation destinations rather than deleting it.
 - A shared standard is not blanket write authorization. Each repository requires its own inspection, explicit scope authorization, feature branch, repository-specific PR and Owner review.
-
