@@ -1,12 +1,12 @@
 # 104-Repository Spider Web — Single-Control-Plane Execution Contract
 
-**Status:** OWNER REVIEW REQUIRED · BLUEPRINT ONLY  
-**Canonical governance / only merge-authorized repository:** `TRTT-VOYAGE/TheRules`  
-**Owner:** Abu Taher  
-**Programme target:** 104 repositories · one governed control plane · 1,000,000 meaningful triggers  
+**Status:** OWNER REVIEW REQUIRED · BLUEPRINT ONLY
+**Canonical governance / only merge-authorized repository:** `TRTT-VOYAGE/TheRules`
+**Owner:** Abu Taher
+**Programme target:** 104 repositories · one governed control plane · 1,000,000 meaningful triggers
 **Operating principles:** `#Automated_GitOps_&_AI-Driven_Workflow` · `#Headless_AI-Powered_Content_Pipeline`
 
-> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 > This document defines the operating contract. It does not claim that all 104 repositories have been audited, repaired, integrated, or made production-ready.
 
 ## 1. The non-negotiable architecture
