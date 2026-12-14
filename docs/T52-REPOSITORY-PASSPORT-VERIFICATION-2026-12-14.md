@@ -1,6 +1,6 @@
 # T-52 Repository Passport Reconciliation — BLOCKED: No Canonical Archive Entries
 
-**Date:** 2026-12-14  
+**Date:** 2026-12-14
 **Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`.
 
 ## Result
