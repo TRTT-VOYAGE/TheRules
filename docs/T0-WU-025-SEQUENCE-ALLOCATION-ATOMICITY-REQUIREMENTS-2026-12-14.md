@@ -1,9 +1,9 @@
 # T-0/WU-025 — Sequence Allocation Atomicity Requirements
 
-**Owner batch:** `T-0`  
-**Child Work Unit:** `T-0/WU-025`  
-**Status:** IMPLEMENTED — documentation contract only; **NOT TESTED**  
-**Date:** 2026-12-14  
+**Owner batch:** `T-0`
+**Child Work Unit:** `T-0/WU-025`
+**Status:** IMPLEMENTED — documentation contract only; **NOT TESTED**
+**Date:** 2026-12-14
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 
 ## 1. Purpose
