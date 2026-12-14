@@ -1,14 +1,14 @@
 # TRTT Voyage — Public GitHub, Blog & Vercel Experience Design Blueprint
 
-**Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED  
-**Owner / final decision-maker:** Abu Taher  
-**Governance source:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Review PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Prepared:** 2026-12-14  
-**Scope:** Public-facing GitHub identity and eligible public repositories, TRTT Voyage Blog/Blogger presentation, and the Vercel-hosted TRTT Voyage website.  
+**Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED
+**Owner / final decision-maker:** Abu Taher
+**Governance source:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Review PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Prepared:** 2026-12-14
+**Scope:** Public-facing GitHub identity and eligible public repositories, TRTT Voyage Blog/Blogger presentation, and the Vercel-hosted TRTT Voyage website.
 **Delivery rule:** Blueprint first. No target-repository edits, theme installation, live publication, Vercel configuration change, deployment, DNS change or production cutover is authorized by this document.
 
-> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 > **TRTT VOYAGE — BROTHERHOOD · VISION · INNOVATION · TRUTH**
 
 ## 1. Executive design intent
@@ -257,9 +257,9 @@ A criterion without its evidence is **NOT TESTED**, **NOT VERIFIED**, **BLOCKED*
 
 **Decision required:** approve, revise or reject the proposed coordinated design direction and phase order.
 
-**Owner:** Abu Taher  
-**Decision:** WAITING FOR OWNER  
-**Date:** NOT RECORDED  
+**Owner:** Abu Taher
+**Decision:** WAITING FOR OWNER
+**Date:** NOT RECORDED
 **Approved implementation scope:** NONE — separate authorization required
 
 ---
