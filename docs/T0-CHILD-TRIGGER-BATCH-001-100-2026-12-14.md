@@ -5,7 +5,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** PLANNED — no child unit is claimed implemented, tested, merged or verified by this register.
+**Register status:** IN PROGRESS — WU-001 and WU-002 are IMPLEMENTED; no child unit is yet claimed tested, merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
