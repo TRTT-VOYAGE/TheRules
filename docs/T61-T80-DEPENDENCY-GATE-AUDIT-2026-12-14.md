@@ -92,4 +92,3 @@ These are prerequisites already named by the Owner's register, not permission to
 - The six-digit/seven-digit boundary inconsistency is corrected in the index policy and the Cosmic Falcon/Diamond blueprint.
 
 **Interpretation boundary:** these results validate the index map and offline/process-local reference models only. They do not prove physical shard contents, distributed coordination, production runtime, backup automation, live Trigger execution, one-million-record production capacity or a long-duration soak. The canonical child register remains unchanged: WU-061–WU-080 are still **PLANNED** until each unit has its own accepted outcome and evidence.
-
