@@ -10,13 +10,15 @@
     "Index-এ নেই = Trigger নেই"
   ],
   "id_policy": {
-    "pattern": "^T-[0-9]{6}$",
+    "pattern": "^T-(?:[0-9]{6}|1000000)$",
     "first_id": "T-000001",
     "last_id": "T-1000000",
     "unique_globally": true,
     "one_id_per_trigger": true,
     "ids_reusable": false,
-    "archived_ids_remain_reserved": true
+    "archived_ids_remain_reserved": true,
+    "numeric_min": 1,
+    "numeric_max": 1000000
   },
   "logical_registry": {
     "count": 1,
