@@ -333,3 +333,115 @@ The public counter remains `Verified: V / Target: 1,000,000`. V is computed only
 - Registry/shard files are data definitions only. No queue worker, scheduler, runtime activation, automation, workflow, backup job or engine execution is implemented or enabled by this PR.
 
 **Implementation boundary:** this PR documents the architecture and adds the registry index map only. The 100 shard record files are not populated with fake entries; the engine, queue, scheduler, backup automation and live Trigger execution remain NOT IMPLEMENTED / NOT ACTIVE. Owner review and merge are required.
+
+
+## 12. Spider Web — Cosmic Relationship & Dependency Network Layer
+
+**Architecture decision:** Spider Web is a separate, optional Network Visualization Module surrounding the Diamond Heart. It is not a second Engine, a Trigger executor, a scheduler, a registry, or a source of truth. It visualizes verified relationships between records and system components. The Logical Trigger Registry and its index remain authoritative.
+
+### 12.1 Three-part identity architecture
+
+- **FALCON = FACE:** public identity, brand presence and visitor-facing entry.
+- **DIAMOND = HEART:** central Cosmic Engine, entrance interaction and bounded motion system.
+- **SPIDER WEB = NETWORK:** relationship map for Pages, Trigger records, registry shards, modules, dependencies and evidence.
+
+The Web surrounds or radiates from the Diamond; it must not obscure the Diamond, replace the Falcon identity, or block the Page's content and navigation.
+
+### 12.2 Conceptual topology
+
+```text
+                         FALCON FACE
+                              |
+                      Visitor / Page Shell
+                              |
+                 +------------+------------+
+                 |       DIAMOND HEART     |
+                 |    Central Cosmic Core  |
+                 +------------+------------+
+                              |
+                     SPIDER WEB NETWORK
+                              |
+          +-------------------+-------------------+
+          |                   |                   |
+      PAGE NODES          TRIGGER NODES       EVIDENCE NODES
+      up to 104           T-######            Commit / PR / Test
+          |                   |                   |
+          +------------- REGISTRY ----------------+
+                         INDEX
+                           |
+                    100 ID-RANGE SHARDS
+
+   Typed edges: depends_on | belongs_to | stored_in | evidenced_by
+                loads | integrates_with | blocks
+```
+
+This is a conceptual relationship diagram, not a live topology or claim that all 104 Pages, one million Triggers, or every dependency currently exist.
+
+### 12.3 Node types and edge semantics
+
+| Visual element | Represents | Required truth source |
+|---|---|---|
+| Diamond core | Central Engine identity | Approved engine release metadata |
+| Falcon node | Public identity / Page shell | Approved Page configuration |
+| Page node | One Page adapter and its stable Page ID | Verified Page inventory record |
+| Trigger node | One exact Trigger ID | Registry index route plus exact shard record |
+| Shard node | One physical ID-range file | Registry index descriptor and file integrity check |
+| Module node | A named Engine module | Versioned module manifest |
+| Evidence node | Commit, PR, test, review or deployment artifact | Immutable GitHub/evidence reference |
+| Dependency edge | A typed relationship between two known nodes | Explicit dependency field or verified integration evidence |
+| Unknown / broken edge | Missing, stale, invalid or unverified relation | Failed or absent validation result |
+
+Allowed edge types must be explicit and typed: `depends_on`, `belongs_to`, `stored_in`, `evidenced_by`, `loads`, `integrates_with`, and `blocks`. A visual proximity or line must never be interpreted as a dependency unless the source record declares that edge. The graph must reject self-links where invalid, dangling endpoints, duplicate edges and cycles in dependency classes that require a directed acyclic graph. Cycles in other relationship classes may be shown only when valid under their declared semantics.
+
+### 12.4 Registry-driven graph integrity
+
+1. Trigger nodes are admitted only after the registry index resolves the exact ID to one shard and the exact record exists in that shard.
+2. A Page node is admitted only from a verified Page inventory record; a planned Page is labelled PLANNED / NOT VERIFIED.
+3. A Shard node is admitted only from the authoritative index. Shard capacity is not a Trigger count.
+4. An Evidence node must link to the immutable source artifact and carry its evidence type and verification status. A commit by itself does not prove deployment or runtime activity.
+5. Edges must identify their source fields/evidence and freshness. If an endpoint or source becomes invalid, the edge becomes UNKNOWN / BROKEN and is not rendered as a healthy connection.
+6. The graph is a read-only projection. It cannot create registry records, approve Triggers, change lifecycle status, enqueue work, activate execution or modify Page configuration.
+
+### 12.5 Visual language and interaction
+
+- Place the Diamond at the visual centre; arrange Page, Module, Registry, Trigger and Evidence clusters around it with restrained orbit/web geometry.
+- Use distinct line styles for relationship types (for example solid for verified dependency, dashed for planned, dotted for unknown). Colour is supplementary and never the only status cue.
+- Verified, active, paused, blocked, planned and unknown states must include readable text or icon labels. Unknown data is neutral; never render it as green/PASS.
+- Hover, focus or tap on a node opens a compact detail panel: stable ID, display name, Page ID, lifecycle status, relationship type, last-verified timestamp and evidence links where public and authorized.
+- Selecting a Page filters the graph to its verified records and cross-Page dependencies. Selecting a Shard filters by its inclusive ID range. Selecting a Trigger highlights only its declared dependency/evidence neighborhood.
+- Provide search by exact Trigger ID and Page ID, plus keyboard navigation, visible focus, accessible names and a non-visual structured list/table alternative.
+- Do not require drag gestures; support tap/click and keyboard selection. Avoid hover-only information.
+
+### 12.6 Rendering and scale budget
+
+- Spider Web shares the Engine's bounded visual budget: default **50–100 visible nodes total** across the active visualization, not 50–100 per cluster. Reduce further on mobile/low-powered devices.
+- Do not render one million SVG/DOM nodes or create one timer/listener/object per Trigger. Use viewport-aware aggregation, level-of-detail, clustering and a reusable fixed visual pool; query exact details on demand.
+- At far zoom, show aggregate clusters with truthful labels such as `Indexed records: N` only when computed from a complete, validated registry snapshot. Otherwise show `Count: NOT VERIFIED`.
+- At close zoom, expand a bounded subset and paginate/virtualize details. The graph must not silently omit critical failure states; show an explicit filtered/aggregated indicator.
+- Use deterministic layout for the same graph snapshot where practical, and preserve stable node identity across refreshes. Avoid random motion that makes relationships hard to follow.
+- Decorative web strands may animate slowly, but relationship edges must not pulse as though data is flowing unless a real, authorized event stream proves that activity.
+
+### 12.7 Failure, privacy and accessibility
+
+- If graph data, index, shard, or visualization code fails, hide the interactive graph and show a static relationship summary plus working Falcon/Page navigation. Diamond's static fallback remains usable.
+- Respect `prefers-reduced-motion`; provide a static graph and disable non-essential web/edge animation.
+- Keep the graph read-only and public-safe. Never expose private repository names, private Page URLs, credentials, personal data or internal-only evidence in public graph payloads.
+- Apply the same origin, schema, integrity, version pinning and untrusted-input rules as the Engine. Do not fetch arbitrary URLs from registry records in the browser; resolve links through an allowlisted, validated evidence policy.
+- Provide a text alternative for every essential relationship and status. Maintain keyboard operation, contrast, zoom and screen-reader labels.
+
+### 12.8 Implementation boundary and acceptance gates
+
+This section is a design specification only. No Spider Web runtime, graph library, event stream, API, database, node renderer, live relationship feed or Page integration is implemented or activated by this PR.
+
+Before implementation is eligible for a separate Owner-reviewed PR, require:
+- [ ] Versioned graph data contract and schema for node/edge types.
+- [ ] Registry-index and shard validation adapter with fail-closed behavior.
+- [ ] Verified Page inventory and public/private visibility policy.
+- [ ] Evidence provenance, freshness and edge invalidation policy.
+- [ ] Bounded rendering/level-of-detail benchmark on representative mobile and desktop devices.
+- [ ] Keyboard, screen-reader, reduced-motion and text-alternative tests.
+- [ ] Privacy/security review and safe-link allowlist.
+- [ ] Static fallback and graph-data failure tests.
+- [ ] Separate explicit Owner authorization for implementation and any live data integration.
+
+**Final relationship:** Falcon identifies the experience; Diamond powers the central visual Engine; Spider Web maps only evidence-backed relationships. The Registry remains the authority, GitHub remains the proof surface, and the Owner remains the approval authority.
