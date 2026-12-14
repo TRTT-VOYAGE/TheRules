@@ -410,3 +410,21 @@ T-16 continues the canonical historical repository inventory after T-15, reconci
 **T-16 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; OPEN PR/ISSUE LISTS EMPTY; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 28. T-17 Child Trigger — Repository Passport Reconciliation · Batch 10
+
+T-17 continues the canonical historical repository inventory after T-16, reconciling entries #44–#49 against live GitHub repository metadata. All six target repositories remained read-only.
+
+- [T-17 Batch 10 verification record](T17-REPOSITORY-PASSPORT-BATCH-10-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; entries #44–#49 at lines 1064–1069.
+- Identity/core metadata: **PASS — 6/6 exact repository names and owner; all public, `archived=false`, `fork=true`; six distinct repository IDs; API-reported parent, default branch and branch HEAD SHA captured.**
+- Open PR and open issue endpoints returned **0/0 for each of the six repositories**.
+- Commit status endpoints returned empty status-context lists for all six default-branch HEADs. Empty lists are not PASS; CI evidence is **NOT VERIFIED**.
+- Licence API metadata captured: MIT, Apache-2.0, Apache-2.0, no licence object, MIT, CC-BY-SA-4.0. This is repository-level metadata only; file-level provenance, notices, dependency licences, compatibility and intended-use rights remain **NOT TESTED / NOT VERIFIED**. Reuse of `code-catalog-python` is **BLOCKED** pending rights clarification.
+- Source-tree, dependency, security, workflow, tests, build, runtime, deployment and operational-health reviews remain **NOT TESTED**.
+- Only TheRules files are added to the existing consolidated PR branch. All six inventory targets remained read-only; no source or assets were copied or modified.
+
+**T-17 STATUS: IMPLEMENTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; OPEN PR/ISSUE LISTS EMPTY; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED; CODE-CATALOG-PYTHON REUSE BLOCKED PENDING RIGHTS CLARIFICATION.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
