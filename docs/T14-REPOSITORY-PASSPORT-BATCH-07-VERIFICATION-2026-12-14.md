@@ -1,8 +1,8 @@
 # T-14 Repository Passport Verification — Batch 07
 
-Date: 2026-12-14  
-Repository: `TRTT-VOYAGE/TheRules`  
-Pull request: [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
+Date: 2026-12-14
+Repository: `TRTT-VOYAGE/TheRules`
+Pull request: [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 Scope: read-only metadata reconciliation for canonical Archive entries #26–#31.
 
 ## Canonical source
