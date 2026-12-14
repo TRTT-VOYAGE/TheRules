@@ -1,45 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
-<title id="title">TRTT Voyage 104 Repository Spider Web Governance</title>
-<desc id="desc">TheRules is the sole merge-authorized control plane. Six operational responsibility hubs coordinate a read-only audit network across 104 repositories. Other repositories remain independent. Owner approval, provenance, security, testing and evidence gates control all work.</desc>
+<title id="title">TRTT Voyage Spider Web — 104 Repositories and 100,000 Trigger Programme</title>
+<desc id="desc">TheRules is the single governance control plane. Six responsibility hubs connect through verified dependency edges. ClientFlow has the first product quality gate. One thousand units each contain one hundred meaningful triggers. After the first hundred triggers, the Owner reviews evidence across the 104 repository portfolio. Other repositories remain read-only under the current merge boundary.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#0B0E1C"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#090D1B"/></linearGradient>
  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <style>
- .h{font:700 40px Arial,sans-serif;fill:#fff}.sub{font:500 19px Arial,sans-serif;fill:#67E8F9}.hub{fill:#171D3C;stroke:#D6A542;stroke-width:3}.hubtitle{font:700 21px Arial,sans-serif;fill:#fff}.small{font:16px Arial,sans-serif;fill:#DCE4F5}.tiny{font:14px Arial,sans-serif;fill:#C4CBE0}.line{stroke:#67E8F9;stroke-width:2;opacity:.65;fill:none}.goldline{stroke:#D6A542;stroke-width:4;fill:none}.node{fill:#20294C;stroke:#67E8F9;stroke-width:1.5}.footer{font:700 19px Arial,sans-serif;fill:#FFD700}
+ .h{font:700 39px Arial,sans-serif;fill:#fff}.sub{font:600 18px Arial,sans-serif;fill:#67E8F9}.hub{fill:#171D3C;stroke:#D6A542;stroke-width:3}.hubtitle{font:700 21px Arial,sans-serif;fill:#fff}.small{font:16px Arial,sans-serif;fill:#DCE4F5}.tiny{font:14px Arial,sans-serif;fill:#C4CBE0}.line{stroke:#67E8F9;stroke-width:2;opacity:.62;fill:none}.goldline{stroke:#D6A542;stroke-width:4;fill:none}.node{fill:#20294C;stroke:#67E8F9;stroke-width:1.5}.footer{font:700 18px Arial,sans-serif;fill:#FFD700}.pink{fill:#E98BAF}
  </style>
 </defs>
 <rect width="1600" height="1000" rx="28" fill="url(#bg)"/>
-<text x="800" y="72" text-anchor="middle" class="h">TRTT VOYAGE · 104-REPOSITORY SPIDER WEB</text>
-<text x="800" y="110" text-anchor="middle" class="sub">ONE GOVERNANCE CONTROL PLANE · SIX RESPONSIBILITY HUBS · INDEPENDENT REPOSITORIES</text>
-<!-- spokes -->
+<text x="800" y="62" text-anchor="middle" class="h">TRTT VOYAGE · 104-REPOSITORY SPIDER WEB</text>
+<text x="800" y="98" text-anchor="middle" class="sub">AUTOMATED GITOPS · AI-DRIVEN WORKFLOW · HEADLESS CONTENT PIPELINE</text>
 <g class="line">
- <path d="M800 480 L800 245"/><path d="M800 480 L1210 300"/><path d="M800 480 L1210 650"/><path d="M800 480 L800 770"/><path d="M800 480 L390 650"/><path d="M800 480 L390 300"/>
- <path d="M800 480 L180 480"/><path d="M800 480 L1420 480"/>
+ <path d="M800 455 L800 220"/><path d="M800 455 L1240 285"/><path d="M800 455 L1240 650"/><path d="M800 455 L800 735"/><path d="M800 455 L360 650"/><path d="M800 455 L360 285"/>
+ <path d="M800 455 L175 455"/><path d="M800 455 L1425 455"/>
+ <path d="M800 220 L1240 285"/><path d="M1240 285 L1240 650"/><path d="M1240 650 L800 735"/><path d="M800 735 L360 650"/><path d="M360 650 L360 285"/><path d="M360 285 L800 220"/>
 </g>
-<g class="goldline" filter="url(#glow)"><path d="M800 480 L800 245"/></g>
-<!-- central control -->
-<rect x="590" y="390" width="420" height="180" rx="24" fill="#22294B" stroke="url(#gold)" stroke-width="5"/>
-<text x="800" y="438" text-anchor="middle" class="hubtitle" style="font-size:30px">THE RULES</text>
-<text x="800" y="472" text-anchor="middle" class="small">SOLE MERGE-AUTHORIZED REPOSITORY</text>
-<text x="800" y="505" text-anchor="middle" class="small">One branch · One central PR · Owner merge</text>
-<text x="800" y="536" text-anchor="middle" class="tiny">Policy · Registry · Evidence · Archive</text>
-<!-- hubs -->
+<g class="goldline" filter="url(#glow)"><path d="M800 455 L800 220"/></g>
+<rect x="580" y="365" width="440" height="180" rx="24" fill="#22294B" stroke="url(#gold)" stroke-width="5"/>
+<text x="800" y="410" text-anchor="middle" class="hubtitle" style="font-size:30px">THE RULES</text>
+<text x="800" y="445" text-anchor="middle" class="small">SINGLE GOVERNANCE CONTROL PLANE</text>
+<text x="800" y="477" text-anchor="middle" class="small">One branch · One central PR · Owner merge</text>
+<text x="800" y="510" text-anchor="middle" class="tiny">Registry · Policies · Evidence · Audit ledger</text>
 <g>
- <rect x="620" y="165" width="360" height="105" rx="16" class="hub"/><text x="800" y="205" text-anchor="middle" class="hubtitle">1 · AI-OS FACTORY</text><text x="800" y="235" text-anchor="middle" class="small">GitOps orchestration · quality evidence</text>
- <rect x="1050" y="245" width="390" height="105" rx="16" class="hub"/><text x="1245" y="285" text-anchor="middle" class="hubtitle">2 · CLIENTFLOW PRODUCT</text><text x="1245" y="315" text-anchor="middle" class="small">CRM code · customer data · runtime</text>
- <rect x="1050" y="600" width="390" height="105" rx="16" class="hub"/><text x="1245" y="640" text-anchor="middle" class="hubtitle">3 · PUBLISHING</text><text x="1245" y="670" text-anchor="middle" class="small">Editorial · fact-check · content pipeline</text>
- <rect x="620" y="735" width="360" height="105" rx="16" class="hub"/><text x="800" y="775" text-anchor="middle" class="hubtitle">4 · BLOG THEME</text><text x="800" y="805" text-anchor="middle" class="small">Design · XML · responsive presentation</text>
- <rect x="160" y="600" width="390" height="105" rx="16" class="hub"/><text x="355" y="640" text-anchor="middle" class="hubtitle">5 · PUBLIC DISCOVERY</text><text x="355" y="670" text-anchor="middle" class="small">Verified public registry · dependency map</text>
- <rect x="160" y="245" width="390" height="105" rx="16" class="hub"/><text x="355" y="285" text-anchor="middle" class="hubtitle">6 · GOVERNANCE</text><text x="355" y="315" text-anchor="middle" class="small">TheRules · policy · audit standards</text>
+ <rect x="620" y="145" width="360" height="105" rx="16" class="hub"/><text x="800" y="185" text-anchor="middle" class="hubtitle">1 · AI-OS FACTORY</text><text x="800" y="215" text-anchor="middle" class="small">GitOps routing · repeatable QA</text>
+ <rect x="1050" y="230" width="390" height="105" rx="16" class="hub"/><text x="1245" y="270" text-anchor="middle" class="hubtitle">2 · CLIENTFLOW PRODUCT</text><text x="1245" y="300" text-anchor="middle" class="small">Production-first · pure-code gate</text>
+ <rect x="1050" y="600" width="390" height="105" rx="16" class="hub"/><text x="1245" y="640" text-anchor="middle" class="hubtitle">3 · PUBLISHING</text><text x="1245" y="670" text-anchor="middle" class="small">Fact-check · SEO · editorial approval</text>
+ <rect x="620" y="715" width="360" height="105" rx="16" class="hub"/><text x="800" y="755" text-anchor="middle" class="hubtitle">4 · BLOG THEME</text><text x="800" y="785" text-anchor="middle" class="small">Design · XML · responsive UI</text>
+ <rect x="160" y="600" width="390" height="105" rx="16" class="hub"/><text x="355" y="640" text-anchor="middle" class="hubtitle">5 · PUBLIC DISCOVERY</text><text x="355" y="670" text-anchor="middle" class="small">Verified catalogue · graph edges</text>
+ <rect x="160" y="230" width="390" height="105" rx="16" class="hub"/><text x="355" y="270" text-anchor="middle" class="hubtitle">6 · GOVERNANCE</text><text x="355" y="300" text-anchor="middle" class="small">TheRules · privacy · provenance</text>
 </g>
-<!-- portfolio nodes -->
 <g>
- <rect x="90" y="430" width="190" height="100" rx="14" class="node"/><text x="185" y="468" text-anchor="middle" class="hubtitle">104 REPOS</text><text x="185" y="497" text-anchor="middle" class="tiny">Audit inventory</text>
- <rect x="1320" y="430" width="190" height="100" rx="14" class="node"/><text x="1415" y="468" text-anchor="middle" class="hubtitle">READ-ONLY</text><text x="1415" y="497" text-anchor="middle" class="tiny">Fleet boundary</text>
+ <rect x="80" y="405" width="190" height="100" rx="14" class="node"/><text x="175" y="445" text-anchor="middle" class="hubtitle">104 REPOS</text><text x="175" y="475" text-anchor="middle" class="tiny">Owner audit scope</text>
+ <rect x="1330" y="405" width="190" height="100" rx="14" class="node"/><text x="1425" y="445" text-anchor="middle" class="hubtitle">READ-ONLY</text><text x="1425" y="475" text-anchor="middle" class="tiny">103-repo boundary*</text>
 </g>
-<!-- gates -->
-<rect x="230" y="875" width="1140" height="58" rx="16" fill="#171D3C" stroke="#67E8F9" stroke-width="2"/>
-<text x="800" y="911" text-anchor="middle" class="small">OWNER AUTHORIZATION  →  PROVENANCE / LICENCE  →  SECURITY  →  TESTS  →  DIFF READ-BACK  →  VERIFIED EVIDENCE</text>
-<text x="800" y="970" text-anchor="middle" class="footer">HUMAN LEADS · AI ASSISTS · GITHUB PROVES · NO COPYING · NO FALSE PASS</text>
+<rect x="220" y="850" width="1160" height="72" rx="16" fill="#171D3C" stroke="#67E8F9" stroke-width="2"/>
+<text x="800" y="880" text-anchor="middle" class="small">100,000 TRIGGERS ÷ 100 = 1,000 UNITS · 100 TRIGGERS PER UNIT</text>
+<text x="800" y="905" text-anchor="middle" class="tiny">CHECKPOINT AFTER FIRST 100 · OWNER REVIEWS EVIDENCE ACROSS ALL 104 REPOSITORIES</text>
+<text x="800" y="965" text-anchor="middle" class="footer">HUMAN LEADS · AI ASSISTS · GITHUB PROVES · NO COPYING · NO FALSE PASS</text>
+<text x="800" y="990" text-anchor="middle" class="tiny">*Other repositories remain read-only under current Owner merge policy; portfolio coverage must be verified.</text>
 </svg>
