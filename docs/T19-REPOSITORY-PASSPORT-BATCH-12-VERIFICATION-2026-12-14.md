@@ -1,7 +1,7 @@
 # T-19 Repository Passport Verification — Batch 12
 
-**Date:** 2026-12-14  
-**Scope:** Historical inventory entries #56–#61 from the canonical pre-portal archive.  
+**Date:** 2026-12-14
+**Scope:** Historical inventory entries #56–#61 from the canonical pre-portal archive.
 **Change boundary:** TheRules documentation only. All six inventory target repositories remained read-only.
 
 ## 1. Canonical source and selection
