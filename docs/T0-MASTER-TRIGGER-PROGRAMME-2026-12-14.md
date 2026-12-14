@@ -133,7 +133,7 @@ The Owner has explicitly started the first 100-child batch. The detailed registe
 - [T-0 Child Trigger Batch 001–100 Register](T0-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md)
 - Child IDs: `T-0/WU-001` through `T-0/WU-100`.
 - All 100 slots have distinct planned outcomes and acceptance conditions.
-- Current state after WU-001 and WU-002: **80 PLANNED; 0 INSPECTED; 10 IMPLEMENTED; 8 TESTED; 2 BLOCKED; 0 PR-READY; 0 MERGED; 0 VERIFIED**.
+- Current state after WU-001 and WU-002: **79 PLANNED; 0 INSPECTED; 10 IMPLEMENTED; 9 TESTED; 2 BLOCKED; 0 PR-READY; 0 MERGED; 0 VERIFIED**.
 - The register is a plan and work queue, not proof of execution or a live registry implementation.
 - Work proceeds in dependency order. A failed prerequisite blocks dependent units.
 - The six-repository evidence boundary and current write permissions continue to apply.
