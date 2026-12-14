@@ -52,7 +52,7 @@ Local validation performed before GitHub upload with the same Draft 2020-12 desi
 - Expected outcomes: PASS — both valid fixtures accepted; all five negative cases rejected.
 - Negative cases cover unknown property, missing provenance, invalid workflow state, publication authorization without required authorization evidence, and empty source list.
 
-The GitHub files must be fetched back and inspected before T-4 can be called PR-READY. The exact GitHub-read-back validation remains a separate evidence gate.
+All four implementation/record files were fetched back from GitHub and inspected. Re-running the validator against the exact fetched-back bytes remains NOT TESTED; this is a remaining PR-READY gate.
 
 No live pipeline, content ingestion, translation service, scheduler, webhook, publication integration, database or production runtime is created. No publication is performed. No GitHub Actions are added or used.
 
