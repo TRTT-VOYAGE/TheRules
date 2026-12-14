@@ -118,3 +118,10 @@ T-0 may be marked **PREPARATION COMPLETE** only when:
 - Merge / deploy: **NOT AUTHORIZED**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT Voyage README presentation standard
+
+All TRTT Voyage repositories should follow the **Less prose · More verified visuals and usable code** principle. Keep each README short, scannable and mobile-friendly: project name and one-line purpose, a repository-specific SVG, truthful status badges, essential links, and only the minimum useful Quick Start code. Move detailed architecture, setup, API, governance and troubleshooting material into linked documentation; preserve useful existing information rather than deleting it. SVGs must represent real or explicitly labelled planned capabilities, include accessible descriptions, and never imply unverified features are live. This is a shared standard, **not blanket permission to edit all repositories**; apply it only with repository-specific Owner authorization and a separate reviewable change. See [TRTT Voyage Diamond README Standard](TRTT-VOYAGE-DIAMOND-README-STANDARD.md).
