@@ -1,6 +1,6 @@
 # T46 Repository Passport Reconciliation — Archive entries #218–#223
 
-**Date:** 2026-12-14  
+**Date:** 2026-12-14
 **Scope:** Read-only GitHub repository metadata and default-branch ref reconciliation against canonical Archive blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`. No target repository was modified.
 
 | Repository | GitHub ID / result | Visibility | Fork/upstream | Default branch | HEAD SHA / result | Licence metadata | Issues |
