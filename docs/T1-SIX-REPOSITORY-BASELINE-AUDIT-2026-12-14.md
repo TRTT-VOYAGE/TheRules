@@ -14,9 +14,9 @@
 
 - Owner Trigger: `T-1`
 - Child Work Unit slots: 100 (`T-1/WU-001` through `T-1/WU-100`)
-- Assigned in this first audit pass: `T-1/WU-001` only.
-- `T-1/WU-001` outcome: six-repository metadata, default-branch commit, open-PR/open-issue and reported commit-status baseline.
-- Remaining 99 slots: **UNASSIGNED**. No filler work has been invented.
+- This baseline supports `T-1/WU-001` and the specific repository, PR, issue and status inspection units mapped in Section 6.
+- Current register snapshot: 100 defined; 74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (both NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
+- The 100 slots are defined in the separate T-1 register; no filler or completed status is inferred.
 - This is a partial baseline audit, not a full source, licence, security, dependency, build or production-readiness audit.
 
 ## 2. Six mandatory repository evidence rows
@@ -28,7 +28,7 @@ All six repositories resolved to owner `TRTT-VOYAGE`, visibility `public`, defau
 | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | `3f7cefbdbe77c01332496dc40cbfdeb42ece4637` · 2026-12-13 23:23:39 | 0 | 0 | Vercel = `failure` | Publishing workspace. Its `AGENTS.md` still states the obsolete T-0..T-99 freeze, conflicting with the merged current TheRules protocol. Production publishing/deployment remains approval-gated. | **FAIL** — reported Vercel status failure; root cause not diagnosed. |
 | [ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER) | `bddf43b652cff68ad17d8fe68000e798b490af42` · 2026-12-13 23:45:00 | 0 | 0 | No status contexts returned | Public founder profile. Its repository instructions require public-safe, factual, evidence-backed content. No change required for this audit. | **NOT TESTED** — metadata/readme/instructions inspected; no checks reported. |
 | [TRTT-CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | `20c6516793d6a10378bfa32d473eefc92636c950` · 2026-12-14 09:35:45 | 0 | 0 | No status contexts returned | Product README describes an interactive static front-end; authentication, tenant isolation, durable storage, billing and production backend are not implemented or verified. Node.js tests are documented but were not run in this audit. | **NOT TESTED** — no runtime or test execution. |
-| [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | `cd6d8e1100e75638e0837e158986405a6135af70` · 2026-12-14 10:28:36 | 0 | 0 | No status contexts returned | Canonical governance repository. PR #181 is merged; it defines the 100-slot Owner Trigger model and mandatory six-repository evidence boundary. | **NOT TESTED** — governance merge verified; application tests not applicable to this documentation audit. |
+| [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | `cb31d56326300e0d80872a46706bc6afb3e61c1c` · 2026-12-14 10:53:42 | 1 | 0 | No status contexts returned | Canonical governance repository. PR #185 is OPEN and unmerged; historical PRs #181–#184 remain merged. | **NOT VERIFIED** — no combined status contexts returned. |
 | [DR-DK-SOVEREIGN-AI-OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | `20248539771c315edd163df1bac7a6688508f8fd` · 2026-12-13 23:25:34 | 0 | 9 returned | No status contexts returned | Factory/control-plane repository. Nine open issues titled “Daily SaaS Factory” were returned by the open-issue search. README says this repository coordinates work; it does not prove a live autonomous runtime. | **NOT TESTED** — open issues need triage; no runtime checks executed. |
 | [GitHub-SEO-Spider-Web-](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | `943a5e08a8334c2e88ebcb001b4dd71a3ea8c06a` · 2026-12-13 23:34:24 | 0 | 0 | No status contexts returned | Discovery/registry repository. README contains a legacy “13 repos” description; the current live registry contents and relationship edges were not fully audited. | **NOT VERIFIED** — registry completeness and live edges not established. |
 
@@ -38,7 +38,7 @@ All six repositories resolved to owner `TRTT-VOYAGE`, visibility `public`, defau
 - `NOT TESTED` means no applicable build/test/runtime command was run.
 - `NOT VERIFIED` means the claim or registry state lacks sufficient evidence.
 - Empty GitHub status-context arrays are **not** treated as green checks.
-- Open PR search returned zero for each of the six repositories. Open issue search returned zero for five; nine results were returned for DR-DK OS-AI.
+- The initial open-PR search snapshot was superseded by the fresh query in Section 6, which found TheRules PR #185 OPEN. Open issue search returned zero for five repositories and nine results for DR-DK OS-AI.
 
 ## 3. Verified repository roles and declared relationships
 
@@ -76,7 +76,7 @@ These are **documented roles**, not verified live runtime dependencies. No API, 
 
 **T-1/WU-001 status: PARTIAL / NOT TESTED** — baseline evidence collected; full audit acceptance remains open.
 
-**T-1 batch status: IN PROGRESS.** Only one meaningful work unit is assigned; the remaining 99 slots are intentionally unassigned pending evidence-backed task admission.
+**T-1 batch status: IN PROGRESS.** All 100 slots are defined in the batch register. The current evidence-backed status totals are 74 PLANNED, 24 INSPECTED and 2 IMPLEMENTED (NOT TESTED).
 
 
 
