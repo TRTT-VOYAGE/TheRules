@@ -54,6 +54,18 @@ The publishing pipeline prioritizes original, useful CRM news and guides: CRM fu
 ### 04 · 1,000,000-trigger execution discipline
 Every trigger needs a stable ID, scope, owning repository, dependency, status and evidence link. Use **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNER** honestly. Do not invent numbering allocations or mark a trigger complete because a plan or README exists. AI prepares scoped feature branches and PRs; the Owner reviews and merges. No direct default-branch changes, self-merge, secret exposure or paid commitments.
 
+### ZERO-COST EXECUTION — NO GITHUB ACTIONS
+
+**OWNER RULE: ZERO COST · GITHUB ACTIONS PROHIBITED**
+
+- Do not create, add, edit, enable, dispatch, rerun, or intentionally trigger any GitHub Actions workflow.
+- Do not use paid runners, paid APIs, paid automation, or paid deployment services.
+- Prefer offline/local checks, static review, GitHub diff inspection, and manual read-back.
+- A Pull Request must not be opened when an existing workflow could run from its `pull_request` event. A README statement does not disable GitHub Actions; workflow triggers must be separately disabled through an Owner-approved change before such a PR is considered.
+- Report verification honestly as PASS, FAIL, NOT TESTED, NOT VERIFIED, or BLOCKED. Never claim that zero cost is guaranteed by GitHub account billing settings.
+
+This rule overrides earlier GitOps instructions that assumed CI workflows or automated runners. Owner review and merge authority remain unchanged.
+
 ### 06 · 104-Repository Spider Web — one merge authority
 
 TheRules is the only merge-authorized repository under the current programme rule. The other repositories remain independent and read-only for fleet audits until the Owner explicitly changes that boundary. One GitHub PR cannot span multiple repositories.
