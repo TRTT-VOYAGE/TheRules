@@ -120,7 +120,7 @@ The consolidated PR may be presented as ready only when:
 - WU-023–WU-026: **IMPLEMENTED** as documentation contracts; their runtime behavior remains **NOT TESTED**.
 - Six mandatory repository baseline: **REFRESHED**. Publishing Website has a Vercel status failure; the other five default-branch commits have empty status contexts and are **NOT VERIFIED**.
 - DR-DK OS-AI AGENTS.md says 100,000 triggers while TheRules' current protocol and README say 1,000,000; this is recorded as a cross-repository governance discrepancy. OS-AI remains read-only and needs a separate Owner-authorized PR.
-- WU-061–WU-080: **BLOCKED** by explicit upstream dependencies WU-029, WU-032, WU-038, WU-040, WU-043 and WU-046. The audit is documented; no downstream acceptance is claimed.
+- WU-061–WU-080: **PREREQUISITE GATE CLEARED; DOWNSTREAM UNITS NOT STARTED**. WU-029, WU-032, WU-038, WU-040, WU-043 and WU-046 have passing offline reference-model tests. The downstream twenty units remain PLANNED; no acceptance or capacity claim is made.
 - One consolidated Master PR: **OPEN** as PR #185; not merged.
 - One-million Programme Trigger execution, registry runtime and capacity: **NOT VERIFIED / NOT IMPLEMENTED**.
 - No new GitHub Actions, production runtime, deployment, external publication or paid dependency was introduced.
@@ -136,7 +136,7 @@ The current T-0 Owner Trigger batch contains 100 Child Work Unit slots. The dedi
 - [Schema boundary remediation for WU-015 and WU-017](T0-WU-015-017-SCHEMA-RANGE-REMEDIATION-2026-12-14.md)
 - [WU-061–WU-080 dependency gate audit](T61-T80-DEPENDENCY-GATE-AUDIT-2026-12-14.md)
 
-**Current register state:** 14 IMPLEMENTED; 12 TESTED; 0 BLOCKED; 74 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. The batch remains IN PROGRESS. The 100 slots are not 100 completed outcomes.
+**Current register state:** 13 IMPLEMENTED; 32 TESTED; 0 BLOCKED; 55 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. The batch remains IN PROGRESS. The 100 slots are not 100 completed outcomes.
 
 The older T-numbered records in Sections 12–71 are preserved for historical traceability. They were written under an earlier sequence interpretation and must not be used to replace, renumber or inflate the current T-0/WU child register. The current canonical hierarchy is defined in Section 4 and in the Owner batch protocol.
 
