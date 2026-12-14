@@ -58,7 +58,7 @@ No live pipeline, content ingestion, translation service, scheduler, webhook, pu
 
 ## 6. Status
 
-**IMPLEMENTED — LOCAL VALIDATION PASS; GITHUB READ-BACK PENDING.**
+**IMPLEMENTED — LOCAL VALIDATION PASS; GITHUB READ-BACK INSPECTED; POST-UPLOAD EXECUTION NOT TESTED.**
 
 T-4 depends on the T-3 contract. T-3's original scope document remains historical specification; this implementation advances the contract artifacts but does not claim a running pipeline.
 
