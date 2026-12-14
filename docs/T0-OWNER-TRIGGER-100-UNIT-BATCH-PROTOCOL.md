@@ -1,6 +1,7 @@
 # T-0 Owner Trigger — 100 Child Work Unit Batch Protocol
 
-**Status:** T-0 PREPARATION · PR REVIEW REQUIRED
+**Status:** T-0 GOVERNANCE BLUEPRINT MERGED · 100 CHILD OUTCOMES NOT VERIFIED
+**Merged PR:** [#181](https://github.com/TRTT-VOYAGE/TheRules/pull/181) · **Merge commit:** `cd6d8e1100e75638e0837e158986405a6135af70`
 **Owner:** Abu Taher
 **Effective clarification:** 2026-12-14
 **Governance repository:** `TRTT-VOYAGE/TheRules`
@@ -107,8 +108,9 @@ T-0 may be marked **PREPARATION COMPLETE** only when:
 
 ## 8. Current status
 
-- Trigger model: **DEFINED IN THIS PROPOSAL; OWNER REVIEW REQUIRED**
-- T-0 batch: **AUTHORIZED BY OWNER**
+- Trigger model: **DEFINED AND MERGED IN PR #181**
+- T-0 governance blueprint: **MERGED** (merge commit `cd6d8e1100e75638e0837e158986405a6135af70`)
+- T-0 batch: **AUTHORIZED BY OWNER; governance blueprint merged**
 - 100 child outcomes completed: **NOT VERIFIED**
 - 104-repository inventory reconciled: **NOT VERIFIED**
 - GitOps controller implemented: **NOT STARTED**
