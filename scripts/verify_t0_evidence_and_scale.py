@@ -156,19 +156,32 @@ def partition_for(sequence: int, partitions: int) -> int:
 
 
 def synthetic_profile(size: int, partitions: int = 16) -> dict:
+    import tracemalloc
+
     counts = [0] * partitions
     digest = hashlib.sha256()
+    serialized_bytes = 0
+    tracemalloc.start()
     started = time.perf_counter()
     for sequence in range(1, size + 1):
         partition = partition_for(sequence, partitions)
         counts[partition] += 1
-        digest.update(f"PT-{sequence:06d}\n".encode("ascii"))
+        record = json.dumps({"id": f"PT-{sequence:06d}", "partition": partition},
+                            sort_keys=True, separators=(",", ":")) + "\n"
+        encoded = record.encode("ascii")
+        serialized_bytes += len(encoded)
+        digest.update(encoded)
+    elapsed = time.perf_counter() - started
+    _, peak_memory_bytes = tracemalloc.get_traced_memory()
+    tracemalloc.stop()
     return {
         "records": size,
         "partitions": partitions,
         "partition_counts": counts,
         "sha256": digest.hexdigest(),
-        "elapsed_seconds": round(time.perf_counter() - started, 6),
+        "elapsed_seconds": round(elapsed, 6),
+        "peak_memory_bytes": peak_memory_bytes,
+        "serialized_bytes": serialized_bytes,
         "storage_mode": "streaming synthetic reference; no persistent store",
     }
 
@@ -236,14 +249,23 @@ def backup_restore_model(snapshot: dict) -> dict:
 
 def capacity_release_gate(manifest: dict) -> tuple[bool, list[str]]:
     required = ("environment", "commit_sha", "dataset_records", "runs",
-                "python_version", "measured_fields", "soak_evidence")
+                "python_version", "measured_fields", "soak_evidence",
+                "results", "limitations")
     missing = [key for key in required if not manifest.get(key)]
-    if manifest.get("dataset_records", 0) < 100_000:
+    if not re.fullmatch(r"[0-9a-f]{40}", manifest.get("commit_sha", "")):
+        missing.append("valid_commit_sha")
+    if not isinstance(manifest.get("dataset_records"), int) or manifest.get("dataset_records", 0) < 100_000:
         missing.append("dataset_records>=100000")
-    if manifest.get("runs", 0) < 3:
+    if not isinstance(manifest.get("runs"), int) or manifest.get("runs", 0) < 3:
         missing.append("runs>=3")
-    if not {"elapsed_seconds", "peak_memory_bytes", "serialized_bytes"}.issubset(set(manifest.get("measured_fields", []))):
+    fields = {"elapsed_seconds", "peak_memory_bytes", "serialized_bytes"}
+    if not fields.issubset(set(manifest.get("measured_fields", []))):
         missing.append("complete_measured_fields")
+    results = manifest.get("results", {})
+    if not all(isinstance(results.get(key), (int, float)) and results[key] >= 0 for key in fields):
+        missing.append("measured_results")
+    if not isinstance(manifest.get("limitations"), list) or not manifest["limitations"]:
+        missing.append("limitations")
     return not missing, sorted(set(missing))
 
 
@@ -326,7 +348,7 @@ class EvidenceScaleTests(unittest.TestCase):
             portfolio_metrics(["PT-000001","PT-000001"], ["T-0"], ["T-0/WU-001"])
 
     def test_synthetic_profiles_and_partition_counts(self):
-        for size in (100, 1_000, 10_000):
+        for size in (100, 1_000, 10_000, 100_000, 1_000_000):
             profile = synthetic_profile(size)
             self.assertEqual(profile["records"], size)
             self.assertEqual(sum(profile["partition_counts"]), size)
@@ -362,7 +384,9 @@ class EvidenceScaleTests(unittest.TestCase):
         self.assertFalse(capacity_release_gate({})[0])
         manifest = {"environment":"local","commit_sha":"a"*40,"dataset_records":100_000,"runs":3,
                     "python_version":"3.13","measured_fields":["elapsed_seconds","peak_memory_bytes","serialized_bytes"],
-                    "soak_evidence":"docs/soak.md"}
+                    "soak_evidence":"https://github.com/acme/app/blob/main/docs/soak.md",
+                    "results":{"elapsed_seconds":1.0,"peak_memory_bytes":1024,"serialized_bytes":2048},
+                    "limitations":["synthetic process-local profile only"]}
         self.assertTrue(capacity_release_gate(manifest)[0])
 
 
