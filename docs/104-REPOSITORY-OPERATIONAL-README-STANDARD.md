@@ -85,3 +85,46 @@ The 104-repository inventory is a collection of distinct projects, not a pool of
 - **Independent change control:** each repository gets its own inspection, least-privilege authorization, focused branch/PR, checks and Owner review. A central README standard or central service is not cross-repository write permission.
 
 **Principle:** 104 repositories, 104 distinct identities, shared intelligence through explicit interfaces — no forced ownership or blanket consolidation.
+
+## 12. Batch README audit — GitOps-style baseline (2026-12-14)
+
+### 12.1 Scope and evidence
+A fresh GitHub repository search for `user:TRTT-VOYAGE fork:false` returned 104 non-fork repositories in this dated snapshot: 89 public and 15 private. All 89 public repository README paths were checked. Eighty-eight returned readable README content; `TRTT-VOYAGE/trtt-news-bot` returned GitHub API 404 because the repository is empty. Private repositories were not content-inspected.
+
+A static content pass over the 88 readable README files found:
+- README content was retrievable for all 88.
+- Each readable README contained image markup with a non-empty Markdown alt-text or HTML alt attribute according to the static pattern check.
+- Diamond/Falcon references and Quick Start/documentation signals varied across repositories. This is expected to require project-specific interpretation, not a blanket failure or instruction to make every README identical.
+- The pass did not render images, resolve every image URL, compare image bytes or visual appearance, validate every link, verify code examples, assess project activity, or test runtime/deployment.
+
+### 12.2 GitOps operating model
+Treat the repository inventory and README audit as versioned desired-state evidence:
+1. **Inventory:** capture repository full name, visibility, default branch, archived/fork state, README path, fetched blob SHA and audit timestamp.
+2. **Observe:** read repository content only; never infer missing content or treat a failed fetch as an empty README without confirming the API response.
+3. **Evaluate:** apply shared baseline checks plus repository-role-specific checks. Report findings per repository; do not flatten distinct identities into one template.
+4. **Diff:** compare each observation with the previous recorded snapshot and show additions, removals, changed blob SHAs, missing files and inaccessible repositories.
+5. **Plan:** produce a proposed remediation manifest with exact repository, path, reason, preservation notes and intended diff. No write operation is implied by a finding.
+6. **Approve:** require explicit Owner authorization for each target repository or a clearly bounded batch authorization that names all targets, allowed paths and permitted change classes.
+7. **Apply:** only after approval, create repository-specific feature branches and PRs. Never write directly to default branches or auto-merge.
+8. **Verify:** re-fetch changed files and record PR, commit/blob SHAs, checks and Owner merge status. A proposed, committed, merged or visually unverified change must not be reported as fully verified.
+
+### 12.3 Preservation and identity gates
+- Existing Diamond artwork and its source reference are protected. A static text scan is not proof of visual preservation; before any image-affecting edit, inspect the actual source reference and compare rendered output.
+- Falcon = Face; Diamond = Heart remains the shared identity relationship where applicable. Do not force every repository to repeat both terms or use identical hero artwork.
+- Preserve repository-specific purpose, naming, content, history, links and technical role.
+- A missing Quick Start is a review signal only; it is not automatically a defect for a documentation-only, archive, directory or policy repository.
+- Keep alt text meaningful and verify that referenced images actually load; markup presence alone is insufficient.
+- Keep status claims evidence-backed. Do not turn planned, scaffolded, untested or inactive work into a PASS claim.
+
+### 12.4 Batch execution boundary
+This audit is a read-only baseline, not a mass README rewrite. It does not create branches, commits, PRs or workflow runs in the 88 repositories. This PR changes TheRules only. The other repositories remain read-only until the Owner explicitly authorizes a bounded remediation batch. The 15 private repositories remain outside this public-content audit.
+
+### 12.5 Current result
+- Public inventory: 89 repositories.
+- Readable README files: 88.
+- Empty public repository with no readable README: 1 (`TRTT-VOYAGE/trtt-news-bot`).
+- Private repositories content-inspected: 0 of 15.
+- Cross-repository README writes: 0.
+- Image rendering / visual Diamond-preservation verification: NOT TESTED.
+- Link validity, project health, runtime and deployment: NOT TESTED.
+
