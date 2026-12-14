@@ -1021,3 +1021,17 @@ T-30 reconciles canonical Archive entries #122–#127 against live GitHub reposi
 **T-60 STATUS: BLOCKED — OWNER MUST APPROVE AN UPDATED CANONICAL INVENTORY BEFORE MORE TARGETS CAN BE AUDITED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 72. T-61–T-80 Child Work Units — Dependency Gate Audit
+
+- [T-61–T-80 dependency gate audit](T61-T80-DEPENDENCY-GATE-AUDIT-2026-12-14.md)
+- Scope reconciled to the canonical Child Work Unit register: WU-061–WU-070 (evidence, observability and reconciliation) and WU-071–WU-080 (scale, reliability and recovery).
+- **BLOCKED:** explicit prerequisites remain PLANNED: WU-029, WU-032, WU-038, WU-040, WU-043 and WU-046. WU-025 is IMPLEMENTED but NOT TESTED.
+- WU-011 is TESTED and WU-010 is IMPLEMENTED; these do not clear the remaining dependency gates.
+- No Child Work Unit status was promoted. The canonical register remains unchanged pending prerequisite completion and evidence.
+- No synthetic test, capacity, runtime, integration, Actions or production result is claimed.
+- Additive report only on the existing PR branch. No other repository was modified; no merge, deployment, publication, branch deletion or force-push occurred.
+
+**T-61–T-80 STATUS: BLOCKED BY EXPLICIT REGISTER DEPENDENCIES; EXECUTE PREREQUISITES BEFORE ACCEPTANCE.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
