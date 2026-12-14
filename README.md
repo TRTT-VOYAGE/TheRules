@@ -62,7 +62,7 @@ TheRules is the only merge-authorized repository under the current programme rul
 <img src="assets/brand/104-repository-spider-web.svg" alt="104 repository spider web: TheRules single merge-authorized control plane, six responsibility hubs, independent read-only repository fleet and evidence gates" width="100%">
 </div>
 
-[Open the 104-Repository Spider Web Execution Contract](docs/104-REPOSITORY-SPIDER-WEB-EXECUTION-CONTRACT.md) · [Existing Six-Hub Blueprint](docs/104-REPOSITORY-SIX-HUB-GITOPS-BLUEPRINT.md)
+[Open the 104-Repository Spider Web Execution Contract](docs/104-REPOSITORY-SPIDER-WEB-EXECUTION-CONTRACT.md) · [Existing Six-Hub Blueprint](docs/104-REPOSITORY-SIX-HUB-GITOPS-BLUEPRINT.md) · [Owner Directive History](docs/archive/OWNER-DIRECTIVE-HISTORY.md)
 
 ### 05 · Permanent memory through two 1M README diagrams
 
