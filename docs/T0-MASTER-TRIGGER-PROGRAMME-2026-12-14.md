@@ -193,7 +193,7 @@ The Owner issued `T-4` as the next Child Trigger, implementing the machine-reada
 - [Offline validator](../scripts/validate_content_work_item.py)
 - Bounded outcome: implement the content work-item schema, positive/negative fixtures and a reproducible offline validator.
 - Local evidence: **PASS** — schema checked as Draft 2020-12; 7 fixture cases produced the expected outcomes (2 valid, 5 rejected).
-- Current gate: **GITHUB READ-BACK PENDING**. Files must be fetched back from GitHub and inspected before T-4 can be called PR-READY.
+- GitHub read-back: schema, fixtures, validator and T-4 record were fetched back and inspected. Re-running the validator against the exact fetched-back bytes remains **NOT TESTED**.
 - The validator requires Python 3 and `jsonschema` 4.x. No dependency installation or paid service is performed by this PR.
 - No live pipeline, scheduler, webhook, database, publication integration or production runtime is implemented. No content is published.
 - T-4 is one Child Trigger; it is not a parent batch and does not advance any million-scale calculation.
