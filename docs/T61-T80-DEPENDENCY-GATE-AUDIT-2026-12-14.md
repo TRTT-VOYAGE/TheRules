@@ -80,3 +80,16 @@ These are prerequisites already named by the Owner's register, not permission to
 **WU-061–WU-080 STATUS: PREREQUISITE GATE CLEARED; DOWNSTREAM IMPLEMENTATION AND ACCEPTANCE NOT YET STARTED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## PR-head validation addendum — 2026-12-14
+
+**Audited PR head:** `e9e06e5865e4f118a505fd9b13152526a5b51a4d`
+
+- `scripts/validate_trigger_registry_index.py --index registry/triggers-registry-index.json --test`: **8/8 tests PASS**. The index contains 100 contiguous, non-overlapping descriptors covering numeric IDs 1–1,000,000.
+- `scripts/verify_t0_evidence_and_scale.py`: **17/17 offline reference-model tests PASS**.
+- Repository Quality workflow [49384125397](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/49384125397) completed successfully, including both new test commands, dependency audit and `git diff --check`.
+- The registry directory currently contains the index only. Physical shard record files are intentionally absent; no placeholder or fabricated Trigger records were added.
+- The six-digit/seven-digit boundary inconsistency is corrected in the index policy and the Cosmic Falcon/Diamond blueprint.
+
+**Interpretation boundary:** these results validate the index map and offline/process-local reference models only. They do not prove physical shard contents, distributed coordination, production runtime, backup automation, live Trigger execution, one-million-record production capacity or a long-duration soak. The canonical child register remains unchanged: WU-061–WU-080 are still **PLANNED** until each unit has its own accepted outcome and evidence.
+
