@@ -2,6 +2,10 @@
 
 **Principle:** Less prose. More verified visuals and usable code.
 
+## Visual concept
+
+![TRTT Voyage Diamond README layout concept](assets/trtt-diamond-readme-layout-concept.svg)
+
 ## README layout
 1. Project name and one-line purpose.
 2. Project-specific SVG showing real architecture, workflow or product capabilities.
