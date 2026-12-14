@@ -1,11 +1,11 @@
 # T-1 — Mandatory Six-Repository Baseline Audit
 
-**Batch:** `T-1`  
-**Owner:** Abu Taher  
-**Audit date:** 2026-12-14 (UTC)  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Scope:** Read-only baseline inspection of the six mandatory public repositories.  
-**Write boundary:** This report is the only proposed change in TheRules. The other five repositories were inspected read-only.  
+**Batch:** `T-1`
+**Owner:** Abu Taher
+**Audit date:** 2026-12-14 (UTC)
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Scope:** Read-only baseline inspection of the six mandatory public repositories.
+**Write boundary:** This report is the only proposed change in TheRules. The other five repositories were inspected read-only.
 **Evidence rule:** A missing status check is not a pass. A README claim is not runtime proof.
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
