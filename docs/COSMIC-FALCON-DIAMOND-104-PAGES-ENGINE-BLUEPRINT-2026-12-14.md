@@ -337,13 +337,13 @@ The public counter remains `Verified: V / Target: 1,000,000`. V is computed only
 
 ## 12. Spider Web — Cosmic Relationship & Dependency Network Layer
 
-**Architecture decision:** Spider Web is a separate, optional Network Visualization Module surrounding the Diamond Heart. It is not a second Engine, a Trigger executor, a scheduler, a registry, or a source of truth. It visualizes verified relationships between records and system components. The Logical Trigger Registry and its index remain authoritative.
+**Architecture decision:** Spider Web is a separate, optional Network Visualization Module surrounding the Diamond Heart. It is not a second Engine, a Trigger executor, a scheduler, a registry, or a source of truth. It visualizes verified relationships between records and system components, including the Blog surface and its separately namespaced Blog Triggers. GitHub is the canonical versioned source for design, content and implementation artifacts; the Registry is authoritative for Trigger identity, routing, status, dependencies and evidence. Vercel and any Blog host are replaceable delivery surfaces, never the source of truth.
 
 ### 12.1 Three-part identity architecture
 
 - **FALCON = FACE:** public identity, brand presence and visitor-facing entry.
 - **DIAMOND = HEART:** central Cosmic Engine, entrance interaction and bounded motion system.
-- **SPIDER WEB = NETWORK:** relationship map for Pages, Trigger records, registry shards, modules, dependencies and evidence.
+- **SPIDER WEB = NETWORK:** relationship map for Pages, the Blog surface, Engine and Blog Trigger records, registry namespaces/shards, shared design tokens, modules, dependencies, hosts and evidence.
 
 The Web surrounds or radiates from the Diamond; it must not obscure the Diamond, replace the Falcon identity, or block the Page's content and navigation.
 
@@ -363,16 +363,26 @@ The Web surrounds or radiates from the Diamond; it must not obscure the Diamond,
                               |
           +-------------------+-------------------+
           |                   |                   |
-      PAGE NODES          TRIGGER NODES       EVIDENCE NODES
-      up to 104           T-######            Commit / PR / Test
-          |                   |                   |
-          +------------- REGISTRY ----------------+
-                         INDEX
+      PAGE NODES          BLOG NODE          ENGINE TRIGGERS
+      up to 104        shared Falcon +       T-######
+          |            Diamond + Tokens           |
+          |                  |                    |
+          +---------- BLOG TRIGGERS ---------------+
+                     T-BLOG-######
                            |
-                    100 ID-RANGE SHARDS
+                 REGISTRY NAMESPACE CATALOG
+                    /                 \\
+          ENGINE INDEX             BLOG INDEX
+              |                       |
+        ENGINE SHARDS             BLOG SHARDS
+              \                       /
+               +---- EVIDENCE NODES -+
+                     Commit / PR / Test
 
+   Replaceable host adapter: Vercel / Blog host (not authoritative)
    Typed edges: depends_on | belongs_to | stored_in | evidenced_by
-                loads | integrates_with | blocks
+                loads | integrates_with | blocks | uses_tokens
+                hosted_by | publishes_from
 ```
 
 This is a conceptual relationship diagram, not a live topology or claim that all 104 Pages, one million Triggers, or every dependency currently exist.
@@ -384,6 +394,8 @@ This is a conceptual relationship diagram, not a live topology or claim that all
 | Diamond core | Central Engine identity | Approved engine release metadata |
 | Falcon node | Public identity / Page shell | Approved Page configuration |
 | Page node | One Page adapter and its stable Page ID | Verified Page inventory record |
+| Blog node | The editorial/publishing surface, using the shared Falcon, Diamond and Family Diamond tokens | Versioned Blog design/content source in GitHub plus its Registry references; host status is separate |
+| Blog Trigger node | One exact `T-BLOG-######` Blog work-unit ID | Dedicated Blog Registry namespace index plus exact Blog shard record |
 | Trigger node | One exact Trigger ID | Registry index route plus exact shard record |
 | Shard node | One physical ID-range file | Registry index descriptor and file integrity check |
 | Module node | A named Engine module | Versioned module manifest |
@@ -391,25 +403,27 @@ This is a conceptual relationship diagram, not a live topology or claim that all
 | Dependency edge | A typed relationship between two known nodes | Explicit dependency field or verified integration evidence |
 | Unknown / broken edge | Missing, stale, invalid or unverified relation | Failed or absent validation result |
 
-Allowed edge types must be explicit and typed: `depends_on`, `belongs_to`, `stored_in`, `evidenced_by`, `loads`, `integrates_with`, and `blocks`. A visual proximity or line must never be interpreted as a dependency unless the source record declares that edge. The graph must reject self-links where invalid, dangling endpoints, duplicate edges and cycles in dependency classes that require a directed acyclic graph. Cycles in other relationship classes may be shown only when valid under their declared semantics.
+Allowed edge types must be explicit and typed: `depends_on`, `belongs_to`, `stored_in`, `evidenced_by`, `loads`, `integrates_with`, `blocks`, `uses_tokens`, `hosted_by`, and `publishes_from`. `uses_tokens` points to the one canonical Family Diamond token source. `hosted_by` is a replaceable delivery relationship and must never imply that the host owns canonical content or design. A visual proximity or line must never be interpreted as a dependency unless the source record declares that edge. The graph must reject self-links where invalid, dangling endpoints, duplicate edges and cycles in dependency classes that require a directed acyclic graph. Cycles in other relationship classes may be shown only when valid under their declared semantics.
 
 ### 12.4 Registry-driven graph integrity
 
 1. Trigger nodes are admitted only after the registry index resolves the exact ID to one shard and the exact record exists in that shard.
 2. A Page node is admitted only from a verified Page inventory record; a planned Page is labelled PLANNED / NOT VERIFIED.
-3. A Shard node is admitted only from the authoritative index. Shard capacity is not a Trigger count.
-4. An Evidence node must link to the immutable source artifact and carry its evidence type and verification status. A commit by itself does not prove deployment or runtime activity.
-5. Edges must identify their source fields/evidence and freshness. If an endpoint or source becomes invalid, the edge becomes UNKNOWN / BROKEN and is not rendered as a healthy connection.
-6. The graph is a read-only projection. It cannot create registry records, approve Triggers, change lifecycle status, enqueue work, activate execution or modify Page configuration.
+3. The Blog node is admitted from its versioned GitHub design/content source and Registry references. A missing or unavailable host does not invalidate GitHub source records; host availability is shown as a separate delivery status.
+4. A Blog Trigger node is admitted only when its `T-BLOG-######` ID resolves through the dedicated Blog Registry namespace index to one exact Blog shard record. It must never resolve through an Engine `T-######` shard.
+5. A Shard node is admitted only from its authoritative namespace index. Shard capacity is not a Trigger count.
+6. An Evidence node must link to the immutable source artifact and carry its evidence type and verification status. A commit by itself does not prove deployment or runtime activity.
+7. Edges must identify their source fields/evidence and freshness. If an endpoint or source becomes invalid, the edge becomes UNKNOWN / BROKEN and is not rendered as a healthy connection.
+8. The graph is a read-only projection. It cannot create registry records, approve Triggers, change lifecycle status, enqueue work, activate execution or modify Page configuration.
 
 ### 12.5 Visual language and interaction
 
-- Place the Diamond at the visual centre; arrange Page, Module, Registry, Trigger and Evidence clusters around it with restrained orbit/web geometry.
+- Place the Diamond at the visual centre; arrange Page, Blog, Module, Registry, Engine Trigger, Blog Trigger and Evidence clusters around it with restrained orbit/web geometry. The Blog node uses the same Falcon identity, Diamond core and canonical Family Diamond tokens; it is not given a parallel brand or design system.
 - Use distinct line styles for relationship types (for example solid for verified dependency, dashed for planned, dotted for unknown). Colour is supplementary and never the only status cue.
 - Verified, active, paused, blocked, planned and unknown states must include readable text or icon labels. Unknown data is neutral; never render it as green/PASS.
 - Hover, focus or tap on a node opens a compact detail panel: stable ID, display name, Page ID, lifecycle status, relationship type, last-verified timestamp and evidence links where public and authorized.
-- Selecting a Page filters the graph to its verified records and cross-Page dependencies. Selecting a Shard filters by its inclusive ID range. Selecting a Trigger highlights only its declared dependency/evidence neighborhood.
-- Provide search by exact Trigger ID and Page ID, plus keyboard navigation, visible focus, accessible names and a non-visual structured list/table alternative.
+- Selecting a Page filters the graph to its verified records and cross-Page dependencies. Selecting the Blog node filters to Blog design, content, Blog Trigger and host-adapter relationships. Selecting a Shard filters by its inclusive ID range. Selecting an Engine or Blog Trigger highlights only its own namespace and declared dependency/evidence neighborhood.
+- Provide search by exact Engine Trigger ID, Blog Trigger ID and Page ID, plus keyboard navigation, visible focus, accessible names and a non-visual structured list/table alternative.
 - Do not require drag gestures; support tap/click and keyboard selection. Avoid hover-only information.
 
 ### 12.6 Rendering and scale budget
@@ -429,12 +443,31 @@ Allowed edge types must be explicit and typed: `depends_on`, `belongs_to`, `stor
 - Apply the same origin, schema, integrity, version pinning and untrusted-input rules as the Engine. Do not fetch arbitrary URLs from registry records in the browser; resolve links through an allowlisted, validated evidence policy.
 - Provide a text alternative for every essential relationship and status. Maintain keyboard operation, contrast, zoom and screen-reader labels.
 
-### 12.8 Implementation boundary and acceptance gates
+### 12.8 Blog node — one shared identity and design system
+
+- The Blog is a first-class Spider Web node and a presentation/publishing surface connected to the same Falcon Face and Diamond Heart. It does not get a separate brand, parallel design system, competing token file or independent visual identity.
+- Blog design is specified in this Blueprint and consumes the canonical TheRules Family Diamond design system: `docs/design-system/MASTER.md` and `site/assets/design-tokens.json`. Reuse the same colors, typography, spacing, radii, focus, motion, accessibility and status semantics. Blog-specific page layouts and editorial components may differ in composition, but must consume the same tokens and shared design rules.
+- GitHub stores the canonical, versioned Blog design, theme/source, content and release artifacts. The Registry records Blog Trigger IDs, ownership, dependencies, lifecycle status and evidence. A host-side edit that is not committed back to GitHub is not canonical and must not be treated as the source of truth.
+- Vercel is optional. The Blog host is a replaceable delivery adapter. If Vercel or the current Blog host is unavailable, deleted, changed or replaced, canonical source and Registry evidence remain in GitHub; restore/re-host from the versioned source. Host outage may interrupt delivery, but must not destroy canonical design, content or Trigger history.
+- Spider Web renders the Blog node and its declared edges independently of the current host provider. Host availability is a separate status/evidence edge, not the Blog node's identity or source-of-truth status.
+
+### 12.9 Separate Blog Trigger namespace — no Engine double count
+
+- Blog design, Blog page and Blog publishing work may use the dedicated ID form `T-BLOG-######` (six digits, numeric range 000001–999999). Engine Triggers retain the existing `T-######` namespace and their current shard family.
+- Blog Trigger records must live in a dedicated Blog Registry index and separate Blog shard files. Proposed paths: `registry/blog/triggers-blog-index.json` and `registry/blog/shards/blog-shard-000001-010000.json` for the first 10,000-ID shard; add further Blog shards only through a reviewed index update when required. These paths are a blueprint proposal, not files or allocated IDs created by this PR.
+- A Registry namespace catalog must route `engine` and `blog` namespaces to their own index/shard families. A Blog ID must never be routed into an Engine shard; an Engine ID must never be routed into a Blog shard. Validate exact prefixes, numeric bounds, range membership, global uniqueness within each namespace, contiguous shard ranges and evidence references.
+- Keep independent counters: `Engine Triggers` counts only `T-######`; `Blog Triggers` counts only `T-BLOG-######`. Never add Blog records to the Engine counter, never count a Blog Trigger again as an Engine Trigger, and never infer completion from shard capacity. Any programme-level roll-up must show the two namespace totals separately before any explicitly labelled aggregate.
+- Blog Trigger acceptance evidence must point to the GitHub source/PR/commit and relevant tests or approved publishing evidence. Host deployment evidence is a separate field and is not required to preserve source-of-truth identity when a host is unavailable.
+- No Blog Trigger IDs, physical Blog shard files, or Blog runtime integrations are allocated or created by this documentation update.
+
+### 12.10 Implementation boundary and acceptance gates
 
 This section is a design specification only. No Spider Web runtime, graph library, event stream, API, database, node renderer, live relationship feed or Page integration is implemented or activated by this PR.
 
 Before implementation is eligible for a separate Owner-reviewed PR, require:
 - [ ] Versioned graph data contract and schema for node/edge types.
+- [ ] Blog node contract, shared-token consumption and replaceable-host status contract.
+- [ ] Separate Blog Registry namespace/index/shard schema and Engine-vs-Blog counter isolation tests.
 - [ ] Registry-index and shard validation adapter with fail-closed behavior.
 - [ ] Verified Page inventory and public/private visibility policy.
 - [ ] Evidence provenance, freshness and edge invalidation policy.
@@ -444,4 +477,4 @@ Before implementation is eligible for a separate Owner-reviewed PR, require:
 - [ ] Static fallback and graph-data failure tests.
 - [ ] Separate explicit Owner authorization for implementation and any live data integration.
 
-**Final relationship:** Falcon identifies the experience; Diamond powers the central visual Engine; Spider Web maps only evidence-backed relationships. The Registry remains the authority, GitHub remains the proof surface, and the Owner remains the approval authority.
+**Final relationship:** Falcon identifies the experience; Diamond powers the shared visual Engine; the Blog is a first-class surface using the same Falcon, Diamond and Family Diamond tokens; Spider Web maps only evidence-backed relationships. GitHub is the canonical versioned source, the Registry is authoritative for Trigger identity/routing/status/evidence, and Vercel or any Blog host is replaceable delivery infrastructure. Engine and Blog Trigger namespaces remain separate and are never double-counted. The Owner remains the approval authority.
