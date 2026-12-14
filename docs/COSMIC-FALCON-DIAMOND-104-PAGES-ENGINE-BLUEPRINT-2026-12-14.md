@@ -258,3 +258,78 @@ This blueprint is being added to the existing TheRules PR branch only.
 **Final rule:** one engine is the design goal; 104 successful integrations are a separate evidence-backed delivery outcome.
 
 **FALCON VISION. DIAMOND ENGINE. TRUTH IN EVERY CONTRIBUTION.**
+
+
+## 11. One Logical Trigger Registry — 100 Physical Shards
+
+**Owner-approved architecture:** the programme has exactly **one Logical Registry**, implemented as a small authoritative index plus **100 physical JSON shards**. The index is the sole entry point and authority for locating records. Sharding is a storage layout; it does not create 100 independent registries.
+
+- Logical Registry: **1** — `registry/triggers-registry-index.json`.
+- Physical storage: **100** ID-range shard files, each with a maximum capacity of 10,000 records.
+- Global ID space: `T-000001` through `T-1000000`; every Trigger has exactly one globally unique, permanent ID. IDs are never recycled, including after ARCHIVED.
+- Canonical shard routing is by inclusive, non-overlapping ID range. Every record also carries a stable `page_id`; Page is a required ownership/scope and query dimension, not a competing second shard layout. This preserves one deterministic location for every ID while supporting all 104 Page adapters.
+- Index entries declare each shard's ID range and exact repository path. A record is valid only when the index routes its ID to one shard and that exact record exists in that shard.
+
+### 11.1 Canonical 100-shard map
+
+The index enumerates all 100 ranges. The naming pattern is:
+
+```text
+registry/triggers-registry-index.json
+registry/shards/triggers-shard-000001-010000.json
+registry/shards/triggers-shard-010001-020000.json
+...
+registry/shards/triggers-shard-990001-1000000.json
+```
+
+Each range is inclusive, contains at most 10,000 records, and has no overlap or gap. The index is the routing map; no one-million-record monolithic JSON file is created. The initial index contains shard descriptors only—not fabricated Trigger records or placeholder IDs.
+
+### 11.2 Registry existence and lookup rules
+
+1. **Registry-তে নেই = Trigger নেই.**
+2. **Index-এ নেই = Trigger নেই.**
+3. Resolve a requested ID through exactly one indexed range, then require the exact ID record in that shard. A range match alone does not create a Trigger.
+4. Missing index entry, missing shard, missing record, duplicate ID, overlapping ranges, invalid schema or checksum mismatch fails closed: the record is NOT VALID / NOT VERIFIED and cannot execute.
+5. A Page filter never overrides global ID uniqueness. The record's `page_id` must match an authorized Page identity; unknown or unauthorized Page IDs are rejected.
+6. No placeholder records are created to make a count look complete. Empty shard files may be introduced only as explicit storage artifacts with zero records and must not increment any Trigger count.
+
+### 11.3 Minimum record contract
+
+Every real record must include at least: `id`, `name`, `page_id`, `status`, `evidence_link`, `owner`, `created_at`, and `updated_at`. IDs follow `T-######` (six digits; the final upper bound is `T-1000000`). Additional schema-version, dependency, priority, acceptance-criteria, commit-SHA, test-evidence, deployment-evidence, and audit metadata are defined in the governance contract. Records are sorted by numeric ID within each shard.
+
+### 11.4 Lifecycle, approval and evidence gates
+
+The lifecycle is `DRAFT → REVIEW → APPROVED → ACTIVE → PAUSED → ARCHIVED`, with only `ACTIVE` eligible to run. **Only Abu Taher as Owner can approve. AI can draft, validate and propose; AI cannot approve or activate.** An APPROVED record is not automatically ACTIVE: activation is a separate Owner-authorized action, subject to concurrency and daily limits.
+
+A GitHub commit link is required implementation provenance, but a commit alone is not sufficient proof of a live Trigger. ACTIVE/verified claims also require the applicable acceptance/test evidence and, where live execution is claimed, deployment/runtime evidence. Draft registry records may have stable IDs without being implemented or countable. Missing implementation commit means the Trigger is not eligible for ACTIVE or Verified status.
+
+### 11.5 Queue, scheduler and recovery constraints (design only)
+
+- Execution concurrency ceiling: **10** simultaneously running Triggers. This is separate from queue capacity.
+- Queue order: priority first, FIFO within the same priority; starvation prevention and bounded queue capacity must be specified before implementation. When the configured queue is full, a new proposal remains DRAFT and is not silently dropped or activated.
+- The Owner's daily review window is **20:00 Italy local time (Europe/Rome)**. This is a review window, not unattended approval or automatic activation.
+- Scheduler design ceiling: prepare/release no more than **100 Owner-approved activations per calendar day**. Fourteen days at the ceiling yields a theoretical maximum of 1,400, not a delivery guarantee.
+- A broken Trigger transitions to PAUSED and requires diagnosis, fresh evidence and Owner re-approval before it can return to an eligible queue state. No automatic PAUSED-to-ACTIVE transition.
+- If the Diamond Engine fails, the Falcon Face becomes a static fallback and the Page remains navigable. Registry backups are planned daily GitHub snapshots with restore/integrity checks; this PR does not configure a running backup job.
+
+### 11.6 Scale roadmap and truthful counter
+
+| Phase | Programme target | Interpretation |
+|---|---:|---|
+| 1 | 100 | Owner-reported DONE; independently verified count remains NOT VERIFIED until all 100 unique records and evidence are checked. |
+| 2 | 1,400 | NEXT; theoretical 14-day ceiling at 100/day, subject to Owner approval and actual evidence. |
+| 3 | 10,000 | Target distributed across up to 104 Pages; allocation is evidence/inventory-driven. 104 × 100 equals 10,400, not 10,000. |
+| 4 | 100,000 | Queue, scheduler, recovery and scale validation target; not implemented. |
+| 5 | 1,000,000 | Long-range target only; not a completion claim. |
+
+The public counter remains `Verified: V / Target: 1,000,000`. V is computed only from unique, valid, evidence-complete records. The Owner-reported Phase 1 figure must not be rendered as Verified 100 until the registry and evidence audit passes. Never infer completion from IDs reserved, shard capacity, commits alone, PR counts, or visual nodes.
+
+### 11.7 Atomicity, integrity, backup and security
+
+- Treat the index plus referenced shard set as one logical registry release. Index and shard changes must land together in one reviewed commit; readers reject partial/inconsistent releases.
+- Validate JSON schema version, exact shard path, ID-range membership, global uniqueness, no range overlap/gap, record ordering, required fields and integrity hashes before accepting a release.
+- Keep an append-only audit trail for status/ownership/evidence changes. Preserve historical IDs and evidence references; do not rewrite history to inflate counts.
+- Backups must be restorable and verified, not merely present. Public repository content must contain no tokens, credentials, personal secrets or private Page metadata.
+- Registry/shard files are data definitions only. No queue worker, scheduler, runtime activation, automation, workflow, backup job or engine execution is implemented or enabled by this PR.
+
+**Implementation boundary:** this PR documents the architecture and adds the registry index map only. The 100 shard record files are not populated with fake entries; the engine, queue, scheduler, backup automation and live Trigger execution remain NOT IMPLEMENTED / NOT ACTIVE. Owner review and merge are required.
