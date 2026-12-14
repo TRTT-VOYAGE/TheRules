@@ -464,3 +464,20 @@ T-19 continues the canonical historical repository inventory after T-18, reconci
 **T-19 STATUS: IMPLEMENTED — 6/6 HISTORICAL REPOSITORY IDENTITIES AND CORE METADATA RECONCILED; OPEN PR LISTS EMPTY; ISSUE LISTS EMPTY WITH ISSUE TRACKING DISABLED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED; FOUR RIGHTS-REVIEW ITEMS BLOCKED PENDING CLARIFICATION.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 31. T-20 Child Trigger — Repository Passport Reconciliation · Batch 13
+
+T-20 continues the canonical historical repository inventory after T-19, reconciling entries #62–#67 against live GitHub repository metadata. All six target repositories remained read-only.
+
+- [T-20 Batch 13 verification record](T20-REPOSITORY-PASSPORT-BATCH-13-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; entries #62–#67 at lines 1082–1087.
+- Identity/core metadata: **PASS — 6/6 exact repository names and owner; all public, `archived=false`, `fork=true`; six distinct repository IDs; API-reported parent, default branch and branch HEAD SHA captured.**
+- Open PR endpoints returned **0 open PRs for each repository**. Issue endpoints returned empty lists, but issue tracking is disabled on all six repositories; this does not prove absence of untracked or historical work.
+- Commit status endpoints returned empty status-context lists for all six default-branch HEADs. Empty contexts are not PASS; CI evidence is **NOT VERIFIED**.
+- Licence API metadata captured: no licence object, MIT, Apache-2.0, NOASSERTION, MIT, NOASSERTION. Repository-level metadata only; file-level provenance, notices, dependency licences, compatibility and intended-use rights remain **NOT TESTED / NOT VERIFIED**. Reuse of datasharing, DefinitelyTyped and developer-roadmap is **BLOCKED** pending rights clarification.
+- Source-tree, dependency, security, workflow, tests, build, runtime, deployment and operational-health reviews remain **NOT TESTED**.
+- Only TheRules files are added to the existing consolidated PR branch. All six inventory targets remained read-only; no source or assets were copied or modified.
+
+**T-20 STATUS: IMPLEMENTED — 6/6 HISTORICAL REPOSITORY IDENTITIES AND CORE GITHUB METADATA RECONCILED; OPEN PR LISTS EMPTY; ISSUE TRACKING DISABLED ON ALL SIX; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED; THREE RIGHTS-REVIEW ITEMS BLOCKED PENDING CLARIFICATION.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
