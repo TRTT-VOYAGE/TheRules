@@ -481,3 +481,163 @@ T-20 continues the canonical historical repository inventory after T-19, reconci
 **T-20 STATUS: IMPLEMENTED — 6/6 HISTORICAL REPOSITORY IDENTITIES AND CORE GITHUB METADATA RECONCILED; OPEN PR LISTS EMPTY; ISSUE TRACKING DISABLED ON ALL SIX; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED; THREE RIGHTS-REVIEW ITEMS BLOCKED PENDING CLARIFICATION.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 32. T-21 Child Trigger — Repository Passport Reconciliation · Batch 14
+
+T-21 reconciles canonical Archive entries #68–#73 against live GitHub repository metadata. All target repositories remained read-only. DK-IDEAS-GODOWN is private; metadata only. No private content read.
+
+- [T-21 Batch 14 verification record](T21-REPOSITORY-PASSPORT-BATCH-14-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #68–#73.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-21 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 33. T-22 Child Trigger — Repository Passport Reconciliation · Batch 15
+
+T-22 reconciles canonical Archive entries #74–#79 against live GitHub repository metadata. All target repositories remained read-only. DR-DK-SAAS-NEW is a public non-fork; issue tracking enabled, endpoint empty.
+
+- [T-22 Batch 15 verification record](T22-REPOSITORY-PASSPORT-BATCH-15-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #74–#79.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-22 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 34. T-23 Child Trigger — Repository Passport Reconciliation · Batch 16
+
+T-23 reconciles canonical Archive entries #80–#85 against live GitHub repository metadata. All target repositories remained read-only. DR-DK-SOVEREIGN-AI-OS has 9 open issues; left untouched.
+
+- [T-23 Batch 16 verification record](T23-REPOSITORY-PASSPORT-BATCH-16-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #80–#85.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **9**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-23 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 9 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 35. T-24 Child Trigger — Repository Passport Reconciliation · Batch 17
+
+T-24 reconciles canonical Archive entries #86–#91 against live GitHub repository metadata. All target repositories remained read-only. financial-services was metadata-only; no financial/customer/market data or source inspected.
+
+- [T-24 Batch 17 verification record](T24-REPOSITORY-PASSPORT-BATCH-17-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #86–#91.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-24 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 36. T-25 Child Trigger — Repository Passport Reconciliation · Batch 18
+
+T-25 reconciles canonical Archive entries #92–#97 against live GitHub repository metadata. All target repositories remained read-only. No additional scope restriction.
+
+- [T-25 Batch 18 verification record](T25-REPOSITORY-PASSPORT-BATCH-18-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #92–#97.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-25 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 37. T-26 Child Trigger — Repository Passport Reconciliation · Batch 19
+
+T-26 reconciles canonical Archive entries #98–#103 against live GitHub repository metadata. All target repositories remained read-only. genomic-read-matching was metadata-only; no genomic or personal data/source inspected.
+
+- [T-26 Batch 19 verification record](T26-REPOSITORY-PASSPORT-BATCH-19-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #98–#103.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-26 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 38. T-27 Child Trigger — Repository Passport Reconciliation · Batch 20
+
+T-27 reconciles canonical Archive entries #104–#109 against live GitHub repository metadata. All target repositories remained read-only. No additional scope restriction.
+
+- [T-27 Batch 20 verification record](T27-REPOSITORY-PASSPORT-BATCH-20-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #104–#109.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-27 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 39. T-28 Child Trigger — Repository Passport Reconciliation · Batch 21
+
+T-28 reconciles canonical Archive entries #110–#115 against live GitHub repository metadata. All target repositories remained read-only. instagram-agent-skill and IPSender were metadata-only; no connected accounts, personal data or IP operational data accessed.
+
+- [T-28 Batch 21 verification record](T28-REPOSITORY-PASSPORT-BATCH-21-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #110–#115.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-28 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 40. T-29 Child Trigger — Repository Passport Reconciliation · Batch 22
+
+T-29 reconciles canonical Archive entries #116–#121 against live GitHub repository metadata. All target repositories remained read-only. No additional scope restriction.
+
+- [T-29 Batch 22 verification record](T29-REPOSITORY-PASSPORT-BATCH-22-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #116–#121.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-29 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 41. T-30 Child Trigger — Repository Passport Reconciliation · Batch 23
+
+T-30 reconciles canonical Archive entries #122–#127 against live GitHub repository metadata. All target repositories remained read-only. No additional scope restriction.
+
+- [T-30 Batch 23 verification record](T30-REPOSITORY-PASSPORT-BATCH-23-VERIFICATION-2026-12-14.md)
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; source entries #122–#127.
+- Identity/core metadata: **PASS — 6/6 repository IDs, owner/name, visibility, fork state, upstream parent where applicable, default branch and HEAD SHA reconciled.**
+- Open pull requests: **0 for all six targets.** Open issue endpoint count: **0**. Issue-tracking configuration differs by repository; empty endpoints are not evidence of no historical/untracked work.
+- Combined commit status: **NOT VERIFIED — no status contexts for any of the six recorded HEAD commits.**
+- Licence metadata is repository-level only; no file-level provenance, notices, dependency or intended-use rights review was performed. Missing licence objects and NOASSERTION are not licence grants.
+- Source/security/build/runtime/deployment review: **NOT TESTED**. No target repository was changed and no source/assets were copied into TheRules.
+
+**T-30 STATUS: IMPLEMENTED — 6/6 IDENTITY/CORE METADATA RECONCILED; 0 OPEN PRs; 0 OPEN ISSUES RETURNED; CI NOT VERIFIED; SOURCE/SECURITY/BUILD REVIEW NOT TESTED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
