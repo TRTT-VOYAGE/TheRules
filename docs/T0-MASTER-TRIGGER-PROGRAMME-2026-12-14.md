@@ -4,7 +4,7 @@
 **Governance repository:** `TRTT-VOYAGE/TheRules`
 **Restart date:** 2026-12-14
 **Current sequence:** Child Triggers T-0 through T-100
-**Current phase:** First 101 Child Triggers; 1,000,000-target calculation is DEFERRED until after this sequence is completed and reviewed
+**Current phase:** Child Trigger sequence T-0 through T-100; 1,000,000-target calculation is DEFERRED until the Owner confirms completion and review of the first 100 Child Triggers
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
@@ -45,7 +45,7 @@ The Owner has clarified the hierarchy and sequence. This instruction supersedes 
 - `T-0` through `T-100` are **Child Triggers** in one initial sequence.
 - Each `T-n` is a distinct Child Trigger identity, not a 100-slot parent batch.
 - Do not calculate, divide, multiply, extrapolate or claim a one-million target from the T-0 through T-100 sequence.
-- The one-million scale decision is **DEFERRED** until after the first 100 Child Triggers (T-0 through T-99) have been completed and reviewed. T-100 is the next sequence boundary/checkpoint; no arithmetic target is inferred from its label.
+- The one-million scale decision is **DEFERRED** until the Owner confirms that the first 100 Child Triggers have been completed and reviewed. T-0 through T-100 are sequence labels; do not infer a trigger count, batch multiplier or scale target from the numbering range.
 - Historical PRs #181–#184 remain historical repository records. Their old titles and schemas do not override the Owner's current Child Trigger numbering instruction.
 - Do not create additional WU### slots and count them as separate Child Triggers unless the Owner explicitly redefines the hierarchy.
 - Every Child Trigger must have one bounded outcome, dependencies, acceptance criteria, evidence and a truthful status. A plan alone is not completion.
@@ -176,7 +176,7 @@ The Owner issued `T-3` as the next Child Trigger under the corrected T-0 through
 
 - [T-3 Child Trigger Contract](T3-CHILD-TRIGGER-CONTENT-WORK-ITEM-CONTRACT-2026-12-14.md)
 - Bounded outcome: define a machine-readable content work-item contract for the Headless AI-Powered Content Pipeline, including provenance, language, editorial state, review gate and publication authorization fields.
-- Status: **IMPLEMENTED — NOT TESTED** only when the contract document is committed and fetched back; no pipeline runtime or publication integration is implied.
+- Current status: **PLANNED — SCOPE DOCUMENTED ONLY**. The schema, fixtures and validator have not yet been implemented or tested; no pipeline runtime or publication integration is implied.
 - T-3 is one Child Trigger. It is not a 100-WU parent batch and does not advance any million-scale calculation.
 - T-0, T-1 and T-2 remain separately identified; their earlier WU registers are historical work breakdowns, not additional Child Trigger counts.
 
