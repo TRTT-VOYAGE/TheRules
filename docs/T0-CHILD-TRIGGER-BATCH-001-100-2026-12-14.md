@@ -54,7 +54,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Initial status |
 |---|---|---|---|---|
-| T-0/WU-011 | Validate the T-3 registry schema against Draft 2020-12. | WU-001 | A named Draft 2020-12 validator reports the exact schema result and version. | PLANNED |
+| T-0/WU-011 | Validate the T-3 registry schema against Draft 2020-12. | WU-001 | A named Draft 2020-12 validator reports the exact schema result and version. [Validation report](T0-WU-011-DRAFT-2020-12-SCHEMA-VALIDATION-2026-12-14.md); observed 2026-12-14T11:23:22.019Z. | TESTED |
 | T-0/WU-012 | Add valid boundary fixtures for Programme Trigger sequences 1 and 1,000,000. | WU-011 | Both boundary records validate and are retained as reproducible fixtures. | PLANNED |
 | T-0/WU-013 | Add invalid boundary fixtures for sequences 0 and 1,000,001. | WU-011 | Both records are rejected for the expected constraint. | PLANNED |
 | T-0/WU-014 | Add valid Owner batch ID fixtures for batch 1 and batch 10,000. | WU-011 | Both IDs validate and round-trip without normalization. | PLANNED |
@@ -202,10 +202,10 @@ A status may advance only when its acceptance condition is met and evidence is l
 | Measure | Count | Interpretation |
 |---|---:|---|
 | Defined Child Work Units | 100 | All 100 have a bounded outcome and acceptance condition. |
-| PLANNED | 90 | Remaining units await dependency-ordered execution. |
+| PLANNED | 89 | Remaining units await dependency-ordered execution. |
 | INSPECTED | 0 | No unit is currently held at the inspection-only state. |
 | IMPLEMENTED | 10 | WU-001 programme index; WU-002 identity/permission inventory; WU-003 default-branch SHA snapshot; WU-004 open-PR snapshot; WU-005 open-issue snapshot; WU-006 commit-status snapshot; WU-007 role reconciliation; WU-008 authorization matrix; WU-009 governance drift register; WU-010 evidence snapshot template. |
-| TESTED | 0 | No test execution is claimed. |
+| TESTED | 1 | WU-011 Draft 2020-12 schema meta-validation PASS under jsonschema 4.26.0. |
 | PR-READY | 0 | No child delivery is independently PR-ready yet. |
 | MERGED | 0 | No child unit is merged by this register. |
 | VERIFIED | 0 | No post-merge verification is claimed. |
@@ -228,6 +228,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 10/100 implemented; 0/100 tested; 0/100 merged; 0/100 verified.**
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 10/100 implemented; 1/100 tested; 0/100 merged; 0/100 verified.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
