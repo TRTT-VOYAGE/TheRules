@@ -5855,3 +5855,42 @@ The central controller must not require GitHub Actions. Use free, available GitH
 **Operating principle: ONE CENTRAL CONTROL POINT · 104 REPOSITORIES · EACH REPOSITORY KEEPS ITS OWN SOURCE OF TRUTH.**
 
 This is the approved architecture target once the Owner accepts the PR; it is not a claim that the controller or all 104 integrations are already implemented.
+
+
+---
+
+## Zero-Cost Fleet Delivery — One Central Controller, Repository-Specific Pull Requests
+
+**Owner direction clarified: 2026-12-14**
+
+The operating model is **one central control point coordinating up to 104 independent repositories, with a separate Pull Request in each repository that actually needs a change**. This is the zero-monetary-cost alternative to depending on a paid cross-repository automation platform.
+
+### How delivery works
+
+1. **One central intake:** tasks, priorities, repository ownership, dependencies and portfolio status are coordinated from the designated Central Control Repository.
+2. **Inspect before writing:** verify each target repository's identity, visibility, access, instructions, default branch, existing changes, open PRs, license and relevant tests.
+3. **Route to the owner repository:** code, configuration, documentation and tests stay in the repository that owns them. Do not copy all 104 repositories into the central repository.
+4. **Create repository-scoped PRs:** when a task requires changes in multiple repositories, prepare a separate feature branch and a separate PR in each affected repository. A single GitHub PR cannot contain file changes from 104 different base repositories.
+5. **Track centrally:** record every target repository, branch, commit, PR URL, changed paths, tests actually run, read-back evidence, blockers and Owner decision in the central evidence ledger.
+6. **Preserve Owner control:** PR preparation is not approval to merge. The Owner reviews and merges each PR under the applicable repository rules. Never self-approve, self-merge or bypass branch protection.
+
+### Zero monetary cost — without GitHub Actions
+
+- Do not add, enable or depend on GitHub Actions for this fleet workflow.
+- Prefer GitHub's available free API access, ordinary Git operations and local/on-demand execution. Use caching and incremental refreshes; respect API rate limits.
+- Do not introduce paid hosting, paid APIs, subscriptions, trials or paid automation services without separate explicit Owner approval.
+- Free access is subject to GitHub permissions, API limits, network availability and local execution capacity. Zero monetary cost does not mean unlimited requests, unlimited compute or guaranteed 24/7 execution.
+- If a repository is inaccessible, private without authorized access, protected by a policy that blocks the change, or rate-limited, record **BLOCKED / NOT VERIFIED**. Do not claim its PR was created.
+- Do not publish private repository names, URLs, source, metadata or dependency details in public README files, diagrams, indexes or reports.
+
+### Scope and truthful completion reporting
+
+- The portfolio size is 104 repositories; it does **not** mean every task requires 104 PRs. Create PRs only in repositories where inspected evidence shows a necessary, authorized change.
+- A central README or control-plane PR documents and coordinates the model; it does not prove that 104 repositories have been inspected, changed, connected or tested.
+- Report exact counts separately: repositories inventoried, repositories inspected, repositories changed, PRs opened, PRs merged and checks passed. Never treat a planned PR as an opened PR or a merged PR.
+- Keep one coherent PR per affected repository for each related delivery batch; update an existing open PR when it is the same task instead of creating duplicates.
+- The current authorization and access rules still apply. This architecture description is not blanket permission to write to every repository; obtain the required Owner authorization and verify access before each repository-specific change.
+
+**Operating principle: ONE CENTRAL CONTROL POINT → 104 INDEPENDENT REPOSITORIES → ONE PR PER AFFECTED REPOSITORY → CENTRAL EVIDENCE LEDGER → OWNER REVIEW AND MERGE.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
