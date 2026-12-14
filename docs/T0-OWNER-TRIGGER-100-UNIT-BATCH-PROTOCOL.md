@@ -1,8 +1,8 @@
 # T-0 Owner Trigger — 100 Child Work Unit Batch Protocol
 
-**Status:** T-0 PREPARATION · PR REVIEW REQUIRED  
-**Owner:** Abu Taher  
-**Effective clarification:** 2026-12-14  
+**Status:** T-0 PREPARATION · PR REVIEW REQUIRED
+**Owner:** Abu Taher
+**Effective clarification:** 2026-12-14
 **Governance repository:** `TRTT-VOYAGE/TheRules`
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
