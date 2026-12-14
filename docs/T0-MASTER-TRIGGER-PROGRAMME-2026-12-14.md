@@ -219,3 +219,20 @@ The Owner confirmed T-5 as: verify the fetched-back T-4 files, rerun validation,
 **T-5 STATUS: TESTED — POST-UPLOAD READ-BACK VALIDATION PASS; OWNER REVIEW REQUIRED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 17. T-6 Child Trigger — Archive Content Ownership Map Verification
+
+The existing T-6 Archive Content Ownership Map was verified read-only against its canonical source and T-4 section crosswalk. The original Archive and map were not modified.
+
+- [T-6 verification evidence](T6-ARCHIVE-CONTENT-OWNERSHIP-MAP-VERIFICATION-2026-12-14.md)
+- [Existing T-6 section-level ownership map](archive/T-6-CONTENT-OWNERSHIP-MAP.md) — already present on `main`; same Git blob SHA on the PR head branch.
+- Canonical Archive source SHA: `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; T-6's recorded source SHA matches the fetched `main` blob.
+- Crosswalk and ownership register reconciliation: **PASS — 92/92 stable IDs; no missing or extra IDs; no blank or invalid owner fields; all source line ranges parse.**
+- Classification: **63 FIRST-PASS; 29 PROVISIONAL.** The provisional rows require paragraph/block-level semantic confirmation.
+- Atomic paragraph/table/code/image/link IDs: **TODO**. Normalized block fingerprints, full legal/licence review and complete semantic validation: **NOT TESTED**.
+- The Archive remains untouched and authoritative. No paragraphs were moved, rewritten or deleted; no other repository or production system was touched.
+
+**T-6 STATUS: INSPECTED — STRUCTURAL COVERAGE PASS (92/92); SEMANTIC, ATOMIC-BLOCK AND LEGAL REVIEW REMAIN OPEN.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
