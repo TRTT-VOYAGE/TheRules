@@ -1,9 +1,9 @@
 # T-15 — Repository Passport Batch 08
 
-**Inventory range:** #32–#37  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Base commit:** `cb31d56326300e0d80872a46706bc6afb3e61c1c` (`main`, inspected 2026-12-14)  
-**Prepared:** 2026-12-14  
+**Inventory range:** #32–#37
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Base commit:** `cb31d56326300e0d80872a46706bc6afb3e61c1c` (`main`, inspected 2026-12-14)
+**Prepared:** 2026-12-14
 **Method:** Read-only GitHub REST metadata and latest-commit snapshot for six public repository records; no source repository was modified.
 
 ## Scope and evidence boundary
