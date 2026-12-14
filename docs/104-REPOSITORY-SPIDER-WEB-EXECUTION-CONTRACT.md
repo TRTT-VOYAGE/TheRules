@@ -254,6 +254,21 @@ Do not start Trigger 101 until the Owner has reviewed the checkpoint report and 
 
 ---
 
+## Mandatory six-repository set — every Owner Trigger
+
+Every Owner Trigger batch and its report must include a current evidence row for all six Owner-designated public repositories below. No batch may omit one:
+
+1. `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`
+2. `TRTT-VOYAGE/ABU-TAHER`
+3. `TRTT-VOYAGE/TRTT-CLIENTFLOW`
+4. `TRTT-VOYAGE/TheRules`
+5. `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS`
+6. `TRTT-VOYAGE/GitHub-SEO-Spider-Web-`
+
+For each of the six, record repository identity/visibility, inspected commit SHA and timestamp, trigger-relevant task or `NO CHANGE REQUIRED`, dependencies, evidence link, and a truthful status (`PASS`, `FAIL`, `NOT TESTED`, `NOT VERIFIED`, `BLOCKED`, or `NOT APPLICABLE` with reason). If inaccessible, mark `INACCESSIBLE`; never silently omit it or infer a pass.
+
+**Mandatory inclusion is not blanket write authorization.** Under the current single-merge boundary, `TRTT-VOYAGE/TheRules` remains the only merge-authorized repository. The other five are mandatory read-only inspection/reporting targets; changes there require a separate explicit Owner authorization and their own repository-scoped PR. This rule does not authorize mass edits, direct default-branch writes, merging, deployment, or publishing.
+
 ## 15. Owner clarification — one Owner Trigger equals 100 Child Work Units
 
 **Current Owner clarification: 2026-12-14.** The long-range target is **1,000,000 Programme Triggers**. Each Programme Trigger is one distinct, independently verifiable Child Work Unit. One Owner Trigger is a batch command containing **100 Child Work Unit slots**.
@@ -262,7 +277,7 @@ Do not start Trigger 101 until the Owner has reviewed the checkpoint report and 
 - **T-0 is the first Owner Trigger batch.** Its child identifiers are `T-0/WU-001` through `T-0/WU-100`.
 - A slot is not a completed trigger merely because it was planned, listed, assigned or authorized. Count it only after its distinct outcome, acceptance criteria and evidence are verified.
 - Do not manufacture 100 trivial tasks. If a valid, independently verifiable outcome cannot be defined, leave the slot unassigned and report the gap; never pad the ledger.
-- Preserve the existing repository boundary: TheRules is the only merge-authorized repository under the current contract; the other 103 remain read-only for fleet operations unless the Owner explicitly changes that rule.
+- Apply the mandatory six-repository set above to every Owner Trigger. TheRules is the only merge-authorized repository under the current contract; the other five mandatory repositories remain read-only for fleet operations unless the Owner explicitly changes that rule.
 - T-0 is preparation only. T-1 / subsequent implementation batches require their own explicit Owner trigger. The Owner reviews and merges PRs; no self-approval, merge, deploy or destructive action.
 - Report batch progress separately as planned, inspected, implemented, tested, PR-ready, merged and verified. A PR or documentation change is not proof of fleet integration.
 
