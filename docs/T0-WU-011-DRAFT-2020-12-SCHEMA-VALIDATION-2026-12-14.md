@@ -27,7 +27,7 @@ The named Draft 2020-12 validator checked the exact schema content fetched from 
 
 ## Result
 
-<badge>PASS — schema meta-validation</badge>
+**PASS — schema meta-validation**
 
 **WU-011 status: TESTED.** The schema meta-validation passed. No source/schema file was changed by this test.
 
