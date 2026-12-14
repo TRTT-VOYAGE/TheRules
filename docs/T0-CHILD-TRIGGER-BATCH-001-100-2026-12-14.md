@@ -202,7 +202,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | Measure | Count | Interpretation |
 |---|---:|---|
 | Defined Child Work Units | 100 | All 100 have a bounded outcome and acceptance condition. |
-| PLANNED | 76 | Remaining units await dependency-ordered execution. |
+| PLANNED | 74 | Remaining units await dependency-ordered execution. |
 | INSPECTED | 0 | No unit is currently held at the inspection-only state. |
 | IMPLEMENTED | 14 | WU-001–010 programme index and six-repository governance/evidence work; WU-023 unassigned slot allocation rules; WU-024 cancelled-ID non-reuse rules; WU-025 sequence allocation atomicity requirements; WU-026 record versioning and forward-compatibility policy. WU-023–026 NOT TESTED. |
 | TESTED | 10 | WU-011 schema meta-validation PASS; WU-012 sequence boundaries PASS; WU-013 invalid sequence boundaries rejected; WU-014 Owner batch ID boundaries PASS; WU-016 child slot boundaries PASS; WU-018 unknown properties rejected; WU-019 required fields/identifiers rejected; WU-020 format/approval cases executed; WU-021 deterministic serialization PASS; WU-022 identity relationship tests PASS at contract level. |
@@ -228,6 +228,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 12/100 implemented; 10/100 tested; 2/100 blocked; 0/100 merged; 0/100 verified.**
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 14/100 implemented; 10/100 tested; 2/100 blocked; 0/100 merged; 0/100 verified.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
