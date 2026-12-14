@@ -283,3 +283,20 @@ T-9 reconciled six additional first-party directory entries against live GitHub 
 **T-9 STATUS: TESTED — 6/6 FIRST-PARTY REPOSITORY IDENTITIES AND CORE LIVE METADATA RECONCILED; LICENSE, SOURCE, SECURITY, RUNTIME AND FULL-PASSPORT REVIEW REMAIN OPEN.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 21. T-10 Child Trigger — Repository Passport Reconciliation · Batch 03
+
+T-10 reconciled historical inventory entries #2–#7 against live GitHub metadata and refreshed the mandatory six-repository programme baseline. All targets remained read-only.
+
+- [T-10 Batch 03 verification evidence](T10-REPOSITORY-PASSPORT-BATCH-03-VERIFICATION-2026-12-14.md)
+- [Existing T-10 scope](archive/T-10-REPOSITORY-PASSPORT-BATCH-03.md), blob `69b8f0cf74e7b29ef03fdea236262bfd85ab5ef8`.
+- Canonical Archive: blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`; entries #2–#7 at lines 1022–1027.
+- T-10 identity and core metadata: **PASS — 6/6 exact repository names and owner; all public, `archived=false`, `fork=true`; six distinct IDs; upstream parent, default branch, branch HEAD and licence API metadata captured.**
+- Licence metadata is not legal clearance. File-level provenance, compatibility and commercial-use rights remain **NOT TESTED / NOT VERIFIED**.
+- Mandatory six-repository baseline refreshed: Publishing Website has a **FAILURE** Vercel status; the other five report **PENDING** with no status contexts. Empty status lists are not PASS. Open PR/issue counts and branch HEAD SHAs are recorded in the T-10 report.
+- Source-tree, dependency, security, workflow, tests, build, runtime, deployment and operational-health reviews remain **NOT TESTED**.
+- Only an additive report and this ledger entry were added to TheRules on the existing PR branch. No fork, Archive source or other repository was modified.
+
+**T-10 STATUS: TESTED — 6/6 HISTORICAL INVENTORY IDENTITIES AND CORE LIVE GITHUB METADATA RECONCILED; MANDATORY SIX-REPOSITORY BASELINE RECORDED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
