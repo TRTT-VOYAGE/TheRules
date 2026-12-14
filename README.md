@@ -59,9 +59,9 @@ Every trigger needs a stable ID, scope, owning repository, dependency, status an
 The diagrams below summarize the programme target and the evidence-controlled delivery process. They are visual governance aids—not proof that the target or any production gate is complete. Source SVGs are version-controlled in this repository.
 
 <div align="center">
-<img src="assets/brand/500k-mission-map.svg" alt="TRTT Voyage 1M Mission Map: ClientFlow first, independent Publishing and OS-AI responsibilities, public-only discovery" width="100%">
+<img src="assets/brand/1m-mission-map.svg" alt="TRTT Voyage 1M Mission Map: ClientFlow first, independent Publishing and OS-AI responsibilities, public-only discovery" width="100%">
 <br><br>
-<img src="assets/brand/500k-execution-evidence.svg" alt="1M Execution and Evidence: intake, inspection, blueprint, Owner authorization, implementation, tests, pull request, Owner merge and post-merge verification" width="100%">
+<img src="assets/brand/1m-execution-evidence.svg" alt="1M Execution and Evidence: intake, inspection, blueprint, Owner authorization, implementation, tests, pull request, Owner merge and post-merge verification" width="100%">
 </div>
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
