@@ -3,9 +3,8 @@
 **Owner:** Abu Taher
 **Governance repository:** `TRTT-VOYAGE/TheRules`
 **Restart date:** 2026-12-14
-**Programme target:** 1,000,000 distinct, independently verifiable Programme Triggers
-**Owner batch model:** 100 Child Work Unit slots per Owner Trigger
-**Current phase:** T-0 consolidation charter — implementation and fleet completion NOT VERIFIED
+**Current sequence:** Child Triggers T-0 through T-100
+**Current phase:** First 101 Child Triggers; 1,000,000-target calculation is DEFERRED until after this sequence is completed and reviewed
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
@@ -39,22 +38,20 @@ These records establish prior work only. A merged documentation PR is not eviden
 
 **Repository boundary:** A GitHub PR can change only one repository at a time. This Master PR covers TheRules. If the Owner later authorizes source changes in another repository, that repository requires its own repository-scoped PR; the master ledger must link it as a child delivery rather than falsely claiming one PR spans multiple repositories.
 
-## 4. Programme counters and identity rules
+## 4. Child Trigger sequence and deferred scale decision
 
-Keep three counters separate:
+The Owner has clarified the hierarchy and sequence. This instruction supersedes earlier arithmetic and the earlier 100-Child-Work-Unit-per-Owner-Trigger interpretation.
 
-- **Programme Trigger:** one distinct, bounded, independently verifiable outcome; programme target 1,000,000.
-- **Owner Trigger:** one explicit Owner-issued batch; 100 child slots.
-- **Child Work Unit:** one numbered slot within an Owner batch.
+- `T-0` through `T-100` are **Child Triggers** in one initial sequence.
+- Each `T-n` is a distinct Child Trigger identity, not a 100-slot parent batch.
+- Do not calculate, divide, multiply, extrapolate or claim a one-million target from the T-0 through T-100 sequence.
+- The one-million scale decision is **DEFERRED** until after the first 100 Child Triggers (T-0 through T-99) have been completed and reviewed. T-100 is the next sequence boundary/checkpoint; no arithmetic target is inferred from its label.
+- Historical PRs #181–#184 remain historical repository records. Their old titles and schemas do not override the Owner's current Child Trigger numbering instruction.
+- Do not create additional WU### slots and count them as separate Child Triggers unless the Owner explicitly redefines the hierarchy.
+- Every Child Trigger must have one bounded outcome, dependencies, acceptance criteria, evidence and a truthful status. A plan alone is not completion.
+- The existing T-3 Programme Trigger ID schema remains historical technical work; it must not be used to calculate the one-million target during this initial sequence.
 
-The arithmetic 1,000,000 / 100 = 10,000 Owner batches applies only if all 100 slots in every batch are assigned distinct Programme Triggers. Unassigned slots do not count as planned, implemented, tested, merged or verified work.
-
-Use the existing T-3 namespaces and schema as the current proposed contract:
-- Programme ID: `TRTT-P##########`
-- Owner batch ID: `TRTT-O#####`
-- Child slot ID: `TRTT-O#####-WU###`
-
-Do not allocate or claim IDs as completed merely because they appear in a plan. The registry remains NOT IMPLEMENTED until a real persistence implementation is authorized, built and tested.
+The current authoritative sequence is the numbered Child Trigger ledger. Any scale model beyond it requires a new Owner decision after the first 100 are reviewed.
 
 ## 5. T-0 master consolidation ledger
 
@@ -67,7 +64,7 @@ This small administrative ledger tracks the master-charter work only. It is sepa
 | T0-MASTER/WU-003 | Machine-validate the T-3 Draft 2020-12 schema and add positive/negative fixtures | PLANNED | No validator or fixture suite has yet been run |
 | T0-MASTER/WU-004 | Reconcile T-2/T-3 architecture and registry requirements into a testable implementation backlog | PLANNED | Must preserve OS-AI read-only boundary unless Owner separately authorizes a change |
 | T0-MASTER/WU-005 | Define and execute a bounded synthetic registry/replay/recovery test, if it can be done without paid services or unauthorized runtime changes | PLANNED | No benchmark or capacity claim until measured evidence exists |
-| T0-MASTER/WU-006–100 | No additional master-charter administration units assigned | NOT APPLICABLE | The 100 execution Child Work Units are tracked separately in Section 11; do not confuse the two ledgers |
+| T0-MASTER/WU-006–100 | No additional master-charter administration units assigned | NOT APPLICABLE | The Child Trigger sequence is tracked by T-number; do not reinterpret historical WU rows as additional Child Triggers |
 
 These work items are a new administrative consolidation ledger, not a claim that the historical T-1, T-2 or T-3 batch IDs have been renamed or completed under T-0.
 
@@ -126,51 +123,61 @@ The consolidated PR may be presented as ready only when:
 - Merge and deployment: **WAITING FOR OWNER / NOT AUTHORIZED**.
 
 
-## 11. First 100 Child Work Units — T-0 batch
+## 11. T-0 Child Trigger — historical detailed work register
 
-The Owner has explicitly started the first 100-child batch. The detailed register defines each slot's bounded outcome, prerequisite, acceptance condition and initial state:
+The Owner's original T-0 work register was drafted as a 100-slot work-unit batch before the hierarchy clarification. Preserve it as historical implementation notes only; its WU slots are not 100 additional Child Triggers:
 
 - [T-0 Child Trigger Batch 001–100 Register](T0-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md)
-- Child IDs: `T-0/WU-001` through `T-0/WU-100`.
-- All 100 slots have distinct planned outcomes and acceptance conditions.
-- Current state through WU-026: **74 PLANNED; 0 INSPECTED; 14 IMPLEMENTED; 10 TESTED; 2 BLOCKED; 0 PR-READY; 0 MERGED; 0 VERIFIED**.
+- Historical work-unit IDs: `T-0/WU-001` through `T-0/WU-100`.
+- These IDs are not counted as Child Trigger sequence IDs. Their prior execution status ledger remains historical pending Owner reconciliation.
 - The register is a plan and work queue, not proof of execution or a live registry implementation.
 - Work proceeds in dependency order. A failed prerequisite blocks dependent units.
 - The six-repository evidence boundary and current write permissions continue to apply.
 - All TheRules work accumulates in this Master PR branch. No separate PR is created for each child unit.
 
-**T-0 first-batch definition status: 100/100 defined. Execution is in progress; 24 units have evidence-backed implementation/test states (14 IMPLEMENTED, 10 TESTED), 2 are blocked, and no unit is merged or verified. WU-023–026 are documentation-only and NOT TESTED.**
+**T-0 WU register classification: HISTORICAL WORK-UNIT BREAKDOWN; not a 100-Child-Trigger batch.**
 
 
 ## 12. T-1 Owner Trigger Batch
 
-The Owner explicitly issued `T-1`. Its independent 100-slot register is now created on the existing Master PR #185 branch:
+The Owner issued `T-1` as the next Child Trigger. The previously created 100-slot register is retained as a historical work breakdown, not a parent batch of 100 additional Child Triggers:
 
 - [T-1 Child Trigger Batch 001–100 Register](T1-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md)
-- IDs: `T-1/WU-001` through `T-1/WU-100`.
-- Current state: **74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (both NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED**.
+- Historical work-unit IDs: `T-1/WU-001` through `T-1/WU-100`; these do not expand the Child Trigger sequence.
 - Initial scope and six-repository baseline: [WU-001 scope/boundary](T1-WU-001-SCOPE-AND-BOUNDARY-2026-12-14.md) and [six-repository baseline report](T1-SIX-REPOSITORY-BASELINE-AUDIT-2026-12-14.md).
 - Fresh evidence includes all six repository identities, default-branch SHAs, open PR/issue searches and combined status contexts. Publishing Website Vercel is FAILURE; OS-AI has 9 open issues; TheRules PR #185 remains OPEN.
 - T-0 remains IN PROGRESS and its register/accounting is unchanged. T-1 does not close, skip or relabel T-0 work.
-- Historical PR #182 was an earlier T-1 baseline-audit artifact; it is not this new 100-child Owner batch.
+- Historical PR #182 was an earlier T-1 baseline-audit artifact; it is not the current Child Trigger itself.
 - T-1 work must follow its dependency map and the existing six-repository evidence/permission boundary. TheRules remains the only write-authorized repository.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
 
-## 13. T-2 Owner Trigger Batch — GitOps + Headless Content Pipeline
+## 13. T-2 Child Trigger — GitOps + Headless Content Pipeline
 
-The Owner issued a new T-2 batch for the two named workflows. This is distinct from historical architecture PR #183:
+The Owner issued T-2 as a Child Trigger for the two named workflows. This is distinct from historical architecture PR #183. The earlier 100-row WU register was based on a superseded hierarchy interpretation:
 
 - [T-2 Child Trigger Batch 001–100 Register](T2-OWNER-TRIGGER-BATCH-001-100-2026-12-14.md)
 - [T-2/WU-001 Scope and Boundary](T2-WU-001-SCOPE-AND-BOUNDARY-2026-12-14.md)
-- IDs: `T-2/WU-001` through `T-2/WU-100`.
-- Current state: **99 PLANNED; 0 INSPECTED; 1 IMPLEMENTED (NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED**.
+- The earlier `T-2/WU-001` through `T-2/WU-100` list is **SUPERSEDED AS A CHILD-TRIGGER COUNT**. It is retained for audit history only; its rows do not count as separate Child Triggers.
 - WU-001 is a documentation-only scope and boundary artifact. It does not implement a GitOps runner, content ingestion service, translation engine, scheduler, database, publishing integration or background worker.
 - T-2 covers repository audit and PR governance, cross-repository evidence contracts, content intake/provenance, bilingual editorial QA, SEO/publishing readiness, security, runtime gaps and synthetic test planning.
 - TheRules remains the only write-authorized repository; the other five mandatory repositories remain read-only inspection/reporting targets.
 - No GitHub Actions, merge, deployment, external publication, paid service or always-on runtime was introduced or claimed.
-- T-0 and T-1 remain separate active batches. Their accounting is unchanged.
+- T-0 and T-1 remain separate Child Triggers. No 1M scale arithmetic is permitted before the initial sequence review.
 - Historical T-2 PR #183 remains an architecture blueprint only; it is not this new batch.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 14. T-3 Child Trigger — Content Work Item Contract
+
+The Owner issued `T-3` as the next Child Trigger under the corrected T-0 through T-100 sequence.
+
+- [T-3 Child Trigger Contract](T3-CHILD-TRIGGER-CONTENT-WORK-ITEM-CONTRACT-2026-12-14.md)
+- Bounded outcome: define a machine-readable content work-item contract for the Headless AI-Powered Content Pipeline, including provenance, language, editorial state, review gate and publication authorization fields.
+- Status: **IMPLEMENTED — NOT TESTED** only when the contract document is committed and fetched back; no pipeline runtime or publication integration is implied.
+- T-3 is one Child Trigger. It is not a 100-WU parent batch and does not advance any million-scale calculation.
+- T-0, T-1 and T-2 remain separately identified; their earlier WU registers are historical work breakdowns, not additional Child Trigger counts.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
