@@ -176,8 +176,28 @@ The Owner issued `T-3` as the next Child Trigger under the corrected T-0 through
 
 - [T-3 Child Trigger Contract](T3-CHILD-TRIGGER-CONTENT-WORK-ITEM-CONTRACT-2026-12-14.md)
 - Bounded outcome: define a machine-readable content work-item contract for the Headless AI-Powered Content Pipeline, including provenance, language, editorial state, review gate and publication authorization fields.
-- Current status: **PLANNED — SCOPE DOCUMENTED ONLY**. The schema, fixtures and validator have not yet been implemented or tested; no pipeline runtime or publication integration is implied.
+- Status at T-3 issuance: **PLANNED — SCOPE DOCUMENTED ONLY**. T-4 subsequently implements the schema, synthetic fixtures and offline validator; see Section 15. No pipeline runtime or publication integration is implied.
 - T-3 is one Child Trigger. It is not a 100-WU parent batch and does not advance any million-scale calculation.
 - T-0, T-1 and T-2 remain separately identified; their earlier WU registers are historical work breakdowns, not additional Child Trigger counts.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 15. T-4 Child Trigger — Content Work Item Schema and Validation
+
+The Owner issued `T-4` as the next Child Trigger, implementing the machine-readable contract scoped by T-3.
+
+- [T-4 implementation and validation record](T4-CHILD-TRIGGER-CONTENT-WORK-ITEM-SCHEMA-AND-VALIDATION-2026-12-14.md)
+- [Draft 2020-12 JSON Schema](../schemas/content-work-item-v1.schema.json)
+- [Synthetic positive and negative fixtures](../fixtures/content-work-item/fixtures.json)
+- [Offline validator](../scripts/validate_content_work_item.py)
+- Bounded outcome: implement the content work-item schema, positive/negative fixtures and a reproducible offline validator.
+- Local evidence: **PASS** — schema checked as Draft 2020-12; 7 fixture cases produced the expected outcomes (2 valid, 5 rejected).
+- Current gate: **GITHUB READ-BACK PENDING**. Files must be fetched back from GitHub and inspected before T-4 can be called PR-READY.
+- The validator requires Python 3 and `jsonschema` 4.x. No dependency installation or paid service is performed by this PR.
+- No live pipeline, scheduler, webhook, database, publication integration or production runtime is implemented. No content is published.
+- T-4 is one Child Trigger; it is not a parent batch and does not advance any million-scale calculation.
+
+**T-4 STATUS: IMPLEMENTED — LOCAL VALIDATION PASS; GITHUB READ-BACK PENDING.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
