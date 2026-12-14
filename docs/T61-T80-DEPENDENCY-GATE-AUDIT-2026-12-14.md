@@ -1,71 +1,71 @@
-# T-61–T-80 Dependency Gate Audit
+# T-0/WU-061–WU-080 Dependency Gate Recheck
 
 **Date:** 2026-12-14
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Audited branch:** `trigger/t0-master-consolidation-2026-12-14`
-**Audited head:** `6ef530b247dd8ccda4cfa4bbe0bae397e5dc7415`
+**Audited head before this report update:** `db5cef5a16934cf7a3ccdaeedd9f4f31f3e5a21e`
 
 ## Result
 
-**BLOCKED — prerequisite work units are not complete.** T-61–T-80 map to the pre-defined T-0 Child Work Units WU-061–WU-080 in the batch register. They are evidence/observability/reconciliation (WU-061–070) and scale/reliability/recovery (WU-071–080), not additional repository-passport targets.
+**PREREQUISITE GATE CLEARED — DOWNSTREAM UNITS NOT YET EXECUTED.** The dependency field in the canonical register remains authoritative. The previously blocking prerequisites WU-029, WU-032, WU-038, WU-040, WU-043 and WU-046 now have passing offline reference-model tests. WU-025's concurrent allocation reference test also passes.
 
-The dependency field in the canonical register is authoritative. The current register records several required prerequisites as PLANNED, and WU-025 as IMPLEMENTED — NOT TESTED. The dependency gates therefore prevent truthful acceptance of WU-061–080. No synthetic result, runtime capacity, test pass or completion state has been invented.
+The committed script [verify_t0_batch_prerequisites.py](../scripts/verify_t0_batch_prerequisites.py) was fetched back and its Git blob SHA matched the tested source. Python 3.13.5 executed **21/21 tests successfully**. The report [T-0/WU-025 and WU-027–WU-046 Offline Reference Validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md) records exact coverage and limitations.
+
+This clears the named prerequisite gate for WU-061–WU-080. It does **not** mean WU-061–WU-080 are complete: all twenty remain PLANNED until their own outcomes, tests and evidence are produced. No production runtime, distributed lock, million-record performance result, long-run soak or capacity claim is asserted.
 
 ## Prerequisite evidence
 
 | Prerequisite | Current register evidence | Consequence |
 |---|---|---|
-| WU-010 | IMPLEMENTED | Available as a prerequisite; does not satisfy other missing dependencies. |
-| WU-011 | TESTED | Draft 2020-12 schema validation prerequisite is satisfied. |
-| WU-025 | IMPLEMENTED — NOT TESTED | Atomic allocation requirements are documented but not tested; WU-075 remains blocked. |
-| WU-029 | PLANNED | Blocks WU-064 and WU-071, then dependent roll-up and scale work. |
-| WU-032 | PLANNED | Blocks WU-061 and WU-066, preventing evidence-state and merge-verification work. |
-| WU-038 | PLANNED | Blocks WU-075 and WU-077. |
-| WU-040 | PLANNED | Blocks WU-078. |
-| WU-043 | PLANNED | Blocks WU-076. |
-| WU-046 | PLANNED | Blocks WU-077. |
+| WU-010 | IMPLEMENTED | Evidence snapshot template available. |
+| WU-011 | TESTED | Existing Draft 2020-12 validation evidence available; full regression after the range-only schema edit remains NOT TESTED. |
+| WU-025 | TESTED | 500 concurrent process-local allocations produced 500 unique sequence values. |
+| WU-029 | TESTED | Exact 100-slot manifest fixture accepts valid assignments and rejects missing/duplicate slots. |
+| WU-032 | TESTED | Lifecycle reference gate requires test, PR, merge and post-merge evidence at the corresponding transitions. |
+| WU-038 | TESTED | Concurrent optimistic append accepts one writer and rejects the stale-version writer; hash chain verifies. |
+| WU-040 | TESTED | Append-only archive/retrieval checksum and event-chain integrity verify in the reference model. |
+| WU-043 | TESTED | Twelve concurrent claim attempts produce one active claimant in the process-local simulation. |
+| WU-046 | TESTED | Checkpoint shape and next-step resume contract pass the reference test. |
+
+**Scope limitation:** these are local, process-level reference-model tests. They do not establish distributed or production runtime guarantees. WU-037 remains PLANNED because the current test does not yet cover conflicting payloads under the same explicitly reused key; it is not a direct dependency of WU-061–WU-080.
 
 ## T-61–T-70 dependency map
 
 | Child unit | Defined outcome | Required dependencies | Gate result |
 |---|---|---|---|
-| WU-061 | Evidence reference types and URL validation | WU-011, WU-032 | BLOCKED — WU-032 PLANNED |
-| WU-062 | Evidence freshness and observation timestamp policy | WU-061 | BLOCKED — WU-061 blocked |
+| WU-061 | Evidence reference types and URL validation | WU-011, WU-032 | READY — prerequisite WU-032 tested; own work not started |
+| WU-062 | Evidence freshness and observation timestamp policy | WU-061 | READY — upstream gate cleared; own work not started |
 | WU-063 | Per-child evidence ledger format | WU-010, WU-061 | BLOCKED — WU-061 blocked |
-| WU-064 | Batch-level roll-up rules | WU-029, WU-063 | BLOCKED — WU-029 PLANNED; WU-063 blocked |
-| WU-065 | Registry/GitHub discrepancy detection | WU-063 | BLOCKED — WU-063 blocked |
-| WU-066 | Merge verification from GitHub source of truth | WU-032, WU-065 | BLOCKED — WU-032 PLANNED; WU-065 blocked |
-| WU-067 | Post-merge acceptance verification | WU-066 | BLOCKED — WU-066 blocked |
+| WU-064 | Batch-level roll-up rules | WU-029, WU-063 | READY — WU-029 tested; WU-063 remains to be implemented |
+| WU-065 | Registry/GitHub discrepancy detection | WU-063 | READY — upstream gate cleared; own work not started |
+| WU-066 | Merge verification from GitHub source of truth | WU-032, WU-065 | READY — upstream gate cleared; own work not started |
+| WU-067 | Post-merge acceptance verification | WU-066 | READY — upstream gate cleared; own work not started |
 | WU-068 | Failure and blocker reporting format | WU-063 | BLOCKED — WU-063 blocked |
-| WU-069 | Deterministic audit report generation | WU-064 | BLOCKED — WU-064 blocked |
-| WU-070 | Portfolio progress metrics without double counting | WU-064, WU-069 | BLOCKED — upstream units blocked |
+| WU-069 | Deterministic audit report generation | WU-064 | READY — upstream gate cleared; own work not started |
+| WU-070 | Portfolio progress metrics without double counting | WU-064, WU-069 | NOT STARTED — dependencies are available; execute in register order |
 
 ## T-71–T-80 dependency map
 
 | Child unit | Defined outcome | Required dependencies | Gate result |
 |---|---|---|---|
 | WU-071 | Synthetic 100-record correctness profile | WU-011, WU-029 | BLOCKED — WU-029 PLANNED |
-| WU-072 | Synthetic 1K/10K registry growth profiles | WU-071 | BLOCKED — WU-071 blocked |
-| WU-073 | Synthetic 100K/1M partitioned dataset profiles | WU-072 | BLOCKED — WU-072 blocked |
+| WU-072 | Synthetic 1K/10K registry growth profiles | WU-071 | NOT STARTED — execute after WU-071 |
+| WU-073 | Synthetic 100K/1M partitioned dataset profiles | WU-072 | NOT STARTED — execute after WU-072 |
 | WU-074 | Cross-partition lookup/index correctness | WU-073 | BLOCKED — WU-073 blocked |
-| WU-075 | Concurrent allocation stress tests | WU-025, WU-038 | BLOCKED — WU-025 NOT TESTED; WU-038 PLANNED |
-| WU-076 | Concurrent claim stress tests | WU-043 | BLOCKED — WU-043 PLANNED |
-| WU-077 | Crash-at-write / crash-after-ack failure injection | WU-038, WU-046 | BLOCKED — both PLANNED |
-| WU-078 | Backup/restore acceptance test | WU-040, WU-073 | BLOCKED — WU-040 PLANNED; WU-073 blocked |
+| WU-075 | Concurrent allocation stress tests | WU-025, WU-038 | READY — WU-025 and WU-038 reference tests pass |
+| WU-076 | Concurrent claim stress tests | WU-043 | READY — WU-043 reference test passes |
+| WU-077 | Crash-at-write / crash-after-ack failure injection | WU-038, WU-046 | READY — WU-038 and WU-046 reference tests pass |
+| WU-078 | Backup/restore acceptance test | WU-040, WU-073 | NOT STARTED — execute after WU-073 |
 | WU-079 | Long-run soak measurement plan | WU-072, WU-077 | BLOCKED — upstream units blocked |
 | WU-080 | Capacity claim release gate | WU-073–WU-079 | BLOCKED — upstream units blocked |
 
 ## Safe next execution order
 
-1. Complete WU-029 batch manifest reconciliation.
-2. Complete WU-032 lifecycle evidence requirements.
-3. Complete WU-038 atomic event append/concurrent transition contract.
-4. Complete WU-040 retention/archive/retrieval contract.
-5. Complete WU-043 atomic claim/lease contract.
-6. Complete WU-046 checkpoint restart/resume contract.
-7. Test WU-025 before relying on its allocation guarantees.
-8. Re-run the dependency audit, then execute WU-061–WU-080 in register order.
+1. Implement WU-061–WU-070 evidence references, freshness, ledger, reconciliation, merge verification, blocker reporting and roll-up in register order.
+2. Implement WU-071–WU-080 synthetic correctness, growth, partition, concurrency, recovery, soak-plan and capacity-release gates.
+3. Run the 100K/1M dataset profiles and long-duration soak separately before making any scale/capacity claim.
+4. Re-run the full dependency and evidence audit; keep any unrun large-scale or production check NOT TESTED.
 
 These are prerequisites already named by the Owner's register, not permission to change another repository or to introduce a runtime, database, Actions workflow, paid service or production integration.
 
@@ -77,6 +77,6 @@ These are prerequisites already named by the Owner's register, not permission to
 - No merge, deployment, publication, branch deletion or force-push was performed.
 - GitHub Actions evidence observed before this report: Repository Quality workflow and its required policy/whitespace check succeeded on head `6ef530b247dd8ccda4cfa4bbe0bae397e5dc7415`. This does not validate any future commit.
 
-**T-61–T-80 STATUS: BLOCKED BY EXPLICIT REGISTER DEPENDENCIES — OWNER REVIEW / PREREQUISITE EXECUTION REQUIRED.**
+**WU-061–WU-080 STATUS: PREREQUISITE GATE CLEARED; DOWNSTREAM IMPLEMENTATION AND ACCEPTANCE NOT YET STARTED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
