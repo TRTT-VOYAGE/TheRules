@@ -60,7 +60,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-014 | Add valid Owner batch ID fixtures for batch 1 and batch 10,000. | WU-011 | Both IDs validate and round-trip without normalization. [Batch ID fixtures and results](T0-WU-014-VALID-OWNER-BATCH-ID-FIXTURES-2026-12-14.md); observed 2026-12-14T11:25:55.490Z. | TESTED |
 | T-0/WU-015 | Add invalid Owner batch ID fixtures for malformed and out-of-range values. | WU-011 | Every malformed fixture is rejected with a documented reason. [Fixture results and range blocker](T0-WU-015-INVALID-OWNER-BATCH-ID-FIXTURES-AND-RANGE-BLOCKER-2026-12-14.md); observed 2026-12-14T11:26:40.449Z. **BLOCKED:** schema permits 00000 and 10001; Owner authorization required for schema-path change. | BLOCKED |
 | T-0/WU-016 | Add valid Child Work Unit slot fixtures for slots 001 and 100. | WU-011 | Both slot boundaries validate and retain exact zero-padding. [Slot fixtures and results](T0-WU-016-VALID-CHILD-SLOT-BOUNDARY-FIXTURES-2026-12-14.md); observed 2026-12-14T11:27:13.922Z. | TESTED |
-| T-0/WU-017 | Add invalid Child Work Unit slot fixtures for slots 000 and 101. | WU-011 | Both out-of-range slots are rejected. | PLANNED |
+| T-0/WU-017 | Add invalid Child Work Unit slot fixtures for slots 000 and 101. | WU-011 | Both out-of-range slots are rejected. [Fixture results and range blocker](T0-WU-017-INVALID-CHILD-SLOT-FIXTURES-AND-RANGE-BLOCKER-2026-12-14.md); observed 2026-12-14T11:27:41.621Z. **BLOCKED:** schema permits 000 and 101; Owner authorization required for schema-path change. | BLOCKED |
 | T-0/WU-018 | Test rejection of unknown top-level and evidence properties. | WU-011 | Negative fixtures prove `additionalProperties:false` at both levels. | PLANNED |
 | T-0/WU-019 | Test required fields, empty acceptance criteria and malformed identifiers. | WU-011 | Each invalid fixture fails for the intended missing/invalid field. | PLANNED |
 | T-0/WU-020 | Review schema format checks and conditional approval rules. | WU-011 | URI/date-time and high-risk approval cases are tested; validator format behaviour is documented. | PLANNED |
@@ -202,14 +202,14 @@ A status may advance only when its acceptance condition is met and evidence is l
 | Measure | Count | Interpretation |
 |---|---:|---|
 | Defined Child Work Units | 100 | All 100 have a bounded outcome and acceptance condition. |
-| PLANNED | 84 | Remaining units await dependency-ordered execution. |
+| PLANNED | 83 | Remaining units await dependency-ordered execution. |
 | INSPECTED | 0 | No unit is currently held at the inspection-only state. |
 | IMPLEMENTED | 10 | WU-001 programme index; WU-002 identity/permission inventory; WU-003 default-branch SHA snapshot; WU-004 open-PR snapshot; WU-005 open-issue snapshot; WU-006 commit-status snapshot; WU-007 role reconciliation; WU-008 authorization matrix; WU-009 governance drift register; WU-010 evidence snapshot template. |
 | TESTED | 5 | WU-011 schema meta-validation PASS; WU-012 sequence boundaries PASS; WU-013 invalid sequence boundaries rejected; WU-014 Owner batch ID boundaries PASS; WU-016 child slot boundaries PASS. |
 | PR-READY | 0 | No child delivery is independently PR-ready yet. |
 | MERGED | 0 | No child unit is merged by this register. |
 | VERIFIED | 0 | No post-merge verification is claimed. |
-| BLOCKED | 1 | WU-015: schema pattern does not enforce Owner batch numeric range; schema-path change awaits Owner authorization. |
+| BLOCKED | 2 | WU-015: Owner batch numeric range not enforced; WU-017: child slot range not enforced. Both require Owner authorization for schema-path changes. |
 
 ## 7. Execution order and release gates
 
@@ -228,6 +228,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 10/100 implemented; 5/100 tested; 1/100 blocked; 0/100 merged; 0/100 verified.**
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 10/100 implemented; 5/100 tested; 2/100 blocked; 0/100 merged; 0/100 verified.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
