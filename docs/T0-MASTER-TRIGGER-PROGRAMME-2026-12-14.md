@@ -251,3 +251,19 @@ The existing [T-7 Atomic Content Block Register](archive/T-7-ATOMIC-BLOCK-REGIST
 - No source migration, publication, deployment, merge or direct `main` write was performed.
 
 **T-7 status: INSPECTED — STRUCTURAL REGISTER CHECK PASS; INDEPENDENT FINGERPRINT, SEMANTIC AND LEGAL REVIEW REMAIN OPEN.**
+
+## 19. T-8 Child Trigger — Independent SHA-256 Fingerprint Verification
+
+T-8 independently recomputed the normalized-block SHA-256 fingerprints in the existing T-7 register and reconciled a bounded Repository Passport sample against live GitHub repository metadata. The canonical Archive and T-7 register remained read-only.
+
+- [T-8 independent verification evidence](T8-INDEPENDENT-SHA256-FINGERPRINT-VERIFICATION-2026-12-14.md)
+- Canonical Archive source: commit `a602520b8f50e1077fe7d7b47b84d47e7543523a`; blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`.
+- T-7 register blob: `158f444f181221eacef28a8be379eddd812c0060`.
+- Independent recomputation: **PASS — 150/150 fingerprints match; 150 unique IDs; zero digest mismatches.** SHA-256 implementation was checked against the standard `abc` test vector.
+- Repository Passport sample: **PASS — 7/7 repository identities found** in GitHub metadata; six public and one private; all seven report `main` as default branch. The private DK-IDEAS-GODOWN entry was metadata-only; no private content was accessed.
+- This is a bounded sample, not a complete passport refresh. Full semantic review, legal/licence review, authorship/provenance checks and full passport reconciliation remain **NOT TESTED / NOT VERIFIED**.
+- Canonical Archive and T-7 register were not modified. No other repository, runtime, Actions workflow, deployment, publication or production system was changed.
+
+**T-8 STATUS: TESTED — 150/150 SHA-256 FINGERPRINTS MATCH; 7/7 REPOSITORY PASSPORT SAMPLE IDENTITIES RECONCILED; FULL SEMANTIC, LEGAL AND PASSPORT REVIEW REMAIN OPEN.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
