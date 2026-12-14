@@ -5770,3 +5770,50 @@ These six official hub artwork previews link directly to the corresponding hub's
 - [1,000,000 Integrated Trigger Owner Directive](docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md)
 - [AI Operating Method — GitOps & Headless Pipeline](docs/AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md)
 - [Concise Visual-First Repository README Standard](docs/104-REPOSITORY-OPERATIONAL-README-STANDARD.md)
+
+
+---
+
+## 104-Repository Spider Web — Zero-Cost, No GitHub Actions
+**Owner direction recorded: 2026-12-14 · Append-only README addition**
+
+The long-term operating model is to coordinate the Owner-designated 104-repository portfolio through two connected capabilities:
+
+- **#Automated_GitOps_&_AI-Driven-Workflow** — repository discovery, inventory, task routing, dependency mapping, scoped implementation, verification, evidence collection and Pull Request preparation.
+- **#Headless_AI-Powered_Content_Pipeline** — source discovery, provenance and fact checks, content drafting, translation, editorial quality gates, approval handoff and publishing measurement.
+
+### Spider Web architecture
+
+DR-DK SOVEREIGN AI OS is the intended orchestration/control plane. The Spider Web is a visibility-aware network, not a bulk code merger:
+
+1. **Registry:** maintain an owner-controlled inventory of the 104 designated repositories, their verified visibility, default branch, role, owner instructions and current inspection status.
+2. **Discovery:** inspect only repositories the connected GitHub identity is authorized to access. Re-check visibility and permissions before each run; never infer access from a remembered repository list.
+3. **Dependency graph:** record verified links, APIs, packages, shared contracts and task dependencies. Label unknown or unverified edges; do not invent relationships.
+4. **Task router:** send each task to the repository that owns the affected code, data, content or capability. Preserve repository sovereignty and keep source-of-truth assets in their owning repositories.
+5. **Execution lanes:** begin with read-only inventory and audits. Any write must be limited to the exact repository and task authorized by the Owner, using a feature branch and one coherent PR. The current repository-specific authorization boundary remains in force; this README addition does not grant write access to the other 103 repositories.
+6. **Evidence ledger:** record repository, task/trigger ID, branch, changed paths, commit, tests actually run, PR, read-back result, blockers and Owner decision. Use PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED, TODO and WAITING FOR OWNER accurately.
+7. **Human control:** the Owner reviews and merges. No AI self-approval, self-merge, direct default-branch write, branch deletion, force-push, release, deployment or publishing without separate explicit authorization.
+
+### Privacy and visibility boundary
+
+The 104-repository scope is an Owner-designated portfolio, not permission to expose every repository publicly. Private repositories may be inspected only when the authenticated Owner-authorized connection grants access and the task is authorized. Private repository names, URLs, source, metadata, dependency edges and operational details must never appear in public READMEs, public diagrams, public indexes, content feeds or external reports. Public discovery outputs may include only repositories verified as public. Do not crawl, index or publish private-repository details.
+
+### Zero-cost operating constraints
+
+- **GitHub Actions are not part of this architecture.** Do not add, enable or depend on GitHub Actions workflows for the Spider Web or content pipeline.
+- Prefer GitHub's available APIs, ordinary Git operations and free/local execution paths. Cache inventory and metadata, use incremental scans, respect API rate limits and avoid repeated full-portfolio polling.
+- No paid hosting, paid API, paid automation service, subscription, trial conversion or usage commitment without the Owner's separate explicit approval.
+- Zero monetary cost is the design constraint, not a claim of unlimited compute, unlimited API calls or guaranteed 24/7 execution. If a free execution path is unavailable or rate-limited, report BLOCKED or WAITING FOR OWNER rather than silently introducing a paid dependency.
+- Keep credentials out of chat, source files, logs and public artifacts. Use least privilege and approved secure authentication.
+
+### Headless content pipeline gates
+
+Separate research, drafting and publishing. Each item must retain source links and provenance, pass factual and rights checks, receive editorial review, and wait for explicit Owner approval before external publication. A generated draft is not a published article; a successful handoff is not proof of indexing, traffic or revenue.
+
+### Rollout and acceptance
+
+The intended rollout is: (1) verify the 104-repository inventory and visibility without writes; (2) publish an internal dependency and responsibility map with private details access-controlled; (3) validate the no-Actions, zero-cost execution path; (4) pilot on the currently authorized repository; (5) expand writes only after explicit repository-specific Owner authorization.
+
+**Acceptance evidence:** a reconciled inventory with timestamps; visibility and permission checks; documented, verified dependency edges; proof that no GitHub Actions workflow is required; cost/dependency review; task-to-repository routing records; and PR/test/read-back evidence for each authorized change. Until those checks are run, the Spider Web is an architecture and rollout target—not a claim that all 104 repositories are already connected or operational.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
