@@ -1,12 +1,12 @@
 # T-8 — Independent SHA-256 Fingerprint Verification
 
-**Date:** 2026-12-14  
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Branch:** `trigger/t0-master-consolidation-2026-12-14`  
-**Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`  
-**Source commit:** `a602520b8f50e1077fe7d7b47b84d47e7543523a`  
-**Source blob:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`  
+**Date:** 2026-12-14
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Branch:** `trigger/t0-master-consolidation-2026-12-14`
+**Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`
+**Source commit:** `a602520b8f50e1077fe7d7b47b84d47e7543523a`
+**Source blob:** `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`
 **T-7 register blob:** `158f444f181221eacef28a8be379eddd812c0060`
 
 ## 1. Bounded outcome
