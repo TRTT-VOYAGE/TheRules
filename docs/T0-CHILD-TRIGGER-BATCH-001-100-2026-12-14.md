@@ -39,7 +39,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Initial status |
 |---|---|---|---|---|
-| T-0/WU-001 | Reconcile T-0–T-3 historical decisions into one current programme index. | None | Index links the four historical PRs and distinguishes merged history from current work. | PLANNED |
+| T-0/WU-001 | Reconcile T-0–T-3 historical decisions into one current programme index. | None | Index links the four historical PRs and distinguishes merged history from current work. | IMPLEMENTED |
 | T-0/WU-002 | Refresh the mandatory six-repository identity and permission inventory. | WU-001 | Six rows record owner, visibility, default branch, archive state, read/write authority and observation time. | PLANNED |
 | T-0/WU-003 | Refresh default-branch commit SHAs for all six mandatory repositories. | WU-002 | Six exact SHAs and UTC observation times are recorded; inaccessible repositories are explicit. | PLANNED |
 | T-0/WU-004 | Refresh open-PR counts and references for all six repositories. | WU-002 | Each repository has a dated query result; no result is not misreported as zero. | PLANNED |
@@ -185,21 +185,33 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-099 | Define post-merge verification and rollback decision checklist. | WU-066, WU-067, WU-098 | Checklist distinguishes revert, forward-fix and no-action cases; no rollback is automatic. | PLANNED |
 | T-0/WU-100 | Produce final T-0 batch reconciliation report. | WU-001–099 | All 100 slots reconcile to a real outcome or explicit blocker/unassigned decision; only evidence-backed states count. | PLANNED |
 
-## 5. Initial batch accounting
+## 5. WU-001 implementation evidence
+
+- Master index: [T-0 Master Trigger Programme](T0-MASTER-TRIGGER-PROGRAMME-2026-12-14.md), Sections 1–4 and 10–11; fetched back from the active branch.
+- Historical PR #181: GitHub confirms merged; merge commit `cd6d8e1100e75638e0837e158986405a6135af70`.
+- Historical PR #182: GitHub confirms merged; merge commit `26420c194150125fe5ba29ce6ffeb9e0da469068`.
+- Historical PR #183: GitHub confirms merged; merge commit `a517bf29f8073d86c5f95d0424d3816ce56e41e4`.
+- Historical PR #184: GitHub confirms merged; merge commit `cb31d56326300e0d80872a46706bc6afb3e61c1c`.
+- Current master branch head at this evidence capture: `5739fbf2fcd8a12c8ee45d799d3ee21d43929ac3`.
+- Scope: historical reconciliation and index documentation only; no runtime or cross-repository write is implied.
+
+**WU-001 status: IMPLEMENTED.** Link/consistency test suite and independent review remain **NOT TESTED**.
+
+## 6. Initial batch accounting
 
 | Measure | Count | Interpretation |
 |---|---:|---|
 | Defined Child Work Units | 100 | All 100 have a bounded outcome and acceptance condition. |
-| PLANNED | 100 | Initial state; none is claimed implemented or tested. |
+| PLANNED | 99 | Remaining units await dependency-ordered execution. |
 | INSPECTED | 0 | No unit is advanced by this planning document alone. |
-| IMPLEMENTED | 0 | No implementation is claimed. |
+| IMPLEMENTED | 1 | WU-001 historical programme index documented and read back. |
 | TESTED | 0 | No test execution is claimed. |
 | PR-READY | 0 | No child delivery is independently PR-ready yet. |
 | MERGED | 0 | No child unit is merged by this register. |
 | VERIFIED | 0 | No post-merge verification is claimed. |
 | BLOCKED | 0 | Blockers will be recorded when individually established. |
 
-## 6. Execution order and release gates
+## 7. Execution order and release gates
 
 1. Start with Tracks A and B: refresh the six-repository evidence and machine-validate the existing schema.
 2. Proceed through Tracks C and D only after the schema and identity contract are proven.
@@ -212,10 +224,10 @@ A status may advance only when its acceptance condition is met and evidence is l
 
 A track may be worked in dependency order; the table's dependency field is authoritative. A failed prerequisite blocks dependent units rather than being silently skipped.
 
-## 7. Definition of batch completion
+## 8. Definition of batch completion
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: PLANNED — 100/100 defined; 0/100 implemented; 0/100 tested; 0/100 merged; 0/100 verified.**
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 1/100 implemented; 0/100 tested; 0/100 merged; 0/100 verified.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
