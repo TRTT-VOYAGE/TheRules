@@ -56,9 +56,9 @@ Use the existing T-3 namespaces and schema as the current proposed contract:
 
 Do not allocate or claim IDs as completed merely because they appear in a plan. The registry remains NOT IMPLEMENTED until a real persistence implementation is authorized, built and tested.
 
-## 5. T-0 master work ledger
+## 5. T-0 master consolidation ledger
 
-Only bounded work with a distinct outcome is admitted. Remaining slots stay unassigned until a real task and acceptance test are identified.
+This small administrative ledger tracks the master-charter work only. It is separate from the first 100 Child Work Units, which are defined in the dedicated batch register linked in Section 11.
 
 | Work item | Bounded outcome | Current status | Evidence / next gate |
 |---|---|---|---|
@@ -67,9 +67,9 @@ Only bounded work with a distinct outcome is admitted. Remaining slots stay unas
 | T0-MASTER/WU-003 | Machine-validate the T-3 Draft 2020-12 schema and add positive/negative fixtures | PLANNED | No validator or fixture suite has yet been run |
 | T0-MASTER/WU-004 | Reconcile T-2/T-3 architecture and registry requirements into a testable implementation backlog | PLANNED | Must preserve OS-AI read-only boundary unless Owner separately authorizes a change |
 | T0-MASTER/WU-005 | Define and execute a bounded synthetic registry/replay/recovery test, if it can be done without paid services or unauthorized runtime changes | PLANNED | No benchmark or capacity claim until measured evidence exists |
-| T0-MASTER/WU-006–100 | No distinct bounded outcome assigned | UNASSIGNED | Do not invent filler work |
+| T0-MASTER/WU-006–100 | No additional master-charter administration units assigned | NOT APPLICABLE | The 100 execution Child Work Units are tracked separately in Section 11; do not confuse the two ledgers |
 
-These work items are a new consolidation ledger, not a claim that the historical T-1, T-2 or T-3 batch IDs have been renamed or completed under T-0.
+These work items are a new administrative consolidation ledger, not a claim that the historical T-1, T-2 or T-3 batch IDs have been renamed or completed under T-0.
 
 ## 6. Mandatory six-repository evidence boundary
 
@@ -124,5 +124,21 @@ The consolidated PR may be presented as ready only when:
 - One-million Programme Trigger execution: **NOT VERIFIED**.
 - GitHub Actions: **NOT USED** for this consolidation.
 - Merge and deployment: **WAITING FOR OWNER / NOT AUTHORIZED**.
+
+
+## 11. First 100 Child Work Units — T-0 batch
+
+The Owner has explicitly started the first 100-child batch. The detailed register defines each slot's bounded outcome, prerequisite, acceptance condition and initial state:
+
+- [T-0 Child Trigger Batch 001–100 Register](T0-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md)
+- Child IDs: `T-0/WU-001` through `T-0/WU-100`.
+- All 100 slots have distinct planned outcomes and acceptance conditions.
+- Initial state: **100 PLANNED; 0 INSPECTED; 0 IMPLEMENTED; 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED**.
+- The register is a plan and work queue, not proof of execution or a live registry implementation.
+- Work proceeds in dependency order. A failed prerequisite blocks dependent units.
+- The six-repository evidence boundary and current write permissions continue to apply.
+- All TheRules work accumulates in this Master PR branch. No separate PR is created for each child unit.
+
+**T-0 first-batch definition status: 100/100 defined. Execution status: NOT STARTED / NOT VERIFIED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
