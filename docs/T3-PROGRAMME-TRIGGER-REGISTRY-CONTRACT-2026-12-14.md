@@ -1,10 +1,10 @@
 # T-3 — Programme Trigger Registry Contract v1
 
-**Date:** 2026-12-14  
-**Owner:** Abu Taher  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** CONTRACT BLUEPRINT · NOT A RUNNING REGISTRY  
-**Dependency:** T-2 PR #183 — this branch is intentionally stacked on T-2.  
+**Date:** 2026-12-14
+**Owner:** Abu Taher
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Status:** CONTRACT BLUEPRINT · NOT A RUNNING REGISTRY
+**Dependency:** T-2 PR #183 — this branch is intentionally stacked on T-2.
 **Programme target:** 1,000,000 independently verifiable Programme Triggers.
 
 ## 1. Purpose
