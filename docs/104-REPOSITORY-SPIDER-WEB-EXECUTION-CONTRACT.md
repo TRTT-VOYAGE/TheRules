@@ -161,9 +161,11 @@ At every wave, stop on access uncertainty, private-data exposure, unclear licenc
 
 ## 12. Trigger and progress accounting
 
-The programme target is **1,000,000 meaningful triggers**. This is a long-range target, not completed work. A trigger must represent a distinct, bounded, verifiable outcome with an owner, repository scope, dependencies, acceptance criteria and evidence. Do not inflate counts with repeated checks, empty commits, duplicate tasks, generated noise or artificial contribution activity. Checks are QA evidence within a task, not separate triggers unless they deliver a distinct approved outcome.
+The long-range target is **1,000,000 Programme Triggers**. A Programme Trigger is one distinct, bounded and independently verifiable child work unit with an owner, repository scope, dependencies, acceptance criteria and evidence.
 
-Report counts as `planned / inspected / implemented / tested / merged / verified` separately. The current count is unknown until a source-backed ledger is reconciled; do not invent it.
+An **Owner Trigger** is the Owner's batch command and contains exactly **100 Child Work Unit slots**. The batch command itself does not make those 100 outcomes complete. Count each child only when its acceptance criteria and evidence are verified. Therefore the full target corresponds arithmetically to **10,000 Owner Trigger batches**. Maintain separate counters for Programme Triggers, Owner Trigger batches, and child work units planned / inspected / implemented / tested / merged / verified. Do not inflate counts with repeated checks, empty commits, duplicate tasks, generated noise or artificial contribution activity. QA checks are evidence within a work unit, not separate triggers unless they deliver a distinct approved outcome.
+
+The authoritative first-batch identifiers are `T-0/WU-001` through `T-0/WU-100`. The current count remains unknown until a source-backed ledger is reconciled; do not invent completed work.
 
 ## 13. Required portfolio report
 
@@ -189,9 +191,9 @@ The **104-repository portfolio** is complete only when every in-scope repository
 
 ---
 
-## 14. Owner directive — 100,000-trigger programme and first-100 checkpoint
+## 14. Historical directive — 100,000-trigger programme and first-100 checkpoint (SUPERSEDED)
 
-**Current directive (2026-12-14):** 100,000 meaningful triggers, grouped as 1,000 units of 100 triggers each. This supersedes the earlier 1,000,000-trigger target for the current programme. Preserve the earlier directive in the append-only history as superseded; do not silently erase it.
+**Historical proposal (2026-12-14; superseded by the Owner's later batch clarification recorded in Section 15):** 100,000 meaningful triggers, grouped as 1,000 units of 100 triggers each. Preserve this text as historical context; it is not the current programme target.
 
 - Arithmetic: **100,000 ÷ 100 = 1,000 units**.
 - One unit = 100 meaningful, independently verifiable triggers.
@@ -248,3 +250,20 @@ At Trigger 100, prepare one concise report containing:
 - What changed, what did not change, what remains blocked, and the Owner decisions required.
 
 Do not start Trigger 101 until the Owner has reviewed the checkpoint report and explicitly authorizes continuation.
+
+
+---
+
+## 15. Owner clarification — one Owner Trigger equals 100 Child Work Units
+
+**Current Owner clarification: 2026-12-14.** The long-range target is **1,000,000 Programme Triggers**. Each Programme Trigger is one distinct, independently verifiable Child Work Unit. One Owner Trigger is a batch command containing **100 Child Work Unit slots**.
+
+- **Counters:** Programme Triggers target = 1,000,000; Child Work Units per Owner Trigger = 100; Owner Trigger batches at full target = 10,000.
+- **T-0 is the first Owner Trigger batch.** Its child identifiers are `T-0/WU-001` through `T-0/WU-100`.
+- A slot is not a completed trigger merely because it was planned, listed, assigned or authorized. Count it only after its distinct outcome, acceptance criteria and evidence are verified.
+- Do not manufacture 100 trivial tasks. If a valid, independently verifiable outcome cannot be defined, leave the slot unassigned and report the gap; never pad the ledger.
+- Preserve the existing repository boundary: TheRules is the only merge-authorized repository under the current contract; the other 103 remain read-only for fleet operations unless the Owner explicitly changes that rule.
+- T-0 is preparation only. T-1 / subsequent implementation batches require their own explicit Owner trigger. The Owner reviews and merges PRs; no self-approval, merge, deploy or destructive action.
+- Report batch progress separately as planned, inspected, implemented, tested, PR-ready, merged and verified. A PR or documentation change is not proof of fleet integration.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
