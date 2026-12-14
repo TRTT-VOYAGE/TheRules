@@ -1,7 +1,7 @@
 # T-51 Repository Passport Reconciliation — Final Archive Entries #248–#251
 
-**Date:** 2026-12-14  
-**Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`.  
+**Date:** 2026-12-14
+**Canonical source:** `docs/archive/README-PRE-PORTAL-2026-12-10.md`, blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`.
 **Scope:** All remaining canonical Archive records. The Archive contains 251 records total; only four entries remain after #247, so a six-repository batch cannot be filled without inventing scope.
 
 | Archive entry | Repository | GitHub ID | Visibility | Fork/upstream | Default branch | HEAD SHA | Licence metadata | Issue tracking | Open PR endpoint |
