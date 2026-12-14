@@ -1,7 +1,7 @@
 # Diamond King SVG Idea Registry
 
-**Registry version:** 1.0  
-**Status:** Blueprint concepts; repository rollout not yet verified.  
+**Registry version:** 1.0
+**Status:** Blueprint concepts; repository rollout not yet verified.
 **Preservation rule:** Do not delete, rename, or overwrite these assets. For major revisions, add a versioned successor and retain the previous file.
 
 | ID | SVG asset | Concept | Status |
