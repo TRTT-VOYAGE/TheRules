@@ -1,12 +1,12 @@
 # T-9 — Repository Passport Reconciliation · Batch 02
 
-**Observation date:** 2026-12-14 (live GitHub API metadata snapshot)  
-**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Branch:** `trigger/t0-master-consolidation-2026-12-14`  
-**TheRules main baseline observed:** `cb31d56326300e0d80872a46706bc6afb3e61c1c`  
-**Historical T-9 scope baseline:** `17177b8946a763e1c2463c65844295f14324084f` (T-8 merge commit)  
-**Canonical Archive:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` · blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`  
+**Observation date:** 2026-12-14 (live GitHub API metadata snapshot)
+**Repository:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Branch:** `trigger/t0-master-consolidation-2026-12-14`
+**TheRules main baseline observed:** `cb31d56326300e0d80872a46706bc6afb3e61c1c`
+**Historical T-9 scope baseline:** `17177b8946a763e1c2463c65844295f14324084f` (T-8 merge commit)
+**Canonical Archive:** `docs/archive/README-PRE-PORTAL-2026-12-10.md` · blob `d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1`
 **Source directory:** First-party project directory, lines 90–109.
 
 ## 1. Bounded outcome
