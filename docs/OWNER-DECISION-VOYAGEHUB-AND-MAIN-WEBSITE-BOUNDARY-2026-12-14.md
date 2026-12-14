@@ -1,8 +1,8 @@
 # Owner Decision — TRTT VoyageHub App and Main Website Boundary
 
-**Owner:** Abu Taher  
-**Decision date:** 2026-12-14  
-**Status:** APPROVED DESIGN DIRECTION / IMPLEMENTATION NOT AUTHORIZED  
+**Owner:** Abu Taher
+**Decision date:** 2026-12-14
+**Status:** APPROVED DESIGN DIRECTION / IMPLEMENTATION NOT AUTHORIZED
 **Related review:** [TheRules PR #185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 
 ## Decision
