@@ -186,3 +186,65 @@ The **governance blueprint** is ready when TheRules contains the approved policy
 The **104-repository portfolio** is complete only when every in-scope repository has a current verified record and every required remediation has been authorized, implemented through the allowed change path, tested and read back. Under the current single-merge restriction, code remediation outside TheRules remains blocked.
 
 **Owner decision required:** approve this single-control-plane / read-only-fleet boundary, or explicitly revise the one-repository-only merge rule before any other repository can receive merged code.
+
+---
+
+## 14. Owner directive — 100,000-trigger programme and first-100 checkpoint
+
+**Current directive (2026-12-14):** 100,000 meaningful triggers, grouped as 1,000 units of 100 triggers each. This supersedes the earlier 1,000,000-trigger target for the current programme. Preserve the earlier directive in the append-only history as superseded; do not silently erase it.
+
+- Arithmetic: **100,000 ÷ 100 = 1,000 units**.
+- One unit = 100 meaningful, independently verifiable triggers.
+- Trigger IDs and evidence must be unique, sequentially traceable, and tied to a repository, task, commit/PR or audit record as applicable.
+- No empty commits, duplicate counting, artificial work, contribution farming, or counting plans as completed implementation.
+- **Checkpoint 1:** after the first 100 triggers, stop and prepare a portfolio-wide evidence review for all 104 Owner-designated repositories.
+- The checkpoint is an audit/review event, not permission to write to the other 103 repositories. Under the existing merge boundary, inspect and report changes read-only; only TheRules remains merge-authorized unless the Owner explicitly changes that rule.
+- At the checkpoint, compare each accessible repository with its recorded baseline: repository identity, default branch/head SHA, latest commit, open PRs, changed files, workflow state and evidence-backed dependency changes. Mark inaccessible or unverified entries honestly; do not infer that a repository changed merely because its metadata is different.
+- Do not begin Trigger 1 until the Owner has merged the governing blueprint and explicitly authorizes the trigger phase.
+
+### 14.1 ClientFlow — first and non-negotiable product gate
+
+**TRTT-CLIENTFLOW is the first product-quality priority.** The target is a genuinely production-capable, original and properly licensed CRM product—not a demo, mock-only flow, placeholder UI or marketing claim.
+
+Before calling ClientFlow production-ready, require evidence tied to the exact candidate commit for all applicable areas:
+
+1. Product scope, user roles, workflows and acceptance criteria are documented.
+2. Every claimed user-facing workflow is implemented end-to-end; no fake buttons, stubbed success states or demo-only data presented as live.
+3. Authentication, authorization, tenant isolation and role permissions are tested.
+4. Customer data validation, privacy, consent, retention and deletion paths are defined and tested.
+5. Core CRM records, relationships, search, filters, activity history and import/export behave correctly for the supported scope.
+6. API contracts, database schema, migrations, backup and recovery are reviewed.
+7. Security checks cover secrets, dependency risk, input validation, injection, access control and sensitive logging.
+8. Automated unit, integration, end-to-end and regression tests pass where applicable; test evidence records exact command, environment and commit SHA.
+9. Accessibility, responsive behavior, performance, error handling and observability have acceptance evidence.
+10. Deployment, environment configuration, monitoring, incident response and rollback are documented and verified in a real non-demo environment.
+11. Licence/provenance review confirms original work and compliant third-party use; preserve all required notices.
+12. Independent final diff review and GitHub read-back confirm the delivered source matches the tested commit.
+
+A failed or untested gate blocks the corresponding release claim. Use PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED or TODO with evidence. “World best” is an ambition, not a verifiable status; do not claim superiority without a defined benchmark and measured comparison. No blanket 100% guarantee.
+
+### 14.2 Spider-web automation contract
+
+The intended workflow is:
+
+OWNER DIRECTIVE → TASK/DEPENDENCY GRAPH → REPOSITORY-SCOPED PLAN → PROVENANCE & SECURITY GATES → IMPLEMENTATION → TESTS → DIFF REVIEW → EVIDENCE LEDGER → OWNER APPROVAL → MERGE → POST-MERGE READ-BACK
+
+- Every task has one accountable repository, one owner, one branch/PR when code delivery is authorized, explicit dependencies and acceptance tests.
+- Graph edges represent verified interfaces or dependencies, not copied source. Each edge stores evidence and a last-verified commit.
+- Automation may discover, classify, validate, test safe code and prepare evidence. It may not bypass repository permissions, Owner approval, licensing or privacy boundaries.
+- Headless publishing follows the separate editorial pipeline in Section 10; publishing approval remains human-controlled.
+- A workflow failure must stop or quarantine dependent work; never cascade an unverified artifact into another repository.
+- The central control plane reports fleet status but does not imply fleet-wide code changes.
+
+### 14.3 First-100 review report
+
+At Trigger 100, prepare one concise report containing:
+- Trigger IDs 1–100 with distinct outcome and evidence links.
+- 104-repository baseline-to-checkpoint comparison, including NOT ACCESSIBLE and NOT VERIFIED states.
+- Repository changes observed, with exact head SHAs, commit links and PR/workflow references.
+- ClientFlow quality-gate matrix and remaining release blockers.
+- Spider-web dependency edges added/changed and their verification status.
+- Security, licence, privacy and quality findings.
+- What changed, what did not change, what remains blocked, and the Owner decisions required.
+
+Do not start Trigger 101 until the Owner has reviewed the checkpoint report and explicitly authorizes continuation.
