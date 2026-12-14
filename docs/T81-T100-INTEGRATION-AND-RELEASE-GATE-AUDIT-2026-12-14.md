@@ -1,10 +1,10 @@
 # T-0/WU-081–WU-100 Integration and Release Gate Audit
 
-**Date:** 2026-12-14  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Audited TheRules branch:** `trigger/t0-master-consolidation-2026-12-14`  
-**TheRules PR head at inspection:** `97109a15a55565aeda278224c78dfa12d231cae3`  
+**Date:** 2026-12-14
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Audited TheRules branch:** `trigger/t0-master-consolidation-2026-12-14`
+**TheRules PR head at inspection:** `97109a15a55565aeda278224c78dfa12d231cae3`
 **TheRules base:** `cb31d56326300e0d80872a46706bc6afb3e61c1c`
 
 ## Result
