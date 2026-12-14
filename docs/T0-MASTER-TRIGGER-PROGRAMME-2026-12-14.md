@@ -133,12 +133,12 @@ The Owner has explicitly started the first 100-child batch. The detailed registe
 - [T-0 Child Trigger Batch 001–100 Register](T0-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md)
 - Child IDs: `T-0/WU-001` through `T-0/WU-100`.
 - All 100 slots have distinct planned outcomes and acceptance conditions.
-- Current state through WU-024: **76 PLANNED; 0 INSPECTED; 12 IMPLEMENTED; 10 TESTED; 2 BLOCKED; 0 PR-READY; 0 MERGED; 0 VERIFIED**.
+- Current state through WU-025: **75 PLANNED; 0 INSPECTED; 13 IMPLEMENTED; 10 TESTED; 2 BLOCKED; 0 PR-READY; 0 MERGED; 0 VERIFIED**.
 - The register is a plan and work queue, not proof of execution or a live registry implementation.
 - Work proceeds in dependency order. A failed prerequisite blocks dependent units.
 - The six-repository evidence boundary and current write permissions continue to apply.
 - All TheRules work accumulates in this Master PR branch. No separate PR is created for each child unit.
 
-**T-0 first-batch definition status: 100/100 defined. Execution is in progress; 22 units have evidence-backed implementation/test states, 2 are blocked, and no unit is merged or verified.**
+**T-0 first-batch definition status: 100/100 defined. Execution is in progress; 23 units have evidence-backed implementation/test states (13 IMPLEMENTED, 10 TESTED), 2 are blocked, and no unit is merged or verified. WU-023–025 are documentation-only and NOT TESTED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
