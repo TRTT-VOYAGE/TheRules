@@ -43,12 +43,27 @@ Do not create filler tasks to reach 100. If a meaningful unit cannot be identifi
 ## 4. T-0 scope and repository boundary
 
 - T-0 prepares the operating blueprint for `#Automated_GitOps_&_AI-Driven_Workflow` and `#Headless_AI-Powered_Content_Pipeline`.
-- TheRules is the only merge-authorized repository under the current 104-repository execution contract.
-- The other 103 repositories remain read-only for fleet operations: inspect, classify and record evidence only.
-- Any future code change outside TheRules requires an explicit Owner revision of the repository authorization boundary.
+- Every Owner Trigger must include all six mandatory repositories listed in the mandatory-set section below, with an evidence-backed status row for each.
+- TheRules is the only merge-authorized repository under the current execution contract. The other five mandatory repositories are read-only inspection/reporting targets; the remaining portfolio is not implicitly authorized for changes.
+- Any code change outside TheRules requires a separate explicit Owner authorization and a repository-scoped PR. Mandatory inclusion never grants write or merge permission.
 - No GitHub Actions, paid services, paid APIs, paid hosting or paid automation dependencies.
 - Zero monetary cost does not imply unlimited API calls, compute, or guaranteed 24/7 execution.
 - No direct default-branch writes, self-approval, self-merge, branch deletion, force-push, release, deploy, publication, DNS/account/security changes or destructive migration without separate explicit authorization.
+
+## Mandatory six-repository set — every Owner Trigger
+
+Every Owner Trigger batch and its report must include a current evidence row for all six Owner-designated public repositories below. No batch may omit one:
+
+1. `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`
+2. `TRTT-VOYAGE/ABU-TAHER`
+3. `TRTT-VOYAGE/TRTT-CLIENTFLOW`
+4. `TRTT-VOYAGE/TheRules`
+5. `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS`
+6. `TRTT-VOYAGE/GitHub-SEO-Spider-Web-`
+
+For each of the six, record repository identity/visibility, inspected commit SHA and timestamp, trigger-relevant task or `NO CHANGE REQUIRED`, dependencies, evidence link, and a truthful status (`PASS`, `FAIL`, `NOT TESTED`, `NOT VERIFIED`, `BLOCKED`, or `NOT APPLICABLE` with reason). If inaccessible, mark `INACCESSIBLE`; never silently omit it or infer a pass.
+
+**Mandatory inclusion is not blanket write authorization.** Under the current single-merge boundary, `TRTT-VOYAGE/TheRules` remains the only merge-authorized repository. The other five are mandatory read-only inspection/reporting targets; changes there require a separate explicit Owner authorization and their own repository-scoped PR. This rule does not authorize mass edits, direct default-branch writes, merging, deployment, or publishing.
 
 ## 5. Execution loop
 
