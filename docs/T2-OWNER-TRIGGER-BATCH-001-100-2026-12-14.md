@@ -6,7 +6,7 @@
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Workstream:** `#Automated_GitOps_&_AI-Driven_Workflow` + `#Headless_AI-Powered_Content_Pipeline`
 **Batch model:** 100 distinct Child Work Unit slots
-**Initial state:** 100 PLANNED; 0 INSPECTED; 0 IMPLEMENTED; 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
+**Current state:** 99 PLANNED; 0 INSPECTED; 1 IMPLEMENTED (NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
 **Date:** 2026-12-14
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -36,7 +36,7 @@
 ### Track A — Governance and scope
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Status |
 |---|---|---|---|---|
-| T-2/WU-001 | Define T-2 scope for the Automated GitOps and Headless Content Pipeline workstream. | None | A dated source-backed artifact or actual test output exists for this outcome; limitations and unavailable evidence are explicit. | PLANNED |
+| T-2/WU-001 | Define T-2 scope for the Automated GitOps and Headless Content Pipeline workstream. | None | Scope/boundary document is fetched back from the PR branch; runtime limitations and untested state are explicit. | IMPLEMENTED — NOT TESTED |
 | T-2/WU-002 | Record the authority boundary for all six mandatory repositories. | T-2/WU-001 | A dated source-backed artifact or actual test output exists for this outcome; limitations and unavailable evidence are explicit. | PLANNED |
 | T-2/WU-003 | Define evidence requirements for every T-2 Child Work Unit. | T-2/WU-001 | A dated source-backed artifact or actual test output exists for this outcome; limitations and unavailable evidence are explicit. | PLANNED |
 | T-2/WU-004 | Define change-control rules for adding, splitting or cancelling T-2 units. | T-2/WU-001 | A dated source-backed artifact or actual test output exists for this outcome; limitations and unavailable evidence are explicit. | PLANNED |
@@ -168,9 +168,9 @@
 | Measure | Count | Meaning |
 |---|---:|---|
 | Defined | 100 | 100 bounded outcomes and acceptance conditions are listed. |
-| PLANNED | 100 | No T-2 execution evidence has yet been recorded. |
+| PLANNED | 99 | No execution evidence is recorded for these slots yet. |
 | INSPECTED | 0 | No T-2 unit is counted as inspected yet. |
-| IMPLEMENTED | 0 | No T-2 deliverable is counted as implemented yet. |
+| IMPLEMENTED | 1 | WU-001 scope/boundary document only; NOT TESTED. |
 | TESTED | 0 | No T-2 test is claimed executed. |
 | PR-READY | 0 | No T-2 unit is independently PR-ready. |
 | MERGED | 0 | No T-2 unit is merged. |
