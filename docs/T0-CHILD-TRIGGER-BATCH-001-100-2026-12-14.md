@@ -5,7 +5,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — 13 IMPLEMENTED; 10 TESTED; 2 BLOCKED; 75 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. The 100 Child Work Units are defined; no child unit is merged or verified.
+**Register status:** IN PROGRESS — 14 IMPLEMENTED; 10 TESTED; 2 BLOCKED; 74 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -74,7 +74,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-023 | Define allocation rules for unassigned child slots. | WU-016, WU-022 | Unassigned slots have no Programme ID and never count as completed work. [Allocation rules](T0-WU-023-UNASSIGNED-CHILD-SLOT-ALLOCATION-RULES-2026-12-14.md); observed 2026-12-14T11:33:32.480Z. **NOT TESTED:** documentation contract only. | IMPLEMENTED |
 | T-0/WU-024 | Define non-reuse rules for cancelled Programme Trigger IDs. | WU-021 | Cancellation fixture preserves the ID and prevents reassignment. [Non-reuse policy](T0-WU-024-CANCELLED-PROGRAMME-ID-NON-REUSE-RULES-2026-12-14.md); observed 2026-12-14T11:33:56.925Z. **NOT TESTED:** documentation contract only. | IMPLEMENTED |
 | T-0/WU-025 | Define sequence allocation atomicity requirements. | WU-021 | Concurrency contract specifies collision-free allocation and failure behaviour. [Atomicity requirements](T0-WU-025-SEQUENCE-ALLOCATION-ATOMICITY-REQUIREMENTS-2026-12-14.md); observed 2026-12-14. **NOT TESTED:** documentation contract only. | IMPLEMENTED |
-| T-0/WU-026 | Define record versioning and forward-compatibility policy. | WU-021 | Version bump, migration and unsupported-version behaviour are documented. | PLANNED |
+| T-0/WU-026 | Define record versioning and forward-compatibility policy. | WU-021 | Version bump, migration and unsupported-version behaviour are documented. [Versioning policy](T0-WU-026-RECORD-VERSIONING-FORWARD-COMPATIBILITY-POLICY-2026-12-14.md); **NOT TESTED:** documentation contract only. | IMPLEMENTED |
 | T-0/WU-027 | Define repository and path scope canonicalization. | WU-008, WU-021 | Case, separators, traversal and repository identity rules have positive/negative fixtures. | PLANNED |
 | T-0/WU-028 | Define dependency reference validation. | WU-021 | Unknown, duplicate, self-referential and cyclic dependencies are rejected or explicitly handled. | PLANNED |
 | T-0/WU-029 | Define batch manifest reconciliation for exactly 100 slots. | WU-023 | A manifest accounts for all 100 positions as assigned or unassigned with no duplicates. | PLANNED |
@@ -204,7 +204,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | Defined Child Work Units | 100 | All 100 have a bounded outcome and acceptance condition. |
 | PLANNED | 76 | Remaining units await dependency-ordered execution. |
 | INSPECTED | 0 | No unit is currently held at the inspection-only state. |
-| IMPLEMENTED | 13 | WU-001–010 programme index and six-repository governance/evidence work; WU-023 unassigned slot allocation rules; WU-024 cancelled-ID non-reuse rules; WU-025 sequence allocation atomicity requirements. WU-023–025 NOT TESTED. |
+| IMPLEMENTED | 14 | WU-001–010 programme index and six-repository governance/evidence work; WU-023 unassigned slot allocation rules; WU-024 cancelled-ID non-reuse rules; WU-025 sequence allocation atomicity requirements; WU-026 record versioning and forward-compatibility policy. WU-023–026 NOT TESTED. |
 | TESTED | 10 | WU-011 schema meta-validation PASS; WU-012 sequence boundaries PASS; WU-013 invalid sequence boundaries rejected; WU-014 Owner batch ID boundaries PASS; WU-016 child slot boundaries PASS; WU-018 unknown properties rejected; WU-019 required fields/identifiers rejected; WU-020 format/approval cases executed; WU-021 deterministic serialization PASS; WU-022 identity relationship tests PASS at contract level. |
 | PR-READY | 0 | No child delivery is independently PR-ready yet. |
 | MERGED | 0 | No child unit is merged by this register. |
