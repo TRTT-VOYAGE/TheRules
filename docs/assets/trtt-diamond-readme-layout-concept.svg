@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">TRTT Voyage Diamond README — Visual-first layout concept</title>
+  <desc id="desc">A compact README structure: project identity, a project-specific SVG overview, quick-start code, documentation links and evidence-backed status. Detailed material lives in documentation files.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#20284A"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD700"/><stop offset="1" stop-color="#D6A542"/></linearGradient>
+    <style>
+      .h{font:700 32px Arial,sans-serif;fill:#fff}.sub{font:16px Arial,sans-serif;fill:#C9D4F4}
+      .k{font:700 18px Arial,sans-serif;fill:#fff}.t{font:15px Arial,sans-serif;fill:#DCE5FA}
+      .small{font:13px Arial,sans-serif;fill:#9FEAF4}.gold{font:700 14px Arial,sans-serif;fill:#171B31}
+    </style>
+  </defs>
+  <rect width="1200" height="760" rx="26" fill="url(#bg)"/>
+  <text x="600" y="58" text-anchor="middle" class="h">TRTT VOYAGE · DIAMOND README</text>
+  <text x="600" y="88" text-anchor="middle" class="sub">LESS PROSE · MORE VERIFIED VISUALS · USEFUL CODE</text>
+  <rect x="95" y="125" width="1010" height="88" rx="16" fill="#20294A" stroke="#D6A542" stroke-width="2"/>
+  <text x="130" y="160" class="k">01 · PROJECT IDENTITY</text>
+  <text x="130" y="188" class="t">Repository name · one-line purpose · small, truthful status badges</text>
+  <rect x="95" y="235" width="1010" height="250" rx="18" fill="#17213F" stroke="#67E8F9" stroke-width="2"/>
+  <text x="130" y="274" class="k">02 · PROJECT-SPECIFIC SVG OVERVIEW</text>
+  <rect x="130" y="298" width="940" height="150" rx="12" fill="#20294A" stroke="#52658D"/>
+  <circle cx="235" cy="373" r="42" fill="url(#gold)"/><text x="235" y="380" text-anchor="middle" class="gold">CORE</text>
+  <path d="M280 373 H395 M395 373 L460 335 M395 373 L460 411" fill="none" stroke="#67E8F9" stroke-width="3"/>
+  <rect x="460" y="312" width="210" height="46" rx="9" fill="#29385F"/><text x="565" y="341" text-anchor="middle" class="t">REAL FEATURE A</text>
+  <rect x="460" y="389" width="210" height="46" rx="9" fill="#29385F"/><text x="565" y="418" text-anchor="middle" class="t">REAL FEATURE B</text>
+  <rect x="735" y="312" width="290" height="123" rx="10" fill="#152C43" stroke="#67E8F9"/><text x="880" y="358" text-anchor="middle" class="k">WORKFLOW / PRODUCT MAP</text><text x="880" y="388" text-anchor="middle" class="small">Only verified or clearly planned items</text>
+  <rect x="95" y="507" width="480" height="135" rx="16" fill="#20294A" stroke="#B77991" stroke-width="1.5"/>
+  <text x="125" y="545" class="k">03 · QUICK START</text>
+  <rect x="125" y="562" width="420" height="55" rx="8" fill="#0B1022"/>
+  <text x="148" y="595" class="small">$ install · configure · run (example)</text>
+  <rect x="600" y="507" width="505" height="135" rx="16" fill="#20294A" stroke="#67E8F9" stroke-width="1.5"/>
+  <text x="630" y="545" class="k">04 · DOCUMENTATION LINKS</text>
+  <text x="630" y="578" class="t">Architecture · Setup · API · Troubleshooting</text>
+  <text x="630" y="608" class="small">Long-form details live outside README</text>
+  <text x="600" y="695" text-anchor="middle" class="sub">05 · EVIDENCE-BACKED STATUS · ACCESSIBLE SVG · MOBILE-FRIENDLY</text>
+  <text x="600" y="728" text-anchor="middle" class="small">Concept template only — adapt to each repository; never invent live features.</text>
+</svg>
