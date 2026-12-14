@@ -5817,3 +5817,41 @@ The intended rollout is: (1) verify the 104-repository inventory and visibility 
 **Acceptance evidence:** a reconciled inventory with timestamps; visibility and permission checks; documented, verified dependency edges; proof that no GitHub Actions workflow is required; cost/dependency review; task-to-repository routing records; and PR/test/read-back evidence for each authorized change. Until those checks are run, the Spider Web is an architecture and rollout target—not a claim that all 104 repositories are already connected or operational.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## Central Control Repository — One Command Center for All 104 Repositories
+
+**Owner clarification recorded: 2026-12-14**
+
+The 104-repository Spider Web is operated from **one designated Central Control Repository**. The Owner may designate any suitable repository as that central home; the central role must be recorded explicitly in the registry. TheRules currently carries the governance and proposed control contract; this section does not silently appoint a different repository or transfer application ownership.
+
+### One control point, 104 independently owned repositories
+
+- One central repository holds the fleet registry, repository-role map, task queue, dependency graph, execution policies, evidence ledger, and portfolio-level status.
+- All 104 repositories are discovered, inspected, classified, monitored and routed through that central control point, subject to verified access and visibility.
+- The Owner starts or authorizes portfolio work from the central repository. The orchestrator routes each task to the repository that owns the affected code, data, product or content.
+- Centralized management does **not** mean copying all 104 repositories' source code into one repository, merging unrelated applications, or changing their ownership.
+- Repository-specific source changes remain in the owning repository. GitHub Pull Requests are repository-scoped: one PR can change files in its own base repository only. A central PR can deliver the control plane and coordinate work; it cannot contain actual file diffs from 104 separate repositories.
+- Where an authorized task changes a target repository, the system must preserve that repository's branch protection, review requirements and Owner approval. If the Owner's policy requires PR review, prepare a PR in that target repository. Never bypass that requirement to force a single-PR appearance.
+- Portfolio-wide changes that are configuration, registry, routing or orchestration changes belong in the central repository and can be delivered through one central PR.
+
+### Required central operating interface
+
+The central repository should provide:
+1. **Fleet Registry:** stable repository identity, verified visibility/access, role, default branch, status and owning responsibility.
+2. **Task Intake & Router:** one intake point, task ID, acceptance criteria, priority, target repository and dependency references.
+3. **Spider Graph:** verified dependency edges and cross-repository contracts, with unknown edges marked NOT VERIFIED.
+4. **Execution Controller:** read-only by default; writes only to explicitly authorized repositories and paths.
+5. **Evidence Ledger:** immutable links to inspected state, branch, commit, tests, PRs, read-back and Owner decisions.
+6. **Portfolio Dashboard:** per-repository and overall status derived from evidence, never from planned work or assumed success.
+7. **Content Pipeline Controller:** source/provenance, fact-check, editorial review and approval gates before any external publication.
+
+### Safety and cost boundary
+
+The central controller must not require GitHub Actions. Use free, available GitHub APIs and local/on-demand execution where feasible; cache and incrementally refresh data to respect rate limits. No paid services, paid API, paid hosting or paid usage commitment without separate Owner approval. Centralization does not grant new repository permissions. Keep private repository details access-controlled and out of public artifacts.
+
+**Operating principle: ONE CENTRAL CONTROL POINT · 104 REPOSITORIES · EACH REPOSITORY KEEPS ITS OWN SOURCE OF TRUTH.**
+
+This is the approved architecture target once the Owner accepts the PR; it is not a claim that the controller or all 104 integrations are already implemented.
