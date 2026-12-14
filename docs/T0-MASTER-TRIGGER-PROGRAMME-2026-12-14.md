@@ -1042,3 +1042,18 @@ T-30 reconciles canonical Archive entries #122–#127 against live GitHub reposi
 **T-61–T-80 STATUS: BLOCKED BY EXPLICIT REGISTER DEPENDENCIES; EXECUTE PREREQUISITES BEFORE ACCEPTANCE.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 73. T-0/WU-081–WU-100 — Integration and Release Gate Audit
+
+- [T-81–T-100 integration and release gate audit](T81-T100-INTEGRATION-AND-RELEASE-GATE-AUDIT-2026-12-14.md)
+- Read-only repository source snapshots recorded for all six mandatory repositories; no non-TheRules repository was modified.
+- WU-081–WU-087: integration-boundary inspection recorded. OS-AI queue/schema source exists; Agent Bridge production endpoint/runtime remains NOT VERIFIED; Publishing instructions contain a stale trigger-freeze statement and conflicting draft/publishing descriptions; ClientFlow API/events are described as proposed contracts; SEO Spider remains a metadata/registry boundary, not proof of a live spider integration.
+- WU-088–WU-093 and WU-096–WU-098: interface, fixture, PR-linking, branch recovery, versioning, release evidence, independent review and Owner-decision requirements documented as governance proposals. They are not runtime implementations or Owner approvals.
+- WU-094 is BLOCKED by WU-071 and actual local test execution; WU-095 remains NOT TESTED pending WU-051 and an executed compliance check; WU-099 is BLOCKED by WU-066/WU-067 and Owner decision evidence; WU-100 is BLOCKED until WU-001–WU-099 are reconciled.
+- Canonical child register unchanged; no WU-081–WU-100 status promoted. Other repositories remain read-only pending separate Owner authorization.
+- PR #185 remains the single TheRules review vehicle; Owner review/merge only. No deployment, publication, crawl, cross-repository write, branch deletion or force-push.
+
+**T-81–T-100 STATUS: SOURCE INSPECTION AND GOVERNANCE CONTRACT DRAFTED; CROSS-REPOSITORY INTEGRATION, EXECUTION AND FINAL ACCEPTANCE REMAIN PARTIAL/BLOCKED.**
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
