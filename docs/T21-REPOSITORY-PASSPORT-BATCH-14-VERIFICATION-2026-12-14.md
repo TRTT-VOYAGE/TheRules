@@ -1,7 +1,7 @@
 # T-21 Repository Passport Verification — Batch 14
 
-**Date:** 2026-12-14  
-**Scope:** Canonical archive entries #68–#73.  
+**Date:** 2026-12-14
+**Scope:** Canonical archive entries #68–#73.
 **Change boundary:** TheRules documentation only. Inventory targets remained read-only.
 
 ## 1. Canonical source
