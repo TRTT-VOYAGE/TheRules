@@ -6,7 +6,7 @@
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch model:** 100 distinct Child Work Unit slots
-**Register state:** STARTED — 100 defined; 100 PLANNED; 0 INSPECTED; 0 IMPLEMENTED; 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
+**Register state:** IN PROGRESS — 100 defined; 74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (both NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
 **Date:** 2026-12-14
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -33,7 +33,7 @@
 ### Track A — Batch governance and handoff
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Status |
 |---|---|---|---|---|
-| T-1/WU-001 | Define T-1 scope and its boundary from unfinished T-0 work. | None | A dated source-backed record exists for: define t-1 scope and its boundary from unfinished t-0 work; unavailable evidence is explicitly labelled. | PLANNED |
+| T-1/WU-001 | Define T-1 scope and boundary; publish the initial six-repository baseline report. | None | A dated source-backed record exists for: define t-1 scope and its boundary from unfinished t-0 work; unavailable evidence is explicitly labelled. | IMPLEMENTED — PARTIAL / NOT TESTED |
 | T-1/WU-002 | Record T-0 carry-over dependencies without reclassifying T-0 statuses. | T-1/WU-001 | A dated source-backed record exists for: record t-0 carry-over dependencies without reclassifying t-0 statuses; unavailable evidence is explicitly labelled. | PLANNED |
 | T-1/WU-003 | Define T-1 acceptance and evidence rules for every child unit. | T-1/WU-001 | A dated source-backed record exists for: define t-1 acceptance and evidence rules for every child unit; unavailable evidence is explicitly labelled. | PLANNED |
 | T-1/WU-004 | Record the Owner authorization matrix applicable to T-1. | T-1/WU-001 | A dated source-backed record exists for: record the owner authorization matrix applicable to t-1; unavailable evidence is explicitly labelled. | PLANNED |
@@ -46,39 +46,39 @@
 ### Track B — Six-repository identity and baseline
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Status |
 |---|---|---|---|---|
-| T-1/WU-011 | Refresh Publishing Website repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh publishing website repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-012 | Refresh ABU-TAHER repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh abu-taher repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-013 | Refresh TRTT-CLIENTFLOW repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh trtt-clientflow repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-014 | Refresh TheRules repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh therules repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-015 | Refresh DR-DK-SOVEREIGN-AI-OS repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh dr-dk-sovereign-ai-os repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-016 | Refresh GitHub-SEO-Spider-Web repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh github-seo-spider-web repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-017 | Capture current default-branch commit SHA for each accessible mandatory repository. | T-1/WU-001 | A dated source-backed record exists for: capture current default-branch commit sha for each accessible mandatory repository; unavailable evidence is explicitly labelled. | PLANNED |
+| T-1/WU-011 | Refresh Publishing Website repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh publishing website repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-012 | Refresh ABU-TAHER repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh abu-taher repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-013 | Refresh TRTT-CLIENTFLOW repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh trtt-clientflow repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-014 | Refresh TheRules repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh therules repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-015 | Refresh DR-DK-SOVEREIGN-AI-OS repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh dr-dk-sovereign-ai-os repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-016 | Refresh GitHub-SEO-Spider-Web repository identity, visibility and default branch. | T-1/WU-001 | A dated source-backed record exists for: refresh github-seo-spider-web repository identity, visibility and default branch; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-017 | Capture current default-branch commit SHA for each accessible mandatory repository. | T-1/WU-001 | A dated source-backed record exists for: capture current default-branch commit sha for each accessible mandatory repository; unavailable evidence is explicitly labelled. | INSPECTED |
 | T-1/WU-018 | Record repository archive, fork and security visibility metadata where exposed. | T-1/WU-001 | A dated source-backed record exists for: record repository archive, fork and security visibility metadata where exposed; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-019 | Record inaccessible or permission-denied repositories without inferring their state. | T-1/WU-001 | A dated source-backed record exists for: record inaccessible or permission-denied repositories without inferring their state; unavailable evidence is explicitly labelled. | PLANNED |
+| T-1/WU-019 | Record inaccessible or permission-denied repositories without inferring their state. | T-1/WU-001 | A dated source-backed record exists for: record inaccessible or permission-denied repositories without inferring their state; unavailable evidence is explicitly labelled. | INSPECTED |
 | T-1/WU-020 | Compare fresh repository metadata with the historical T-0 baseline. | T-1/WU-001 | A dated source-backed record exists for: compare fresh repository metadata with the historical t-0 baseline; unavailable evidence is explicitly labelled. | PLANNED |
 ### Track C — Pull request and issue evidence
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Status |
 |---|---|---|---|---|
-| T-1/WU-021 | Capture open PR inventory for Publishing Website. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for publishing website; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-022 | Capture open PR inventory for ABU-TAHER. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for abu-taher; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-023 | Capture open PR inventory for TRTT-CLIENTFLOW. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for trtt-clientflow; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-024 | Capture open PR inventory for TheRules. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for therules; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-025 | Capture open PR inventory for DR-DK-SOVEREIGN-AI-OS. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for dr-dk-sovereign-ai-os; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-026 | Capture open PR inventory for GitHub-SEO-Spider-Web. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for github-seo-spider-web; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-027 | Capture open issue inventory for Publishing Website. | T-1/WU-001 | A dated source-backed record exists for: capture open issue inventory for publishing website; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-028 | Capture open issue inventory for ABU-TAHER. | T-1/WU-001 | A dated source-backed record exists for: capture open issue inventory for abu-taher; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-029 | Capture open issue inventory for TRTT-CLIENTFLOW. | T-1/WU-001 | A dated source-backed record exists for: capture open issue inventory for trtt-clientflow; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-030 | Capture open issue inventory for TheRules. | T-1/WU-001 | A dated source-backed record exists for: capture open issue inventory for therules; unavailable evidence is explicitly labelled. | PLANNED |
+| T-1/WU-021 | Capture open PR inventory for Publishing Website. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for publishing website; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-022 | Capture open PR inventory for ABU-TAHER. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for abu-taher; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-023 | Capture open PR inventory for TRTT-CLIENTFLOW. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for trtt-clientflow; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-024 | Capture open PR inventory for TheRules. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for therules; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-025 | Capture open PR inventory for DR-DK-SOVEREIGN-AI-OS. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for dr-dk-sovereign-ai-os; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-026 | Capture open PR inventory for GitHub-SEO-Spider-Web. | T-1/WU-001 | A dated source-backed record exists for: capture open pr inventory for github-seo-spider-web; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-027 | Capture open issue inventory for Publishing Website. | T-1/WU-001 | A dated source-backed record exists for: capture open issue inventory for publishing website; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-028 | Capture open issue inventory for ABU-TAHER. | T-1/WU-001 | A dated source-backed record exists for: capture open issue inventory for abu-taher; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-029 | Capture open issue inventory for TRTT-CLIENTFLOW. | T-1/WU-001 | A dated source-backed record exists for: capture open issue inventory for trtt-clientflow; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-030 | Capture open issue inventory for TheRules. | T-1/WU-001 | A dated source-backed record exists for: capture open issue inventory for therules; unavailable evidence is explicitly labelled. | INSPECTED |
 ### Track D — Commit, checks and change-risk evidence
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Status |
 |---|---|---|---|---|
-| T-1/WU-031 | Capture commit status contexts for Publishing Website default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for publishing website default-branch sha; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-032 | Capture commit status contexts for ABU-TAHER default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for abu-taher default-branch sha; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-033 | Capture commit status contexts for TRTT-CLIENTFLOW default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for trtt-clientflow default-branch sha; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-034 | Capture commit status contexts for TheRules default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for therules default-branch sha; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-035 | Capture commit status contexts for DR-DK-SOVEREIGN-AI-OS default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for dr-dk-sovereign-ai-os default-branch sha; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-036 | Capture commit status contexts for GitHub-SEO-Spider-Web default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for github-seo-spider-web default-branch sha; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-037 | Classify empty check contexts as NOT VERIFIED rather than PASS. | T-1/WU-001 | A dated source-backed record exists for: classify empty check contexts as not verified rather than pass; unavailable evidence is explicitly labelled. | PLANNED |
+| T-1/WU-031 | Capture commit status contexts for Publishing Website default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for publishing website default-branch sha; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-032 | Capture commit status contexts for ABU-TAHER default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for abu-taher default-branch sha; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-033 | Capture commit status contexts for TRTT-CLIENTFLOW default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for trtt-clientflow default-branch sha; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-034 | Capture commit status contexts for TheRules default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for therules default-branch sha; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-035 | Capture commit status contexts for DR-DK-SOVEREIGN-AI-OS default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for dr-dk-sovereign-ai-os default-branch sha; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-036 | Capture commit status contexts for GitHub-SEO-Spider-Web default-branch SHA. | T-1/WU-001 | A dated source-backed record exists for: capture commit status contexts for github-seo-spider-web default-branch sha; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-037 | Classify empty check contexts as NOT VERIFIED rather than PASS. | T-1/WU-001 | A dated source-backed record exists for: classify empty check contexts as not verified rather than pass; unavailable evidence is explicitly labelled. | IMPLEMENTED — NOT TESTED |
 | T-1/WU-038 | Identify stale PR branches using base/head ancestry evidence where available. | T-1/WU-001 | A dated source-backed record exists for: identify stale pr branches using base/head ancestry evidence where available; unavailable evidence is explicitly labelled. | PLANNED |
 | T-1/WU-039 | Identify merge conflicts without attempting a merge or force-push. | T-1/WU-001 | A dated source-backed record exists for: identify merge conflicts without attempting a merge or force-push; unavailable evidence is explicitly labelled. | PLANNED |
 | T-1/WU-040 | Produce a cross-repository risk summary with evidence links. | T-1/WU-001 | A dated source-backed record exists for: produce a cross-repository risk summary with evidence links; unavailable evidence is explicitly labelled. | PLANNED |
@@ -165,9 +165,9 @@
 | Measure | Count | Meaning |
 |---|---:|---|
 | Defined | 100 | Each slot has a distinct bounded outcome and acceptance condition. |
-| PLANNED | 100 | No T-1 unit has yet been inspected or implemented. |
-| INSPECTED | 0 | No inspection is claimed at register creation. |
-| IMPLEMENTED | 0 | No T-1 deliverable is claimed complete. |
+| PLANNED | 74 | No work evidence is yet recorded for these slots. |
+| INSPECTED | 24 | Six repository identities, six default-branch SHAs, access result, six PR searches, four issue searches and six status queries are recorded. |
+| IMPLEMENTED | 2 | WU-001 scope/baseline report (partial) and WU-037 status-classification rule; both NOT TESTED. |
 | TESTED | 0 | No T-1 test is claimed executed. |
 | PR-READY | 0 | No T-1 child unit is independently PR-ready. |
 | MERGED | 0 | No T-1 child unit is merged. |
@@ -184,6 +184,6 @@
 ## 7. Definition of completion
 T-1 is complete only after every slot has a truthful terminal state, required evidence is linked, all applicable tests have actual outputs, and the Owner has reviewed the closeout. Planned slots do not count as completed Programme Triggers. No merge, deployment or cross-repository write is implied.
 
-**T-1 initial state: STARTED — 100/100 defined; 100 PLANNED; 0 implemented; 0 tested; 0 merged; 0 verified.**
+**T-1 current state: IN PROGRESS — 100 defined; 74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (NOT TESTED); 0 TESTED; 0 MERGED; 0 VERIFIED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
