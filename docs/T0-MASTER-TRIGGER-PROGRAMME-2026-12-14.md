@@ -117,7 +117,7 @@ The consolidated PR may be presented as ready only when:
 - Current canonical T-0 child register: **14 IMPLEMENTED; 12 TESTED; 0 BLOCKED; 74 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. Counts are read from the register after the schema range correction.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
-- WU-023–WU-026: **IMPLEMENTED** as documentation contracts; their runtime behavior remains **NOT TESTED**.
+- WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
 - Six mandatory repository baseline: **REFRESHED**. Publishing Website has a Vercel status failure; the other five default-branch commits have empty status contexts and are **NOT VERIFIED**.
 - DR-DK OS-AI AGENTS.md says 100,000 triggers while TheRules' current protocol and README say 1,000,000; this is recorded as a cross-repository governance discrepancy. OS-AI remains read-only and needs a separate Owner-authorized PR.
 - WU-061–WU-080: **PREREQUISITE GATE CLEARED; DOWNSTREAM UNITS NOT STARTED**. WU-029, WU-032, WU-038, WU-040, WU-043 and WU-046 have passing offline reference-model tests. The downstream twenty units remain PLANNED; no acceptance or capacity claim is made.
@@ -134,6 +134,7 @@ The current T-0 Owner Trigger batch contains 100 Child Work Unit slots. The dedi
 - [Owner Trigger batch protocol](T0-OWNER-TRIGGER-100-UNIT-BATCH-PROTOCOL.md)
 - [Refreshed six-repository evidence](T0-WU-002-007-REFRESHED-SIX-REPOSITORY-EVIDENCE-2026-12-14.md)
 - [Schema boundary remediation for WU-015 and WU-017](T0-WU-015-017-SCHEMA-RANGE-REMEDIATION-2026-12-14.md)
+- [Offline reference validation for WU-025 and WU-027–WU-046](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md)
 - [WU-061–WU-080 dependency gate audit](T61-T80-DEPENDENCY-GATE-AUDIT-2026-12-14.md)
 
 **Current register state:** 13 IMPLEMENTED; 32 TESTED; 0 BLOCKED; 55 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. The batch remains IN PROGRESS. The 100 slots are not 100 completed outcomes.
