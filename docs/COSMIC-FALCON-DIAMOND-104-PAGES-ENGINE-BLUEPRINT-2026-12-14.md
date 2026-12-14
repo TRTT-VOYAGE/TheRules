@@ -1,0 +1,207 @@
+# Cosmic Falcon Diamond — One Engine / 104 Page Experience Blueprint
+
+**Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED  
+**Owner / final decision-maker:** Abu Taher  
+**Governance repository:** `TRTT-VOYAGE/TheRules`  
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
+**Programme context:** 1,000,000 independently verifiable Programme Trigger target  
+**Design target:** one shared Cosmic Engine serving up to 104 individually branded GitHub Pages  
+**Artwork:** [Cosmic Falcon Diamond SVG](../assets/brand/cosmic-falcon-diamond-engine.svg)
+
+> **FALCON VISION. DIAMOND ENGINE. ONE COSMIC UNIVERSE.**  
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+This document records the Owner's direction: use a falcon, not an eagle; make the diamond the visitor's first interaction; then reveal the site's own theme and content. The design ambition is exceptional craft, speed, clarity and transparent contribution—not unsupported claims about competitors or unverified production status.
+
+## 1. The central decision
+
+Build **one reusable engine**, not 104 separately maintained designs.
+
+- One central visual system, motion system, component library and versioned engine.
+- Up to 104 Page adapters, each with its own name, content, theme configuration, navigation and repository ownership.
+- Each Page receives a one-time, minimal `index.html` integration/loader.
+- The shared engine is maintained centrally. A tested engine release can then be adopted by every correctly integrated Page without copying the entire design into 104 codebases.
+- A Page's unique identity is configuration/content, not a fork of the engine.
+
+**Important distinction:** 104 Pages is the Owner's design target. It is not automatically the same thing as the historical 104-repository inventory. The exact Page URLs, repository owners, visibility, GitHub Pages status and permission to integrate each target must be inventoried before any public deployment claim. Private repositories and private project details must never leak into public indexes, diagrams or runtime manifests.
+
+## 2. Visitor journey — Diamond first
+
+### Stage A — Cosmic entrance
+
+- Deep-space canvas using the approved Family Diamond / TRTT palette.
+- A distinctive falcon silhouette in flight, with the diamond at the visual centre.
+- Subtle orbital geometry, stars and restrained light; no noisy particle storm or obstructive effects.
+- A short, clear instruction: **“Click the Diamond to enter.”**
+
+### Stage B — Diamond activation
+
+- The diamond is a real semantic button, not a decorative image pretending to be interactive.
+- Mouse, touch, Enter and Space activate the same action.
+- Activation opens the site's own identity and theme.
+- Provide a visible keyboard focus state and an accessible name such as **“Enter TRTT Voyage”**.
+- A clearly labelled **Skip intro / Enter site** path is available for accessibility, assistive technology, reduced-motion users and visitors who do not want an animated entrance. The first-visit visual still makes the Diamond the primary action.
+- No forced wait, deceptive click target, hidden navigation, audio autoplay or consent manipulation.
+
+### Stage C — Living theme reveal
+
+- The entrance resolves into the Page's own configured theme and content.
+- The central diamond may transition into a compact brand mark; the Falcon remains a recognisable motif.
+- Orbit/rotation is subtle and purposeful. The reading surface remains stable.
+- Navigation, article text, repository information and calls to action remain immediately usable.
+- Each Page can select approved theme tokens without changing or forking the engine.
+
+### Stage D — Evidence and contribution transparency
+
+Show a compact **How this was made** / **Contribution & Evidence** panel where appropriate:
+- Human Owner / editor / maintainer, when verified.
+- AI-assisted work, with the actual assistant/tool contribution described accurately.
+- Human review, decisions and approval, where evidenced.
+- Source repository, release/version, commit or PR links.
+- Tests and deployment state, using exact evidence-backed labels.
+
+Do not claim that a person concealed AI use or misrepresented authorship without specific evidence. Publish our own provenance honestly and let verifiable records speak for themselves.
+
+## 3. Shared engine architecture
+
+```text
+                         CENTRAL COSMIC ENGINE
+                    Design tokens · Components · Motion
+                         Versioned release manifest
+                                  |
+          +-----------------------+-----------------------+
+          |                       |                       |
+      PAGE 001                PAGE 002                PAGE 104
+      index.html              index.html              index.html
+      tiny loader             tiny loader             tiny loader
+      site config             site config             site config
+          |                       |                       |
+      own content             own content             own content
+      own identity            own identity            own identity
+      own theme               own theme               own theme
+```
+
+### Engine responsibilities
+
+1. **Core loader:** resolves a pinned, approved engine release and validates the Page configuration.
+2. **Design tokens:** colour, typography, spacing, surfaces, focus and status semantics.
+3. **Entrance module:** Falcon/Diamond scene, activation and graceful fallback.
+4. **Motion module:** orbital/rotation effects with reduced-motion support and bounded CPU/GPU use.
+5. **Page shell:** responsive header, navigation, content frame and footer primitives.
+6. **Theme adapter:** reads a small, schema-validated per-Page configuration.
+7. **Provenance component:** displays only supplied, verified contribution and release evidence.
+8. **Diagnostics/fallback:** if the shared asset cannot load, show a readable local Page with working navigation; never trap visitors behind a broken animation.
+
+### Per-Page adapter contract
+
+Each integrated Page supplies only:
+- Stable Page ID and canonical display name.
+- Approved public URL and owning repository reference.
+- Theme token selection from the shared design system.
+- Logo/brand mark and accessible text alternatives.
+- Navigation and content entry points.
+- Optional verified status/evidence links.
+- Engine release channel/version policy.
+
+Do not put secrets, private repository metadata, customer data or credentials in the public configuration. Validate all configuration against a versioned schema. Treat remote content as untrusted input.
+
+## 4. Versioning, rollout and rollback
+
+A central engine is not a licence to change 104 live Pages without controls.
+
+- Publish immutable, traceable engine releases; never silently replace a versioned artifact.
+- Maintain a small release manifest with the current approved version, compatibility range, integrity metadata and rollback target.
+- Each Page's loader must have a documented pin/update policy. A central release becomes available centrally; adoption by every Page must be measured and verified rather than assumed.
+- Test a release against representative page configurations and supported browsers before broad adoption.
+- Roll out in controlled cohorts; record which Page IDs adopted which release.
+- Keep the previous known-good release available for rollback.
+- If the engine or manifest fails, each Page must fall back to its own readable content and navigation.
+- Do not use a mutable third-party URL as an unverified production dependency. Hosting, cache policy, integrity strategy, availability and ownership must be selected and tested before production.
+
+## 5. Design system and visual direction
+
+Use the canonical [Design System Master](design-system/MASTER.md), not a competing palette.
+
+| Role | Token |
+|---|---|
+| Cosmic foundation | Royal Navy `#11152D`, Deep Canvas `#0B0E1C` |
+| Diamond light | Peace White `#FFFFFF`, Cyber Cyan `#67E8F9` |
+| Falcon / identity accent | Ashes Sky Blue `#87CEEB` |
+| Royal facet | Diamond Royal Purple `#7851A9` |
+| Orbit / rare emphasis | Royal Gold `#D6A542`, Crown Gold `#FFD700` |
+| Warm identity accents | Original Diamond Rose `#E98BAF`, Rosewood `#B77991` |
+
+- Falcon is the chosen bird identity. Do not substitute an eagle.
+- Diamond is the focal point; do not make the entrance a generic space template.
+- Motion must never compete with reading or navigation.
+- Keep contrast, zoom, keyboard access, semantic structure and mobile layout intact.
+- Use the existing typography direction (Space Grotesk display, DM Sans body) subject to actual font availability and licensing.
+- Do not add a framework or runtime dependency where Vanilla HTML/CSS/JavaScript is sufficient.
+
+## 6. Performance, accessibility and privacy gates
+
+Before any Page is called production-ready, verify:
+- No page-level horizontal overflow at 360, 390, 768, 1024 and 1440 CSS pixels.
+- Usable at browser zoom; no hidden content or blocked navigation.
+- Keyboard-only operation, visible focus, semantic button, screen-reader name and logical focus order.
+- `prefers-reduced-motion` disables/reduces non-essential animation.
+- No autoplay sound, forced wait, flashing effects or motion that blocks task completion.
+- Entrance failure, slow network, JavaScript disabled and missing config all leave a usable content path.
+- Images and scripts are versioned, appropriately cached and served over HTTPS.
+- No secrets or private metadata are exposed in HTML, JavaScript, source maps, manifests or public telemetry.
+- Performance is measured on real representative pages and low-powered mobile devices; do not invent a score or pass result.
+
+## 7. The 1M Trigger programme relationship
+
+The Cosmic Engine is one workstream within the 1,000,000 Programme Trigger target. The target is a long-range objective, not a completion claim or a licence to manufacture trigger counts.
+
+A valid implementation trigger must identify:
+- A unique stable ID and bounded outcome.
+- The repository/Page scope and permission basis.
+- Dependencies and risk classification.
+- Objective acceptance criteria.
+- Test plan and reproducible evidence.
+- Implementation commit/PR and post-merge verification where applicable.
+
+Design tasks, code tasks, QA evidence and release operations must not be double-counted as independent triggers unless each has a distinct outcome and acceptance contract. No arbitrary 500,000-trigger allocation is made to visual design. Count meaningful verified work only.
+
+## 8. Governance and current authorization boundary
+
+This blueprint is being added to the existing TheRules PR branch only.
+
+- TheRules is the only currently merge-authorized repository under the programme contract.
+- The other repositories remain read-only for inspection/reporting unless the Owner separately authorizes a repository-specific change.
+- This PR does not integrate the engine into 104 Pages, change any other repository, create a production asset host, publish a release, alter DNS, deploy, change Vercel/Blogger settings or make any Page live.
+- A future implementation needs an explicit target inventory and repository-scoped authorization. One GitHub PR cannot change 104 independent repositories.
+- The Owner reviews and merges. No AI self-approval or self-merge.
+
+## 9. Acceptance checklist for the blueprint
+
+- [x] Falcon, not eagle, is the selected visual identity.
+- [x] Diamond-first entrance and post-click theme reveal are specified.
+- [x] One central engine / 104 distinct Page adapters is the target architecture.
+- [x] Per-Page identity, content and ownership remain independent.
+- [x] Accessible keyboard, reduced-motion and skip paths are required.
+- [x] Provenance and AI contribution transparency are explicit.
+- [x] Privacy, security, performance, versioning and rollback gates are defined.
+- [x] 1M Trigger target is distinguished from completed work.
+- [x] Current one-repository write boundary is preserved.
+- [ ] 104 Page inventory and eligibility: NOT VERIFIED.
+- [ ] Shared asset hosting and release mechanism: NOT IMPLEMENTED.
+- [ ] Engine code and Page adapters: NOT IMPLEMENTED.
+- [ ] Cross-browser, accessibility and performance tests: NOT TESTED.
+- [ ] Production rollout and live status: NOT AUTHORIZED / NOT LIVE.
+
+## 10. Next engineering sequence
+
+1. Verify the 104 Page target inventory without exposing private project details.
+2. Approve the shared engine hosting, version pinning, integrity and rollback design.
+3. Implement the central engine in its explicitly authorized home repository.
+4. Build a single representative Page adapter as a controlled technical validation only after repository-specific authorization.
+5. Run visual, functional, accessibility, privacy, security and performance checks.
+6. Prepare separate repository-scoped PRs for each authorized Page integration; record adoption and post-merge verification.
+7. Roll out in cohorts, then report the exact number of verified live Pages.
+
+**Final rule:** one engine is the design goal; 104 successful integrations are a separate evidence-backed delivery outcome.
+
+**FALCON VISION. DIAMOND ENGINE. TRUTH IN EVERY CONTRIBUTION.**
