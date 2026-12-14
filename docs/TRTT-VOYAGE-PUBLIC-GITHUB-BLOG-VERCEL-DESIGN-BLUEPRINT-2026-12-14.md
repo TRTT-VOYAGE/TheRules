@@ -1,4 +1,4 @@
-# TRTT Voyage — Public GitHub, Blog & Vercel Experience Design Blueprint
+# TRTT Voyage — Public GitHub, Blog & Vercel Experience Design Blueprin
 
 **Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED
 **Owner / final decision-maker:** Abu Taher
@@ -11,7 +11,7 @@
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 > **TRTT VOYAGE — BROTHERHOOD · VISION · INNOVATION · TRUTH**
 
-## 1. Executive design intent
+## 1. Executive design inten
 
 Create one recognizable TRTT Voyage experience across three connected public surfaces without turning them into one application or moving ownership between repositories:
 
@@ -50,6 +50,19 @@ Apply these sources in this order when requirements conflict:
 - **DR-DK SOVEREIGN AI OS:** governed orchestration and evidence collection; it does not become the owner of the Blog, website or ClientFlow runtime.
 
 A link between repositories or websites is navigation, not proof of an API, data flow, deployment or automated integration.
+
+### Baseline findings from read-only inspection — 2026-12-14
+
+These findings shape the design and must be resolved or explicitly accepted before any redesign is called ready:
+
+- **Publishing / official domain:** the Publishing Website README identifies www.trttvoyage.com as the official website and describes the main domain as Blogger-managed. A direct live-browser check was not available during this review, so current HTTP behaviour remains **NOT VERIFIED**.
+- **Vercel project identity:** the connected Vercel account shows a project named trttvoyage linked to TRTT-Voyage-Publishing-Website. It is a separate project from the Blogger-managed canonical domain; do not present it as the primary site unless the Owner confirms that role.
+- **Vercel deployment health:** the project-level live flag is false. The latest production deployment was ERROR, and the five most recent deployment records returned by the account inspection were all ERROR. No production readiness or live Vercel website is claimed. The Vercel project had no confirmed canonical custom domain in the inspected project metadata.
+- **Public profile consistency:** the public Founder profile README contains a privacy statement saying private stores are not exposed, while another section contains links labelled as private stores. This is a public-document consistency/privacy-review item. This blueprint deliberately does not repeat those repository identifiers; the profile owner must review the public links before redesign approval.
+- **Spider Web freshness:** the public Spider Web README still contains a legacy “13 Repos” description, which conflicts with the newer six-hub / 104-repository governance context. Treat the 104 count as a historical non-fork inventory snapshot (89 public / 15 private), not a current verified public count.
+- **Blogger theme source access:** the referenced Blogger Theme Design Center README was not retrievable in this read-only check. Its current visibility, default branch, theme files and instructions are **NOT VERIFIED**. Do not assume it is public or use its contents in public design assets until identity and visibility are confirmed.
+
+These are evidence findings, not authorization to edit the profile, Spider Web, Blogger theme, Publishing Website or Vercel project.
 
 ## 3. Shared brand and design language
 
@@ -159,7 +172,7 @@ The Blogger Theme Design Center owns Blogger XML/theme presentation. Theme chang
 
 The Vercel website is the primary web presentation surface for the Publishing Website workstream, subject to live project/repository inspection. It should connect editorial discovery and relevant product journeys without taking ownership of ClientFlow's CRM runtime or Blogger's theme code.
 
-### Page and navigation blueprint
+### Page and navigation blueprin
 
 - **Home:** concise TRTT Voyage identity, current editorial highlights, clear pathways into the Blog and verified product destinations.
 - **News / Blog index:** searchable/filterable editorial cards with category, date and clear content labels.
@@ -180,9 +193,9 @@ The Vercel website is the primary web presentation surface for the Publishing We
 
 ### Vercel operational boundary
 
-Before any future implementation, inspect the actual Vercel project, connected repository, build settings, domains, environment-variable names (never values), deployment status and preview workflow. Do not change project settings, secrets, DNS, domains, billing, production deployment or traffic routing without separate explicit Owner approval. A GitHub PR or preview deployment is not proof of production correctness.
+Before any future implementation, inspect the actual Vercel project, connected repository, build settings, domains, environment-variable names (never values), deployment logs/status and preview workflow. Resolve the current ERROR deployment state and project live=false condition before any claim of production readiness. Do not change project settings, secrets, DNS, domains, billing, production deployment or traffic routing without separate explicit Owner approval. A GitHub PR or preview deployment is not proof of production correctness.
 
-## 7. Cross-surface journey and navigation contract
+## 7. Cross-surface journey and navigation contrac
 
 Intended public journey:
 
@@ -220,12 +233,12 @@ A design package may be called **DESIGN REVIEW READY** only when all applicable 
 | ID | Acceptance criterion | Evidence required |
 |---|---|---|
 | D-01 | Public-only GitHub scope | Dated metadata snapshot; every included repository confirmed public and eligible |
-| D-02 | Private-repository privacy | Explicit exclusion check for public pages, screenshots, diagrams, registries and links |
+| D-02 | Private-repository privacy | Explicit exclusion check for public pages, screenshots, diagrams, registries and links; resolve private-labelled link inconsistency in public profile README |
 | D-03 | Repository sovereignty | Responsibility map for GitHub discovery, Publishing, Blogger theme, ClientFlow and OS-AI |
 | D-04 | Shared brand consistency | Token/asset references to TheRules design system; no competing palette |
 | D-05 | GitHub UX | Profile/entry, README pattern and Spider Web information architecture |
 | D-06 | Blog UX | Sitemap, navigation, category/archive and article-page specification |
-| D-07 | Vercel UX | Verified project/repository association, sitemap and page-template specification |
+| D-07 | Vercel UX | Verified project/repository association, actual route inventory, intended product role, deployment baseline and page-template specification |
 | D-08 | Cross-surface journeys | Canonical link map and no unsupported integration claims |
 | D-09 | Responsive design | Layout specifications and QA at 360, 390, 768, 1024 and 1440 px |
 | D-10 | Accessibility | Keyboard, focus, semantic structure, contrast, alt text and reduced-motion review |
@@ -246,11 +259,11 @@ A criterion without its evidence is **NOT TESTED**, **NOT VERIFIED**, **BLOCKED*
 
 ## 11. Risks and explicit non-goals
 
-- **Privacy leakage:** mitigated by public-visibility checks and complete private-repository exclusion.
+- **Privacy leakage:** mitigated by public-visibility checks and complete private-repository exclusion; the existing public profile README has a private-labelled-link consistency issue requiring Owner review.
 - **Brand flattening:** mitigated by shared tokens plus repository-specific identity and layouts.
 - **Ownership drift:** mitigated by explicit responsibility map and repository-local implementation.
 - **False integration claims:** mitigated by requiring interface/runtime evidence for every claimed connection.
-- **Live-site disruption:** mitigated by preview-first review and separate Owner approval for production changes.
+- **Vercel readiness:** current project live flag is false and recent production deployments are ERROR; resolve and verify before presenting it as live.\n- **Live-site disruption:** mitigated by preview-first review and separate Owner approval for production changes.
 - **Scope inflation:** no migration, code copy, new SaaS feature, paid service, deployment, DNS, account-setting change or content publication is included.
 
 ## 12. Owner decision record
