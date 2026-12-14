@@ -6,7 +6,8 @@
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Programme context:** 1,000,000 independently verifiable Programme Trigger target
 **Design target:** one shared Cosmic Engine serving up to 104 individually branded GitHub Pages
-**Artwork:** [Cosmic Falcon Diamond SVG](../assets/brand/cosmic-falcon-diamond-engine.svg)
+**Identity artwork:** [Cosmic Falcon Face + Diamond](../assets/brand/cosmic-falcon-diamond-engine.svg)  
+**Engine Heart artwork:** [Diamond + Orbital Rings](../assets/brand/cosmic-diamond-engine-heart.svg)
 
 > **FALCON VISION. DIAMOND ENGINE. ONE COSMIC UNIVERSE.**
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
