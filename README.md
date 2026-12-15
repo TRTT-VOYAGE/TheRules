@@ -26,7 +26,12 @@
 - [Architecture and delivery standard](docs/PR-185-VISUAL-FIRST-DELIVERY-STANDARD.md)
 - [Governance documentation](docs/)
 - [SVG source assets](assets/brand/)
-- [Original long-form README — preserved in history](docs/history/README-PR185-ORIGINAL.md)
+
+## PRESERVED ARCHIVES
+
+- [Original long-form README](docs/history/README-PR185-ORIGINAL.md)
+- [PR #185 conversation comments archive (JSON)](docs/history/PR-185-CONVERSATION-COMMENTS-ARCHIVE-2026-12-15.json)
+- [Archive index and integrity notes](docs/history/README.md)
 
 ## PROJECT
 
