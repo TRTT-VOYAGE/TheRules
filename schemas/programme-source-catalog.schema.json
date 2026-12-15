@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/schemas/programme-source-catalog.schema.json",
+  "title": "TRTT Voyage One-Million Trigger Programme Source Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "catalog_id",
+    "repository",
+    "source_snapshot",
+    "programme_model",
+    "authority_order",
+    "reconciliation_rules",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "catalog_id": {
+      "const": "TRTT-1M-TRIGGER-SOURCE-CATALOG"
+    },
+    "repository": {
+      "const": "TRTT-VOYAGE/TheRules"
+    },
+    "source_snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "commit_sha",
+        "observed_at",
+        "method"
+      ],
+      "properties": {
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit_sha": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}$"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "programme_model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "programme_trigger_target",
+        "programme_trigger_definition",
+        "owner_trigger_batch_size",
+        "child_work_units_per_owner_trigger",
+        "derived_owner_trigger_batches_if_every_slot_maps_to_one_distinct_programme_trigger",
+        "structural_hierarchy",
+        "registry_layout",
+        "routing_reference"
+      ],
+      "properties": {
+        "programme_trigger_target": {
+          "const": 1000000
+        },
+        "programme_trigger_definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner_trigger_batch_size": {
+          "const": 100
+        },
+        "child_work_units_per_owner_trigger": {
+          "const": 100
+        },
+        "derived_owner_trigger_batches_if_every_slot_maps_to_one_distinct_programme_trigger": {
+          "const": 10000
+        },
+        "structural_hierarchy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "domains",
+            "branches_per_domain",
+            "modules_per_branch",
+            "slots_per_module",
+            "calculated_structural_slots"
+          ],
+          "properties": {
+            "domains": {
+              "const": 20
+            },
+            "branches_per_domain": {
+              "const": 10
+            },
+            "modules_per_branch": {
+              "const": 10
+            },
+            "slots_per_module": {
+              "const": 500
+            },
+            "calculated_structural_slots": {
+              "const": 1000000
+            }
+          }
+        },
+        "registry_layout": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "shard_count",
+            "max_records_per_shard",
+            "maximum_capacity",
+            "status"
+          ],
+          "properties": {
+            "shard_count": {
+              "const": 100
+            },
+            "max_records_per_shard": {
+              "const": 10000
+            },
+            "maximum_capacity": {
+              "const": 1000000
+            },
+            "status": {
+              "const": "DESIGN_ONLY"
+            }
+          }
+        },
+        "routing_reference": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "master_count_min",
+            "master_count_max",
+            "status",
+            "execution_status"
+          ],
+          "properties": {
+            "master_count_min": {
+              "const": 200
+            },
+            "master_count_max": {
+              "const": 500
+            },
+            "status": {
+              "const": "ROUTING_REFERENCE_ONLY"
+            },
+            "execution_status": {
+              "const": "ROUTED_NOT_EXECUTED"
+            }
+          }
+        }
+      }
+    },
+    "authority_order": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "reconciliation_rules": {
+      "type": "array",
+      "minItems": 9,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "path",
+          "url",
+          "blob_sha",
+          "role",
+          "purpose",
+          "source_status",
+          "preservation"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^SRC-[0-9]{3}$"
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "blob_sha": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_status": {
+            "const": "FETCHED_FROM_GITHUB_MAIN"
+          },
+          "preservation": {
+            "const": "READ_ONLY_SOURCE"
+          }
+        }
+      }
+    }
+  }
+}
