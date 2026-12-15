@@ -3,7 +3,7 @@
 **Status:** D1 INSPECTION COMPLETED · PR #586 MERGED BY OWNER · POST-MERGE READ-BACK PASS · PILOT/PRODUCTION GATES BLOCKED
 **Date:** 2026-12-15
 **Governance repository:** `TRTT-VOYAGE/TheRules`
-**Target system:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (remediation confined to feature branch and PR #586; default branch untouched)
+**Target system:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (remediation merged by Owner to `main` in PR #586; current merge SHA recorded in Section 12)
 **Owner:** Abu Taher
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -272,19 +272,19 @@ Owner instruction authorized the bounded remediation package. Work is consolidat
 | R-04 | **PASS — implemented in PR** | D1 CI and full existing CI pass; 534 Python tests pass, native C sanitizer tests pass, browser syntax passes; `git diff --check` passes. |
 | R-05 | **NOT VERIFIED / BLOCKED** | Repository rulesets endpoint returned `[]`; classic branch-protection read returned HTTP 403. Required review enforcement cannot be confirmed through this integration. |
 | R-06 | **PASS WITH LIMITATION — implemented in PR** | Integration schema expanded; JSON syntax, structural validator and positive/negative contract tests pass. No external integration runtime validated. |
-| R-07 | **PARTIAL — design contract only** | Lifecycle, idempotency, bounded retry, lease, checkpoint and stop contracts added with deterministic tests. No production executor, dead-letter runtime, pause/cancel service or recovery engine implemented. |
+| R-07 | **PARTIAL — design contract only** | Dependency DAG/cycle rules, lifecycle, idempotency, bounded retry, lease/checkpoint, pause/resume/cancel and manual dead-letter policies added with deterministic tests. No production executor, dead-letter queue, pause/cancel service or recovery engine implemented. |
 | R-08 | **PARTIAL — documentation only** | Privacy-safe audit, health semantics, backup/restore acceptance and cost/dependency gates documented. No production telemetry, backup or restore service exists. |
 | R-09 | **BLOCKED — separate approval required** | No synthetic pilot started. |
 | R-10 | **BLOCKED — per-repository authorization required** | CRM/ERP/Publishing/Telegram/other adapters not activated. |
 
 ### 12.1 Verified workflow evidence
 
-- [D1 Readiness CI #12](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762): **PASS**.
-- [Security Automation Config Validation #25](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595): **PASS**.
+- [D1 Readiness CI #12](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995925): **PASS**.
+- [Security Automation Config Validation #25](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496996002): **PASS**.
 - [TRTT Racing OS-AI Workspace CI #57](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995887): **PASS** — Node syntax and API tests.
-- [Local Brain Starter CI #1063](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722): **PASS** — 534 Python tests; native C sanitizer and browser syntax jobs also passed.
-- [Independent Code Review Gate #361](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596): **PASS in solo-owner mode**, not an independent human review.
-- [Owner-gated Green Merger Scenario #201](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677): **SKIPPED**; no merge was performed.
+- [Local Brain Starter CI #1063](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995923): **PASS** — 534 Python tests; native C sanitizer and browser syntax jobs also passed.
+- [Independent Code Review Gate #361](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995928): **PASS in solo-owner mode**, not an independent human review.
+- [Owner-gated Green Merger Scenario #201](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995940): **PASS**; it retained Owner review, and Owner merged the PR separately afterward.
 
 ### 12.2 Final disposition
 
