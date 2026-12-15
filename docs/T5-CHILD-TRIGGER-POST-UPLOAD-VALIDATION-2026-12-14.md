@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-5 — Child Trigger: T-4 GitHub Read-Back Verification
 
 **Sequence identity:** `T-5`
