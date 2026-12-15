@@ -197,3 +197,29 @@ The later Owner decision in [OWNER-DECISION-VOYAGEHUB-AND-MAIN-WEBSITE-BOUNDARY-
 Still not done: full source/dependency/licence/security audit; route-level consolidation design and tests; live Blogger rendering; responsive browser QA; full six-repository workflow execution; link-by-link validation of every cross-surface edge; complete T-1 closeout. No unrun test is marked PASS.
 
 **T-1 remains IN PROGRESS.** The current evidence supports bounded inspection and design-source preparation only. It does not establish production readiness for GitHub, Blogger or Vercel.
+
+
+## 8. Vercel design-source delivery evidence — 2026-12-15
+
+The Owner-authorized static design source was delivered as a separate repository-scoped PR:
+
+- **Repository:** `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`
+- **PR:** [#229 — design: add responsive Vercel VoyageHub experience preview](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/229)
+- **State:** OPEN, UNMERGED; mergeable=true at latest read-back.
+- **Branch:** `design/vercel-voyagehub-experience-2026-12-15`
+- **Head SHA:** `2300cd529a835fab61de21b56fd1a073fffd0bb6`
+- **Changed files:** exactly one — `assets/design/vercel-voyagehub-experience.svg`
+- **File blob SHA:** `42dcbd44312be96e76a167b20dad30d7002087b5`
+- **Change size:** 258 additions, 0 deletions.
+
+The SVG is a static desktop/mobile concept for the separate VoyageHub App. Source read-back confirmed the 1600×1000 viewBox, one SVG root, title/description, balanced element structure, reduced-motion handling, and Live Diamond animation. It contains no script, `foreignObject`, external image or remote asset dependency.
+
+- **Source structural checks:** PASS (balanced SVG element structure and required markers).
+- **Full XML parser validation:** NOT TESTED.
+- **Rendered browser/device QA:** NOT TESTED.
+- **GitHub Actions workflow runs for the PR head:** none returned at read-back.
+- **Combined commit status:** one `netlify/cute-fairy-a7d680/deploy-preview` context is PENDING. This is not a Vercel production deployment and is not a PASS.
+- **Vercel production status:** unchanged ERROR; no deployment attempted.
+
+No Blogger XML/theme, main website runtime, API route, Vercel project setting, environment variable, domain, DNS or production configuration was changed. PR #229 awaits Owner review.
+
