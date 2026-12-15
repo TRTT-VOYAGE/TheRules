@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-20 Repository Passport Verification — Batch 13
 
 **Date:** 2026-12-14
