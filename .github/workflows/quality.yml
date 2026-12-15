@@ -43,6 +43,7 @@ jobs:
           PYTHONPATH=trtt-skill-engine python -m unittest discover -s trtt-skill-engine/tests -v
           python scripts/validate_trigger_registry_index.py --index registry/triggers-registry-index.json --test
           python scripts/verify_t0_evidence_and_scale.py
+          python scripts/verify_gitops_blueprint.py
       - name: Audit root npm dependency graph
         run: |
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
