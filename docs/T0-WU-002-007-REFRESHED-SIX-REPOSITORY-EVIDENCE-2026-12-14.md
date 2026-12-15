@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-002–WU-007 — Six-Repository Evidence Snapshot
 
 **Observed:** 2026-12-15T12:47:10.174Z · GitHub API/read-back snapshot

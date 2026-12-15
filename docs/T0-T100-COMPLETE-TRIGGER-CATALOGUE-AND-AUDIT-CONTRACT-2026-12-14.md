@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0 to T-100 — Complete Trigger Catalogue & Audit Contract
 
 **Owner:** Abu Taher

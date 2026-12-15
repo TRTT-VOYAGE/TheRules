@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # Six-Repository Owner Trigger Evidence Snapshot — Reusable Template
 
 **Owner Trigger batch:** `T-<batch-id>`

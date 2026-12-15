@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-004 — Six-Repository Open Pull Request Snapshot
 
 **Observed:** 2026-12-15T20:07:37.986Z (UTC)

@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0 — Master Trigger Programme Restart & Consolidated PR Charter
 
 **Owner:** Abu Taher

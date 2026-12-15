@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-003 — Six-Repository Default-Branch SHA Snapshot
 
 **Observed at (UTC):** 2026-12-15T16:49:02Z

@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-002 — Mandatory Six-Repository Identity & Permission Inventory
 
 **Observed at:** 2026-12-14T11:15:05.975Z
