@@ -291,3 +291,36 @@ A criterion without its evidence is **NOT TESTED**, **NOT VERIFIED**, **BLOCKED*
 - [Cosmic Falcon Diamond master SVG](../assets/brand/cosmic-falcon-diamond-engine.svg)
 
 **TRUTH BEFORE HYPE · OWNER REVIEWS AND MERGES.**
+
+
+## 13. Owner amendment — three-surface delivery and Vercel design placement (2026-12-15)
+
+The Owner clarified that the Trigger programme coordinates **one governed programme across three presentation surfaces**. These are not three separate Trigger counters and do not multiply the Child Work Unit count.
+
+### Canonical surface boundaries
+
+1. **GitHub:** governance, source repositories, public project identity, evidence and Owner-reviewed PR workflow.
+2. **Blog/Blogger:** the Blogger Theme Design Center owns Blogger XML, widgets, layout and Blogger-specific validation. The current Diamond Horizon theme candidate remains frozen for the Owner's first live installation; no new theme, widget change, live page/layout change or theme installation is included in this design update.
+3. **Vercel VoyageHub App:** a separate application surface with its own routes, runtime, release lifecycle and operational gates. It is not the Blogger theme and is not the main Blog + Docs + Proof website.
+
+The 2026-12-14 Owner decision remains authoritative: the main TRTT Voyage Website is **Blog + Docs + Proof**; Vercel VoyageHub is a separate app. The Owner's 2026-12-15 direction authorizes the Vercel design source artifact to be stored in `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`. Repository placement is for design-source custody and review only; it does not merge product/runtime ownership.
+
+### Vercel baseline refresh
+
+The connected Vercel project `trttvoyage` is linked to the Publishing Website repository and reports `live=false` on the Hobby plan. The latest observed production deployment failed with `exceeded_serverless_functions_per_deployment`. The build itself completed; the Vercel patch-build stage rejected the deployment because the repository contains 13 API entrypoint files while the returned Hobby limit is 12. This is an operational architecture/plan-limit blocker, not a design failure.
+
+No paid upgrade is proposed. No Vercel setting, environment variable, domain, DNS, production route, deployment or traffic configuration is changed. Any future function consolidation requires a separate route-by-route compatibility/security/test plan and Owner authorization.
+
+### Design deliverable boundary
+
+- The Vercel design preview is a **static, reviewable source artifact** stored in the Publishing Website repository.
+- It must use the approved TRTT palette, be mobile-first, accessible, and label all nonfunctional controls as preview-only.
+- It must not imply live flight search, prices, bookings, CRM access, authentication, or data integrations without runtime evidence.
+- The main website's Blog + Docs + Proof navigation remains separate from the VoyageHub App's product navigation.
+- The Blogger theme remains unchanged; its existing Diamond Horizon source and current-theme freeze are preserved.
+- A GitHub PR or static preview is not a Vercel deployment or production acceptance.
+
+### T-1 evidence mapping
+
+The refreshed GitHub, Blogger and Vercel observations are recorded in [the T-1 baseline audit](T1-SIX-REPOSITORY-BASELINE-AUDIT-2026-12-14.md). The design source artifact must be reviewed in its own repository-scoped PR. All responsive browser QA, actual Blogger rendering, Vercel deployment recovery and production cutover remain **NOT TESTED / NOT AUTHORIZED**.
+
