@@ -199,3 +199,19 @@ Review and approve or revise:
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRTT Voyage — Truth before hype; evidence before claims.**
+
+## GitHub-Native Architecture Contract
+
+This Markdown document is the primary text reference for the architecture. No separate SVG asset is required for the operating contract.
+
+| Contract | Required meaning |
+|---|---|
+| SIX CORE HUBS | Six repositories have distinct, documented responsibilities; source ownership remains with each repository. |
+| AUTOMATED GITOPS | Intake, inventory, classification, inspection, dependency mapping, admission review, Owner authorization, branch, tests, PR, read-back and post-merge verification form the controlled workflow. |
+| HEADLESS AI-POWERED CONTENT PIPELINE | Source provenance, fact-checking, quality review, editorial approval, publish handoff and measurement remain separate gates. |
+| PRIVATE BOUNDARY | Private repository names, URLs, source and metadata are excluded from public output. |
+| OWNER AUTHORIZATION | Every write is limited to the exact repository and scope explicitly authorized by the Owner. |
+| OWNER MERGE | The human Owner reviews and merges; assistants prepare PRs and do not self-approve or merge. |
+| 1M TRIGGER LEDGER | Programme progress is evidence-based; planned work, duplicate tasks and untested activity do not count as completed outcomes. |
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
