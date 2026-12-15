@@ -54,6 +54,7 @@ For an existing, verified, Owner-controlled project website:
 - Product sites should lead with the product and customer value. Do not let a portfolio banner obscure the product.
 - Keep the Owner contact destination canonical; do not copy wallet identifiers into every site.
 - Do not create a new Pages site solely to satisfy a portfolio count.
+- Apply the detailed [104-Repository Website Owner Presence & Contact Display Standard](104-REPOSITORY-WEBSITE-OWNER-PRESENCE-STANDARD.md) for header/About placement, optional banner, footer structure, semantic contact links, language states, accessibility, mobile behavior and acceptance evidence.
 
 Do not change Pages settings, domains, DNS, hosting, production routing or deployment configuration under this documentation plan. Those require separate explicit authorization.
 
