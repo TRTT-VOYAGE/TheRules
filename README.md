@@ -39,6 +39,23 @@
 
 [Open the Main Menu blueprint](docs/T-0-MAIN-MENU.md)
 
+## T-1 · Public Side Menu
+
+| Menu | Destination |
+|---|---|
+| 📁 Public Repositories | [Verified public repository index](docs/T-1-PUBLIC-SIDE-MENU.md#public-repository-index) |
+| 🕷️ Public Spider Web | [89 public non-fork repositories](assets/brand/t1-public-spider-web.svg) |
+| 📜 Public Rules | [Public Rules View](docs/T-1-PUBLIC-RULES.md) |
+| ⚙️ GitOps Workflow | [Workflow diagram](assets/brand/t1-gitops-workflow.svg) |
+| 📝 Content Pipeline | [Pipeline diagram](assets/brand/t1-headless-content-pipeline.svg) |
+| 📰 Blog | [TRTT Voyage](https://trttvoyage.com) |
+| 🌐 Vercel | [Vercel Dashboard](https://vercel.com/dashboard) |
+
+**Public inventory snapshot:** 89 verified public, non-fork repositories.
+Private records and forked repositories are excluded.
+
+[Open the complete T-1 Public Side Menu](docs/T-1-PUBLIC-SIDE-MENU.md)
+
 ## Core Operating Mantra
 
 <div align="center">
