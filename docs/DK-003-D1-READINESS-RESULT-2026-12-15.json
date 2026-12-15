@@ -371,8 +371,8 @@
   "disposition": {
     "read_only_probe": "COMPLETED_BOUNDED_SOURCE_INSPECTION",
     "remediation": "IMPLEMENTED_IN_FEATURE_BRANCH_AND_OPEN_PR",
-    "human_report": "UPDATED_AND_READ_BACK_PENDING",
-    "machine_report": "UPDATED_AND_READ_BACK_PENDING",
+    "human_report": "UPDATED_AND_READ_BACK",
+    "machine_report": "UPDATED_AND_READ_BACK",
     "target_repository_changes": "FEATURE_BRANCH_ONLY",
     "target_default_branch": "UNCHANGED",
     "target_write_authorization": "OWNER_INSTRUCTION_FOR_CONSOLIDATED_REMEDIATION_RECORDED",
