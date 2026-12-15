@@ -53,3 +53,11 @@ The existing Blogger Diamond Horizon theme freeze remains in force. Vercel Voyag
 **Owner review:** required.
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
+
+
+## Delivery evidence — scoped Vercel design PR (2026-12-15)
+
+The authorized design-only exception was used to open [TRTT-Voyage-Publishing-Website PR #229](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/229), adding exactly one static file: `assets/design/vercel-voyagehub-experience.svg`.
+
+The PR is OPEN and UNMERGED. Its only change is a responsive desktop/mobile design preview. No application runtime, Blogger theme, Vercel project configuration, deployment, DNS or production route was changed. The PR's deploy-preview status is PENDING and browser QA is NOT TESTED. The Owner retains review and merge authority.
+
