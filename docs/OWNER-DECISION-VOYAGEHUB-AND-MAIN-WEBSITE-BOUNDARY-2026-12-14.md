@@ -35,3 +35,21 @@ All implementation remains **WAITING FOR SEPARATE OWNER AUTHORIZATION**. Owner r
 - Existing Vercel deployment errors remain an operational blocker; this decision does not claim the App is live or production-ready.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Owner amendment — Vercel design source placement (2026-12-15)
+
+The Owner's later instruction authorizes one narrowly scoped Vercel VoyageHub **design-only source artifact** to be stored in `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website` on a feature branch and delivered through a repository-scoped PR for Owner review.
+
+This is a limited exception to the earlier no-target-write statement in this decision. It does not authorize:
+- changing the main website runtime or merging the Vercel app into the Blog + Docs + Proof site;
+- changing Vercel project settings, build configuration, environment variables, domains, DNS, billing, routing, production deployment or traffic;
+- modifying or installing the live Blogger theme, publishing posts/pages, or changing Blogger settings;
+- changing any other repository.
+
+The existing Blogger Diamond Horizon theme freeze remains in force. Vercel VoyageHub remains a separate app/runtime surface. The design file's storage location does not change that ownership boundary.
+
+**Scope:** static design source only · feature branch + PR · no production actions.
+**Owner review:** required.
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
