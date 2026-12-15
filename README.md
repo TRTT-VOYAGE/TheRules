@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="assets/brand/t0-public-main-menu.svg" alt="TRTT Voyage public main menu: Home, six public hubs, 104 public repository index, Blog and Vercel" width="100%">
+<img src="assets/brand/t0-public-main-menu.svg" alt="TRTT Voyage public main menu: Home, six public hubs, 104 repository count, Blog and Vercel; public links only" width="100%">
 
 </div>
 
