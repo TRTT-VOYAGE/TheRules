@@ -10,9 +10,13 @@
 |---|---|
 | 🏠 Home | [TRTT Voyage](https://trttvoyage.com) |
 | 🕷️ 6 Hubs | [Six public hubs](#six-public-hubs) |
-| 📁 104 Repos | [Public repositories](https://github.com/TRTT-VOYAGE?tab=repositories) |
+| 📁 89 Public Repos | [Verified public repositories](https://github.com/TRTT-VOYAGE?tab=repositories) |
 | 📝 Blog | [TRTT Voyage Blog](https://trttvoyage.com) |
-| 🌐 Vercel | [Vercel](https://vercel.com) |
+| 🌐 Vercel | [Vercel Dashboard](https://vercel.com/dashboard) |
+| 🕸️ Spider Web | [Public Spider Web SVG](../assets/brand/t1-public-spider-web.svg) |
+| ⚙️ GitOps Workflow | [GitOps Workflow SVG](../assets/brand/t1-gitops-workflow.svg) |
+| 📜 Public Rules | [Public Rules View](T-1-PUBLIC-RULES.md) |
+| 📰 Content Pipeline | [Headless Content Pipeline SVG](../assets/brand/t1-headless-content-pipeline.svg) |
 
 ## Six Public Hubs
 
