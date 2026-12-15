@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # Public README Fleet Audit — 2026-12-15
 
 **Status:** READ-ONLY STATIC README REVIEW · NOT A FULL REPOSITORY AUDIT

@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # 104-Repository Portfolio & Six-Hub GitOps Blueprint
 
 **Status:** PROPOSED ARCHITECTURE — OWNER REVIEW REQUIRED

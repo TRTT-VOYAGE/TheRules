@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png" alt="TRTT Voyage Cosmic GitOps Crown — shared brand identity and six-hub operating network" width="100%" />

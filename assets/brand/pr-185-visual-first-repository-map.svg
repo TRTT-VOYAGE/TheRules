@@ -1,40 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
-<title id="title">PR 185 Visual-first Repository Map</title>
-<desc id="desc">Inventory of 181 changed files in TheRules pull request 185, showing SVG assets, Markdown records, JSON schemas and evidence, Python validators, and GitHub workflow. The diagram distinguishes visual presentation from machine-readable source and preserves governance evidence.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#1B2444"/></linearGradient>
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
-  <style>
-    .h{font:700 38px system-ui,sans-serif;fill:#fff}.sub{font:500 18px system-ui,sans-serif;fill:#B9C6E8}
-    .num{font:700 42px system-ui,sans-serif;fill:#fff}.lab{font:700 20px system-ui,sans-serif;fill:#fff}
-    .small{font:500 15px system-ui,sans-serif;fill:#C8D2EB}.tiny{font:500 13px system-ui,sans-serif;fill:#9EACD0}
-    .card{fill:#202A4B;stroke:#43527B;stroke-width:1.5}.line{stroke:#7183B5;stroke-width:2;fill:none}
-  </style>
-</defs>
-<rect width="1600" height="900" rx="28" fill="url(#bg)"/>
-<circle cx="1450" cy="120" r="220" fill="#67E8F9" opacity=".045"/><circle cx="150" cy="830" r="260" fill="#E98BAF" opacity=".045"/>
-<text x="88" y="88" class="h">THE RULES · PR #185</text>
-<text x="90" y="124" class="sub">VISUAL-FIRST · CODE-NATIVE · EVIDENCE-PRESERVING</text>
-<rect x="88" y="160" width="1424" height="2" fill="url(#gold)"/>
-<text x="88" y="225" class="num">181</text><text x="88" y="257" class="small">changed files · live PR inventory</text>
-<g transform="translate(88 300)">
- <rect class="card" width="330" height="190" rx="18"/><text x="28" y="62" class="num">49</text><text x="28" y="98" class="lab">SVG assets</text><text x="28" y="133" class="small">Visual identity · architecture</text><text x="28" y="157" class="small">navigation · process diagrams</text>
-</g>
-<g transform="translate(438 300)">
- <rect class="card" width="330" height="190" rx="18"/><text x="28" y="62" class="num">120</text><text x="28" y="98" class="lab">Markdown records</text><text x="28" y="133" class="small">Governance · audit · decisions</text><text x="28" y="157" class="small">evidence · implementation notes</text>
-</g>
-<g transform="translate(788 300)">
- <rect class="card" width="330" height="190" rx="18"/><text x="28" y="62" class="num">6</text><text x="28" y="98" class="lab">JSON records</text><text x="28" y="133" class="small">Schemas · registries · fixtures</text><text x="28" y="157" class="small">machine-readable contracts</text>
-</g>
-<g transform="translate(1138 300)">
- <rect class="card" width="374" height="190" rx="18"/><text x="28" y="62" class="num">6</text><text x="28" y="98" class="lab">Code + workflow</text><text x="28" y="133" class="small">5 Python validators</text><text x="28" y="157" class="small">1 GitHub Actions workflow</text>
-</g>
-<path class="line" d="M253 490 V548 H800 M603 490 V548 M953 490 V548 M1325 490 V548 H800 V590"/>
-<rect x="88" y="590" width="1424" height="130" rx="20" fill="#17203D" stroke="#D6A542" stroke-width="2"/>
-<text x="128" y="637" class="lab">PRESENTATION LAYER</text><text x="128" y="674" class="small">SVG-first maps and diagrams · concise navigation · accessible labels</text>
-<path d="M800 620 V690" stroke="#67E8F9" stroke-width="2"/>
-<text x="850" y="637" class="lab">SOURCE-OF-TRUTH LAYER</text><text x="850" y="674" class="small">Schemas · executable validators · audit records · owner decisions</text>
-<text x="88" y="780" class="lab">CHANGE RULE</text>
-<text x="88" y="814" class="small">Reduce redundant prose; do not erase required governance, provenance, security, test evidence, or machine-readable contracts.</text>
-<text x="88" y="852" class="tiny">Inventory snapshot: 2026-12-15 · PR remains open for Owner review · no merge performed</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+<title id="t">PR #185 visual-first repository map</title>
+<desc id="d">Canonical SVG assets are previewed in every changed Markdown page. Code and workflow checks enforce the standard before Owner review.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#26365B"/></linearGradient><style>text{font-family:Inter,Arial,sans-serif;fill:#fff}.h{font-size:30px;font-weight:700}.s{font-size:19px}.b{font-size:22px;font-weight:650}.sub{font-size:16px;fill:#D8E5F5}.box{fill:#1B2444;stroke:#67E8F9;stroke-width:2}.gold{stroke:#D6A542}.pink{stroke:#E98BAF}</style></defs>
+<rect width="1200" height="520" rx="28" fill="url(#g)"/><text x="60" y="65" class="h">PR #185 · VISUAL-FIRST DELIVERY</text><text x="60" y="98" class="sub">One canonical asset · previews on every changed Markdown page · executable quality gates</text>
+<rect x="55" y="150" width="245" height="170" rx="18" class="box gold"/><text x="82" y="190" class="b">SOURCE ASSETS</text><text x="82" y="230" class="s">assets/brand/*.svg</text><text x="82" y="266" class="sub">Versioned visual source</text>
+<path d="M300 235H365m-13-13 14 13-14 13" fill="none" stroke="#67E8F9" stroke-width="4"/>
+<rect x="370" y="150" width="245" height="170" rx="18" class="box pink"/><text x="397" y="190" class="b">PAGE PREVIEWS</text><text x="397" y="230" class="s">README · Architecture</text><text x="397" y="262" class="s">Workflow docs · every .md</text>
+<path d="M615 235H680m-13-13 14 13-14 13" fill="none" stroke="#67E8F9" stroke-width="4"/>
+<rect x="685" y="150" width="220" height="170" rx="18" class="box"/><text x="712" y="190" class="b">REAL CODE</text><text x="712" y="230" class="s">Python validator</text><text x="712" y="262" class="sub">GitHub Actions</text>
+<path d="M905 235H970m-13-13 14 13-14 13" fill="none" stroke="#67E8F9" stroke-width="4"/>
+<rect x="975" y="150" width="170" height="170" rx="18" class="box gold"/><text x="1000" y="190" class="b">OWNER</text><text x="1000" y="230" class="s">Review</text><text x="1000" y="262" class="s">Merge</text>
+<rect x="55" y="375" width="1090" height="90" rx="16" fill="#11152D" stroke="#B77991" stroke-width="2"/><text x="85" y="412" class="b">GITHUB STANDARD</text><text x="85" y="442" class="sub">Accessible SVG · relative preview links · source code · CI validation · no merge by automation</text></svg>

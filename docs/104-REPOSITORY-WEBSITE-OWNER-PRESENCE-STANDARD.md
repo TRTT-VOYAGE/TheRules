@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # 104-Repository Website Owner Presence & Contact Display Standard
 
 **Status:** Governance standard proposed for Owner review in TheRules PR #185.

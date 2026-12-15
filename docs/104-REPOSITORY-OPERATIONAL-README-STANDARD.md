@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # 104-Repository Operational README Standard
 
 **Status:** Operating standard proposal for repository-specific README preparation. It is not proof that every repository has been audited or updated.

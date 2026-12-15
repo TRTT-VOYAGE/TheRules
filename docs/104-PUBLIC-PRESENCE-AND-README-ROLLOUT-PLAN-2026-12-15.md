@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # 104-Public Repository Owner Presence & Website Rollout Plan
 
 **Owner:** Abu Taher · TRTT Voyage

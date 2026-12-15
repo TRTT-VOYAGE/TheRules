@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # Cosmic Falcon Diamond — One Engine / 104 Page Experience Blueprint
 
 **Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED

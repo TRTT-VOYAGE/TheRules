@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # DK-003 — D1 Readiness Probe Blueprint
 
 **Status:** D1 INSPECTION COMPLETED · PR #586 MERGED BY OWNER · POST-MERGE READ-BACK PASS · PILOT/PRODUCTION GATES BLOCKED
