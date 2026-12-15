@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-3 — Child Trigger: Headless Content Work Item Contract
 
 **Sequence identity:** `T-3`

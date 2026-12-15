@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T36 Repository Passport Reconciliation — Archive entries #158–#163
 
 **Date:** 2026-12-14
