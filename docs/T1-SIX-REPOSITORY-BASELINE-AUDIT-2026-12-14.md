@@ -15,7 +15,7 @@
 - Owner Trigger: `T-1`
 - Child Work Unit slots: 100 (`T-1/WU-001` through `T-1/WU-100`)
 - This baseline supports `T-1/WU-001` and the specific repository, PR, issue and status inspection units mapped in Section 6.
-- Current register snapshot: 100 defined; 74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (both NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
+- Initial 2026-12-14 register snapshot: 100 defined; 74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (both NOT TESTED). The 2026-12-15 refreshed T-1 register now records 62 PLANNED; 30 INSPECTED; 8 IMPLEMENTED (NOT TESTED or PARTIAL); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
 - The 100 slots are defined in the separate T-1 register; no filler or completed status is inferred.
 - This is a partial baseline audit, not a full source, licence, security, dependency, build or production-readiness audit.
 
@@ -138,7 +138,7 @@ The latest TheRules PR #185 head is OPEN and UNMERGED. Its current head is recor
 
 The Blogger Theme Design Center repository was separately verified as public, non-archived, with default branch `main` and current main SHA `d3eaa9e90c98e1492fc4543b0aa46dca8d2a8f17`. It returned zero open PRs and zero open issues. The main commit status array is empty; latest push workflow runs were not returned. **CI status: NOT VERIFIED.**
 
-The current source theme `blogger/theme/TRTT-Voyage-Diamond-Horizon.xml` was fetched at blob SHA `943c55e5dd7c8555dc8d55f141370f818b5bb472`. Its source defines the current TRTT Diamond Horizon visual language and the approved TRTT colors. The repository instructions require preserving the current live-theme candidate and observed Blogger widget IDs. Theme installation, live Blogger rendering, page/layout state and mobile-browser rendering remain **NOT TESTED**.
+The current source theme `blogger/theme/TRTT-Voyage-Diamond-Horizon.xml` was fetched at blob SHA `943c55e5dd7c8555dc8d55f141370f818b5bb472`. Source inspection counted 20 Blogger widget IDs, all unique, matching the README's preserved-widget claim. Its source defines the current TRTT Diamond Horizon visual language and the approved TRTT colors. The repository instructions require preserving the current live-theme candidate and all 20 widget IDs. Theme installation, Blogger compiler/import, live Blogger rendering, page/layout state and mobile-browser rendering remain **NOT TESTED**.
 
 No Blogger XML, live post, page, widget, Blogger setting or theme installation was changed. The Blog remains a distinct editorial/presentation surface; this read-only verification does not authorize a new theme or a live cutover.
 
