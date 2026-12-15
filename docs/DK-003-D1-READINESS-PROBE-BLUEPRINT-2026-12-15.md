@@ -1,9 +1,9 @@
 # DK-003 — D1 Readiness Probe Blueprint
 
-**Status:** D1 READ-ONLY INSPECTION COMPLETED · REMEDIATION PLAN RECORDED · TARGET IMPLEMENTATION NOT AUTHORIZED
+**Status:** D1 INSPECTION COMPLETED · REMEDIATION PR #586 READY FOR OWNER REVIEW · REMAINING PILOT/PRODUCTION GATES BLOCKED
 **Date:** 2026-12-15
 **Governance repository:** `TRTT-VOYAGE/TheRules`
-**Target system:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (read-only under the current authorization boundary)
+**Target system:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (remediation confined to feature branch and PR #586; default branch untouched)
 **Owner:** Abu Taher
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -33,7 +33,7 @@ A readiness probe is an inspection and evidence-collection procedure. It is not 
 - Runtime deployment, external publication, automatic wake-up, always-on workers, or claims of million-trigger capacity.
 - Copying private repository names, metadata or content into public artifacts.
 
-**Permission gate:** TheRules is the only currently authorized write repository. The target OS-AI repository is read-only. Implementation there requires separate explicit Owner authorization and a repository-scoped PR.
+**D1 probe boundary:** The original D1 inspection remained read-only. On 2026-12-15, the Owner instructed: “ব্লুপ্রিন্ট এ যা যা বাকি আছে সব একসাথে ঠিক করো”; this was treated as authorization for the bounded R-01–R-08 remediation package in one repository-scoped feature branch/PR. The PR is not merged. Pilot, production runtime, deployment, publication, paid services and cross-repository adapters remain separately approval-gated.
 
 ## 3. Readiness dimensions
 
@@ -257,5 +257,40 @@ Owner authorization for OS-AI remediation PR
 - Target remediation R-01–R-10: **PLANNED / WAITING FOR SEPARATE OWNER WRITE AUTHORIZATION**.
 - Test execution, runtime activation and production readiness: **NOT TESTED / NOT VERIFIED**.
 - Owner acceptance and merge: **WAITING FOR OWNER**.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 12. Post-probe remediation status — 2026-12-15
+
+Owner instruction authorized the bounded remediation package. Work is consolidated in [DR-DK-SOVEREIGN-AI-OS PR #586](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/586), branch `fix/dk003-d1-consolidated-remediation-2026-12-15`, head `f131781544497f43ef1f5117b01a24c9a367d0be`. The PR is open and ready for Owner review; it is not merged.
+
+| ID | Latest status | Evidence / boundary |
+|---|---|---|
+| R-01 | **PASS — implemented in PR** | Canonical `.github/SECURITY.md`; governance policy pointer; security workflow aligned. Security config workflow passed. |
+| R-02 | **PASS — implemented in PR** | Actual Racing npm manifest directory verified and workflow path aligned. Security config workflow passed. |
+| R-03 | **PASS WITH LIMITATION — implemented in PR** | Owner-scoped search snapshot: 367 results = 352 public records + 15 private repositories represented only by aggregate count. No private identity details stored. This is not a provenance/licence/security audit. |
+| R-04 | **PASS — implemented in PR** | D1 CI and full existing CI pass; 531 Python tests pass, native C sanitizer tests pass, browser syntax passes. |
+| R-05 | **NOT VERIFIED / BLOCKED** | Repository rulesets endpoint returned `[]`; classic branch-protection read returned HTTP 403. Required review enforcement cannot be confirmed through this integration. |
+| R-06 | **PASS WITH LIMITATION — implemented in PR** | Integration schema expanded; JSON syntax, structural validator and positive/negative contract tests pass. No external integration runtime validated. |
+| R-07 | **PARTIAL — design contract only** | Lifecycle, idempotency, bounded retry, lease, checkpoint and stop contracts added with deterministic tests. No production executor, dead-letter runtime, pause/cancel service or recovery engine implemented. |
+| R-08 | **PARTIAL — documentation only** | Privacy-safe audit, health semantics, backup/restore acceptance and cost/dependency gates documented. No production telemetry, backup or restore service exists. |
+| R-09 | **BLOCKED — separate approval required** | No synthetic pilot started. |
+| R-10 | **BLOCKED — per-repository authorization required** | CRM/ERP/Publishing/Telegram/other adapters not activated. |
+
+### 12.1 Verified workflow evidence
+
+- [D1 Readiness CI #4](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762): **PASS**.
+- [Security Automation Config Validation #17](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595): **PASS**.
+- [Local Brain Starter CI #1055](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722): **PASS** — 531 Python tests; native C sanitizer and browser syntax jobs also passed.
+- [Independent Code Review Gate #352](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596): **PASS in solo-owner mode**, not an independent human review.
+- [Owner-gated Green Merger Scenario #192](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677): **SKIPPED**; no merge was performed.
+
+### 12.2 Final disposition
+
+- PR #586: **OPEN · READY FOR OWNER REVIEW · MERGEABLE · NOT MERGED**.
+- Target `main`: **UNCHANGED**.
+- Runtime and default operations: **DISABLED / INSPECT + DRY-RUN ONLY**.
+- R-05: **NOT VERIFIED**; R-07/R-08: **PARTIAL**; R-09/R-10: **BLOCKED**.
+- Production readiness, security certification, live integrations and trigger capacity: **NOT CLAIMED**.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
