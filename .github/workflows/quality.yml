@@ -39,6 +39,7 @@ jobs:
           node scripts/verify-governance.mjs
           node scripts/verify-portal.mjs
           python -m unittest discover -s gstack/tests -v
+          python -m unittest discover -s spider_web/tests -v
           PYTHONPATH=ashes-diamond python -m unittest discover -s ashes-diamond/tests -v
           PYTHONPATH=trtt-skill-engine python -m unittest discover -s trtt-skill-engine/tests -v
           python scripts/validate_trigger_registry_index.py --index registry/triggers-registry-index.json --test

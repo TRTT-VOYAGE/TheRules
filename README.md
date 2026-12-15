@@ -4,6 +4,8 @@
 
 ![One-million Trigger architecture](assets/brand/trigger-explorer-master-tree.svg)
 
+![Spider Web Runtime](assets/brand/one-million-trigger-spider-web.svg)
+
 # THE RULES · TRTT VOYAGE
 
 **TRUTH · CODE · RESPECT · LOVE · CONTRIBUTION**
@@ -23,6 +25,11 @@
 - [Quality workflow](.github/workflows/quality.yml)
 - [Evidence records](evidence/)
 - [Interactive Trigger Explorer source](trigger-explorer/index.html)
+- [Spider Web runtime guide](spider_web/README.md)
+- [Deterministic routing implementation](spider_web/router.py)
+- [Spider Web architecture](docs/architecture/ONE-MILLION-TRIGGER-SPIDER-WEB.md)
+- [Spider Web routing schema](schemas/spider-web-routing.schema.json)
+- [Spider Web architecture SVG](assets/brand/one-million-trigger-spider-web.svg)
 - [Trigger hierarchy contract (JSON)](trigger-explorer/master-tree.json)
 - [One-million Trigger architecture SVG](assets/brand/trigger-explorer-master-tree.svg)
 - [20 Domain SVG maps](assets/brand/trigger-explorer/domains/)
