@@ -1,100 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2500" viewBox="0 0 1600 2500" role="img" aria-labelledby="title desc">
-<title id="title">TRTT Voyage — 1M Trigger Spider Web Menu Architecture</title>
-<desc id="desc">A visual menu architecture showing automated GitOps, a headless AI content pipeline, six responsibility hubs, a public-only repository directory, a privacy boundary for private repositories, and the one-million-trigger evidence lifecycle.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="3000" viewBox="0 0 1600 3000" role="img" aria-labelledby="title desc">
+<title id="title">TRTT Voyage — 1M Spider Web and Automated Workflow Menu</title>
+<desc id="desc">Complete visual blueprint of the TRTT Voyage menu, six core hubs, privacy-safe public repository catalogue, automated GitOps lifecycle, headless AI content pipeline, trigger evidence model, and owner approval boundaries.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B0E1C"/><stop offset="1" stop-color="#11152D"/></linearGradient>
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
-  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#87CEEB"/></linearGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <style>
-    text{font-family:Arial,Helvetica,sans-serif;fill:#F7F8FF}
-    .muted{fill:#AAB4D1}.gold{fill:#FFD700}.cyan{fill:#67E8F9}.rose{fill:#E98BAF}
-    .panel{fill:#141A31;stroke:#303A60;stroke-width:2}.panel2{fill:#1B2444;stroke:#46527B;stroke-width:2}
-    .kicker{font-size:20px;font-weight:700;letter-spacing:3px}.h1{font-size:58px;font-weight:800}.h2{font-size:31px;font-weight:800}
-    .body{font-size:23px}.small{font-size:19px}.tiny{font-size:16px}
-    .line{stroke:#46527B;stroke-width:3;fill:none}.dash{stroke:#67E8F9;stroke-width:3;stroke-dasharray:9 11;fill:none}
-    .node{fill:#1B2444;stroke:#67E8F9;stroke-width:2}.tag{fill:#0B0E1C;stroke:#46527B;stroke-width:1.5}
-    @keyframes orbit{to{transform:rotate(360deg)}}
-    @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
-    .orbit{transform-origin:800px 165px;animation:orbit 24s linear infinite}
-    .pulse{animation:pulse 2.8s ease-in-out infinite}
-    @media(prefers-reduced-motion:reduce){.orbit,.pulse{animation:none}}
-  </style>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B0E1C"/><stop offset="1" stop-color="#11152D"/></linearGradient>
+ <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7851A9"/><stop offset=".52" stop-color="#1B2444"/><stop offset="1" stop-color="#0E3547"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ text{font-family:Arial,Helvetica,sans-serif;fill:#F7F8FF}
+ .muted{fill:#AAB4D1}.gold{fill:#FFD700}.cyan{fill:#67E8F9}.rose{fill:#E98BAF}.purple{fill:#C5A7E8}
+ .panel{fill:#141A31;stroke:#303A60;stroke-width:2}.panel2{fill:#1B2444;stroke:#46527B;stroke-width:2}
+ .soft{fill:#11152D;stroke:#67E8F9;stroke-width:1.6}.pinkbox{fill:#241A31;stroke:#C98AA7;stroke-width:1.8}
+ .kicker{font-size:20px;font-weight:700;letter-spacing:3px}.h1{font-size:66px;font-weight:800}.h2{font-size:32px;font-weight:800}
+ .h3{font-size:24px;font-weight:700}.body{font-size:22px}.small{font-size:19px}.tiny{font-size:16px}
+ .rule{stroke:#46527B;stroke-width:2}.flow{stroke:#67E8F9;stroke-width:3;fill:none;stroke-dasharray:8 9}
+ @keyframes orbit{to{transform:rotate(360deg)}} @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+ .orbit{transform-origin:800px 150px;animation:orbit 26s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}
+ @media(prefers-reduced-motion:reduce){.orbit,.pulse{animation:none}}
+ </style>
 </defs>
-<rect width="1600" height="2500" fill="url(#bg)"/>
-<circle cx="800" cy="150" r="118" fill="none" stroke="#67E8F9" stroke-width="2" opacity=".35" class="orbit"/>
-<circle cx="800" cy="150" r="92" fill="none" stroke="#D6A542" stroke-width="2" opacity=".55" class="orbit"/>
-<circle cx="800" cy="150" r="64" fill="#1B2444" stroke="#67E8F9" stroke-width="3" filter="url(#glow)" class="pulse"/>
-<path d="M800 101 L839 150 L800 199 L761 150 Z" fill="none" stroke="#FFD700" stroke-width="7" filter="url(#glow)"/>
-<path d="M800 116 L827 150 L800 184 L773 150 Z" fill="#67E8F9" opacity=".28"/>
+<rect width="1600" height="3000" fill="url(#bg)"/>
+<!-- Live Diamond -->
+<circle cx="800" cy="150" r="118" fill="none" stroke="#67E8F9" stroke-width="2" opacity=".45" class="orbit"/>
+<circle cx="800" cy="150" r="94" fill="none" stroke="#D6A542" stroke-width="2" opacity=".65" class="orbit"/>
+<circle cx="800" cy="150" r="67" fill="#1B2444" stroke="#67E8F9" stroke-width="3" filter="url(#glow)" class="pulse"/>
+<path d="M800 99 L842 150 L800 201 L758 150 Z" fill="none" stroke="#FFD700" stroke-width="7" filter="url(#glow)"/>
+<path d="M800 116 L827 150 L800 184 L773 150 Z" fill="#67E8F9" opacity=".3"/>
 <circle cx="800" cy="32" r="8" fill="#FFD700"/><circle cx="918" cy="150" r="7" fill="#67E8F9"/><circle cx="682" cy="150" r="7" fill="#E98BAF"/>
-<text x="800" y="310" text-anchor="middle" class="kicker cyan">TRTT VOYAGE · VISUAL MENU BLUEPRINT</text>
-<text x="800" y="380" text-anchor="middle" class="h1">THE 1M SPIDER WEB</text>
-<text x="800" y="425" text-anchor="middle" class="body muted">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
-<rect x="170" y="470" width="1260" height="105" rx="22" class="panel2"/>
-<text x="800" y="515" text-anchor="middle" class="h2 gold">1,000,000 MEANINGFUL TRIGGERS</text>
-<text x="800" y="550" text-anchor="middle" class="small muted">Programme target · not a completion claim · evidence required for every completed unit</text>
+<text x="800" y="310" text-anchor="middle" class="kicker cyan">TRTT VOYAGE · FAMILY DIAMOND SYSTEM</text>
+<text x="800" y="390" text-anchor="middle" class="h1">THE 1M SPIDER WEB</text>
+<text x="800" y="435" text-anchor="middle" class="body muted">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
+<rect x="110" y="480" width="1380" height="150" rx="26" fill="url(#hero)" stroke="#67E8F9" stroke-width="2"/>
+<text x="800" y="545" text-anchor="middle" class="h1 gold">1,000,000</text>
+<text x="800" y="590" text-anchor="middle" class="h3">MEANINGFUL, EVIDENCE-VERIFIED PROGRAMME TRIGGERS · TARGET</text>
+<text x="800" y="670" text-anchor="middle" class="small muted">Menu architecture & operating blueprint · not a claim that one million tasks are already complete</text>
 
-<text x="100" y="650" class="kicker cyan">01 / MAIN MENU</text>
-<rect x="90" y="680" width="1420" height="260" rx="24" class="panel"/>
+<!-- menu -->
+<text x="100" y="760" class="kicker cyan">01 / MAIN MENU — USER ENTRY POINTS</text>
+<rect x="90" y="790" width="1420" height="300" rx="26" class="panel"/>
 <g>
-<rect x="125" y="720" width="400" height="70" rx="14" class="panel2"/><text x="155" y="764" class="body">⌂  Command Center</text>
-<rect x="600" y="720" width="400" height="70" rx="14" class="panel2"/><text x="630" y="764" class="body">⚙  Automated GitOps</text>
-<rect x="1075" y="720" width="400" height="70" rx="14" class="panel2"/><text x="1105" y="764" class="body">✦  Headless Content</text>
-<rect x="125" y="825" width="400" height="70" rx="14" class="panel2"/><text x="155" y="869" class="body">◎  Spider Web Directory</text>
-<rect x="600" y="825" width="400" height="70" rx="14" class="panel2"/><text x="630" y="869" class="body">◇  Six Core Hubs</text>
-<rect x="1075" y="825" width="400" height="70" rx="14" class="panel2"/><text x="1105" y="869" class="body">♢  1M Trigger Ledger</text>
+ <rect x="125" y="835" width="420" height="82" rx="16" class="panel2"/><text x="160" y="887" class="h3">⌂  Command Center</text>
+ <rect x="590" y="835" width="420" height="82" rx="16" class="panel2"/><text x="625" y="887" class="h3">⚙  Automated GitOps</text>
+ <rect x="1055" y="835" width="420" height="82" rx="16" class="panel2"/><text x="1090" y="887" class="h3">✦  Headless Content</text>
+ <rect x="125" y="955" width="420" height="82" rx="16" class="panel2"/><text x="160" y="1007" class="h3">◎  Spider Web Directory</text>
+ <rect x="590" y="955" width="420" height="82" rx="16" class="panel2"/><text x="625" y="1007" class="h3">◇  Six Core Hubs</text>
+ <rect x="1055" y="955" width="420" height="82" rx="16" class="panel2"/><text x="1090" y="1007" class="h3">♢  1M Trigger Ledger</text>
 </g>
+<text x="800" y="1068" text-anchor="middle" class="tiny muted">Menu items are proposed navigation destinations; this SVG does not activate a live website menu.</text>
 
-<text x="100" y="1020" class="kicker cyan">02 / SIX RESPONSIBILITY HUBS</text>
-<text x="100" y="1060" class="small muted">Menu shows each hub as a destination; repositories keep their own code, data and runtime.</text>
+<!-- hubs -->
+<text x="100" y="1170" class="kicker cyan">02 / SIX CORE HUBS — CLEAR RESPONSIBILITY, NO CODE COPYING</text>
 <g>
-<rect x="90" y="1090" width="690" height="145" rx="20" class="panel2"/>
-<circle cx="145" cy="1145" r="28" fill="#7851A9"/><text x="145" y="1153" text-anchor="middle" class="body">01</text>
-<text x="195" y="1138" class="h2">FACTORY / AI-OS</text><text x="195" y="1180" class="small muted">DR-DK-SOVEREIGN-AI-OS</text><text x="195" y="1210" class="tiny cyan">Task routing · quality gates · evidence · PR preparation</text>
-<rect x="820" y="1090" width="690" height="145" rx="20" class="panel2"/>
-<circle cx="875" cy="1145" r="28" fill="#E98BAF"/><text x="875" y="1153" text-anchor="middle" class="body">02</text>
-<text x="925" y="1138" class="h2">CRM PRODUCT</text><text x="925" y="1180" class="small muted">TRTT-CLIENTFLOW</text><text x="925" y="1210" class="tiny cyan">Leads · customers · pipeline · CRM runtime/data</text>
-<rect x="90" y="1255" width="690" height="145" rx="20" class="panel2"/>
-<circle cx="145" cy="1310" r="28" fill="#67E8F9"/><text x="145" y="1318" text-anchor="middle" class="body" fill="#11152D">03</text>
-<text x="195" y="1303" class="h2">PUBLISHING</text><text x="195" y="1345" class="small muted">TRTT-Voyage-Publishing-Website</text><text x="195" y="1375" class="tiny cyan">Editorial source · fact-check · SEO · publishing handoff</text>
-<rect x="820" y="1255" width="690" height="145" rx="20" class="panel2"/>
-<circle cx="875" cy="1310" r="28" fill="#C98AA7"/><text x="875" y="1318" text-anchor="middle" class="body">04</text>
-<text x="925" y="1303" class="h2">BLOGGER DESIGN</text><text x="925" y="1345" class="small muted">TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER</text><text x="925" y="1375" class="tiny cyan">Themes · navigation · responsive UI · design tokens</text>
-<rect x="90" y="1420" width="690" height="145" rx="20" class="panel2"/>
-<circle cx="145" cy="1475" r="28" fill="#D6A542"/><text x="145" y="1483" text-anchor="middle" class="body">05</text>
-<text x="195" y="1468" class="h2">DISCOVERY / SPIDER WEB</text><text x="195" y="1510" class="small muted">GitHub-SEO-Spider-Web-</text><text x="195" y="1540" class="tiny cyan">Public catalogue · verified links · safe status/evidence</text>
-<rect x="820" y="1420" width="690" height="145" rx="20" class="panel2"/>
-<circle cx="875" cy="1475" r="28" fill="#FFD700"/><text x="875" y="1483" text-anchor="middle" class="body" fill="#11152D">06</text>
-<text x="925" y="1468" class="h2">GOVERNANCE</text><text x="925" y="1510" class="small muted">TheRules · sole merge-authorized repository</text><text x="925" y="1540" class="tiny cyan">Owner authority · privacy · policy · approvals</text>
+ <rect x="90" y="1200" width="690" height="180" rx="22" class="panel2"/><circle cx="145" cy="1255" r="30" fill="#7851A9"/><text x="145" y="1263" text-anchor="middle" class="h3">01</text>
+ <text x="200" y="1250" class="h2 purple">FACTORY / AI-OS</text><text x="200" y="1292" class="small">DR-DK-SOVEREIGN-AI-OS</text><text x="200" y="1335" class="tiny cyan">Task routing · registry · quality gates · evidence · PR preparation</text>
+ <rect x="820" y="1200" width="690" height="180" rx="22" class="panel2"/><circle cx="875" cy="1255" r="30" fill="#E98BAF"/><text x="875" y="1263" text-anchor="middle" class="h3">02</text>
+ <text x="930" y="1250" class="h2 rose">CRM PRODUCT</text><text x="930" y="1292" class="small">TRTT-CLIENTFLOW</text><text x="930" y="1335" class="tiny cyan">Customer UI · leads · pipeline · CRM domain/runtime</text>
+ <rect x="90" y="1400" width="690" height="180" rx="22" class="panel2"/><circle cx="145" cy="1455" r="30" fill="#67E8F9"/><text x="145" y="1463" text-anchor="middle" class="h3" fill="#11152D">03</text>
+ <text x="200" y="1450" class="h2 cyan">PUBLISHING</text><text x="200" y="1492" class="small">TRTT-Voyage-Publishing-Website</text><text x="200" y="1535" class="tiny cyan">Editorial source · fact-check · SEO · publish handoff</text>
+ <rect x="820" y="1400" width="690" height="180" rx="22" class="panel2"/><circle cx="875" cy="1455" r="30" fill="#C98AA7"/><text x="875" y="1463" text-anchor="middle" class="h3">04</text>
+ <text x="930" y="1450" class="h2 rose">BLOGGER DESIGN</text><text x="930" y="1492" class="small">TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER</text><text x="930" y="1535" class="tiny cyan">XML theme · tokens · responsive menu · UI validation</text>
+ <rect x="90" y="1600" width="690" height="180" rx="22" class="panel2"/><circle cx="145" cy="1655" r="30" fill="#D6A542"/><text x="145" y="1663" text-anchor="middle" class="h3">05</text>
+ <text x="200" y="1650" class="h2 gold">DISCOVERY / SPIDER WEB</text><text x="200" y="1692" class="small">GitHub-SEO-Spider-Web-</text><text x="200" y="1735" class="tiny cyan">Public catalogue · verified links · safe status/evidence</text>
+ <rect x="820" y="1600" width="690" height="180" rx="22" class="panel2"/><circle cx="875" cy="1655" r="30" fill="#FFD700"/><text x="875" y="1663" text-anchor="middle" class="h3" fill="#11152D">06</text>
+ <text x="930" y="1650" class="h2 gold">GOVERNANCE</text><text x="930" y="1692" class="small">TheRules · sole merge-authorized repository</text><text x="930" y="1735" class="tiny cyan">Owner authority · policy · privacy · approvals · audit rules</text>
 </g>
+<text x="800" y="1830" text-anchor="middle" class="tiny muted">Hubs are responsibility groupings. Each repository retains its own source, history, licence, data and runtime.</text>
 
-<text x="100" y="1650" class="kicker cyan">03 / 104-REPOSITORY SPIDER WEB</text>
-<rect x="90" y="1680" width="1420" height="270" rx="24" class="panel"/>
-<text x="140" y="1740" class="h2 gold">104 REPOSITORIES · HISTORICAL PORTFOLIO SCOPE</text>
-<rect x="140" y="1775" width="850" height="120" rx="18" fill="#102A3A" stroke="#67E8F9" stroke-width="2"/>
-<text x="180" y="1825" class="h2 cyan">PUBLIC DIRECTORY · 89 SNAPSHOT</text>
-<text x="180" y="1865" class="small">Search · filter · open original repo · inspect evidence</text>
-<rect x="1020" y="1775" width="440" height="120" rx="18" fill="#261B32" stroke="#E98BAF" stroke-width="2"/>
-<text x="1240" y="1825" text-anchor="middle" class="h2 rose">PRIVATE</text>
-<text x="1240" y="1865" text-anchor="middle" class="small">EXCLUDED · NO PUBLIC RECORDS</text>
-<text x="140" y="1925" class="tiny muted">Snapshot is not a live audit. Public records only; re-check visibility before indexing. Private names, counts, links and metadata never enter public output.</text>
+<!-- spider directory -->
+<text x="100" y="1920" class="kicker cyan">03 / 104-REPOSITORY SPIDER WEB — DIRECTORY & PRIVACY</text>
+<rect x="90" y="1950" width="1420" height="300" rx="24" class="panel"/>
+<text x="140" y="2015" class="h2 gold">104 · OWNER-DESIGNATED HISTORICAL PORTFOLIO SCOPE</text>
+<rect x="140" y="2050" width="850" height="125" rx="18" class="soft"/>
+<text x="180" y="2100" class="h2 cyan">PUBLIC DIRECTORY · 89 SNAPSHOT</text><text x="180" y="2145" class="small">Search · category filter · open source repository · view evidence</text>
+<rect x="1020" y="2050" width="440" height="125" rx="18" class="pinkbox"/>
+<text x="1240" y="2100" text-anchor="middle" class="h2 rose">PRIVATE BOUNDARY</text><text x="1240" y="2145" text-anchor="middle" class="small">Excluded from public directory</text>
+<text x="140" y="2215" class="tiny muted">89 is a dated historical public snapshot, not a live count. Recheck visibility and repository identity before indexing.</text>
 
-<text x="100" y="2030" class="kicker cyan">04 / PUBLIC DIRECTORY MENU CATEGORIES</text>
-<rect x="90" y="2060" width="1420" height="190" rx="24" class="panel"/>
+<!-- categories -->
+<text x="100" y="2340" class="kicker cyan">04 / DIRECTORY CATEGORY FILTERS</text>
+<rect x="90" y="2370" width="1420" height="245" rx="24" class="panel"/>
 <g class="small">
-<rect x="125" y="2095" width="410" height="54" rx="12" class="tag"/><text x="150" y="2130">AI · Automation · Developer Tools</text>
-<rect x="595" y="2095" width="410" height="54" rx="12" class="tag"/><text x="620" y="2130">CRM · Business · Operations</text>
-<rect x="1065" y="2095" width="410" height="54" rx="12" class="tag"/><text x="1090" y="2130">Publishing · Media · Travel</text>
-<rect x="125" y="2170" width="410" height="54" rx="12" class="tag"/><text x="150" y="2205">Themes · Design · Frontend</text>
-<rect x="595" y="2170" width="410" height="54" rx="12" class="tag"/><text x="620" y="2205">SEO · Discovery · Directories</text>
-<rect x="1065" y="2170" width="410" height="54" rx="12" class="tag"/><text x="1090" y="2205">Governance · Utilities · Labs</text>
+ <rect x="125" y="2410" width="410" height="62" rx="13" class="panel2"/><text x="150" y="2450">AI · Automation · Developer Tools</text>
+ <rect x="595" y="2410" width="410" height="62" rx="13" class="panel2"/><text x="620" y="2450">CRM · Business · Operations</text>
+ <rect x="1065" y="2410" width="410" height="62" rx="13" class="panel2"/><text x="1090" y="2450">Publishing · Media · Travel</text>
+ <rect x="125" y="2495" width="410" height="62" rx="13" class="panel2"/><text x="150" y="2535">Themes · Design · Frontend</text>
+ <rect x="595" y="2495" width="410" height="62" rx="13" class="panel2"/><text x="620" y="2535">SEO · Discovery · Directories</text>
+ <rect x="1065" y="2495" width="410" height="62" rx="13" class="panel2"/><text x="1090" y="2535">Governance · Utilities · Labs</text>
 </g>
-<text x="800" y="2285" text-anchor="middle" class="tiny muted">Category taxonomy only — each repository is assigned after live inspection; unknown role = UNCLASSIFIED.</text>
+<text x="800" y="2590" text-anchor="middle" class="tiny muted">These are filter groups, not verified per-category assignments. Uninspected records stay UNCLASSIFIED.</text>
 
-<text x="100" y="2360" class="kicker cyan">05 / 1M TRIGGER + TWO AUTOMATION FLOWS</text>
-<rect x="90" y="2390" width="1420" height="1" fill="#46527B"/>
-<text x="100" y="2430" class="tiny muted">GITOPS: Intake → inspect → classify → blueprint → Owner authorization → feature branch → test → PR → Owner merge → verify.</text>
-<text x="100" y="2465" class="tiny muted">CONTENT: source/provenance → fact-check → quality → editorial approval → publish handoff → measure.</text>
-<text x="100" y="2490" class="tiny gold">1M model: 10,000 Owner Trigger batches × 100 Child Work Unit slots · only evidence-verified outcomes count.</text>
+<!-- gitops -->
+<text x="100" y="2690" class="kicker cyan">05 / AUTOMATED GITOPS — CONTROLLED ENGINEERING LOOP</text>
+<rect x="90" y="2720" width="1420" height="115" rx="20" class="panel2"/>
+<text x="800" y="2765" text-anchor="middle" class="h3">INTAKE → INVENTORY → CLASSIFY → INSPECT → DEPENDENCY MAP</text>
+<text x="800" y="2805" text-anchor="middle" class="h3 cyan">ADMISSION REVIEW → OWNER AUTHORIZATION → BRANCH → TEST → PR</text>
+<text x="800" y="2870" text-anchor="middle" class="small gold">OWNER MERGE → READ-BACK → POST-MERGE VERIFY</text>
+<text x="800" y="2905" text-anchor="middle" class="tiny muted">Current boundary: TheRules only is merge-authorized. Other repositories are read-only for fleet operations.</text>
+
+<!-- content pipeline -->
+<text x="100" y="2980" class="kicker cyan">06 / HEADLESS AI-POWERED CONTENT PIPELINE</text>
+<rect x="90" y="3010" width="1420" height="1" stroke="#46527B"/>
 </svg>
