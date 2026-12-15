@@ -46,7 +46,7 @@ This is the current operating mission for the TRTT Voyage public ecosystem. It s
 TRTT-CLIENTFLOW is the first delivery priority. The goal is a sellable production SaaS, not a landing-page demo. Build and verify authentication, tenant isolation, persistent CRM data, sales pipelines, roles/permissions, onboarding, billing, privacy/security, automated tests, deployment, monitoring and recovery. Each gate must have code-level and real-service evidence. Until all required gates pass, report the exact remaining work and do not claim “100% SaaS”.
 
 ### 02 · Public repositories — one connected Spider Web
-Eligible **public** repositories form a discovery and collaboration network through a maintained registry, role-based links, verified dependency edges and status evidence. Keep repositories independent; do not bulk-merge code or assume all public repos are production products. **Exclude the 104 private repositories completely** from public crawling, indexes, diagrams, READMEs, SVGs, links and metadata. No private names, URLs, code or internal relationships may leak into public artifacts. Check visibility before indexing.
+Eligible **public** repositories form a discovery and collaboration network through a maintained registry, role-based links, verified dependency edges and status evidence. Keep repositories independent; do not bulk-merge code or assume all public repos are production products. **Exclude all private repositories completely** from public crawling, indexes, diagrams, READMEs, SVGs, links and metadata. No private names, URLs, code or internal relationships may leak into public artifacts. Check visibility before indexing.
 
 ### 03 · CRM news — earn search traffic and customers
 The publishing pipeline prioritizes original, useful CRM news and guides: CRM fundamentals, lead capture, customer follow-up, sales pipelines, small-business workflows, automation, comparisons and practical implementation. Every article should satisfy a real search intent, use accurate SEO metadata, link to related TRTT Voyage content and provide a clear, honest path to the ClientFlow page/signup. Track Google impressions/clicks, qualified visits, signups and paid conversions. Traffic and sales are measured—not promised.
@@ -5770,6 +5770,7 @@ These six official hub artwork previews link directly to the corresponding hub's
 - [1,000,000 Integrated Trigger Owner Directive](docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md)
 - [AI Operating Method — GitOps & Headless Pipeline](docs/AI-OPERATING-METHOD-GITOPS-HEADLESS-PIPELINE.md)
 - [Concise Visual-First Repository README Standard](docs/104-REPOSITORY-OPERATIONAL-README-STANDARD.md)
+- [Owner Builder Presence, Public Portfolio & Ethical Monetization Standard](docs/OWNER-BUILDER-PUBLIC-PRESENCE-AND-ETHICAL-MONETIZATION-STANDARD-2026-12-15.md)
 
 
 ---
