@@ -1105,7 +1105,7 @@ T-30 reconciles canonical Archive entries #122–#127 against live GitHub reposi
 ## T-3 — Registry contract re-inspection and release-gate lock (2026-12-15)
 
 ### Historical state (do not duplicate)
-T-3 was previously delivered in [TheRules PR #184](https://github.com/TRTT-VOYAGE/TheRules/pull/184), merged on 2026-12-14 at `cb31d56326306bc6afb3e61c1c`? The canonical merge SHA is `cb31d56326306bc6afb3e61c1c` only if read back from GitHub; use the PR metadata as the source of truth. The merged delivery added exactly:
+T-3 was previously delivered in [TheRules PR #184](https://github.com/TRTT-VOYAGE/TheRules/pull/184), merged on 2026-12-14 at `cb31d56326300e0d80872a46706bc6afb3e61c1c`? The canonical merge SHA is `cb31d56326300e0d80872a46706bc6afb3e61c1c` only if read back from GitHub; use the PR metadata as the source of truth. The merged delivery added exactly:
 - `docs/T3-PROGRAMME-TRIGGER-REGISTRY-CONTRACT-2026-12-14.md`
 - `schemas/trtt-programme-trigger-registry-v1.schema.json`
 
