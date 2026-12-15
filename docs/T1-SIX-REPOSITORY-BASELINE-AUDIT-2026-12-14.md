@@ -113,3 +113,87 @@ This addendum records a fresh per-repository query performed after the initial a
 - No build, test, deployment, merge or cross-repository write was performed by this refresh.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 7. Owner Trigger T-1 refresh — 2026-12-15
+
+This addendum refreshes the baseline with current GitHub and connected Vercel evidence. Earlier 2026-12-14 observations above remain historical and are not overwritten. Current T-1 work continues in this same TheRules PR #185.
+
+### 7.1 Refreshed six-hub GitHub snapshot
+
+| Repository | Current main SHA | Open PRs returned | Open issues returned | Current commit status |
+|---|---|---:|---:|---|
+| Publishing Website | `399bd7266ffa6d664a226657711e42591928fc38` | 0 | 0 | **FAIL** — Vercel |
+| ABU-TAHER | `9f49b8ee213939e8be57784119f8dcac055d9852` | 0 | 0 | **NOT VERIFIED** — no status contexts |
+| ClientFlow | `9a46267ea625b9e5bfd3f582f69bfac81c1967ba` | 0 | 0 | **NOT VERIFIED** — no status contexts |
+| TheRules | `c618257bd36586fd3ec262858f301c43492142f2` | 1 — [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185) | 0 | **NOT VERIFIED** — no main status contexts |
+| DR-DK AI-OS | `e150ea402bce5acf545eee35a6e93b4dee76ca2b` | 0 | 10 returned | **NOT VERIFIED** — no status contexts |
+| Spider Web | `943a5e08a8334c2e88ebcb001b4dd71a3ea8c06a` | 1 — [#20](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/pull/20) | 0 | **NOT VERIFIED** — no status contexts |
+
+All six repositories remain public and non-archived in the refreshed metadata. Search-returned issue counts are a point-in-time query result, not a full historical issue audit. No PR or issue was modified.
+
+The latest TheRules PR #185 head is OPEN and UNMERGED. Its current head is recorded in the PR itself. The separate Spider Web PR #20 remains outside TheRules #185 and was not changed.
+
+### 7.2 Blogger presentation surface — separate read-only evidence
+
+The Blogger Theme Design Center repository was separately verified as public, non-archived, with default branch `main` and current main SHA `d3eaa9e90c98e1492fc4543b0aa46dca8d2a8f17`. It returned zero open PRs and zero open issues. The main commit status array is empty; latest push workflow runs were not returned. **CI status: NOT VERIFIED.**
+
+The current source theme `blogger/theme/TRTT-Voyage-Diamond-Horizon.xml` was fetched at blob SHA `943c55e5dd7c8555dc8d55f141370f818b5bb472`. Its source defines the current TRTT Diamond Horizon visual language and the approved TRTT colors. The repository instructions require preserving the current live-theme candidate and observed Blogger widget IDs. Theme installation, live Blogger rendering, page/layout state and mobile-browser rendering remain **NOT TESTED**.
+
+No Blogger XML, live post, page, widget, Blogger setting or theme installation was changed. The Blog remains a distinct editorial/presentation surface; this read-only verification does not authorize a new theme or a live cutover.
+
+### 7.3 Vercel project and deployment evidence
+
+The connected Vercel team returned the project `trttvoyage`, linked to `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`. Project ID: `prj_oJa1G2IdRKaRhdPMKgbKXcs2mAGh`. The team plan is Hobby. The project metadata reports `live=false`.
+
+The latest production deployment observed was `dpl_G5KgZw89sXYXxMo9kgwkrmy8W7Zu`, created `2026-12-15T08:20:55.550Z`, from main SHA `399bd7266ffa6d664a226657711e42591928fc38`. Its build command completed and the static build's own checks reported the homepage, marker and public assets present, and unpublished draft directories excluded. Deployment then failed at Vercel's `patchBuild` step with error code `exceeded_serverless_functions_per_deployment`.
+
+The current `api/` tree contains 13 serverless entrypoint files: `api/answer.js`, `api/public-tools.js`, and 11 files under `api/command-center/`. Vercel's returned Hobby-plan error states that no more than 12 Serverless Functions may be added to one deployment. The observed 13-entrypoint count explains the reported limit conflict; a safe consolidation proposal still requires per-route dependency, auth, method, request/response and test analysis before any code change.
+
+- **Static build:** PASS for the build log's stated checks only.
+- **Vercel production deployment:** FAIL — 13 observed API entrypoints exceed the reported 12-function Hobby limit.
+- **Project live flag:** false.
+- **Canonical custom-domain association:** NOT VERIFIED from the returned project metadata.
+- **Production repair, project settings, billing, environment variables, domains and redeployment:** NOT changed.
+
+The current Vercel deployment error is an operational architecture/plan-limit issue, not evidence that the visual design itself is broken. No paid upgrade is proposed.
+
+### 7.4 Three-surface Owner direction — 2026-12-15
+
+The Owner clarified that one Trigger programme must coordinate three presentation surfaces, not multiply the Trigger count:
+
+1. **GitHub:** the current 100-slot Owner Trigger register and evidence workflow remain the governed engineering record.
+2. **Blog/Blogger:** the Blogger Theme Design Center remains the owner of Blogger XML, theme widgets, page layout and Blogger-specific validation.
+3. **Vercel:** the Vercel VoyageHub experience remains a separate app/runtime surface. Its design artifact is to be stored in `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website`, as explicitly directed by the Owner on 2026-12-15.
+
+This repository placement is a source-artifact location only. It does not merge the Vercel app with Blogger, change the product/runtime ownership boundary, or authorize Vercel project settings, environment variables, domains, DNS, production deployment, or traffic cutover.
+
+The later Owner decision in [OWNER-DECISION-VOYAGEHUB-AND-MAIN-WEBSITE-BOUNDARY-2026-12-14.md](OWNER-DECISION-VOYAGEHUB-AND-MAIN-WEBSITE-BOUNDARY-2026-12-14.md) remains authoritative: the main TRTT Voyage Website is Blog + Docs + Proof; Vercel VoyageHub is a separate app. A design source stored in the Publishing Website repository does not collapse those responsibilities.
+
+### 7.5 Current architecture and authorization drift
+
+- Publishing Website root `AGENTS.md` still states the obsolete T-0 through T-99 trigger freeze; current TheRules authority supersedes that historical freeze. No instruction file was changed.
+- The current Vercel project is linked to the Publishing Website repository, but the latest deployment is ERROR and project `live=false`; do not advertise it as live.
+- The Blogger package explicitly freezes its current Diamond Horizon theme and prohibits live theme installation without separate Owner approval. That freeze is preserved.
+- The three surfaces share a brand and navigation contract only. Links do not prove API integration, shared authentication, data exchange or automated publishing.
+- The Owner's 2026-12-15 instruction authorizes one Vercel design artifact to be stored in the Publishing Website repository. It does not authorize code/runtime changes, production deployment or changes to Blogger's live theme.
+
+### 7.6 T-1 evidence mapping and remaining gates
+
+| Child Work Unit | Refreshed evidence | Current truthful state |
+|---|---|---|
+| WU-001 | Sections 1–7; six-hub and platform evidence | IMPLEMENTED — PARTIAL / NOT TESTED |
+| WU-011–017 | Section 7.1 | INSPECTED |
+| WU-021–027 | Section 7.1 | INSPECTED |
+| WU-031–036 | Section 7.1 | INSPECTED |
+| WU-041–046 | README and AGENTS read-back for six mandatory repositories | INSPECTED |
+| WU-047 | Six-hub responsibility map in TheRules six-hub blueprint and this addendum | IMPLEMENTED — NOT TESTED |
+| WU-048 | Instruction drift identified: Publishing Website trigger freeze; Blogger theme freeze; TheRules current trigger authority | IMPLEMENTED — NOT TESTED |
+| WU-049 | Declared six-hub and Blog/Vercel responsibility boundaries recorded; runtime edges remain unverified | IMPLEMENTED — PARTIAL / NOT TESTED |
+| WU-050 | Vercel/Main Website/Blogger boundary and 100K/1M trigger-governance discrepancy recorded | IMPLEMENTED — NOT TESTED |
+| WU-090 | Vercel deployment limit, Blogger live-theme freeze, no live cross-surface integration evidence | IMPLEMENTED — PARTIAL / NOT TESTED |
+| WU-091 | This refreshed evidence addendum | IMPLEMENTED — PARTIAL / NOT TESTED |
+
+Still not done: full source/dependency/licence/security audit; route-level consolidation design and tests; live Blogger rendering; responsive browser QA; full six-repository workflow execution; link-by-link validation of every cross-surface edge; complete T-1 closeout. No unrun test is marked PASS.
+
+**T-1 remains IN PROGRESS.** The current evidence supports bounded inspection and design-source preparation only. It does not establish production readiness for GitHub, Blogger or Vercel.
