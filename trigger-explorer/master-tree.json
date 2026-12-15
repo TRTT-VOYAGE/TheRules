@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "title": "DR-DK One-Million Trigger Architecture",
+  "status": "PROPOSED_STRUCTURE",
+  "truth_boundary": "The one million entries are reserved structural slots, not one million implemented or verified automations.",
+  "dimensions": {
+    "domains": 20,
+    "branches_per_domain": 10,
+    "modules_per_branch": 10,
+    "trigger_slots_per_module": 500
+  },
+  "calculated_totals": {
+    "domains": 20,
+    "branches": 200,
+    "modules": 2000,
+    "trigger_slots": 1000000
+  },
+  "id_format": "T-{sequence padded to 7 digits}",
+  "sequence_range": {
+    "first": 1,
+    "last": 1000000
+  },
+  "slot_status": "NOT_IMPLEMENTED",
+  "domains": [
+    "Operations",
+    "AI & Intelligence",
+    "Development & Code",
+    "Business & ERP",
+    "CRM & Customers",
+    "Travel & Publishing",
+    "Automation & Workflow",
+    "Security & Privacy",
+    "Data & Analytics",
+    "Knowledge & Memory",
+    "Communication",
+    "Health & Daily Life",
+    "Finance & Accounting",
+    "Logistics & Operations",
+    "Testing & Quality",
+    "Recovery & Backup",
+    "Integrations",
+    "User Experience",
+    "Research & Innovation",
+    "Future Systems"
+  ],
+  "hierarchy": [
+    "ROOT",
+    "DOMAIN",
+    "BRANCH",
+    "MODULE",
+    "TRIGGER_SLOT"
+  ],
+  "trigger_anatomy": [
+    "identity",
+    "purpose",
+    "inputs",
+    "parts",
+    "dependencies",
+    "execution",
+    "validation",
+    "evidence",
+    "recovery"
+  ],
+  "views": [
+    "TREE",
+    "SPIDER_WEB",
+    "EXPLODED_PARTS"
+  ],
+  "generation": "IDs and hierarchy coordinates are deterministically derived by the Explorer; records are not materialized as one million duplicated JSON objects."
+}
