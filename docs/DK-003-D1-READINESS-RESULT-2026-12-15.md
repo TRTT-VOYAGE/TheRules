@@ -274,12 +274,12 @@ The original D1 inspection above was read-only at commit `20248539771c315edd163d
 
 ### 10.1 Remediation outcomes
 
-- R-01 and R-02: **PASS in PR** — canonical security policy path and Racing npm path aligned; security config workflow passes.
+- R-01 and R-02: **MERGED / PASS** — canonical security policy path and Racing npm manifest/lockfile aligned; security config workflow passes.
 - R-03: **PASS WITH LIMITATION in PR** — owner-scoped search snapshot reconciled to 352 public records and 15 private repositories represented only as an aggregate count. Per-repository provenance, licence and security reviews remain outstanding.
-- R-04: **PASS in PR** — PR CI added; D1 CI, security config CI and existing Local Brain CI pass. Local Brain CI reports 534 Python tests passed; native C sanitizer and browser syntax jobs passed.
+- R-04: **MERGED / PASS** — PR CI added; D1 CI, security config CI and existing Local Brain CI pass. Local Brain CI reports 534 Python tests passed; native C sanitizer and browser syntax jobs passed.
 - R-05: **NOT VERIFIED** — repository-level rulesets returned an empty list; classic branch-protection read returned HTTP 403, so required review enforcement could not be verified.
 - R-06: **PASS WITH LIMITATION in PR** — integration schema expanded; JSON syntax, registry validator and positive/negative contract tests pass. No external integration runtime was tested.
-- R-07: **PARTIAL** — execution lifecycle, idempotency, bounded retry, lease, checkpoint and stop-condition design contract added and tested. No production executor, dead-letter service, pause/cancel runtime or recovery engine exists.
+- R-07: **PARTIAL** — dependency DAG/cycle rules, execution lifecycle, idempotency, bounded retry, lease/checkpoint, pause/resume/cancel and manual dead-letter design contracts added and tested. No production executor, retry worker, dead-letter service, pause/cancel runtime or recovery engine exists.
 - R-08: **PARTIAL** — operations, privacy-safe audit, health, backup/restore and cost acceptance requirements documented. No production telemetry or backup/restore service exists.
 - R-09: **BLOCKED** — synthetic pilot not started; separate Owner approval required.
 - R-10: **BLOCKED** — adapters remain off; per-repository authorization required.
