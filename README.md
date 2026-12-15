@@ -25,6 +25,8 @@
 - [Quality workflow](.github/workflows/quality.yml)
 - [Evidence records](evidence/)
 - [Interactive Trigger Explorer source](trigger-explorer/index.html)
+- [One-million Trigger source-of-truth map](docs/ONE-MILLION-TRIGGER-SOURCE-OF-TRUTH-MAP.md)
+- [Archive-derived Trigger source catalog](registry/programme-source-catalog.json)
 - [Spider Web runtime guide](spider_web/README.md)
 - [Deterministic routing implementation](spider_web/router.py)
 - [Spider Web architecture](docs/architecture/ONE-MILLION-TRIGGER-SPIDER-WEB.md)
