@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0.0",
+  "catalog_id": "TRTT-1M-TRIGGER-SOURCE-CATALOG",
+  "repository": "TRTT-VOYAGE/TheRules",
+  "source_snapshot": {
+    "ref": "main",
+    "commit_sha": "94ae7931e70fbe8998db7937c08f062a21e229f7",
+    "observed_at": "2026-12-16",
+    "method": "GitHub file read-back; blob SHA values copied from GitHub file metadata"
+  },
+  "programme_model": {
+    "programme_trigger_target": 1000000,
+    "programme_trigger_definition": "One distinct, independently verifiable work outcome with its own scope, acceptance criteria and evidence.",
+    "owner_trigger_batch_size": 100,
+    "child_work_units_per_owner_trigger": 100,
+    "derived_owner_trigger_batches_if_every_slot_maps_to_one_distinct_programme_trigger": 10000,
+    "structural_hierarchy": {
+      "domains": 20,
+      "branches_per_domain": 10,
+      "modules_per_branch": 10,
+      "slots_per_module": 500,
+      "calculated_structural_slots": 1000000
+    },
+    "registry_layout": {
+      "shard_count": 100,
+      "max_records_per_shard": 10000,
+      "maximum_capacity": 1000000,
+      "status": "DESIGN_ONLY"
+    },
+    "routing_reference": {
+      "master_count_min": 200,
+      "master_count_max": 500,
+      "status": "ROUTING_REFERENCE_ONLY",
+      "execution_status": "ROUTED_NOT_EXECUTED"
+    }
+  },
+  "authority_order": [
+    "Latest explicit Owner directive and current Owner memory",
+    "Current Owner Trigger batch protocol and its canonical Child Work Unit register",
+    "Current registry contract and execution-boundary contract",
+    "Structural hierarchy and routing references",
+    "Historical README and Archive records (preserved; not current authority where superseded)"
+  ],
+  "reconciliation_rules": [
+    "Programme Trigger, Owner Trigger and Child Work Unit are separate counters and ID namespaces.",
+    "One million meaningful Programme Triggers is a programme target, not a completion claim or quota.",
+    "One Owner Trigger contains 100 Child Work Unit slots; 10,000 batches is arithmetic only if every slot maps to one distinct Programme Trigger.",
+    "The 20×10×10×500 hierarchy reserves one million structural slots; it does not instantiate one million Trigger records.",
+    "The 100-shard registry design and the 200–500 routing-controller reference are separate implementation dimensions; neither proves execution.",
+    "A Trigger exists only when its exact record is present in the canonical registry and referenced shard; activation additionally requires Owner approval and implementation/test evidence.",
+    "Historical 100-trigger freeze and legacy T-numbered work breakdowns remain preserved as history and must not override current Owner policy.",
+    "TheRules is the only currently authorized write/merge repository under the execution contract; other repositories remain read-only unless the Owner changes that boundary.",
+    "Never rewrite, move or delete Archive source material as part of source discovery; use stable references and evidence."
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-001",
+      "path": "README.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md",
+      "blob_sha": "5087e841c9b2b20c22bdef736f771aa564291b60",
+      "role": "current_owner_policy",
+      "purpose": "The current visual-first public entry point and canonical links to the Trigger architecture.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-002",
+      "path": "docs/OWNER-MEMORY-AND-GITHUB-RULES.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/OWNER-MEMORY-AND-GITHUB-RULES.md",
+      "blob_sha": "746bdaa94fe800fd3ec262858f301c43492142f2",
+      "role": "current_owner_policy",
+      "purpose": "Owner authority, current 1M programme target, three separate counters, truth and permission rules.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-003",
+      "path": "docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md",
+      "blob_sha": "415244a9b08e4c8642afc5749bf502240e0644ed",
+      "role": "current_owner_policy",
+      "purpose": "The 1M meaningful Programme Trigger target, task definition, responsibility map and delivery gates.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-004",
+      "path": "docs/T0-OWNER-TRIGGER-100-UNIT-BATCH-PROTOCOL.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/T0-OWNER-TRIGGER-100-UNIT-BATCH-PROTOCOL.md",
+      "blob_sha": "99116560008f58228cf36431bfe31b60903a55c6",
+      "role": "current_batch_protocol",
+      "purpose": "Canonical distinction between Programme Trigger, Owner Trigger and 100 Child Work Unit slots.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-005",
+      "path": "docs/T0-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/T0-CHILD-TRIGGER-BATCH-001-100-2026-12-14.md",
+      "blob_sha": "8eed5a6e84febf7053320182585570cc4bf9fb64",
+      "role": "current_batch_register",
+      "purpose": "The first Owner batch's 100 bounded Child Work Unit definitions and evidence/status register.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-006",
+      "path": "docs/T0-MASTER-TRIGGER-PROGRAMME-2026-12-14.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/T0-MASTER-TRIGGER-PROGRAMME-2026-12-14.md",
+      "blob_sha": "c214313be7aa26aa017e8b21df384d6a6671b572",
+      "role": "ledger_snapshot",
+      "purpose": "Historical and current administrative ledger; reconcile its snapshots against the canonical batch register.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-007",
+      "path": "docs/104-REPOSITORY-SPIDER-WEB-EXECUTION-CONTRACT.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/104-REPOSITORY-SPIDER-WEB-EXECUTION-CONTRACT.md",
+      "blob_sha": "b09cbf9b33ae2781938fc3bcac5629db719fbbbf",
+      "role": "current_execution_boundary",
+      "purpose": "TheRules-only write/merge authority, independent repositories, privacy, and 104-repository audit contract.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-008",
+      "path": "registry/triggers-registry-index.json",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/triggers-registry-index.json",
+      "blob_sha": "af2004dc2b63ac066cf0aae65b1a871f49d79ff6",
+      "role": "registry_design",
+      "purpose": "Design-only canonical Trigger index, ID policy, record contract and 100-shard plan.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-009",
+      "path": "trigger-explorer/master-tree.json",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/trigger-explorer/master-tree.json",
+      "blob_sha": "eff81f593e70a436372726036c6f5b16eb9b1917",
+      "role": "structural_capacity_map",
+      "purpose": "20-domain hierarchy and one-million reserved structural slots; not one million records.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-010",
+      "path": "spider_web/README.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/spider_web/README.md",
+      "blob_sha": "20406609d8a5aad91b1fc2b3a2c69fc52f86ee60",
+      "role": "routing_reference",
+      "purpose": "200–500 controller routing reference and explicit ROUTED_NOT_EXECUTED boundary.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-011",
+      "path": "docs/history/README-PR185-ORIGINAL.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/history/README-PR185-ORIGINAL.md",
+      "blob_sha": "7c7b5f48ebd02cfc89891e11f1ff22941c5c0c50",
+      "role": "historical_archive",
+      "purpose": "Preserved original long-form README, including the 1M mission, six-hub responsibility and historical operating decisions.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-012",
+      "path": "README-MAIN-BRANCH-COPY.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/README-MAIN-BRANCH-COPY.md",
+      "blob_sha": "5125013e2eb45533935fe7f9ce77bb5175ea7141",
+      "role": "historical_archive",
+      "purpose": "Preserved main-branch README snapshot; archival reference, not a higher authority than current Owner policy.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-013",
+      "path": "docs/archive/README-PRE-PORTAL-2026-12-10.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/archive/README-PRE-PORTAL-2026-12-10.md",
+      "blob_sha": "d2e2dea8d11ecae47997fbdd70e1a6853d17e2d1",
+      "role": "historical_archive",
+      "purpose": "Pre-portal Archive source used by the structural inventory and crosswalk.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-014",
+      "path": "docs/archive/README.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/archive/README.md",
+      "blob_sha": "9dec5e98fb2724182a924d4b6c16f56f48b439eb",
+      "role": "archive_index",
+      "purpose": "Archive navigation and preservation notes.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-015",
+      "path": "docs/archive/OWNER-DIRECTIVE-HISTORY.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/archive/OWNER-DIRECTIVE-HISTORY.md",
+      "blob_sha": "bafe052ca6d931ac386a790b48c3a5509251e9ac",
+      "role": "historical_policy_log",
+      "purpose": "Dated trigger-policy evolution; earlier 100-trigger freeze is explicitly superseded.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-016",
+      "path": "docs/archive/T-3-STRUCTURAL-INVENTORY.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/archive/T-3-STRUCTURAL-INVENTORY.md",
+      "blob_sha": "4e47d0833ab09aa853cda7d9889882d60fc23beb",
+      "role": "historical_archive_audit",
+      "purpose": "Archive structure, duplicate findings and preservation register.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-017",
+      "path": "docs/archive/T-4-SECTION-CROSSWALK.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/archive/T-4-SECTION-CROSSWALK.md",
+      "blob_sha": "3eae7dc8eef5481214f374457f1077a499afd3e7",
+      "role": "historical_archive_audit",
+      "purpose": "92 stable Archive section IDs and provisional destination mapping.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-018",
+      "path": "docs/archive/T-6-CONTENT-OWNERSHIP-MAP.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/archive/T-6-CONTENT-OWNERSHIP-MAP.md",
+      "blob_sha": "4456606407da65e610e5062901f85a3cdc47f2b3",
+      "role": "historical_archive_audit",
+      "purpose": "92 section-level ownership records; paragraph-level semantic review remains a separate concern.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-019",
+      "path": "docs/archive/T-7-ATOMIC-BLOCK-REGISTER.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/archive/T-7-ATOMIC-BLOCK-REGISTER.md",
+      "blob_sha": "158f444f181221eacef28a8be379eddd812c0060",
+      "role": "historical_archive_audit",
+      "purpose": "150 atomic content locators with source ranges and fingerprints; not a duplicate canonical Archive.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    },
+    {
+      "source_id": "SRC-020",
+      "path": "docs/archive/T-16-TO-T-50-TRIGGER-BLUEPRINT.md",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/archive/T-16-TO-T-50-TRIGGER-BLUEPRINT.md",
+      "blob_sha": "4f8fef1cbbe2bd4637c9c02c2d99f1450212c24b",
+      "role": "historical_trigger_blueprint",
+      "purpose": "Historical T-16–T-50 work ledger; retain for traceability and do not override the current Owner batch protocol.",
+      "source_status": "FETCHED_FROM_GITHUB_MAIN",
+      "preservation": "READ_ONLY_SOURCE"
+    }
+  ]
+}
