@@ -261,25 +261,25 @@
     {
       "id": "R-01",
       "priority": "P0",
-      "status": "IMPLEMENTED_IN_OPEN_PR_CHECKS_PASS_PENDING_MERGE",
+      "status": "MERGED_TO_MAIN_OWNER_MERGE_COMMIT_71FCC9E",
       "action": "Choose canonical security policy path and align workflow filters/assertion."
     },
     {
       "id": "R-02",
       "priority": "P0",
-      "status": "IMPLEMENTED_IN_OPEN_PR_CHECKS_PASS_PENDING_MERGE",
+      "status": "MERGED_TO_MAIN_OWNER_MERGE_COMMIT_71FCC9E",
       "action": "Verify actual Racing manifest/lockfile path and align Dependabot/workflow."
     },
     {
       "id": "R-03",
       "priority": "P1",
-      "status": "IMPLEMENTED_WITH_SEARCH_SNAPSHOT_LIMITATION_PENDING_MERGE",
+      "status": "MERGED_TO_MAIN_WITH_SEARCH_SNAPSHOT_LIMITATION",
       "action": "Refresh owner-scoped inventory and reconcile registry."
     },
     {
       "id": "R-04",
       "priority": "P1",
-      "status": "IMPLEMENTED_CHECKS_PASS_PENDING_MERGE",
+      "status": "MERGED_TO_MAIN_CI_PASS",
       "action": "Add meaningful PR CI for registry validation and Python tests."
     },
     {
@@ -291,7 +291,7 @@
     {
       "id": "R-06",
       "priority": "P1",
-      "status": "IMPLEMENTED_WITH_RUNTIME_SCOPE_LIMITATION_PENDING_MERGE",
+      "status": "MERGED_TO_MAIN_WITH_EXTERNAL_RUNTIME_LIMITATION",
       "action": "Validate schema depth, fixtures and cross-file consistency."
     },
     {
@@ -402,7 +402,8 @@
     "target_default_branch_sha": "71fcc9ecf120863397bc0555bd75eb7f604868ee",
     "target_write_authorization": "OWNER_INSTRUCTION_FOR_CONSOLIDATED_REMEDIATION_RECORDED",
     "merge_release_deployment": "MERGE_COMPLETED_BY_OWNER; RELEASE_AND_DEPLOYMENT_NOT_AUTHORIZED",
-    "runtime": "DISABLED"
+    "runtime": "DISABLED",
+    "target_repository_change_scope": "merged_to_default_branch_by_owner; merge_commit_71fcc9ecf120863397bc0555bd75eb7f604868ee"
   },
   "evidence_urls": [
     "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/commit/20248539771c315edd163df1bac7a6688508f8fd",
