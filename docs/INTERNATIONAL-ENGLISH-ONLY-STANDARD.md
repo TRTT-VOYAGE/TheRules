@@ -1,7 +1,7 @@
 # English Technical Canonical Standard & Public Localization Policy
 
-**Status:** Canonical language policy  
-**Owner:** Abu Taher  
+**Status:** Canonical language policy
+**Owner:** Abu Taher
 **Applies to:** TheRules governance, engineering documentation and public-facing TRTT Voyage surfaces.
 
 ## 1. Canonical technical language
