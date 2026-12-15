@@ -164,7 +164,7 @@ Only include categories, destinations and business claims supported by the actua
 
 ### Blogger theme boundary
 
-The Blogger Theme Design Center owns Blogger XML/theme presentation. Theme changes must be prepared and validated separately from editorial content and separately from the Vercel website. A theme file in GitHub is not proof that it is installed or live on Blogger. Preserve the current live theme and posts until the Owner explicitly approves installation/cutover.
+The Blogger Theme Design Center owns Blogger XML/theme presentation. Theme changes must be prepared and validated separately from editorial content and separately from the Vercel website. A theme file in GitHub is not proof that it is installed or live on Blogger. Preserve the current live theme and posts until the Owner explicitly approves installation/cutover. The 2026-12-14 read-access limitation noted below was superseded on 2026-12-15: the public repository, README, AGENTS.md and Diamond Horizon XML were fetched successfully; source-level inspection counted 20 unique Blogger widget IDs. Live rendering and installation remain NOT TESTED.
 
 ## 6. Surface C — Vercel-hosted TRTT Voyage website design
 
