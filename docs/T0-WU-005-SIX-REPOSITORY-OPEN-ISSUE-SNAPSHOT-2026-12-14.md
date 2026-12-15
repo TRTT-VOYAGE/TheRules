@@ -1,10 +1,10 @@
 # T-0/WU-005 — Six-Repository Open Issue Snapshot
 
-**Observed at (UTC):** 2026-12-15T17:03:01Z  
-**Owner Trigger:** `T-0`  
-**Child Work Unit:** `T-0/WU-005`  
-**Scope:** Read-only, repository-scoped inventory of open GitHub issues across the six mandatory public repositories.  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
+**Observed at (UTC):** 2026-12-15T17:03:01Z
+**Owner Trigger:** `T-0`
+**Child Work Unit:** `T-0/WU-005`
+**Scope:** Read-only, repository-scoped inventory of open GitHub issues across the six mandatory public repositories.
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Method:** GitHub issue search for each exact repository using `repo:TRTT-VOYAGE/<repository> is:issue is:open`, state filter `open`, maximum 100 results per repository, sorted by most recently updated.
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
