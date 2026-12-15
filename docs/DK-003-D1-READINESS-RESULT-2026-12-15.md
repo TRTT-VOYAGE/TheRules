@@ -2,7 +2,7 @@
 
 **Status:** CONDITIONAL / STOP BEFORE IMPLEMENTATION
 **Observation date:** 2026-12-15
-**Observed at (UTC):** 2026-12-15T07:00:00Z (date-level observation; exact minute not captured)
+**Observed at (UTC):** 2026-12-15 (exact observation time not captured; no timestamp inferred)
 **Governance repository:** `TRTT-VOYAGE/TheRules`
 **Target repository:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS`
 **Target visibility / default branch:** public / `main`
