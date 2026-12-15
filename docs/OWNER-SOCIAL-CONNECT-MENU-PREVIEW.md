@@ -1,14 +1,21 @@
-# Owner Social Connect Menu — Preview
+# Owner Social Connect Menu — Placement & Navigation Preview
 
-**Status:** Design preview only. This file documents the proposed navigation pattern; it does not implement a live website menu.
+**Status:** Static design and governance preview for TheRules PR #185. It does not implement or deploy a live website menu.
 
-![TRTT Voyage Owner Social Connect Menu](../assets/brand/owner-social-connect-menu.svg)
+![TRTT Voyage Diamond-first Social Connect navigation](../assets/brand/owner-social-connect-menu.svg)
 
-## Proposed placement
+## Required placement — all navigation surfaces
 
-Add a compact **Social Connect** item to the existing website's primary navigation. Activating it opens an accessible dropdown/panel. Keep product navigation and primary calls to action first; social destinations stay grouped in this secondary menu.
+The Social Connect directory must not be limited to a standalone preview or a single desktop header button. On each eligible, verified-public, Owner-controlled website, adapt the following pattern to the existing design system:
 
-## Public destinations
+1. **Desktop header menu:** include a clearly labelled **Social Connect** entry. Activating it opens the complete channel directory. Keep product navigation and the primary product action first.
+2. **Mobile / compact navigation menu:** include the same **Social Connect** entry and the same approved destinations. Do not hide these links on small screens or require hover.
+3. **Diamond identity area:** place the **Social Connect** block directly underneath the existing approved Diamond emblem/artwork. The Diamond remains the visual identity anchor; the contact directory follows beneath it. Preserve the existing Diamond asset and do not replace or redraw protected artwork.
+4. **Footer menu:** include a persistent **Social Connect** group with the same channel destinations, alongside compact project navigation and Owner Profile / TheRules links where appropriate.
+
+The header, mobile menu, Diamond section and footer must remain consistent. Do not make the header/footer links decorative; each item must be a semantic, keyboard-accessible link to its intended destination when implemented.
+
+## Approved public destinations
 
 - [LinkedIn](https://www.linkedin.com/in/trttvoyage787950/) — professional profile
 - [Facebook](https://www.facebook.com/profile.php?id=61595319351601) — community and updates
@@ -18,23 +25,25 @@ Add a compact **Social Connect** item to the existing website's primary navigati
 - [WhatsApp Channel](https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M) — broadcast updates
 - [Email](mailto:engrtaher2017@gmail.com) — business and collaboration
 
+Use the same approved destination set in desktop, mobile and footer menus. A layout may use a compact visual grouping, but it must not silently omit a channel on one navigation surface.
+
 ## Interaction and accessibility requirements for a future implementation
 
-- Use a real button for the menu trigger, with `aria-expanded` and `aria-controls`.
-- Support keyboard operation: Tab, Enter/Space, Escape, and sensible focus return.
-- Provide visible focus states, descriptive accessible names, and sufficient contrast.
-- On small screens, use a touch-friendly panel that does not cover essential navigation.
+- Use a real button for each expandable menu trigger, with `aria-expanded` and `aria-controls`.
+- Use semantic anchors for destinations; support Tab, Enter/Space, Escape and sensible focus return.
+- Provide visible focus states, descriptive accessible names and sufficient contrast.
+- On small screens, use a touch-friendly menu that exposes the complete channel directory without horizontal overflow.
 - External destinations should open safely; email should use a `mailto:` link.
-- Do not expose personal phone or mobile-wallet identifiers in this menu.
+- Do not expose personal phone or mobile-wallet identifiers in these repeated menus.
 - Verify every destination and rendered layout before marking implementation PASS.
 
 ## Identity boundary
 
-**ABU TAHER — ASHES KING** is the human Founder/Owner and final decision-maker. **DIAMOND KING** is the AI assistant-builder persona only; it is not the Owner or merge authority.
+**ABU TAHER — ASHES KING** is the human Founder/Owner and final decision-maker. **DIAMOND KING** is the AI assistant-builder persona only; it is not the Owner or merge authority. Preserve the approved Diamond emblem and place the Social Connect block below it; do not merge or confuse the two identities.
 
 ## Evidence boundary
 
-- SVG asset committed to this TheRules PR branch.
-- This is a static design preview, not interactive HTML/CSS/JavaScript.
-- Website integration, responsive browser rendering, keyboard testing, screen-reader testing, and live link verification: **NOT TESTED / NOT VERIFIED**.
+- Updated SVG and this placement specification are intended for the TheRules PR #185 branch.
+- The SVG is a static concept preview, not interactive HTML/CSS/JavaScript.
+- Actual website integration, responsive browser rendering, keyboard testing, screen-reader testing, destination click-tests and per-site visual review: **NOT TESTED / NOT VERIFIED**.
 - Each eligible public website requires its own authorized repository PR. This TheRules PR does not modify or deploy other repositories.
