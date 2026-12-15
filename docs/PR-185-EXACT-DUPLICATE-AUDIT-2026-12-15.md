@@ -1,10 +1,10 @@
 # PR #185 — Exact Duplicate Audit
 
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Pull request:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Branch:** `trigger/t0-master-consolidation-2026-12-14`  
-**Audited head:** `c40cf590b3545a41b9ebd745348f423165d0a19c`  
-**Audit date:** 2026-12-15  
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Pull request:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Branch:** `trigger/t0-master-consolidation-2026-12-14`
+**Audited head:** `c40cf590b3545a41b9ebd745348f423165d0a19c`
+**Audit date:** 2026-12-15
 **Method:** GitHub recursive Git tree blob-SHA comparison plus exact repeated-line analysis of the PR unified-diff patches.
 
 ## Executive result
@@ -67,12 +67,12 @@ The 49-line result is a pattern count under the stated threshold, not a count of
 
 ## 5. Final status
 
-**Exact blob scan: PASS.**  
-**New exact duplicate found: 1 README pair.**  
-**Pre-existing exact duplicate pairs: 2 image pairs.**  
-**Repeated long-line patterns: 49.**  
-**Semantic duplicate review: NOT TESTED.**  
-**Automatic deletion: NONE.**  
+**Exact blob scan: PASS.**
+**New exact duplicate found: 1 README pair.**
+**Pre-existing exact duplicate pairs: 2 image pairs.**
+**Repeated long-line patterns: 49.**
+**Semantic duplicate review: NOT TESTED.**
+**Automatic deletion: NONE.**
 **PR #185: OPEN / UNMERGED — Owner review and merge remain required.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
