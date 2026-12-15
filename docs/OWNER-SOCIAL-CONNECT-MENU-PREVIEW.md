@@ -4,6 +4,19 @@
 
 ![TRTT Voyage Diamond-first Social Connect navigation](../assets/brand/owner-social-connect-menu.svg)
 
+## Three Live Diamond layout views
+
+Each view below contains its own animated SVG Diamond (orbit motion and a pulsing light ring). These are visual assets for PR review; they do not imply a deployed website.
+
+### 1. Desktop header — Social Connect dropdown
+![Desktop header with Live Diamond](../assets/brand/social-connect/header-live-diamond.svg)
+
+### 2. Diamond identity — Social Connect directly underneath
+![Social Connect directly below the Live Diamond](../assets/brand/social-connect/diamond-below-live.svg)
+
+### 3. Footer — social directory and Owner information
+![Footer with Live Diamond and Social Connect directory](../assets/brand/social-connect/footer-live-diamond.svg)
+
 ## Required placement — all navigation surfaces
 
 The Social Connect directory must not be limited to a standalone preview or a single desktop header button. On each eligible, verified-public, Owner-controlled website, adapt the following pattern to the existing design system:
