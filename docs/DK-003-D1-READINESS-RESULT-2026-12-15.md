@@ -285,11 +285,11 @@ The original D1 inspection above was read-only at commit `20248539771c315edd163d
 
 ### 10.2 Workflow evidence
 
-- [D1 Readiness CI #4](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762): **PASS**.
-- [Security Automation Config Validation #17](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595): **PASS**.
-- [Local Brain Starter CI #1055](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722): **PASS — 531 Python tests**; native C sanitizer and browser syntax jobs passed.
-- [Independent Code Review Gate #352](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596): **PASS in solo-owner mode**; not an independent human review.
-- [Owner-gated Green Merger Scenario #192](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677): **SKIPPED**; no merge was performed.
+- [D1 Readiness CI #5](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762): **PASS**.
+- [Security Automation Config Validation #18](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595): **PASS**.
+- [Local Brain Starter CI #1056](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722): **PASS — 531 Python tests**; native C sanitizer and browser syntax jobs passed.
+- [Independent Code Review Gate #354](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596): **PASS in solo-owner mode**; not an independent human review.
+- [Owner-gated Green Merger Scenario #194](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677): **SKIPPED**; no merge was performed.
 
 ### 10.3 Current decision
 
