@@ -15,10 +15,12 @@
     "modules": 2000,
     "trigger_slots": 1000000
   },
-  "id_format": "T-{sequence padded to 7 digits}",
+  "id_format": "T-{sequence padded to 6 digits; the maximum ID is T-1000000}",
   "sequence_range": {
     "first": 1,
-    "last": 1000000
+    "last": 1000000,
+    "first_id": "T-000001",
+    "last_id": "T-1000000"
   },
   "slot_status": "NOT_IMPLEMENTED",
   "domains": [
@@ -66,5 +68,6 @@
     "SPIDER_WEB",
     "EXPLODED_PARTS"
   ],
-  "generation": "IDs and hierarchy coordinates are deterministically derived by the Explorer; records are not materialized as one million duplicated JSON objects."
+  "generation": "IDs and hierarchy coordinates are deterministically derived by the Explorer; records are not materialized as one million duplicated JSON objects.",
+  "id_policy_reference": "registry/triggers-registry-index.json"
 }
