@@ -15,7 +15,7 @@
 
 This register defines the first 100 distinct Child Work Units requested by the Owner. Each row has one bounded outcome, an acceptance condition and explicit prerequisites. A slot is not evidence of execution. A child unit becomes a completed Programme Trigger only after its own implementation, test, review, merge and verification gates are met where applicable.
 
-The Owner's arithmetic is **1 Owner Trigger = 100 Child Work Units**. The wider target is **1,000,000 distinct Programme Triggers**. The 100-unit batch is the first batch, not a gate that delays the programme's engineering start.
+The Owner's arithmetic is **1 Owner Trigger = 100 Child Work Unit slots**. The wider target is **1,000,000 distinct Programme Triggers**. This batch is the blueprint foundation only: 1M-trigger execution and scale validation begin only after PR #185 is Owner-merged and the Owner issues a separate validation Trigger.
 
 ## 2. Scope and permission boundaries
 
