@@ -1,28 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
-<title id="title">TRTT Voyage — Owner social menu concept</title>
-<desc id="desc">A dark navy website header with a Social Connect menu open, showing public channels for Abu Taher, Ashes King: LinkedIn, Facebook, Pinterest, Telegram, WhatsApp Channel and Email.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title desc">
+<title id="title">TRTT Voyage — Diamond-first Owner Social Connect navigation</title>
+<desc id="desc">A website layout concept showing Social Connect in the desktop header menu, a mobile menu, directly below the central Diamond emblem, and in the footer. The complete set of approved public channels is shown in each menu.</desc>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#0B0E1C"/></linearGradient>
-<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
-<linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#2877D8"/></linearGradient>
-<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000" flood-opacity=".42"/></filter>
-<style>.sans{font-family:Inter,Arial,sans-serif}.muted{fill:#AAB3CC}.white{fill:#FFFFFF}.nav{font:500 17px Inter,Arial,sans-serif;fill:#DCE4F4}.label{font:600 16px Inter,Arial,sans-serif;fill:#F7F9FF}.sub{font:400 13px Inter,Arial,sans-serif;fill:#AAB3CC}</style>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#090D1D"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67E8F9"/><stop offset="1" stop-color="#2877D8"/></linearGradient>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .sans{font-family:Inter,Arial,sans-serif}.white{fill:#fff}.muted{fill:#AAB3CC}.gold{fill:#FFD700}
+ .nav{font:600 15px Inter,Arial,sans-serif;fill:#E5EAF6}.small{font:500 12px Inter,Arial,sans-serif;fill:#AAB3CC}
+ .item{font:650 14px Inter,Arial,sans-serif;fill:#fff}.desc{font:400 11px Inter,Arial,sans-serif;fill:#B8C2D9}
+ .panel{fill:#1A2142;stroke:#465477;stroke-opacity:.8}
+ </style>
 </defs>
-<rect width="1440" height="900" fill="url(#bg)"/><circle cx="1170" cy="150" r="250" fill="#67E8F9" opacity=".055"/><circle cx="250" cy="790" r="310" fill="#D6A542" opacity=".045"/>
-<rect x="64" y="42" width="1312" height="88" rx="22" fill="#171D3A" stroke="#394365" stroke-opacity=".7"/>
-<g transform="translate(94 65)"><path d="M22 0 44 13 44 39 22 52 0 39 0 13Z" fill="none" stroke="url(#gold)" stroke-width="2.5"/><path d="M22 9 35 17 35 35 22 43 9 35 9 17Z" fill="url(#cyan)" opacity=".9"/><text x="60" y="21" class="sans white" font-size="20" font-weight="800" letter-spacing="1">TRTT VOYAGE</text><text x="60" y="42" class="sans muted" font-size="11" letter-spacing="2">RISE FROM ASHES</text></g>
-<g class="nav"><text x="560" y="94">Home</text><text x="650" y="94">Projects</text><text x="760" y="94">About</text><text x="850" y="94">Contact</text></g>
-<rect x="1120" y="63" width="218" height="48" rx="13" fill="#242D50" stroke="#D6A542" stroke-width="1.3"/><g transform="translate(1140 77)" stroke="#FFD700" stroke-width="1.8" fill="none" stroke-linecap="round"><circle cx="8" cy="8" r="4"/><circle cx="23" cy="8" r="4"/><path d="M12 8h7M8 13v8m15-8v8M4 21h23"/></g><text x="1180" y="93" class="sans white" font-size="15" font-weight="650">Social Connect</text><path d="M1310 82l7 7 7-7" fill="none" stroke="#FFD700" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="104" y="245" class="sans" fill="#FFD700" font-size="14" font-weight="700" letter-spacing="3">OWNER CONTACT EXPERIENCE</text><text x="104" y="305" class="sans white" font-size="42" font-weight="800">One menu. Your trusted channels.</text><text x="104" y="345" class="sans muted" font-size="18">Visitors choose where to connect — without cluttering the main navigation.</text>
-<rect x="104" y="395" width="720" height="250" rx="24" fill="#171D3A" stroke="#394365" stroke-opacity=".6"/><text x="140" y="450" class="sans white" font-size="22" font-weight="700">Project-first navigation</text><text x="140" y="485" class="sans muted" font-size="16">Home · Projects · About · Contact · Social Connect</text><path d="M140 525h640" stroke="#394365"/><text x="140" y="570" class="sans" fill="#FFD700" font-size="15" font-weight="700">DESIGN RULE</text><text x="140" y="602" class="sans white" font-size="16">Keep product actions first; place personal channels in one clear menu.</text>
-<g filter="url(#shadow)"><rect x="900" y="150" width="430" height="630" rx="25" fill="#1A2142" stroke="#65749D" stroke-opacity=".55"/></g><text x="938" y="204" class="sans" fill="#FFD700" font-size="13" font-weight="700" letter-spacing="2">CONNECT WITH THE OWNER</text><text x="938" y="244" class="sans white" font-size="27" font-weight="800">Abu Taher · Ashes King</text><text x="938" y="272" class="sans muted" font-size="14">Choose your preferred channel</text><path d="M938 296h354" stroke="#3D496E"/>
-<g>
-<rect x="930" y="318" width="370" height="62" rx="14" fill="#252F55"/><circle cx="964" cy="349" r="18" fill="#0A66C2"/><text x="964" y="355" text-anchor="middle" class="sans white" font-size="16" font-weight="800">in</text><text x="997" y="345" class="label">LinkedIn</text><text x="997" y="364" class="sub">Professional profile</text><path d="M1270 344l7 7-7 7" fill="none" stroke="#AAB3CC" stroke-width="2"/>
-<rect x="930" y="390" width="370" height="62" rx="14" fill="#252F55"/><circle cx="964" cy="421" r="18" fill="#1877F2"/><text x="964" y="427" text-anchor="middle" class="sans white" font-size="19" font-weight="800">f</text><text x="997" y="417" class="label">Facebook</text><text x="997" y="436" class="sub">Community &amp; updates</text><path d="M1270 416l7 7-7 7" fill="none" stroke="#AAB3CC" stroke-width="2"/>
-<rect x="930" y="462" width="370" height="62" rx="14" fill="#252F55"/><circle cx="964" cy="493" r="18" fill="#BD1E59"/><text x="964" y="499" text-anchor="middle" class="sans white" font-size="19" font-weight="800">P</text><text x="997" y="489" class="label">Pinterest</text><text x="997" y="508" class="sub">Ideas &amp; inspiration</text><path d="M1270 488l7 7-7 7" fill="none" stroke="#AAB3CC" stroke-width="2"/>
-<rect x="930" y="534" width="370" height="62" rx="14" fill="#252F55"/><circle cx="964" cy="565" r="18" fill="#229ED9"/><path d="M954 565l19-8-4 18-5-5-4 4 1-7Z" fill="#fff"/><text x="997" y="561" class="label">Telegram</text><text x="997" y="580" class="sub">Direct message &amp; news</text><path d="M1270 560l7 7-7 7" fill="none" stroke="#AAB3CC" stroke-width="2"/>
-<rect x="930" y="606" width="370" height="62" rx="14" fill="#252F55"/><circle cx="964" cy="637" r="18" fill="#1FA855"/><path d="M956 630q-3 8 10 14l4-4-5-3-3 2q-4-3-5-6l2-2-3-1Z" fill="#fff"/><text x="997" y="633" class="label">WhatsApp Channel</text><text x="997" y="652" class="sub">Broadcast updates</text><path d="M1270 632l7 7-7 7" fill="none" stroke="#AAB3CC" stroke-width="2"/>
-<rect x="930" y="678" width="370" height="62" rx="14" fill="#252F55"/><circle cx="964" cy="709" r="18" fill="#D6A542"/><path d="M953 703h22v13h-22z M953 703l11 8 11-8" fill="none" stroke="#11152D" stroke-width="2"/><text x="997" y="705" class="label">Email</text><text x="997" y="724" class="sub">Business &amp; collaboration</text><path d="M1270 704l7 7-7 7" fill="none" stroke="#AAB3CC" stroke-width="2"/>
+<rect width="1440" height="1120" fill="url(#bg)"/>
+<circle cx="720" cy="320" r="290" fill="#67E8F9" opacity=".045"/><circle cx="1300" cy="860" r="220" fill="#D6A542" opacity=".04"/>
+<!-- HEADER -->
+<rect x="48" y="34" width="1344" height="86" rx="20" fill="#171D3A" stroke="#394365"/>
+<g transform="translate(78 52)">
+ <path d="M26 0 52 15 52 45 26 60 0 45 0 15Z" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+ <path d="M26 9 43 19 43 41 26 51 9 41 9 19Z" fill="url(#cyan)" opacity=".9"/>
+ <path d="M26 16 36 22 36 38 26 44 16 38 16 22Z" fill="#11152D" stroke="#FFD700" stroke-width="1.5"/>
+ <text x="68" y="26" class="sans white" font-size="20" font-weight="800" letter-spacing="1">TRTT VOYAGE</text>
+ <text x="68" y="47" class="sans muted" font-size="10" letter-spacing="2">RISE FROM ASHES</text>
 </g>
-<text x="104" y="735" class="sans muted" font-size="14">Footer can repeat a compact “Owner Info” link — not every social button.</text><text x="104" y="790" class="sans white" font-size="16" font-weight="700">HUMAN LEADS. AI ASSISTS. GITHUB PROVES.</text><text x="104" y="824" class="sans muted" font-size="13">Concept preview · Added to TheRules PR · Not a live website implementation</text>
+<g class="nav"><text x="610" y="85">Home</text><text x="690" y="85">Projects</text><text x="790" y="85">About</text><text x="870" y="85">Contact</text></g>
+<rect x="1050" y="55" width="300" height="48" rx="13" fill="#252F55" stroke="#D6A542"/>
+<text x="1074" y="85" class="sans gold" font-size="14" font-weight="800">SOCIAL CONNECT ▾</text>
+<text x="1230" y="85" class="small">HEADER MENU</text>
+<!-- HEADER MENU OPEN -->
+<rect x="1045" y="112" width="310" height="220" rx="16" class="panel"/>
+<text x="1068" y="144" class="sans gold" font-size="12" font-weight="800" letter-spacing="1">CONNECT MENU</text>
+<g class="item">
+ <text x="1068" y="174">LinkedIn</text><text x="1192" y="174">Facebook</text>
+ <text x="1068" y="204">Pinterest</text><text x="1192" y="204">Telegram</text>
+ <text x="1068" y="234">Telegram News</text><text x="1192" y="234">WhatsApp Channel</text>
+ <text x="1068" y="264">Email</text>
+</g>
+<text x="1068" y="302" class="small">Same destinations in desktop + mobile menus</text>
+<!-- HERO / DIAMOND -->
+<text x="720" y="190" text-anchor="middle" class="sans gold" font-size="13" font-weight="800" letter-spacing="3">THE OWNER IDENTITY</text>
+<g transform="translate(655 220)" filter="url(#glow)">
+ <circle cx="65" cy="65" r="78" fill="none" stroke="#67E8F9" stroke-opacity=".35" stroke-width="1.5"/>
+ <path d="M65 0 130 38 130 112 65 150 0 112 0 38Z" fill="#151D3B" stroke="url(#gold)" stroke-width="3"/>
+ <path d="M65 18 111 45 111 103 65 130 19 103 19 45Z" fill="url(#cyan)" opacity=".9"/>
+ <path d="M65 33 96 51 96 97 65 115 34 97 34 51Z" fill="#11152D" stroke="#FFD700" stroke-width="2"/>
+ <path d="M65 48 82 58 82 90 65 100 48 90 48 58Z" fill="#67E8F9"/>
+</g>
+<text x="720" y="402" text-anchor="middle" class="sans white" font-size="27" font-weight="850">ABU TAHER · ASHES KING</text>
+<text x="720" y="429" text-anchor="middle" class="sans muted" font-size="14">Human Founder / Owner · Final decision-maker</text>
+<!-- SOCIAL CONNECT DIRECTLY BELOW DIAMOND -->
+<rect x="260" y="460" width="920" height="270" rx="24" fill="#171D3A" stroke="#D6A542" stroke-opacity=".75"/>
+<text x="720" y="505" text-anchor="middle" class="sans gold" font-size="13" font-weight="800" letter-spacing="2">DIRECTLY BELOW THE DIAMOND</text>
+<text x="720" y="545" text-anchor="middle" class="sans white" font-size="25" font-weight="800">Social Connect</text>
+<text x="720" y="570" text-anchor="middle" class="sans muted" font-size="13">One complete, consistent channel directory</text>
+<g>
+ <rect x="300" y="594" width="250" height="48" rx="11" fill="#252F55"/><text x="325" y="624" class="item">LinkedIn</text>
+ <rect x="565" y="594" width="250" height="48" rx="11" fill="#252F55"/><text x="590" y="624" class="item">Facebook</text>
+ <rect x="830" y="594" width="310" height="48" rx="11" fill="#252F55"/><text x="855" y="624" class="item">Pinterest</text>
+ <rect x="300" y="654" width="250" height="48" rx="11" fill="#252F55"/><text x="325" y="684" class="item">Telegram</text>
+ <rect x="565" y="654" width="250" height="48" rx="11" fill="#252F55"/><text x="590" y="684" class="item">Telegram News</text>
+ <rect x="830" y="654" width="310" height="48" rx="11" fill="#252F55"/><text x="855" y="684" class="item">WhatsApp Channel · Email</text>
+</g>
+<!-- MOBILE MENU -->
+<rect x="70" y="770" width="400" height="230" rx="20" class="panel"/>
+<text x="100" y="808" class="sans gold" font-size="12" font-weight="800" letter-spacing="2">MOBILE NAVIGATION MENU</text>
+<text x="100" y="844" class="sans white" font-size="15" font-weight="700">☰ Menu</text>
+<path d="M100 860h340" stroke="#465477"/>
+<text x="100" y="890" class="item">Home · Projects · About · Contact</text>
+<text x="100" y="926" class="sans gold" font-size="14" font-weight="800">SOCIAL CONNECT</text>
+<text x="100" y="954" class="small">LinkedIn · Facebook · Pinterest · Telegram</text>
+<text x="100" y="976" class="small">Telegram News · WhatsApp Channel · Email</text>
+<!-- FOOTER -->
+<rect x="510" y="770" width="860" height="230" rx="20" fill="#171D3A" stroke="#394365"/>
+<text x="550" y="810" class="sans gold" font-size="12" font-weight="800" letter-spacing="2">FOOTER MENU — ALWAYS AVAILABLE</text>
+<text x="550" y="848" class="sans white" font-size="18" font-weight="800">TRTT VOYAGE</text>
+<text x="550" y="878" class="small">Home · Projects · About · Contact · Owner Profile · TheRules</text>
+<path d="M550 900h780" stroke="#465477"/>
+<text x="550" y="930" class="sans gold" font-size="13" font-weight="800">SOCIAL CONNECT</text>
+<text x="550" y="958" class="small">LinkedIn · Facebook · Pinterest · Telegram · Telegram News</text>
+<text x="550" y="980" class="small">WhatsApp Channel · Email</text>
+<!-- FOOTNOTE -->
+<text x="720" y="1060" text-anchor="middle" class="sans white" font-size="14" font-weight="700">HUMAN LEADS. AI ASSISTS. GITHUB PROVES.</text>
+<text x="720" y="1086" text-anchor="middle" class="small">Static navigation concept · Header, mobile menu, Diamond placement and footer shown · Not a live website implementation</text>
 </svg>
