@@ -165,9 +165,9 @@
 | Measure | Count | Meaning |
 |---|---:|---|
 | Defined | 100 | Each slot has a distinct bounded outcome and acceptance condition. |
-| PLANNED | 74 | No work evidence is yet recorded for these slots. |
-| INSPECTED | 24 | Six repository identities, six default-branch SHAs, access result, six PR searches, four issue searches and six status queries are recorded. |
-| IMPLEMENTED | 2 | WU-001 scope/baseline report (partial) and WU-037 status-classification rule; both NOT TESTED. |
+| PLANNED | 62 | No work evidence is yet recorded for these slots. |
+| INSPECTED | 30 | Six repository identities, six default-branch SHAs, access result, PR/issue/status snapshots and six README/instruction read-backs are recorded. |
+| IMPLEMENTED | 8 | WU-001 (partial), WU-037, WU-047–WU-050, WU-090 and WU-091; all NOT TESTED or PARTIAL. |
 | TESTED | 0 | No T-1 test is claimed executed. |
 | PR-READY | 0 | No T-1 child unit is independently PR-ready. |
 | MERGED | 0 | No T-1 child unit is merged. |
@@ -184,11 +184,11 @@
 ## 7. Definition of completion
 T-1 is complete only after every slot has a truthful terminal state, required evidence is linked, all applicable tests have actual outputs, and the Owner has reviewed the closeout. Planned slots do not count as completed Programme Triggers. No merge, deployment or cross-repository write is implied.
 
-**T-1 current state: IN PROGRESS — 100 defined; 74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (NOT TESTED); 0 TESTED; 0 MERGED; 0 VERIFIED.**
+**T-1 current state: IN PROGRESS — 100 defined; 62 PLANNED; 30 INSPECTED; 8 IMPLEMENTED (NOT TESTED or PARTIAL); 0 TESTED; 0 MERGED; 0 VERIFIED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-## 4A. 2026-12-15 evidence refresh — three-surface scope
+## 8. 2026-12-15 evidence refresh — three-surface scope
 
 The Owner clarified that one Trigger programme coordinates GitHub, Blogger and Vercel presentation surfaces; the surfaces do not multiply Trigger counts. The Blogger Theme Design Center remains the owner of Blogger XML/theme presentation. Vercel VoyageHub remains a separate app/runtime surface; its design artifact may be stored in the Publishing Website repository under the Owner's explicit 2026-12-15 direction. That repository placement does not authorize Vercel runtime/configuration/domain/DNS/deployment changes or Blogger theme installation.
 
