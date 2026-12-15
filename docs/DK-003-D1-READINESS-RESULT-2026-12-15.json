@@ -321,7 +321,7 @@
   ],
   "workflow_evidence": {
     "d1_readiness_ci": {
-      "run_id": 49496078380,
+      "run_id": 49496481393,
       "conclusion": "success",
       "checks": [
         "git diff --check",
@@ -332,32 +332,46 @@
         "7 registry tests",
         "worker tests"
       ],
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078380"
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481393"
     },
     "security_automation_config": {
-      "run_id": 49496078193,
+      "run_id": 49496481346,
       "conclusion": "success",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078193"
+      "checks": [
+        "Dependabot path and policy validation",
+        "Racing package.json and package-lock.json identity validation",
+        "CODEOWNERS route"
+      ],
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481346"
     },
     "local_brain_starter_ci": {
-      "run_id": 49496078345,
+      "run_id": 49496481411,
       "conclusion": "success",
       "python_tests": 531,
       "native_c_sanitizer_tests": "success",
       "browser_syntax": "success",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078345"
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481411"
     },
     "independent_code_review_gate": {
-      "run_id": 49496078214,
+      "run_id": 49496481421,
       "conclusion": "success",
       "mode": "solo_owner_mode_not_independent_human_review",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078214"
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481421"
     },
     "owner_gated_green_merger_scenario": {
-      "run_id": 49496078200,
+      "run_id": 49496481378,
       "conclusion": "success",
       "note": "Gate passed while explicitly retaining Owner review; no merge was performed.",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078200"
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481378"
+    },
+    "trtt_racing_workspace_ci": {
+      "run_id": 49496481328,
+      "conclusion": "success",
+      "checks": [
+        "Node syntax",
+        "API tests"
+      ],
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481328"
     }
   },
   "not_tested_or_not_verified": [
@@ -394,11 +408,12 @@
     "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49178632247",
     "https://github.com/TRTT-VOYAGE/TheRules/blob/trigger/t0-master-consolidation-2026-12-14/docs/DK-003-D1-READINESS-RESULT-2026-12-15.md",
     "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/586",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078380",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078193",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078345",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078214",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078200"
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481393",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481346",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481328",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481411",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481421",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481378"
   ],
   "target_repository_change_scope": "feature_branch_and_open_pr_only; default_branch_unchanged",
   "remediation_pr": {
@@ -409,7 +424,7 @@
     "mergeable": true,
     "merged": false,
     "branch": "fix/dk003-d1-consolidated-remediation-2026-12-15",
-    "head_sha": "dd893cd07e975bb1272e4b81c64c859c2c6730d3",
+    "head_sha": "730324d9a5d215675a5271b626bf3c953094a51d",
     "base_sha": "20248539771c315edd163df1bac7a6688508f8fd"
   }
 }
