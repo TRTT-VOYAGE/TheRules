@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-023 — Unassigned Child Slot Allocation Rules
 
 **Observed at:** 2026-12-14T11:33:32.480Z

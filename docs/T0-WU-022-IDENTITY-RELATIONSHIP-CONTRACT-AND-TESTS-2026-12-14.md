@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-022 — Programme, Owner Batch & Child Slot Identity Relationship
 
 **Observed at:** 2026-12-14T11:31:49.614Z
