@@ -332,7 +332,7 @@
   "disposition": {
     "read_only_probe": "COMPLETED_BOUNDED_SOURCE_INSPECTION",
     "human_report": "PUBLISHED_AND_READ_BACK",
-    "machine_report": "PENDING_READ_BACK",
+    "machine_report": "PUBLISHED_AND_READ_BACK",
     "target_repository_changes": "NONE",
     "target_write_authorization": "NOT_GRANTED",
     "merge_release_deployment": "WAITING_FOR_OWNER"
