@@ -149,18 +149,19 @@ Use: PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO / WAITING FOR OWNE
 
 Do not report “104 pages live” unless 104 separate live destinations were verified. Report the actual counts for inventory, public eligible repositories, PRs opened, PRs merged, pages deployed and live URLs verified as separate measures.
 
-## 10. Explicit boundaries
+## 10. Owner authorization and explicit boundaries
 
-This plan does not authorize:
+The Owner's 2026-12-15 instruction authorizes a **presentation-only rollout** across repositories that are reverified as public immediately before work. The permitted change class is limited to a compact, provenance-accurate Owner/project identity footer in the README and, where an existing Owner-controlled website already exists, a compact identity/contact footer or About link. Each repository still receives its own inspected feature branch and PR; this is not one cross-repository PR.
+
+This authorization does not permit:
 - Any write to private repositories or disclosure of private repository information.
-- Bulk writes to all repositories in one cross-repository operation.
-- Pages activation, hosting changes, DNS/domain changes, deployment or production publication.
+- New GitHub Pages activation, hosting changes, DNS/domain changes, deployment or production publication.
 - Changes to licences, forks, upstream code, repository names or visibility.
 - Copying contact or payment identifiers into every repository.
 - Paid hosting, analytics, APIs, ads or third-party services.
 - Automatic merging, release or production rollout.
 
-The Owner reviews and merges each repository's PR. Production and live publication require separate authorization.
+Skip empty, archived, third-party, provenance-unclear or otherwise unsuitable repositories. Reconcile existing open PRs and preserve existing work before any write. The Owner reviews and merges each repository's PR. Production and live publication require separate authorization.
 
 **TRTT VOYAGE · ABU TAHER · DIAMOND KING**  
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
