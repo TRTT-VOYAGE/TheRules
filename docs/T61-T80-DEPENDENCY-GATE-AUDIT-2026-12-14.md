@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-061–WU-080 Dependency Gate Recheck
 
 **Date:** 2026-12-14

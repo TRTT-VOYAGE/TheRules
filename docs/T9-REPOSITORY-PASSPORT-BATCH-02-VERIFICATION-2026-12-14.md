@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-9 — Repository Passport Reconciliation · Batch 02
 
 **Observation date:** 2026-12-14 (live GitHub API metadata snapshot)
