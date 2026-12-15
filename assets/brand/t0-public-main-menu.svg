@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+<title id="title">TRTT Voyage Public Main Menu</title>
+<desc id="desc">Public navigation for Home, six public hubs, the 104 repository count, Blog and Vercel. Only public destinations are linked; no private repository information is shown.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#252B50"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+  <style>
+    .head{font:800 42px system-ui,sans-serif;fill:#fff;letter-spacing:2px}
+    .sub{font:600 17px system-ui,sans-serif;fill:#D6A542;letter-spacing:3px}
+    .label{font:700 27px system-ui,sans-serif;fill:#fff}
+    .hint{font:500 15px system-ui,sans-serif;fill:#C4C9DF}
+    .num{font:800 34px system-ui,sans-serif;fill:#FFD700}
+    .node{fill:#191E3B;stroke:#596184;stroke-width:2}
+    .line{stroke:#B77991;stroke-width:3;opacity:.8;fill:none}
+  </style>
+</defs>
+<rect width="1440" height="760" rx="28" fill="url(#bg)"/>
+<circle cx="720" cy="370" r="290" fill="none" stroke="#343B60" stroke-width="2" stroke-dasharray="7 14"/>
+<circle cx="720" cy="370" r="210" fill="none" stroke="#343B60" stroke-width="2"/>
+<text x="720" y="92" text-anchor="middle" class="sub">TRTT VOYAGE · PUBLIC NAVIGATION</text>
+<text x="720" y="150" text-anchor="middle" class="head">👑 MAIN MENU</text>
+<text x="720" y="184" text-anchor="middle" class="hint">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
+<path class="line" d="M720 390 L720 260 M720 390 L370 260 M720 390 L1070 260 M720 390 L370 535 M720 390 L720 535 M720 390 L1070 535"/>
+<rect x="520" y="300" width="400" height="180" rx="24" fill="#191E3B" stroke="url(#gold)" stroke-width="4"/>
+<text x="720" y="365" text-anchor="middle" class="label">👑 TRTT VOYAGE</text>
+<text x="720" y="414" text-anchor="middle" class="num">PUBLIC MENU</text>
+<text x="720" y="448" text-anchor="middle" class="hint">Private data excluded</text>
+<rect x="130" y="205" width="480" height="112" rx="18" class="node"/>
+<text x="370" y="252" text-anchor="middle" class="label">🏠 Home</text>
+<text x="370" y="284" text-anchor="middle" class="hint">trttvoyage.com</text>
+<rect x="830" y="205" width="480" height="112" rx="18" class="node"/>
+<text x="1070" y="252" text-anchor="middle" class="label">🕷️ 6 Hubs</text>
+<text x="1070" y="284" text-anchor="middle" class="hint">Public hub links only</text>
+<rect x="130" y="480" width="480" height="112" rx="18" class="node"/>
+<text x="370" y="527" text-anchor="middle" class="label">📁 104 Repos</text>
+<text x="370" y="559" text-anchor="middle" class="hint">Public links only</text>
+<rect x="830" y="480" width="480" height="112" rx="18" class="node"/>
+<text x="1070" y="527" text-anchor="middle" class="label">📝 Blog</text>
+<text x="1070" y="559" text-anchor="middle" class="hint">trttvoyage.com</text>
+<rect x="520" y="620" width="400" height="92" rx="18" class="node"/>
+<text x="720" y="675" text-anchor="middle" class="label">🌐 Vercel</text>
+<text x="720" y="738" text-anchor="middle" class="hint">PUBLIC LINKS ONLY · NO PRIVATE NAMES · NO PRIVATE CODE</text>
+</svg>
