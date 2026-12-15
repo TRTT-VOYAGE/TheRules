@@ -1057,3 +1057,33 @@ T-30 reconciles canonical Archive entries #122–#127 against live GitHub reposi
 **T-81–T-100 STATUS: SOURCE INSPECTION AND GOVERNANCE CONTRACT DRAFTED; CROSS-REPOSITORY INTEGRATION, EXECUTION AND FINAL ACCEPTANCE REMAIN PARTIAL/BLOCKED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+## 74. Owner Builder presence, public portfolio presentation and PR batching
+
+- [104-Public Repository Owner Presence & Website Rollout Plan](104-PUBLIC-PRESENCE-AND-README-ROLLOUT-PLAN-2026-12-15.md)
+- [Merged Owner Builder Presence & Ethical Monetization Standard](OWNER-BUILDER-PUBLIC-PRESENCE-AND-ETHICAL-MONETIZATION-STANDARD-2026-12-15.md)
+- [English Technical Source & Multilingual Public Policy](INTERNATIONAL-ENGLISH-ONLY-STANDARD.md)
+
+### Presentation decision
+- Default GitHub README placement: compact Owner/project footer at the bottom, after technical content.
+- Existing Owner-controlled websites: a small Builder identity link in About/navigation where suitable and a consistent footer. Do not create a Pages site merely to inflate a portfolio count.
+- Canonical contact destination: the Owner-controlled ABU-TAHER profile. Repository footers link to it; phone and mobile-wallet identifiers are not duplicated across repositories.
+- Public-facing language baseline: English, Bangla and Italian. Technical governance/source-of-truth remains English.
+- Only repositories verified public at rollout time are eligible. The 104-repository figure is a dated inventory snapshot, not 104 public sites. Private repositories are excluded completely.
+- Attribution must match provenance: created, maintained, contributed, fork/upstream, reference-only or archived. Never imply authorship of third-party work.
+
+### One million Programme Triggers versus repositories and PRs
+- A **Programme Trigger** is one independently verifiable outcome. It is not a repository, commit or pull request.
+- An **Owner Trigger batch** is one explicit Owner command/envelope containing 100 Child Work Unit slots. The three counters (Programme Trigger, Owner Trigger batch and Child Work Unit) remain separate.
+- At full target, 1,000,000 Programme Triggers would correspond to 10,000 Owner Trigger batches only if every one of the 100 slots in every batch is assigned one distinct Programme Trigger. Empty/unassigned slots do not count.
+- There is no fixed one-million allocation across 104 repositories. Route each work unit to the single repository that owns the affected product, code, content or policy. Some repositories may receive no work; core repositories receive work according to dependency and priority, not an equal quota.
+- A PR is a review/merge container, not a Trigger. Group multiple tightly related work units in one PR when they belong to the same repository and remain independently traceable. Split unrelated, risky or separately reviewable changes.
+- A GitHub PR can modify only one repository. Cross-repository work therefore uses separate repository-specific PRs linked from the master evidence ledger. TheRules PR #185 governs this programme and changes TheRules only.
+- No Trigger is complete merely because a plan, branch, commit or PR exists. Completion needs its own acceptance criteria and evidence. Merge and post-merge verification remain separate states.
+
+### Owner authorization and rollout boundary
+- The Owner's 2026-12-15 direction authorizes planning and executing presentation-only identity/footer updates on repositories reverified as public, using a separate PR per eligible repository.
+- This does not authorize private-repository access, Pages activation, DNS/hosting changes, deployments, licence changes, third-party fork edits, paid services or automatic merges.
+- Reconcile current inventory and open PRs before each repository change; preserve Diamond artwork and repository identity. Skip repositories where provenance, rights or suitability are unclear.
+- This addition is a governance/rollout contract. It does not claim that any additional repository footer, website, language version or deployment is already live.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
