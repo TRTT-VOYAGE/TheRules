@@ -1,9 +1,9 @@
 # DK-003 — D1 Readiness Probe Blueprint
 
-**Status:** BLUEPRINT / PR-READY FOR OWNER REVIEW · IMPLEMENTATION NOT STARTED  
-**Date:** 2026-12-15  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Target system:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (read-only under the current authorization boundary)  
+**Status:** BLUEPRINT / PR-READY FOR OWNER REVIEW · IMPLEMENTATION NOT STARTED
+**Date:** 2026-12-15
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Target system:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (read-only under the current authorization boundary)
 **Owner:** Abu Taher
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
