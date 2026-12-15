@@ -127,3 +127,18 @@ This audit is a read-only baseline, not a mass README rewrite. It does not creat
 - Cross-repository README writes: 0.
 - Image rendering / visual Diamond-preservation verification: NOT TESTED.
 - Link validity, project health, runtime and deployment: NOT TESTED.
+
+## 13. Owner Builder identity and canonical contact footer
+
+The merged [Owner Builder Presence & Ethical Monetization Standard](OWNER-BUILDER-PUBLIC-PRESENCE-AND-ETHICAL-MONETIZATION-STANDARD-2026-12-15.md) is the portfolio-wide policy. Apply it together with this operational README contract.
+
+- Default README placement is a compact Owner/project footer at the bottom, after the technical documentation. Do not push technical identity, setup, tests or safety information below promotional content.
+- Suggested neutral pattern: **Built and maintained by Abu Taher · TRTT Voyage** · [Owner Profile & Contact](https://github.com/TRTT-VOYAGE/ABU-TAHER) · [TRTT Voyage](https://trttvoyage.com) · [TheRules](https://github.com/TRTT-VOYAGE/TheRules).
+- Change the attribution wording to match verified provenance: Created by, Built and maintained by, Maintained by, Contributed by, Fork of / Upstream, Reference only or Archived. Never claim original authorship for a fork, mirror, third-party project or contribution.
+- For an existing Owner-controlled Pages/product website, use a small Builder identity link in the About/author area or navigation where appropriate, plus a consistent footer with source repository and canonical Owner Profile & Contact. Keep product value and customer tasks first.
+- The canonical profile is the single contact destination. Do not copy mobile numbers, bKash/Nagad identifiers or other payment details into repository READMEs, SVGs, code, issue templates or multiple sites.
+- Public-facing localization baseline is English, Bangla and Italian. Prioritize the canonical profile, primary product pages, navigation and support instructions; do not mechanically translate all source files or READMEs.
+- Recheck visibility before every change. Only repositories verified public may receive public-facing updates. Private repositories and their identifiers/relationships remain excluded.
+- This is a presentation-only change class. It does not authorize Pages activation, DNS/domain changes, deployment, hosting changes, licence changes, source migration, repository renames or paid services.
+- Each repository must receive its own inspected feature branch and PR. TheRules PR #185 defines the shared standard; one PR cannot change another repository.
+- The Owner's 2026-12-15 direction authorizes planning a presentation-only rollout across the currently verified public portfolio. The live target list must be regenerated from GitHub immediately before work. Skip private, empty, archived, third-party or provenance-unclear repositories where the footer would be misleading or unauthorized. Preserve repository-specific identity and existing Diamond artwork.
