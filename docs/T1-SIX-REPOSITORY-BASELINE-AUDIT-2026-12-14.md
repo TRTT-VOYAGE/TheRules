@@ -237,3 +237,15 @@ Read-only source review of schema blob `ae724cfc9b983b719388ef92c7722c0998fd1228
 - URI/date-time format assertion behavior is not pinned to a validator configuration.
 
 These are static observations, not executed test results. No JSON parser/validator, schema fixture, transition test, concurrency test or capacity test was run. Under the Owner's explicit release gate, all validation is BLOCKED until the required Blueprint PRs merge. No source/runtime or deployment changes were made.
+
+
+### Owner release-gate interpretation — pre-merge automation (2026-12-15)
+
+The Owner's instruction is that **no pre-merge automation result is accepted as a programme/release PASS** before the required Blueprint PRs are merged. GitHub Actions and Vercel may still automatically execute PR-preview workflows when a PR is opened or updated; the assistant cannot truthfully erase or relabel platform-generated check conclusions.
+
+Latest read-back:
+- TheRules PR #185 head `5bf9c7cc3593189aa659e18e87bc3c5e8fa295a5`: Repository Quality workflow is **PENDING**; no combined status contexts returned.
+- Publishing Website PR #229 head `2300cd529a835fab61de21b56fd1a073fffd0bb6`: automatic PR workflows returned several `success` conclusions and two Netlify deploy-preview contexts returned `success`. These are **pre-merge PR-preview checks only**, not the Owner's 1M validation, not production deployment, not live Vercel acceptance and not permission to proceed.
+- Vercel production project remains `live=false`; latest production deployment remains ERROR due to the observed 13-entrypoint / 12-function Hobby limit.
+
+Accordingly, the programme ledger must continue to record the release gate as **BLOCKED / WAITING FOR OWNER**. Do not count automated PR-preview success as a T-0/T-1/T-2/T-3 acceptance PASS. Do not start schema validation, 1M-scale tests, runtime deployment, Blogger cutover or production release until the required Blueprint merges and a separate Owner-issued validation trigger.
