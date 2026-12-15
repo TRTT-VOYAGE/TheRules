@@ -127,4 +127,3 @@ This audit is a read-only baseline, not a mass README rewrite. It does not creat
 - Cross-repository README writes: 0.
 - Image rendering / visual Diamond-preservation verification: NOT TESTED.
 - Link validity, project health, runtime and deployment: NOT TESTED.
-
