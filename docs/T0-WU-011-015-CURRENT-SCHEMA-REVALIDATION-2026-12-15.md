@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-011–015 — Current Schema Revalidation
 
 **Observed:** 2026-12-15 (UTC; PR-branch source read-back and local validation)

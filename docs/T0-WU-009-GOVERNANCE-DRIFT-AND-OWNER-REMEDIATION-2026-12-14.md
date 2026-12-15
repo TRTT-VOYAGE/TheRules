@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-009 — Governance Drift Register & Owner-Controlled Remediation
 
 **Observed at:** 2026-12-15T12:47:10.174Z

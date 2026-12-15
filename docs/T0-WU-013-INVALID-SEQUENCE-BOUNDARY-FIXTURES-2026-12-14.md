@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-013 — Invalid Programme Trigger Sequence Boundary Fixtures
 
 **Observed at:** 2026-12-14T11:25:06.091Z

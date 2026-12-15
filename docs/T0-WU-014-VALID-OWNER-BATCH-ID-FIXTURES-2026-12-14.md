@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-014 — Valid Owner Batch ID Boundary Fixtures
 
 **Observed at:** 2026-12-14T11:25:55.490Z
