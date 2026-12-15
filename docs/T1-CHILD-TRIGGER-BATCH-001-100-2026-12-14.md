@@ -194,3 +194,6 @@ The Owner clarified that one Trigger programme coordinates GitHub, Blogger and V
 
 Fresh GitHub/Vercel evidence and exact limits are appended to [the T-1 baseline audit](T1-SIX-REPOSITORY-BASELINE-AUDIT-2026-12-14.md). The Blogger source/theme evidence and live-theme freeze are recorded there as a separate presentation-surface audit. WU-047–WU-050 and WU-090–WU-091 now have partial source-backed implementation evidence; none is TESTED, MERGED or VERIFIED.
 
+
+
+**Delivery update (2026-12-15):** the scoped Vercel design source is in [Publishing Website PR #229](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/229). It is one SVG file, OPEN / UNMERGED. The combined status has a pending Netlify deploy-preview context; no GitHub Actions run was returned and no Vercel deployment was attempted. This does not close any T-1 unit or change the 100-slot accounting.
