@@ -1,11 +1,11 @@
 # Owner Builder Presence, Public Portfolio & Ethical Monetization Standard
 
-**Status:** Proposed operating standard — Owner review required  
-**Owner:** Abu Taher · TRTT Voyage · DIAMOND KING  
-**Prepared:** 2026-12-15  
+**Status:** Proposed operating standard — Owner review required
+**Owner:** Abu Taher · TRTT Voyage · DIAMOND KING
+**Prepared:** 2026-12-15
 **Applies to:** Owner-approved public-facing surfaces across the TRTT-VOYAGE portfolio, including GitHub profiles, public repository READMEs, eligible GitHub Pages sites, TRTT Voyage websites/blogs, and product contact surfaces.
 
-> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 > **BUILD WITH TRUTH. EARN WITH VALUE.**
 
 ## 1. Purpose and public promise
@@ -353,5 +353,5 @@ This document records the Owner's stated direction to:
 
 **This standard is a proposal until merged by the Owner. It does not claim that any profile, page, integration, SaaS gate, revenue stream or portfolio rollout is already live.**
 
-**TRTT VOYAGE · ABU TAHER · DIAMOND KING**  
+**TRTT VOYAGE · ABU TAHER · DIAMOND KING**
 **TRUTH FIRST · BUILD QUALITY · EARN HONESTLY**
