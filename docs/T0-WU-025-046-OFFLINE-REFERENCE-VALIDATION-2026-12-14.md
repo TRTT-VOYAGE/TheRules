@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-025 and WU-027–WU-046 — Offline Reference Validation
 
 **Date:** 2026-12-14

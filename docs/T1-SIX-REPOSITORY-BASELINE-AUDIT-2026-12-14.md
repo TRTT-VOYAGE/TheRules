@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-1 — Mandatory Six-Repository Baseline Audit
 
 **Batch:** `T-1`

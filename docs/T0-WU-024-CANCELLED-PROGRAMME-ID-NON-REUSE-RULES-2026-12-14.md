@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-0/WU-024 — Non-Reuse Rules for Cancelled Programme Trigger IDs
 
 **Observed at:** 2026-12-14T11:33:56.925Z
