@@ -1,60 +1,84 @@
-# English-Only International Language Standard
+# English Technical Canonical Standard & Public Localization Policy
 
-**Status:** Canonical repository-wide documentation standard
-**Owner:** Abu Taher
-**Applies to:** Every maintained repository file intended for human reading or public communication in TheRules
+**Status:** Canonical language policy  
+**Owner:** Abu Taher  
+**Applies to:** TheRules governance, engineering documentation and public-facing TRTT Voyage surfaces.
 
-## 1. Official language
+## 1. Canonical technical language
 
-English is the sole official language of TheRules and its maintained documentation.
+English is the canonical language for TheRules and maintained engineering/governance material. Use clear, professional, internationally understandable English for:
 
-All repository-facing human communication must be written in clear, professional, internationally understandable English. This includes:
+- Governance, policies, architecture, technical specifications and operating procedures.
+- Agent instructions, prompts, contracts, API documentation and source comments.
+- Issues, pull requests, review comments, commit messages and engineering records.
+- Canonical product requirements, security/privacy controls and evidence reports.
 
-- README files, guides, policies, specifications, archives, and knowledge-base documents.
-- Agent instructions, skill descriptions, prompts, and operating procedures.
-- User-interface labels, help text, examples, and public website copy.
-- Issue titles and descriptions, pull-request titles and descriptions, review comments, and commit messages.
-- Code comments and documentation strings intended for human readers.
+A single English technical source of truth reduces ambiguity in engineering, security, legal review and cross-repository maintenance.
 
-## 2. Translation and meaning preservation
+## 2. Required public-facing languages
 
-- Translate non-English prose into accurate, natural English.
-- Preserve the original intent, ethical principles, technical requirements, legal meaning, attribution, and historical context.
-- Do not weaken, exaggerate, reinterpret, or silently omit an Owner-authored rule.
-- When a phrase has more than one plausible meaning, use the most literal faithful translation and flag genuine ambiguity for Owner review.
-- Do not retain parallel non-English copies in maintained documentation. English is the canonical text.
+The Owner-approved public language baseline is:
 
-## 3. Permitted technical exceptions
+1. English (en) — international and canonical reference.
+2. Bangla (bn) — Bengali-language audience and community.
+3. Italian (it) — local and professional audience in Italy.
 
-The English-only rule does not require changing:
-- Product names, personal names, organization names, trademarks, URLs, file paths, identifiers, or source-code symbols.
-- Third-party content that must remain verbatim to comply with its license, attribution requirements, or legal obligations. Such content must be clearly identified and must not be presented as TheRules' own documentation.
-- Test fixtures whose purpose explicitly requires testing multilingual input or Unicode handling.
+This policy supersedes any interpretation of the earlier English-only rule that would prohibit localized public-facing pages. It does not require translating every source file, test fixture, commit, code comment or historical record.
 
-These exceptions are narrow and do not permit non-English repository instructions or general documentation.
+## 3. Where localization is expected
 
-## 4. Contribution requirements
+According to audience and product readiness, provide reviewed English, Bangla and Italian versions for:
 
-Before submitting a change:
-1. Write all new human-readable repository content in English.
-2. Translate affected non-English maintained prose when it is within the approved scope.
-3. Preserve the meaning and provenance of historical material.
-4. Check changed files for unintended non-English text.
-5. Review the diff and read back the committed files.
-6. Report language checks honestly; do not claim a repository-wide audit unless every applicable file has been inspected.
+- Owner profile and public contact/support instructions.
+- Main website navigation and important landing pages.
+- ClientFlow product overview, onboarding and customer help.
+- Service descriptions, pricing/plan explanations and commercial disclosures.
+- High-value blog articles, guides and major product announcements.
+- Privacy, refund, cancellation and other customer-facing legal text after competent review.
 
-## 5. Migration and change control
+Do not mechanically translate all repositories or all historical content before core customer journeys are usable.
 
-- Apply this standard through reviewed Pull Requests.
-- Do not delete historical records or source material merely to satisfy a language check.
-- Do not rewrite third-party or legally protected material without confirming the applicable terms.
-- Keep changes scoped, traceable, and reversible.
-- The Owner retains final review and merge authority.
+## 4. Translation quality and consistency
 
-## 6. Verification status
+- Preserve technical meaning, ethical principles, product limitations, legal meaning, attribution and historical context.
+- Machine translation may create a draft but is not evidence of human review.
+- Record localization status as DRAFT, MACHINE-TRANSLATED, REVIEWED or NOT AVAILABLE.
+- Obtain competent review for legal, financial, safety, privacy and contractual text before publication.
+- Do not silently omit warnings, pricing details, eligibility limits, affiliate disclosures or commercial terms in any language.
+- Keep prices, billing intervals, product status, support promises and cancellation terms consistent across language versions.
+- Use correct language metadata (lang="en", lang="bn", lang="it") and appropriate canonical/hreflang relationships for separate localized URLs.
+- Use a visible text language selector (English / বাংলা / Italiano); do not rely on flags alone.
+- Preserve Unicode, Bengali typography, Italian accents, keyboard access and mobile readability.
 
-This standard defines the target. Its publication does not, by itself, certify that every file in the repository has been audited or translated.
+## 5. Optional additional languages
 
-**BROTHERHOOD · VISION · INNOVATION · TRUTH**
+Spanish, French, Arabic or other languages may be added when audience demand, competent review capacity and ongoing maintenance are available. Additional languages are optional and must not delay the required English, Bangla and Italian baseline.
+
+## 6. Permitted technical exceptions
+
+This policy does not require translating:
+
+- Product names, personal names, organization names, trademarks, URLs, file paths, identifiers, API names or source-code symbols.
+- Third-party content that must remain verbatim under its licence, attribution requirements or legal obligations. Identify such content clearly.
+- Test fixtures whose purpose explicitly requires multilingual or Unicode input.
+- Historical records outside the approved migration scope. Preserve provenance and do not silently rewrite history.
+
+## 7. Contribution and publication checks
+
+Before publishing a language-related change:
+
+1. Keep the canonical technical text in English.
+2. Verify localized public copy against the current English source.
+3. Check terminology, meaning, accessibility, Unicode rendering and mobile layout.
+4. Verify that commercial, privacy and safety disclosures remain present in each language.
+5. Mark translation review status honestly.
+6. Read back changed files and inspect the complete diff.
+7. Do not claim a repository-wide localization audit unless every applicable surface has been inspected.
+
+## 8. Scope and evidence boundary
+
+This policy defines the language target; it does not certify that any site, article or product is already translated. Report each language and page independently as PASS, FAIL, NOT TESTED, NOT VERIFIED, BLOCKED or TODO.
+
+**ENGLISH TECHNICAL SOURCE OF TRUTH · ENGLISH + BANGLA + ITALIAN PUBLIC EXPERIENCE**
 
 **TRTT Voyage — Abu Taher**
