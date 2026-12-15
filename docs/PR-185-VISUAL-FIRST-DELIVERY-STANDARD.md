@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # PR #185 — Visual-first delivery standard
 
 ![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)

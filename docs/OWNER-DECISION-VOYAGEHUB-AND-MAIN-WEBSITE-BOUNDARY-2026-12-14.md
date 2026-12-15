@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # Owner Decision — TRTT VoyageHub App and Main Website Boundary
 
 **Owner:** Abu Taher

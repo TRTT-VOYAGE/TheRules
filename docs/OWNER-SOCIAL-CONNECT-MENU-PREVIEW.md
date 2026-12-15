@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # Owner Social Connect Menu — Placement & Navigation Preview
 
 **Status:** Static design and governance preview for TheRules PR #185. It does not implement or deploy a live website menu.

@@ -6,6 +6,14 @@
 
 </div>
 
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # DK-003 — D1 Readiness Probe Result
 
 **Status:** PR #586 MERGED BY OWNER · POST-MERGE VERIFICATION PASS · PILOT/PRODUCTION REMAIN STOPPED
