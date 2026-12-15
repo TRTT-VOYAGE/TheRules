@@ -6,10 +6,10 @@ These files preserve historical material without placing long-form content on th
 
 ## Archives
 
-1. [Original long-form README](README-PR185-ORIGINAL.md)  
+1. [Original long-form README](README-PR185-ORIGINAL.md)
    Preserved source: the original README content before the visual-first front-page replacement.
 
-2. [PR #185 conversation comments archive](PR-185-CONVERSATION-COMMENTS-ARCHIVE-2026-12-15.json)  
+2. [PR #185 conversation comments archive](PR-185-CONVERSATION-COMMENTS-ARCHIVE-2026-12-15.json)
    Structured JSON containing the archived conversation comment records and their metadata.
 
 ## Important distinction
