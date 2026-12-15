@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # TRTT Voyage Diamond README Standard
 
 **Principle:** Less prose. More verified visuals and usable code.

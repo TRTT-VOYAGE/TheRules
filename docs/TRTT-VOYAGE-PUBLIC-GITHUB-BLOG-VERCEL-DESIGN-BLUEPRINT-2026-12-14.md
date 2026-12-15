@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # TRTT Voyage — Public GitHub, Blog & Vercel Experience Design Blueprin
 
 **Status:** DESIGN BLUEPRINT — OWNER REVIEW REQUIRED
