@@ -1,9 +1,9 @@
 # 104-Public Repository Owner Presence & Website Rollout Plan
 
-**Owner:** Abu Taher · TRTT Voyage  
-**Prepared:** 2026-12-15  
-**Governance PR:** [TheRules PR #185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Related merged policy:** [Owner Builder Presence & Ethical Monetization Standard](OWNER-BUILDER-PUBLIC-PRESENCE-AND-ETHICAL-MONETIZATION-STANDARD-2026-12-15.md)  
+**Owner:** Abu Taher · TRTT Voyage
+**Prepared:** 2026-12-15
+**Governance PR:** [TheRules PR #185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Related merged policy:** [Owner Builder Presence & Ethical Monetization Standard](OWNER-BUILDER-PUBLIC-PRESENCE-AND-ETHICAL-MONETIZATION-STANDARD-2026-12-15.md)
 **Related language policy:** [English Technical Source & Multilingual Public Policy](INTERNATIONAL-ENGLISH-ONLY-STANDARD.md)
 
 ## 1. Purpose
@@ -33,7 +33,7 @@ Use a compact, consistent identity system without making every repository look l
 
 Suggested pattern (adapt labels to the actual repository role):
 
-> **Built and maintained by Abu Taher · TRTT Voyage**  
+> **Built and maintained by Abu Taher · TRTT Voyage**
 > [Owner Profile & Contact](https://github.com/TRTT-VOYAGE/ABU-TAHER) · [TRTT Voyage](https://trttvoyage.com) · [TheRules](https://github.com/TRTT-VOYAGE/TheRules)
 
 Use the wording that matches provenance:
@@ -163,5 +163,5 @@ This authorization does not permit:
 
 Skip empty, archived, third-party, provenance-unclear or otherwise unsuitable repositories. Reconcile existing open PRs and preserve existing work before any write. The Owner reviews and merges each repository's PR. Production and live publication require separate authorization.
 
-**TRTT VOYAGE · ABU TAHER · DIAMOND KING**  
+**TRTT VOYAGE · ABU TAHER · DIAMOND KING**
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
