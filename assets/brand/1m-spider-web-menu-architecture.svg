@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="3800" viewBox="0 0 1600 3800" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="3900" viewBox="0 0 1600 3900" role="img" aria-labelledby="title desc">
 <title id="title">TRTT Voyage — 1M Spider Web and Automated Workflow Menu</title>
 <desc id="desc">Complete visual blueprint of the TRTT Voyage menu, six core hubs, privacy-safe public repository catalogue, automated GitOps lifecycle, headless AI content pipeline, trigger evidence model, and owner approval boundaries.</desc>
 <defs>
@@ -19,7 +19,7 @@
  @media(prefers-reduced-motion:reduce){.orbit,.pulse{animation:none}}
  </style>
 </defs>
-<rect width="1600" height="3000" fill="url(#bg)"/>
+<rect width="1600" height="3900" fill="url(#bg)"/>
 <!-- Live Diamond -->
 <circle cx="800" cy="150" r="118" fill="none" stroke="#67E8F9" stroke-width="2" opacity=".45" class="orbit"/>
 <circle cx="800" cy="150" r="94" fill="none" stroke="#D6A542" stroke-width="2" opacity=".65" class="orbit"/>
