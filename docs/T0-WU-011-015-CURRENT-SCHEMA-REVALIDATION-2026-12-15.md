@@ -1,6 +1,6 @@
 # T-0/WU-011–015 — Current Schema Revalidation
 
-**Observed:** 2026-12-15T12:5xZ (UTC; PR-branch source read-back and local validation)
+**Observed:** 2026-12-15 (UTC; PR-branch source read-back and local validation)
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Schema path:** `schemas/trtt-programme-trigger-registry-v1.schema.json`
 **Schema blob SHA returned by GitHub:** `440b23e59c848aeef82498f065cc1d978497a415`
