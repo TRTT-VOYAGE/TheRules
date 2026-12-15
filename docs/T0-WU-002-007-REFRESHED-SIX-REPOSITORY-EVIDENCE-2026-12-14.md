@@ -1,6 +1,6 @@
 # T-0/WU-002–WU-007 — Six-Repository Evidence Snapshot
 
-**Observed:** 2026-12-15T12:42:48.753Z · GitHub API/read-back snapshot
+**Observed:** 2026-12-15T12:47:10.174Z · GitHub API/read-back snapshot
 **Scope:** six mandatory public repositories; metadata, main SHA, open PR/issue search, README/AGENTS, root structure and workflow inventory.
 **Authority:** TheRules-only write boundary for this batch. The other five repositories remain read-only.
 **Master PR:** [TheRules #185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
@@ -34,14 +34,16 @@ Zero commit-status contexts are **NOT VERIFIED**, not PASS. Separate successful 
 
 ## 3. Responsibility and navigation map
 
-| Repository | Canonical responsibility | Current evidence / boundary |
-|---|---|---|
-| DR-DK-SOVEREIGN-AI-OS | Factory, governed GitOps orchestration, registry, quality/evidence routing | README and AGENTS identify factory/control plane. Runtime capability must be verified per feature; product data stays in ClientFlow. |
-| TRTT-CLIENTFLOW | Standalone CRM product, customer workflows, domain/data contracts and product runtime | README identifies independent product/source of truth. No root AGENTS.md and no root .github/workflows directory were found. No live database/auth/runtime verification in this snapshot. |
-| TRTT-Voyage-Publishing-Website | Website, editorial workspace, digital tools and publishing handoff | AGENTS describes static PWA, separate Next.js app, serverless API, editorial areas, tests and many workflows. Root contains numerous overlapping legacy/application files; cleanup requires a path-level dependency audit. No publishing/deploy action taken. |
-| GitHub-SEO-Spider-Web- | Public-safe repository discovery, catalogue and verified relationship map | README still describes a 13-repository control-plane concept. That is stale against the current six-hub/portfolio scope and does not prove a live crawler. |
-| TheRules | Constitution, Owner authority, privacy, security, provenance and change control | Root README/AGENTS align with evidence-led governance. This is the sole write-authorized repository for this batch. |
-| ABU-TAHER | Human Owner profile, identity, public links and factual portfolio presentation | README/AGENTS identify the Founder profile. README wording currently conflates Ashes King and Diamond King in one identity line; correct boundary is Human Owner = Ashes King, AI assistant-builder = Diamond King. No edit made here. |
+| Repository | README / AGENTS evidence | Documented responsibility | Limits / drift observed |
+|---|---|---|---|
+| Publishing Website | README blob `117cd32b0ce4d4d7e3cc028cdfbc806889e09a15`; AGENTS blob `047374e27425e4290399dc0e90a769825a109c11` | README: primary website, editorial workspace, digital tools and controlled publishing handoff. AGENTS: multi-component workspace (static PWA, separate Next.js app, serverless API, editorial areas, tests and automation). | AGENTS still says the T-0–T-99 trigger freeze is current (line 68), conflicting with TheRules current Owner Trigger protocol. This is documentation drift only; no runtime inference. |
+| ABU-TAHER | README blob `75c184597b64424c1d740c536e549242343039de`; AGENTS blob `86308f5ac4e88115474d77868fc269ef4eaa6eb5` | Human Founder/Owner profile and public project portfolio; AGENTS confirms scoped PRs and Owner merge. | README identity wording combines Ashes King and Diamond King in one line; separate human Owner vs AI assistant identity remains a correction candidate. README's 100,000 contribution vision is not evidence of trigger-programme execution. |
+| ClientFlow | README blob `e3649dbde5c9fc7ac80e1862fab64d894b3343db`; root AGENTS.md returned 404 | README identifies a standalone customer-facing CRM/product workspace and independent product source of truth. It explicitly describes browser-local preview data and says production authentication, tenant isolation, durable storage, billing, integrations, deployment and monitoring are not implemented or verified. | No root AGENTS.md was found. The earlier WU-009 assertion that this same README blob says “104 private repositories” was not reproduced in the current read-back; classify that assertion as NOT REPRODUCED, not a confirmed ClientFlow finding. |
+| TheRules | README blob `ae0328c1a87e9c1cb811f86f03b928aa42506ef7`; AGENTS blob `742ee9a2d993a468b936e3c2bfc3611b49845b3b` | Constitution, Owner authority, privacy, security, provenance and change control; AGENTS says earlier T-0–T-99 freeze is historical and superseded by current Owner Trigger protocol. | Main README is 5,898 lines at this observation. Documentation content does not prove every linked runtime or integration. |
+| DR-DK-SOVEREIGN-AI-OS | README blob `df92e9d71ab0b14d4a670def26763195bad1ba76`; AGENTS blob `e32402d4c71b5859be650f7af04fa871e6d2f215` | README describes governed engineering factory / orchestration control plane; CRM runtime belongs in ClientFlow, editorial production in Publishing. | AGENTS says “100,000 meaningful triggers”, conflicting with TheRules' 1,000,000 Programme Trigger target and separate 100 Child Work Unit slots per Owner Trigger. No OS-AI edit authorized. |
+| GitHub-SEO-Spider-Web- | README blob `ed17a161386971940704388adb745bbfcb1dc685`; root AGENTS.md returned 404 | README's operational contract describes a privacy-safe public repository directory, discovery and verified relationship map. | Earlier title/body still claim “13 repos” and “Master Control Plane”; this is stale role/capability wording and does not prove a live crawler. No Spider Web edit authorized. |
+
+**Role evidence classification:** The rows above are **DOCUMENTED** from the exact README/AGENTS blobs. They are not independent runtime verification. Missing AGENTS files are recorded as missing; unsupported runtime edges remain NOT VERIFIED.
 
 **Navigation rule:** each repository should link to the relevant hub by responsibility, not imply code sharing or live runtime integration. Use compact README links and in-repository directory navigation; do not create duplicate documentation trees or copy entire repositories.
 
