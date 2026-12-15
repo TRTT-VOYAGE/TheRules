@@ -1,3 +1,5 @@
+![PR #185 — Repository Map](../assets/brand/pr-185-visual-first-repository-map.svg)
+
 # PR #185 — Preserved archive index
 
 These files preserve historical material without placing long-form content on the repository front page.
