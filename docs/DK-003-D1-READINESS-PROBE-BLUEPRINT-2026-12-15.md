@@ -169,7 +169,7 @@ D1 probe execution is complete only after:
 
 ## 10. Owner decision requested
 
-Review the linked [D1 Readiness Result](DK-003-D1-READINESS-RESULT-2026-12-15.md) and [machine-readable result](DK-003-D1-READINESS-RESULT-2026-12-15.json). The read-only inspection has been performed. The next step is to authorize a separately scoped OS-AI remediation PR for the consolidated actions in Section 11 below. Runtime activation, production rollout and protected actions still require separate approval.
+Review the linked [D1 Readiness Result](DK-003-D1-READINESS-RESULT-2026-12-15.md) and [machine-readable result](DK-003-D1-READINESS-RESULT-2026-12-15.json). The read-only inspection has been performed. The consolidated OS-AI remediation PR is now open as [PR #586](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/586), with the latest status in Section 12. Runtime activation, production rollout and protected actions still require separate approval.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
@@ -193,7 +193,7 @@ The read-only inspection is complete at the bounded source-evidence level. The r
 
 ### 11.2 One consolidated remediation package for the target OS-AI repository
 
-The following work is grouped into one scoped target-repository remediation PR after separate explicit Owner authorization. The target repository remains read-only until that authorization is recorded.
+The following work was grouped into one scoped target-repository remediation PR after the Owner's 2026-12-15 instruction to fix the remaining blueprint items together. The authorization is recorded in Section 12. The PR is open; the target default branch remains untouched.
 
 | ID | Priority | Consolidated action | Acceptance evidence |
 |---|---|---|---|
@@ -254,8 +254,8 @@ Owner authorization for OS-AI remediation PR
 - Read-only D1 inspection: **COMPLETED (bounded evidence scope)**.
 - Human-readable result: **PUBLISHED AND READ BACK**.
 - Machine-readable result: **PUBLISHED AND READ BACK**.
-- Target remediation R-01–R-10: **PLANNED / WAITING FOR SEPARATE OWNER WRITE AUTHORIZATION**.
-- Test execution, runtime activation and production readiness: **NOT TESTED / NOT VERIFIED**.
+- Target remediation R-01–R-10: **SEE SECTION 12 FOR CURRENT IMPLEMENTATION, TEST AND BLOCKED STATUS**.
+- Runtime activation and production readiness: **NOT TESTED / NOT VERIFIED**.
 - Owner acceptance and merge: **WAITING FOR OWNER**.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
