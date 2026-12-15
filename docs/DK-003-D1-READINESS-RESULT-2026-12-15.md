@@ -1,6 +1,6 @@
 # DK-003 — D1 Readiness Probe Result
 
-**Status:** CONDITIONAL / STOP BEFORE IMPLEMENTATION
+**Status:** REMEDIATION PR #586 READY FOR OWNER REVIEW · PILOT/PRODUCTION REMAIN STOPPED
 **Observation date:** 2026-12-15
 **Observed at (UTC):** 2026-12-15 (exact observation time not captured; no timestamp inferred)
 **Governance repository:** `TRTT-VOYAGE/TheRules`
@@ -257,5 +257,44 @@ No security certification, production readiness, live integration, million-trigg
 **Target repository changes:** NONE.
 **This report repository:** TheRules only, on the existing PR #185 branch.
 **Merge / release / deployment:** WAITING FOR OWNER.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 10. Post-probe remediation update — 2026-12-15
+
+The original D1 inspection above was read-only at commit `20248539771c315edd163df1bac7a6688508f8fd`. Following the Owner instruction to fix the remaining blueprint items together, a separate remediation branch and PR were prepared. This does not rewrite the historical inspection findings.
+
+**Remediation PR:** [#586 — fix: complete DK-003 D1 readiness remediation](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/586)
+
+- Branch: `fix/dk003-d1-consolidated-remediation-2026-12-15`
+- Head: `f131781544497f43ef1f5117b01a24c9a367d0be`
+- PR state: **OPEN · READY FOR OWNER REVIEW · MERGEABLE · NOT MERGED**
+- Target `main`: unchanged.
+
+### 10.1 Remediation outcomes
+
+- R-01 and R-02: **PASS in PR** — canonical security policy path and Racing npm path aligned; security config workflow passes.
+- R-03: **PASS WITH LIMITATION in PR** — owner-scoped search snapshot reconciled to 352 public records and 15 private repositories represented only as an aggregate count. Per-repository provenance, licence and security reviews remain outstanding.
+- R-04: **PASS in PR** — PR CI added; D1 CI, security config CI and existing Local Brain CI pass. Local Brain CI reports 531 Python tests passed; native C sanitizer and browser syntax jobs passed.
+- R-05: **NOT VERIFIED** — repository-level rulesets returned an empty list; classic branch-protection read returned HTTP 403, so required review enforcement could not be verified.
+- R-06: **PASS WITH LIMITATION in PR** — integration schema expanded; JSON syntax, registry validator and positive/negative contract tests pass. No external integration runtime was tested.
+- R-07: **PARTIAL** — execution lifecycle, idempotency, bounded retry, lease, checkpoint and stop-condition design contract added and tested. No production executor, dead-letter service, pause/cancel runtime or recovery engine exists.
+- R-08: **PARTIAL** — operations, privacy-safe audit, health, backup/restore and cost acceptance requirements documented. No production telemetry or backup/restore service exists.
+- R-09: **BLOCKED** — synthetic pilot not started; separate Owner approval required.
+- R-10: **BLOCKED** — adapters remain off; per-repository authorization required.
+
+### 10.2 Workflow evidence
+
+- [D1 Readiness CI #4](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762): **PASS**.
+- [Security Automation Config Validation #17](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595): **PASS**.
+- [Local Brain Starter CI #1055](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722): **PASS — 531 Python tests**; native C sanitizer and browser syntax jobs passed.
+- [Independent Code Review Gate #352](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596): **PASS in solo-owner mode**; not an independent human review.
+- [Owner-gated Green Merger Scenario #192](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677): **SKIPPED**; no merge was performed.
+
+### 10.3 Current decision
+
+PR #586 is ready for Owner review. Do not treat this as production readiness or security certification. Runtime remains disabled; no deployment, publication, payments, Telegram, production telemetry, backup service or paid dependency is enabled. Merge remains the Owner's decision.
+
+**Target `main`: unchanged. Merge / release / deployment: WAITING FOR OWNER.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
