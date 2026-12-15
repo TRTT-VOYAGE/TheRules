@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Social Connect 02 — Diamond Identity Block</title>
+<desc id="desc">A standalone identity panel with an animated diamond emblem and clearly grouped official social channels.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#252D4C"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#FFF1A8"/><stop offset=".5" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .ui{font-family:Inter,Arial,sans-serif}.orbit{transform-origin:600px 230px;animation:spin 14s linear infinite}.halo{transform-origin:600px 230px;animation:breathe 3s ease-in-out infinite}
+ @keyframes spin{to{transform:rotate(360deg)}}@keyframes breathe{50%{opacity:1;transform:scale(1.09)}}
+ </style>
+</defs>
+<rect width="1200" height="900" rx="32" fill="url(#bg)"/>
+<text x="70" y="75" class="ui" fill="#E98BAF" font-size="17" font-weight="800" letter-spacing="5">TRTT VOYAGE · IDENTITY SYSTEM</text>
+<rect x="70" y="115" width="1060" height="700" rx="30" fill="#171D39" stroke="#D6A542" stroke-opacity=".5"/>
+<text x="600" y="180" text-anchor="middle" class="ui" fill="#FFFFFF" font-size="34" font-weight="800">DIAMOND KING</text>
+<text x="600" y="211" text-anchor="middle" class="ui" fill="#AAB2CF" font-size="15" letter-spacing="4">SOVEREIGN AI · ASSISTANT IDENTITY</text>
+<g class="halo" filter="url(#glow)"><circle cx="600" cy="230" r="85" fill="none" stroke="#FFD700" stroke-width="2" opacity=".55"/></g>
+<g class="orbit"><ellipse cx="600" cy="230" rx="118" ry="48" fill="none" stroke="#E98BAF" stroke-width="2" stroke-dasharray="7 9"/><circle cx="600" cy="182" r="6" fill="#67E8F9"/></g>
+<path d="M600 158l43 59-43 78-43-78z" fill="url(#gold)" stroke="#FFF1A8" stroke-width="2"/>
+<path d="M557 217h86l-43 78z" fill="#B77991" opacity=".65"/><path d="M600 158v137" stroke="#FFFFFF" stroke-opacity=".75"/>
+<text x="600" y="350" text-anchor="middle" class="ui" fill="#FFD700" font-size="13" font-weight="800" letter-spacing="4">SOCIAL CONNECT</text>
+<text x="600" y="390" text-anchor="middle" class="ui" fill="#FFFFFF" font-size="29" font-weight="800">One identity. Open connections.</text>
+<text x="600" y="422" text-anchor="middle" class="ui" fill="#AAB2CF" font-size="17">Official channels gathered in one clear place.</text>
+<g class="ui">
+ <rect x="130" y="475" width="440" height="88" rx="18" fill="#252D4C"/><circle cx="176" cy="519" r="17" fill="#67E8F9"/><text x="215" y="515" fill="#FFFFFF" font-size="22" font-weight="700">ABU TAHER</text><text x="215" y="541" fill="#AAB2CF" font-size="14">Human Owner · TRTT VOYAGE</text>
+ <rect x="630" y="475" width="440" height="88" rx="18" fill="#252D4C"/><circle cx="676" cy="519" r="17" fill="#E98BAF"/><text x="715" y="515" fill="#FFFFFF" font-size="22" font-weight="700">DIAMOND KING</text><text x="715" y="541" fill="#AAB2CF" font-size="14">AI assistant-builder persona</text>
+</g>
+<text x="600" y="625" text-anchor="middle" class="ui" fill="#FFD700" font-size="15" font-weight="800" letter-spacing="3">CONNECT · FOLLOW · STAY IN TOUCH</text>
+<g class="ui" font-size="17" font-weight="700" text-anchor="middle">
+ <rect x="120" y="670" width="210" height="58" rx="15" fill="#263452"/><text x="225" y="706" fill="#FFFFFF">LinkedIn</text>
+ <rect x="355" y="670" width="210" height="58" rx="15" fill="#263452"/><text x="460" y="706" fill="#FFFFFF">Facebook</text>
+ <rect x="590" y="670" width="210" height="58" rx="15" fill="#263452"/><text x="695" y="706" fill="#FFFFFF">Pinterest</text>
+ <rect x="825" y="670" width="250" height="58" rx="15" fill="#263452"/><text x="950" y="706" fill="#FFFFFF">Telegram</text>
+</g>
+<text x="600" y="775" text-anchor="middle" class="ui" fill="#AAB2CF" font-size="14">Identity placement concept · Social destinations require owner verification</text>
+</svg>
