@@ -5,7 +5,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — 13 IMPLEMENTED; 30 TESTED; 2 NOT VERIFIED; 0 BLOCKED; 55 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
+**Register status:** IN PROGRESS — 12 IMPLEMENTED; 30 TESTED; 3 NOT VERIFIED; 0 BLOCKED; 55 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -230,6 +230,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 13/100 implemented; 30/100 tested; 2/100 NOT VERIFIED; 55/100 planned; 0/100 blocked; 0/100 PR-READY; 0/100 merged; 0/100 verified.** [Current reconciliation](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md).
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 12/100 implemented; 30/100 tested; 3/100 NOT VERIFIED; 55/100 planned; 0/100 blocked; 0/100 PR-READY; 0/100 merged; 0/100 verified.** [Current reconciliation](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md).
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
