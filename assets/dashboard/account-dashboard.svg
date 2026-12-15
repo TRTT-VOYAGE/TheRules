@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
 <title id="title">TRTT-VOYAGE live GitHub account dashboard</title>
-<desc id="desc">Live public repository metrics retrieved from GitHub REST API for TRTT-VOYAGE. Private repository data is intentionally excluded. Captured 2026-12-15T02:40:38.823Z.</desc>
+<desc id="desc">Live public repository metrics retrieved from GitHub REST API for TRTT-VOYAGE. Private repository data is intentionally excluded. Captured 2026-12-15T22:08:40.984Z.</desc>
 <rect width="1100" height="430" rx="20" fill="#11152d"/>
 <text x="32" y="38" font-size="22" font-weight="700" fill="#ffffff">TRTT VOYAGE · GITHUB ACCOUNT DASHBOARD</text>
 <text x="32" y="60" font-size="11" fill="#b9c3e6">LIVE PUBLIC DATA · SOURCE: GITHUB REST API · REFRESH TARGET: 15 MINUTES</text>
@@ -69,6 +69,6 @@
 <a href="https://github.com/TRTT-VOYAGE/erp-cleaner"><text x="760" y="340" font-size="11" fill="#67e8f9">erp-cleaner</text></a>
     <text x="760" y="353" font-size="9" fill="#aeb7d8">★ 0 · updated 2026-12-14</text>
 <line x1="32" y1="390" x2="1068" y2="390" stroke="#424b72"/>
-<text x="32" y="410" font-size="10" fill="#b9c3e6">Captured: 2026-12-15T02:40:38.823Z · Public repositories only; private repos and private activity are not included.</text>
+<text x="32" y="410" font-size="10" fill="#b9c3e6">Captured: 2026-12-15T22:08:40.984Z · Public repositories only; private repos and private activity are not included.</text>
 <text x="1068" y="410" text-anchor="end" font-size="10" fill="#b9c3e6">TRTT VOYAGE · THE RULES</text>
 </svg>
