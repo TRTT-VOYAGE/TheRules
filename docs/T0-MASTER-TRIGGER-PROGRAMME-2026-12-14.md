@@ -1100,3 +1100,34 @@ T-30 reconciles canonical Archive entries #122–#127 against live GitHub reposi
 - This addition is a governance/rollout contract. It does not claim that any additional repository footer, website, language version or deployment is already live.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## T-3 — Registry contract re-inspection and release-gate lock (2026-12-15)
+
+### Historical state (do not duplicate)
+T-3 was previously delivered in [TheRules PR #184](https://github.com/TRTT-VOYAGE/TheRules/pull/184), merged on 2026-12-14 at `cb31d56326306bc6afb3e61c1c`? The canonical merge SHA is `cb31d56326306bc6afb3e61c1c` only if read back from GitHub; use the PR metadata as the source of truth. The merged delivery added exactly:
+- `docs/T3-PROGRAMME-TRIGGER-REGISTRY-CONTRACT-2026-12-14.md`
+- `schemas/trtt-programme-trigger-registry-v1.schema.json`
+
+It is a **contract blueprint only**, not a running registry, database, queue, scheduler, worker, trigger allocator, automatic ChatGPT invocation or million-record capacity proof. Do not open a duplicate T-3 PR for the same two artifacts.
+
+### Static contract review (not validator execution)
+The merged Draft 2020-12 schema was read from `main` at blob SHA `ae724cfc9b983b719388ef92c7722c0998fd1228`. Static source review identifies items that must be resolved in a future schema revision before runtime adoption:
+
+1. Conditional `if/then` clauses use `properties` without `required`. A missing discriminator can therefore satisfy an `if` branch; the `then.properties` constraints also do not require the constrained field to exist. This weakens intended high-risk approval and merged/verified PR evidence requirements.
+2. The schema validates the Programme ID pattern and numeric `sequence` independently; it does not assert that the embedded Programme ID digits equal `sequence`.
+3. `owner_batch_id` and `child_unit_id` are pattern-checked independently; the child ID is not constrained to use the same batch number, and the slot pattern does not constrain the numeric slot to 001–100.
+4. Approval fields are not in the top-level `required` array, although the conditional policy relies on them.
+5. `format: uri` and `format: date-time` enforcement depends on validator configuration; no assertion-capable validator configuration is specified here.
+
+These are **static review findings only**. No JSON parser, Draft 2020-12 validator, positive/negative fixture, lifecycle test, concurrency test or capacity test was run. They are not reported as PASS/FAIL test results.
+
+### Dependencies and authorization
+- T-3 runtime adoption depends on the Owner-reviewed consolidated T-0/T-2 blueprint gate. The current master TheRules PR #185 is OPEN / UNMERGED.
+- The Vercel design-only Publishing Website PR #229 is also OPEN / UNMERGED; it is a separate presentation artifact and not a trigger-runtime dependency.
+- The Owner's release rule is now explicit: **no PASS declaration, T-3 schema validation, 1M-scale validation or production deployment before the required Blueprint PRs are merged.**
+- After the required merges, validation still requires a separate explicit Owner-issued Trigger and must run against the exact merged commit.
+- No registry implementation, schema modification, OS-AI source edit, Blogger theme edit, Vercel runtime/configuration change, release or deployment is authorized by this re-inspection.
+
+### Current T-3 disposition
+**INSPECTED — STATIC REVIEW ONLY / VALIDATION BLOCKED BY OWNER RELEASE GATE.** The historical contract remains merged as documentation; runtime adoption remains NOT STARTED; schema validation, 1M capacity, production deployment and live integration remain BLOCKED pending the required Owner merges and later explicit authorization.
