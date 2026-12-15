@@ -6,7 +6,7 @@
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch model:** 100 distinct Child Work Unit slots
-**Register state:** IN PROGRESS — 100 defined; 74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (both NOT TESTED); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
+**Register state:** IN PROGRESS — 100 defined; 62 PLANNED; 30 INSPECTED; 8 IMPLEMENTED (all NOT TESTED or PARTIAL); 0 TESTED; 0 PR-READY; 0 MERGED; 0 VERIFIED; 0 BLOCKED.
 **Date:** 2026-12-14
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -85,16 +85,16 @@
 ### Track E — Repository documentation and architecture audit
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Status |
 |---|---|---|---|---|
-| T-1/WU-041 | Inspect Publishing Website README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect publishing website readme and repository instructions read-only; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-042 | Inspect ABU-TAHER README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect abu-taher readme and repository instructions read-only; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-043 | Inspect TRTT-CLIENTFLOW README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect trtt-clientflow readme and repository instructions read-only; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-044 | Inspect TheRules README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect therules readme and repository instructions read-only; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-045 | Inspect DR-DK-SOVEREIGN-AI-OS README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect dr-dk-sovereign-ai-os readme and repository instructions read-only; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-046 | Inspect GitHub-SEO-Spider-Web README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect github-seo-spider-web readme and repository instructions read-only; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-047 | Map documented responsibilities against observable repository contents. | T-1/WU-001 | A dated source-backed record exists for: map documented responsibilities against observable repository contents; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-048 | Identify duplicate or contradictory project instructions with exact file references. | T-1/WU-001 | A dated source-backed record exists for: identify duplicate or contradictory project instructions with exact file references; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-049 | Map declared cross-repository dependencies and label unverified edges. | T-1/WU-001 | A dated source-backed record exists for: map declared cross-repository dependencies and label unverified edges; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-050 | Record architecture drift requiring explicit Owner decisions. | T-1/WU-001 | A dated source-backed record exists for: record architecture drift requiring explicit owner decisions; unavailable evidence is explicitly labelled. | PLANNED |
+| T-1/WU-041 | Inspect Publishing Website README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect publishing website readme and repository instructions read-only; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-042 | Inspect ABU-TAHER README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect abu-taher readme and repository instructions read-only; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-043 | Inspect TRTT-CLIENTFLOW README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect trtt-clientflow readme and repository instructions read-only; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-044 | Inspect TheRules README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect therules readme and repository instructions read-only; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-045 | Inspect DR-DK-SOVEREIGN-AI-OS README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect dr-dk-sovereign-ai-os readme and repository instructions read-only; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-046 | Inspect GitHub-SEO-Spider-Web README and repository instructions read-only. | T-1/WU-001 | A dated source-backed record exists for: inspect github-seo-spider-web readme and repository instructions read-only; unavailable evidence is explicitly labelled. | INSPECTED |
+| T-1/WU-047 | Map documented responsibilities against observable repository contents. | T-1/WU-001 | A dated source-backed record exists for: map documented responsibilities against observable repository contents; unavailable evidence is explicitly labelled. | IMPLEMENTED — NOT TESTED |
+| T-1/WU-048 | Identify duplicate or contradictory project instructions with exact file references. | T-1/WU-001 | A dated source-backed record exists for: identify duplicate or contradictory project instructions with exact file references; unavailable evidence is explicitly labelled. | IMPLEMENTED — NOT TESTED |
+| T-1/WU-049 | Map declared cross-repository dependencies and label unverified edges. | T-1/WU-001 | A dated source-backed record exists for: map declared cross-repository dependencies and label unverified edges; unavailable evidence is explicitly labelled. | IMPLEMENTED — PARTIAL / NOT TESTED |
+| T-1/WU-050 | Record architecture drift requiring explicit Owner decisions. | T-1/WU-001 | A dated source-backed record exists for: record architecture drift requiring explicit owner decisions; unavailable evidence is explicitly labelled. | IMPLEMENTED — NOT TESTED |
 ### Track F — Trigger registry and schema audit
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Status |
 |---|---|---|---|---|
@@ -146,11 +146,11 @@
 | T-1/WU-087 | Define safe checkpoint and resume evidence requirements. | T-1/WU-001 | A dated source-backed record exists for: define safe checkpoint and resume evidence requirements; unavailable evidence is explicitly labelled. | PLANNED |
 | T-1/WU-088 | Define retry and duplicate-side-effect safeguards. | T-1/WU-001 | A dated source-backed record exists for: define retry and duplicate-side-effect safeguards; unavailable evidence is explicitly labelled. | PLANNED |
 | T-1/WU-089 | Map SEO Spider Web registry claims to observed evidence. | T-1/WU-001 | A dated source-backed record exists for: map seo spider web registry claims to observed evidence; unavailable evidence is explicitly labelled. | PLANNED |
-| T-1/WU-090 | Document cross-repository integration gaps without modifying target repositories. | T-1/WU-001 | A dated source-backed record exists for: document cross-repository integration gaps without modifying target repositories; unavailable evidence is explicitly labelled. | PLANNED |
+| T-1/WU-090 | Document cross-repository integration gaps without modifying target repositories. | T-1/WU-001 | A dated source-backed record exists for: document cross-repository integration gaps without modifying target repositories; unavailable evidence is explicitly labelled. | IMPLEMENTED — PARTIAL / NOT TESTED |
 ### Track J — T-1 closeout and Owner review
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Status |
 |---|---|---|---|---|
-| T-1/WU-091 | Prepare a six-repository evidence completeness report. | T-1/WU-001 | A dated source-backed record exists for: prepare a six-repository evidence completeness report; unavailable evidence is explicitly labelled. | PLANNED |
+| T-1/WU-091 | Prepare a six-repository evidence completeness report. | T-1/WU-001 | A dated source-backed record exists for: prepare a six-repository evidence completeness report; unavailable evidence is explicitly labelled. | IMPLEMENTED — PARTIAL / NOT TESTED |
 | T-1/WU-092 | Reconcile every T-1 child slot to its actual status. | T-1/WU-001 | A dated source-backed record exists for: reconcile every t-1 child slot to its actual status; unavailable evidence is explicitly labelled. | PLANNED |
 | T-1/WU-093 | Verify all evidence links resolve to the intended source. | T-1/WU-001 | A dated source-backed record exists for: verify all evidence links resolve to the intended source; unavailable evidence is explicitly labelled. | PLANNED |
 | T-1/WU-094 | Review the cumulative T-1 documentation diff for unrelated changes. | T-1/WU-001 | A dated source-backed record exists for: review the cumulative t-1 documentation diff for unrelated changes; unavailable evidence is explicitly labelled. | PLANNED |
@@ -187,3 +187,10 @@ T-1 is complete only after every slot has a truthful terminal state, required ev
 **T-1 current state: IN PROGRESS — 100 defined; 74 PLANNED; 24 INSPECTED; 2 IMPLEMENTED (NOT TESTED); 0 TESTED; 0 MERGED; 0 VERIFIED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 4A. 2026-12-15 evidence refresh — three-surface scope
+
+The Owner clarified that one Trigger programme coordinates GitHub, Blogger and Vercel presentation surfaces; the surfaces do not multiply Trigger counts. The Blogger Theme Design Center remains the owner of Blogger XML/theme presentation. Vercel VoyageHub remains a separate app/runtime surface; its design artifact may be stored in the Publishing Website repository under the Owner's explicit 2026-12-15 direction. That repository placement does not authorize Vercel runtime/configuration/domain/DNS/deployment changes or Blogger theme installation.
+
+Fresh GitHub/Vercel evidence and exact limits are appended to [the T-1 baseline audit](T1-SIX-REPOSITORY-BASELINE-AUDIT-2026-12-14.md). The Blogger source/theme evidence and live-theme freeze are recorded there as a separate presentation-surface audit. WU-047–WU-050 and WU-090–WU-091 now have partial source-backed implementation evidence; none is TESTED, MERGED or VERIFIED.
+
