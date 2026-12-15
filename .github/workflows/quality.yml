@@ -56,6 +56,9 @@ jobs:
           HEAD_SHA: ${{ github.sha }}
         run: python scripts/validate_markdown_svg_previews.py --base "$BASE_SHA" --head "$HEAD_SHA"
 
+      - name: Validate Trigger Explorer SVG XML and accessibility
+        run: python scripts/validate_trigger_explorer_assets.py
+
       - name: Check pull request patch whitespace
         if: github.event_name == 'pull_request'
         env:
