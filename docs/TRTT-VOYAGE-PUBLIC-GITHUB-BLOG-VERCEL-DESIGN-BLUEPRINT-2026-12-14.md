@@ -324,3 +324,20 @@ No paid upgrade is proposed. No Vercel setting, environment variable, domain, DN
 
 The refreshed GitHub, Blogger and Vercel observations are recorded in [the T-1 baseline audit](T1-SIX-REPOSITORY-BASELINE-AUDIT-2026-12-14.md). The design source artifact must be reviewed in its own repository-scoped PR. All responsive browser QA, actual Blogger rendering, Vercel deployment recovery and production cutover remain **NOT TESTED / NOT AUTHORIZED**.
 
+
+
+## 14. Owner-directed Vercel design artifact — delivery evidence (2026-12-15)
+
+The Owner's narrow design-source authorization has been used:
+
+- [Publishing Website PR #229](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/229)
+- Source: `assets/design/vercel-voyagehub-experience.svg`
+- Feature branch: `design/vercel-voyagehub-experience-2026-12-15`
+- Head: `2300cd529a835fab61de21b56fd1a073fffd0bb6`
+- Exactly one file changed; static SVG only.
+- PR status: OPEN / UNMERGED; Netlify deploy-preview context PENDING; browser rendering and full XML validation NOT TESTED.
+
+The SVG shows the separate VoyageHub App in desktop and mobile layouts, with a Live Diamond motif and reduced-motion handling. It labels the app as a design preview and does not claim that search, booking, data integrations or deployment are live.
+
+This artifact is stored in the Publishing Website repository because the Owner explicitly requested that placement. The runtime/product boundary remains unchanged: main website = Blog + Docs + Proof; Vercel VoyageHub = separate app; Blogger XML = separate theme repository. No production code, Blogger theme, Vercel settings, DNS, domain, deployment or publication changed.
+
