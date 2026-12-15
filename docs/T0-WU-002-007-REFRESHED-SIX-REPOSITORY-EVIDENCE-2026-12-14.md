@@ -1,8 +1,8 @@
 # T-0/WU-002–WU-007 — Six-Repository Evidence Snapshot
 
-**Observed:** 2026-12-15 · GitHub API/read-back snapshot  
-**Scope:** six mandatory public repositories; metadata, main SHA, open PR/issue search, README/AGENTS, root structure and workflow inventory.  
-**Authority:** TheRules-only write boundary for this batch. The other five repositories remain read-only.  
+**Observed:** 2026-12-15 · GitHub API/read-back snapshot
+**Scope:** six mandatory public repositories; metadata, main SHA, open PR/issue search, README/AGENTS, root structure and workflow inventory.
+**Authority:** TheRules-only write boundary for this batch. The other five repositories remain read-only.
 **Master PR:** [TheRules #185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 
 ## 1. Live repository baseline
