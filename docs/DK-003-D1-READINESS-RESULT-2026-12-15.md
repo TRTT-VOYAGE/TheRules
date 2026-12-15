@@ -275,7 +275,7 @@ The original D1 inspection above was read-only at commit `20248539771c315edd163d
 
 - R-01 and R-02: **PASS in PR** — canonical security policy path and Racing npm path aligned; security config workflow passes.
 - R-03: **PASS WITH LIMITATION in PR** — owner-scoped search snapshot reconciled to 352 public records and 15 private repositories represented only as an aggregate count. Per-repository provenance, licence and security reviews remain outstanding.
-- R-04: **PASS in PR** — PR CI added; D1 CI, security config CI and existing Local Brain CI pass. Local Brain CI reports 531 Python tests passed; native C sanitizer and browser syntax jobs passed.
+- R-04: **PASS in PR** — PR CI added; D1 CI, security config CI and existing Local Brain CI pass. Local Brain CI reports 534 Python tests passed; native C sanitizer and browser syntax jobs passed.
 - R-05: **NOT VERIFIED** — repository-level rulesets returned an empty list; classic branch-protection read returned HTTP 403, so required review enforcement could not be verified.
 - R-06: **PASS WITH LIMITATION in PR** — integration schema expanded; JSON syntax, registry validator and positive/negative contract tests pass. No external integration runtime was tested.
 - R-07: **PARTIAL** — execution lifecycle, idempotency, bounded retry, lease, checkpoint and stop-condition design contract added and tested. No production executor, dead-letter service, pause/cancel runtime or recovery engine exists.
@@ -285,17 +285,17 @@ The original D1 inspection above was read-only at commit `20248539771c315edd163d
 
 ### 10.2 Workflow evidence
 
-- [D1 Readiness CI #9](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762): **PASS**.
-- [Security Automation Config Validation #22](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595): **PASS**.
-- [TRTT Racing OS-AI Workspace CI #54](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496481328): **PASS** — Node syntax and API tests.
-- [Local Brain Starter CI #1060](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722): **PASS — 531 Python tests**; native C sanitizer and browser syntax jobs passed.
-- [Independent Code Review Gate #358](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596): **PASS in solo-owner mode**; not an independent human review.
-- [Owner-gated Green Merger Scenario #198](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677): **SKIPPED**; no merge was performed.
+- [D1 Readiness CI #12](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762): **PASS**.
+- [Security Automation Config Validation #25](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595): **PASS**.
+- [TRTT Racing OS-AI Workspace CI #57](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995887): **PASS** — Node syntax and API tests.
+- [Local Brain Starter CI #1063](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722): **PASS — 534 Python tests**; native C sanitizer and browser syntax jobs passed.
+- [Independent Code Review Gate #361](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596): **PASS in solo-owner mode**; not an independent human review.
+- [Owner-gated Green Merger Scenario #201](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677): **SKIPPED**; no merge was performed.
 
 ### 10.3 Current decision
 
-PR #586 is ready for Owner review. Do not treat this as production readiness or security certification. Runtime remains disabled; no deployment, publication, payments, Telegram, production telemetry, backup service or paid dependency is enabled. Merge remains the Owner's decision.
+PR #586 was merged by Owner account `TRTT-VOYAGE` at 2026-12-15 08:25:05 UTC. The merge commit is now the `main` SHA, and key files were read back from `main`. Post-merge Local Brain CI (534 Python tests) and Racing Workspace CI passed. Do not treat this as production readiness or security certification. Runtime remains disabled; no deployment, publication, payments, Telegram, production telemetry, backup service or paid dependency is enabled.
 
-**Target `main`: unchanged. Merge / release / deployment: WAITING FOR OWNER.**
+**Merge: OWNER-COMPLETED. Release / deployment / pilot: NOT AUTHORIZED.**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
