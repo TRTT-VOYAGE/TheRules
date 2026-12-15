@@ -1,43 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920" role="img" aria-labelledby="title desc">
 <title id="title">TRTT Voyage Public Main Menu</title>
-<desc id="desc">Public navigation for Home, six public hubs, Owner count: 104 (Unverified), Blog and Vercel. Only public destinations are linked; no private repository information is shown.</desc>
+<desc id="desc">Clickable public navigation for Home, six public hubs, 89 verified public non-fork repositories, Blog, Vercel, Spider Web, GitOps workflow, Public Rules and the headless content pipeline. Private repository names, URLs and metadata are excluded.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#252B50"/></linearGradient>
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
   <style>
     .head{font:800 42px system-ui,sans-serif;fill:#fff;letter-spacing:2px}
     .sub{font:600 17px system-ui,sans-serif;fill:#D6A542;letter-spacing:3px}
-    .label{font:700 27px system-ui,sans-serif;fill:#fff}
+    .label{font:700 25px system-ui,sans-serif;fill:#fff}
     .hint{font:500 15px system-ui,sans-serif;fill:#C4C9DF}
-    .num{font:800 34px system-ui,sans-serif;fill:#FFD700}
     .node{fill:#191E3B;stroke:#596184;stroke-width:2}
-    .line{stroke:#B77991;stroke-width:3;opacity:.8;fill:none}
+    .link:hover .node{stroke:#FFD700;stroke-width:4}
+    .link:focus .node{stroke:#67E8F9;stroke-width:4}
   </style>
 </defs>
-<rect width="1440" height="760" rx="28" fill="url(#bg)"/>
-<circle cx="720" cy="370" r="290" fill="none" stroke="#343B60" stroke-width="2" stroke-dasharray="7 14"/>
-<circle cx="720" cy="370" r="210" fill="none" stroke="#343B60" stroke-width="2"/>
-<text x="720" y="92" text-anchor="middle" class="sub">TRTT VOYAGE · PUBLIC NAVIGATION</text>
-<text x="720" y="150" text-anchor="middle" class="head">👑 MAIN MENU</text>
-<text x="720" y="184" text-anchor="middle" class="hint">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
-<path class="line" d="M720 390 L720 260 M720 390 L370 260 M720 390 L1070 260 M720 390 L370 535 M720 390 L720 535 M720 390 L1070 535"/>
-<rect x="520" y="300" width="400" height="180" rx="24" fill="#191E3B" stroke="url(#gold)" stroke-width="4"/>
-<text x="720" y="365" text-anchor="middle" class="label">👑 TRTT VOYAGE</text>
-<text x="720" y="414" text-anchor="middle" class="num">PUBLIC MENU</text>
-<text x="720" y="448" text-anchor="middle" class="hint">Private data excluded</text>
-<rect x="130" y="205" width="480" height="112" rx="18" class="node"/>
-<text x="370" y="252" text-anchor="middle" class="label">🏠 Home</text>
-<text x="370" y="284" text-anchor="middle" class="hint">trttvoyage.com</text>
-<rect x="830" y="205" width="480" height="112" rx="18" class="node"/>
-<text x="1070" y="252" text-anchor="middle" class="label">🕷️ 6 Hubs</text>
-<text x="1070" y="284" text-anchor="middle" class="hint">Public hub links only</text>
-<rect x="130" y="480" width="480" height="112" rx="18" class="node"/>
-<text x="370" y="527" text-anchor="middle" class="label">📁 Owner count: 104 (Unverified)</text>
-<text x="370" y="559" text-anchor="middle" class="hint">Public links only</text>
-<rect x="830" y="480" width="480" height="112" rx="18" class="node"/>
-<text x="1070" y="527" text-anchor="middle" class="label">📝 Blog</text>
-<text x="1070" y="559" text-anchor="middle" class="hint">trttvoyage.com</text>
-<rect x="520" y="620" width="400" height="92" rx="18" class="node"/>
-<text x="720" y="675" text-anchor="middle" class="label">🌐 Vercel</text>
-<text x="720" y="738" text-anchor="middle" class="hint">PUBLIC LINKS ONLY · NO PRIVATE NAMES · NO PRIVATE CODE</text>
+<rect width="1440" height="920" rx="28" fill="url(#bg)"/>
+<circle cx="720" cy="450" r="380" fill="none" stroke="#343B60" stroke-width="2" stroke-dasharray="7 14"/>
+<text x="720" y="76" text-anchor="middle" class="sub">TRTT VOYAGE · PUBLIC NAVIGATION</text>
+<text x="720" y="132" text-anchor="middle" class="head">👑 MAIN MENU</text>
+<text x="720" y="166" text-anchor="middle" class="hint">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
+<g stroke="#B77991" stroke-width="2" opacity=".65" fill="none">
+ <path d="M720 450 L260 280 M720 450 L720 280 M720 450 L1180 280 M720 450 L260 470 M720 450 L720 470 M720 450 L1180 470 M720 450 L260 660 M720 450 L720 660 M720 450 L1180 660"/>
+</g>
+<rect x="520" y="365" width="400" height="170" rx="24" fill="#191E3B" stroke="url(#gold)" stroke-width="4"/>
+<text x="720" y="422" text-anchor="middle" class="label">👑 TRTT VOYAGE</text>
+<text x="720" y="468" text-anchor="middle" font-size="38" font-weight="800" fill="#FFD700">89 PUBLIC REPOS</text>
+<text x="720" y="505" text-anchor="middle" class="hint">Verified public · non-fork snapshot</text>
+<a class="link" href="https://trttvoyage.com" target="_blank" rel="noopener noreferrer" aria-label="Open TRTT Voyage home"><title>Home — TRTT Voyage</title><rect x="70" y="220" width="380" height="120" rx="18" class="node"/><text x="260" y="270" text-anchor="middle" class="label">🏠 Home</text><text x="260" y="305" text-anchor="middle" class="hint">TRTT Voyage website</text></a>
+<a class="link" href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/T-1-PUBLIC-SIDE-MENU.md" target="_blank" rel="noopener noreferrer" aria-label="Open six public hubs and full side menu"><title>Six Hubs — full public side menu</title><rect x="530" y="220" width="380" height="120" rx="18" class="node"/><text x="720" y="270" text-anchor="middle" class="label">🕷️ Six Hubs</text><text x="720" y="305" text-anchor="middle" class="hint">Factory · CRM · Publishing · Theme · Spider · Rules</text></a>
+<a class="link" href="https://github.com/TRTT-VOYAGE?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="Browse verified public repositories"><title>Public repositories</title><rect x="990" y="220" width="380" height="120" rx="18" class="node"/><text x="1180" y="270" text-anchor="middle" class="label">📁 89 Public Repos</text><text x="1180" y="305" text-anchor="middle" class="hint">Public directory only</text></a>
+<a class="link" href="https://trttvoyage.com" target="_blank" rel="noopener noreferrer" aria-label="Open TRTT Voyage Blog entry"><title>Blog — TRTT Voyage site entry</title><rect x="70" y="410" width="380" height="120" rx="18" class="node"/><text x="260" y="460" text-anchor="middle" class="label">📝 Blog</text><text x="260" y="495" text-anchor="middle" class="hint">TRTT Voyage site entry</text></a>
+<a class="link" href="https://vercel.com/dashboard" target="_blank" rel="noopener noreferrer" aria-label="Open Vercel dashboard"><title>Vercel dashboard</title><rect x="990" y="410" width="380" height="120" rx="18" class="node"/><text x="1180" y="460" text-anchor="middle" class="label">🌐 Vercel</text><text x="1180" y="495" text-anchor="middle" class="hint">Provider dashboard · login may be required</text></a>
+<a class="link" href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/assets/brand/t1-public-spider-web.svg" target="_blank" rel="noopener noreferrer" aria-label="Open public Spider Web map"><title>Public Spider Web</title><rect x="70" y="600" width="380" height="120" rx="18" class="node"/><text x="260" y="650" text-anchor="middle" class="label">🕸️ Spider Web</text><text x="260" y="685" text-anchor="middle" class="hint">89 public repository nodes</text></a>
+<a class="link" href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/assets/brand/t1-gitops-workflow.svg" target="_blank" rel="noopener noreferrer" aria-label="Open GitOps workflow"><title>GitOps workflow</title><rect x="530" y="600" width="380" height="120" rx="18" class="node"/><text x="720" y="650" text-anchor="middle" class="label">⚙️ GitOps Workflow</text><text x="720" y="685" text-anchor="middle" class="hint">Inspect → Test → PR → Owner merge</text></a>
+<a class="link" href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/T-1-PUBLIC-RULES.md" target="_blank" rel="noopener noreferrer" aria-label="Open public rules"><title>Public Rules</title><rect x="990" y="600" width="380" height="120" rx="18" class="node"/><text x="1180" y="650" text-anchor="middle" class="label">📜 Public Rules</text><text x="1180" y="685" text-anchor="middle" class="hint">Human authority · evidence · privacy</text></a>
+<a class="link" href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/assets/brand/t1-headless-content-pipeline.svg" target="_blank" rel="noopener noreferrer" aria-label="Open headless content pipeline"><title>Headless Content Pipeline</title><rect x="530" y="760" width="380" height="105" rx="18" class="node"/><text x="720" y="804" text-anchor="middle" class="label">📰 Content Pipeline</text><text x="720" y="836" text-anchor="middle" class="hint">Verify → Editorial review → Owner approval</text></a>
+<text x="720" y="895" text-anchor="middle" class="hint">PUBLIC LINKS ONLY · PRIVATE NAMES, URLS AND CODE EXCLUDED</text>
 </svg>
