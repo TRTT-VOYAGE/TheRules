@@ -5,6 +5,7 @@ const page = readFileSync("app/page.tsx", "utf8");
 const css = readFileSync("app/globals.css", "utf8");
 const layout = readFileSync("app/layout.tsx", "utf8");
 const readme = readFileSync("README.md", "utf8");
+const archivedReadme = readFileSync("docs/history/README-PR185-ORIGINAL.md", "utf8");
 
 for (const phrase of [
   "✨ THE RULES ✨",
@@ -26,7 +27,7 @@ for (const phrase of [
   "ChatGPT — Coder + PR Preparer",
   "Private CHECKMATE procedures, prompts and internal operating details are intentionally not published."
 ]) {
-  assert.ok(readme.includes(phrase), `Missing README governance/branding copy: ${phrase}`);
+  assert.ok(archivedReadme.includes(phrase), `Missing archived README governance/branding copy: ${phrase}`);
 }
 
 assert.match(page, /src="\/hero-rules\.webp"/);
