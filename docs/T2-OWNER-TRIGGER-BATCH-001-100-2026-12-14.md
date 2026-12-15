@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 > **OWNER CORRECTION — 2026-12-14:** This earlier 100-row WU register was created under a superseded hierarchy interpretation. The Owner has clarified that T-0 through T-100 are Child Triggers themselves. The WU-001 through WU-100 rows below are retained for audit/history only; they are NOT 100 separate Child Triggers, are NOT an Owner-batch multiplier, and must NOT be used in any one-million calculation. The one-million scale decision is deferred until after the initial 100 Child Triggers have been completed and reviewed.
 
 # T-2 — Owner Trigger Batch: Automated GitOps + Headless Content Pipeline
