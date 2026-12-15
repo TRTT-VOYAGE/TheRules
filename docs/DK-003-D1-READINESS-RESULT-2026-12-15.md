@@ -1,6 +1,6 @@
 # DK-003 — D1 Readiness Probe Result
 
-**Status:** REMEDIATION PR #586 READY FOR OWNER REVIEW · PILOT/PRODUCTION REMAIN STOPPED
+**Status:** PR #586 MERGED BY OWNER · POST-MERGE VERIFICATION PASS · PILOT/PRODUCTION REMAIN STOPPED
 **Observation date:** 2026-12-15
 **Observed at (UTC):** 2026-12-15 (exact observation time not captured; no timestamp inferred)
 **Governance repository:** `TRTT-VOYAGE/TheRules`
@@ -15,7 +15,7 @@
 
 The D1 repository inspection found a meaningful governance and architecture foundation, but it does **not** establish implementation or production readiness.
 
-**Decision: CONDITIONAL / STOP before implementation or runtime activation.**
+**Decision: remediation merged by Owner; remain CONDITIONAL / STOP before synthetic pilot or runtime activation.**
 
 The target has:
 - a repository registry and engine map;
@@ -268,8 +268,9 @@ The original D1 inspection above was read-only at commit `20248539771c315edd163d
 
 - Branch: `fix/dk003-d1-consolidated-remediation-2026-12-15`
 - Head: `f131781544497f43ef1f5117b01a24c9a367d0be`
-- PR state: **OPEN · READY FOR OWNER REVIEW · MERGEABLE · NOT MERGED**
-- Target `main`: unchanged.
+- PR state: **MERGED BY OWNER ACCOUNT `TRTT-VOYAGE` at 2026-12-15 08:25:05 UTC**.
+- Merge commit: `71fcc9ecf120863397bc0555bd75eb7f604868ee`; current `main` SHA.
+- Post-merge read-back: **PASS**; key governance, registry, contract, validator, lockfile and operations files confirmed on `main`.
 
 ### 10.1 Remediation outcomes
 
@@ -285,12 +286,12 @@ The original D1 inspection above was read-only at commit `20248539771c315edd163d
 
 ### 10.2 Workflow evidence
 
-- [D1 Readiness CI #12](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762): **PASS**.
-- [Security Automation Config Validation #25](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595): **PASS**.
+- [D1 Readiness CI #12](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995925): **PASS**.
+- [Security Automation Config Validation #25](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496996002): **PASS**.
 - [TRTT Racing OS-AI Workspace CI #57](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995887): **PASS** — Node syntax and API tests.
-- [Local Brain Starter CI #1063](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722): **PASS — 534 Python tests**; native C sanitizer and browser syntax jobs passed.
-- [Independent Code Review Gate #361](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596): **PASS in solo-owner mode**; not an independent human review.
-- [Owner-gated Green Merger Scenario #201](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677): **SKIPPED**; no merge was performed.
+- [Local Brain Starter CI #1063](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995923): **PASS — 534 Python tests**; native C sanitizer and browser syntax jobs passed.
+- [Independent Code Review Gate #361](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995928): **PASS in solo-owner mode**; not an independent human review.
+- [Owner-gated Green Merger Scenario #201](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496995940): **PASS**; it retained Owner review, and Owner merged the PR separately afterward.
 
 ### 10.3 Current decision
 
