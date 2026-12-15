@@ -36,7 +36,7 @@ Vercel is a provider dashboard link. It does not claim a deployment is live.
 
 **Snapshot:** 2026-12-15
 **GitHub search:** `user:TRTT-VOYAGE fork:false is:public`
-**Included:** verified public, non-fork repositories.
+**Included:** 89 verified public, non-fork repositories.
 **Excluded:** private records and forked repositories.
 
 The historic portfolio label “104 Repos” is not a current public-only count. This menu reports the verified public non-fork result set only.
