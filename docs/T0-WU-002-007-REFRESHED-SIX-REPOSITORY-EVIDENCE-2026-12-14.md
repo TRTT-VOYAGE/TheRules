@@ -1,6 +1,6 @@
 # T-0/WU-002–WU-007 — Six-Repository Evidence Snapshot
 
-**Observed:** 2026-12-15 · GitHub API/read-back snapshot
+**Observed:** 2026-12-15T12:42:48.753Z · GitHub API/read-back snapshot
 **Scope:** six mandatory public repositories; metadata, main SHA, open PR/issue search, README/AGENTS, root structure and workflow inventory.
 **Authority:** TheRules-only write boundary for this batch. The other five repositories remain read-only.
 **Master PR:** [TheRules #185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
@@ -8,22 +8,29 @@
 ## 1. Live repository baseline
 
 | Repository | Visibility | Default branch | Main SHA | Open PRs returned | Open issues returned | Commit status |
-|---|---|---|---|---:|---:|---|
-| Publishing Website | public | main | `399bd7266ffa6d664a226657711e42591928fc38` | 0 | 0 | **FAIL** — Vercel |
-| ABU-TAHER | public | main | `9f49b8ee213939e8be57784119f8dcac055d9852` | 0 | 0 | **NOT VERIFIED** — no status contexts |
-| ClientFlow | public | main | `9a46267ea625b9e5bfd3f582f69bfac81c1967ba` | 0 | 0 | **NOT VERIFIED** — no status contexts |
-| TheRules | public | main | `c618257bd36586fd3ec262858f301c43492142f2` | 1 — [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185) | 0 | **NOT VERIFIED** — no main status contexts; PR check tracked separately |
-| DR-DK AI-OS | public | main | `e150ea402bce5acf545eee35a6e93b4dee76ca2b` | 0 | 10 returned | **NOT VERIFIED** — no status contexts |
-| Spider Web | public | main | `943a5e08a8334c2e88ebcb001b4dd71a3ea8c06a` | 1 — [#20](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/pull/20) | 0 | **NOT VERIFIED** — no status contexts |
+|---|---|---|---|---|---:|---|
+| Publishing Website | public, non-archived | main | `7483f4907d9bcfabd0ad09eb037b1ce3af9cfe1b` | 1 — [#228](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/pull/228) | 0 | **FAIL** — Vercel |
+| ABU-TAHER | public, non-archived | main | `9f49b8ee213939e8be57784119f8dcac055d9852` | 2 — [#43](https://github.com/TRTT-VOYAGE/ABU-TAHER/pull/43), [#42](https://github.com/TRTT-VOYAGE/ABU-TAHER/pull/42) | 0 | **NOT VERIFIED** — no status contexts |
+| ClientFlow | public, non-archived | main | `9a46267ea625b9e5bfd3f582f69bfac81c1967ba` | 0 | 0 | **NOT VERIFIED** — no status contexts |
+| TheRules | public, non-archived | main | `c618257bd36586eeed281c4595ecff2558e4bf59` | 4 — [#189](https://github.com/TRTT-VOYAGE/TheRules/pull/189), [#188](https://github.com/TRTT-VOYAGE/TheRules/pull/188), [#187](https://github.com/TRTT-VOYAGE/TheRules/pull/187), [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185) | 0 | **NOT VERIFIED** — no main status contexts; PR checks tracked separately |
+| DR-DK AI-OS | public, non-archived | main | `e150ea402bce5acf545eee35a6e93b4dee76ca2b` | 0 | 10 returned | **NOT VERIFIED** — no status contexts |
+| Spider Web | public, non-archived | main | `943a5e08a8334c2e88ebcb001b4dd71a3ea8c06a` | 1 — [#20](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/pull/20) | 0 | **NOT VERIFIED** — no status contexts |
 
-All six metadata records report `archived=false`. Open-issue figures are the results returned by the connected GitHub search at this observation, not a claim of exhaustive issue-history triage. No PR or issue was modified.
+All six repository metadata responses reported `private=false`, `visibility=public`, and `archived=false`. Open issue results are the API responses at this observation, not an exhaustive issue-history audit. No PR or issue was modified.
 
 ## 2. Status and PR evidence
 
-- Publishing Website main SHA: one commit status context, `Vercel=failure`. [Deployment record](https://vercel.com/trtt6/trttvoyage/G5KgZw89sXYXxMo9kgwkrmy8W7Zu). Cause not diagnosed; no deployment action taken.
-- ABU-TAHER, ClientFlow, TheRules, AI-OS and Spider Web main SHAs each returned `total_count=0` and an empty commit-status array. **NOT VERIFIED**, not PASS.
-- TheRules PR #185: OPEN, UNMERGED, mergeable=true at read-back; 124 changed files, 11,064 additions, 9 deletions. Its Repository Quality workflow run for head `a286c35e57fc814a8c455ffddbb6a7b514cfad24` completed SUCCESS. This does not verify every changed file, visual rendering, or live integration.
-- Spider Web PR #20 remains an open separate repository PR. It is not part of TheRules #185 and was not changed.
+- **Publishing Website** main SHA `7483f4907d9bcfabd0ad09eb037b1ce3af9cfe1b`: commit status endpoint returned one context, `Vercel=failure`. The separate check-runs endpoint returned six completed successful checks (`deploy`, Python analysis, JavaScript/TypeScript analysis, policy baseline, build, Actions analysis). These are different GitHub status surfaces; the Vercel failure remains **FAIL**. Cause not diagnosed; no deployment action taken.
+- **ABU-TAHER** main SHA `9f49b8ee213939e8be57784119f8dcac055d9852`: zero commit-status contexts (**NOT VERIFIED**); five separate check runs completed successfully (build status report, deploy, build, policy baseline, MkDocs handbook).
+- **ClientFlow** main SHA `9a46267ea625b9e5bfd3f582f69bfac81c1967ba`: zero commit-status contexts (**NOT VERIFIED**); three separate check runs completed successfully (deploy, build status report, build).
+- **TheRules** main SHA `c618257bd36586eeed281c4595ecff2558e4bf59`: zero commit-status contexts (**NOT VERIFIED**); five separate check runs completed successfully (build status report, deploy, build, Required policy files and patch whitespace, policy baseline).
+- **DR-DK AI-OS** main SHA `e150ea402bce5acf545eee35a6e93b4dee76ca2b`: zero commit-status contexts (**NOT VERIFIED**); four separate check runs completed successfully (deploy, build status report, build, check).
+- **Spider Web** main SHA `943a5e08a8334c2e88ebcb001b4dd71a3ea8c06a`: zero commit-status contexts (**NOT VERIFIED**); three separate check runs completed successfully (build status report, deploy, build).
+- **TheRules PR #185** remains OPEN, UNMERGED, and mergeable. Current head: `99a36301766ff0ba83d66b0728a5dfc897707dcf`. Repository Quality run [#49541941262](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/49541941262) completed SUCCESS: governance/portal/Python test suites, root npm dependency audit and PR patch whitespace check passed; the pushed-patch whitespace step was skipped. PR-preview workflow success is not post-merge acceptance or release PASS.
+- **Historical T-0–T-3 PRs #181–#184** were re-fetched: all four are CLOSED and MERGED, with merge commits matching the historical ledger. They remain historical blueprint artifacts; their merges do not prove child work completion or 1M-scale execution.
+- **Spider Web PR #20** remains a separate open PR in its own repository. It is not part of TheRules #185 and was not changed.
+
+Zero commit-status contexts are **NOT VERIFIED**, not PASS. Separate successful check runs are reported as such and do not replace missing commit-status contexts or runtime acceptance.
 
 ## 3. Responsibility and navigation map
 
@@ -65,12 +72,13 @@ All six metadata records report `archived=false`. Open-issue figures are the res
 
 ## 7. Work-unit reconciliation
 
-- **WU-002:** refreshed six-repository identity, visibility, default branch, archive state and permission boundary — recorded above.
-- **WU-003:** refreshed six exact main SHAs — recorded above.
-- **WU-004:** refreshed open PR search — TheRules #185 and Spider Web #20 returned.
+- **WU-001:** re-fetched historical TheRules PRs #181–#184; all are CLOSED/MERGED and their merge SHAs match the recorded history.
+- **WU-002:** refreshed six-repository identity, visibility, default branch, archive state and permission boundary — current API responses recorded above.
+- **WU-003:** refreshed six exact default-branch SHAs — recorded above.
+- **WU-004:** refreshed open PR search — Publishing Website #228; ABU-TAHER #43 and #42; TheRules #189, #188, #187 and #185; Spider Web #20; none returned for ClientFlow or AI-OS.
 - **WU-005:** refreshed open issue search — ten AI-OS issues returned; no issues modified.
-- **WU-006:** refreshed commit statuses — Publishing Website Vercel failure; five empty status arrays remain NOT VERIFIED.
-- **WU-007:** README/AGENTS and role reconciliation — AI-OS 100K/1M conflict, Spider Web 13-repo wording and ABU-TAHER identity wording flagged.
+- **WU-006:** refreshed commit status contexts and separately captured check runs — Publishing Website Vercel failure; five repositories have empty commit-status arrays and remain NOT VERIFIED. Successful check-runs are listed separately.
+- **WU-007:** README/AGENTS role reconciliation remains the previously recorded static inspection; this refresh does not claim a new full README/AGENTS or source audit.
 
 ## 8. Limits and next gates
 
