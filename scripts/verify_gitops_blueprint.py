@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Static contract checks for the GitOps and headless-pipeline blueprints.
 
-This checks documentation and diagram consistency only; it does not execute
+This checks Markdown documentation consistency only; it does not execute
 repository automation, migrate code, publish content, or certify runtime state.
 """
 from pathlib import Path
@@ -56,7 +56,7 @@ CONTRACTS = {
         "PUBLISH",
         "VERIFY URL",
     ),
-    "assets/brand/1m-spider-web-menu-architecture.svg": (
+    "docs/104-REPOSITORY-SIX-HUB-GITOPS-BLUEPRINT.md": (
         "SIX CORE HUBS",
         "AUTOMATED GITOPS",
         "HEADLESS AI-POWERED CONTENT PIPELINE",
@@ -89,7 +89,7 @@ def main() -> int:
         return 1
 
     print(f"GitOps blueprint contract: PASS ({len(CONTRACTS)} files, required gates present)")
-    print("Scope: static documentation/SVG consistency only; runtime automation NOT TESTED.")
+    print("Scope: static Markdown documentation consistency only; runtime automation NOT TESTED.")
     return 0
 
 
