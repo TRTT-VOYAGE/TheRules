@@ -1060,12 +1060,15 @@ T-30 reconciles canonical Archive entries #122–#127 against live GitHub reposi
 ## 74. Owner Builder presence, public portfolio presentation and PR batching
 
 - [104-Public Repository Owner Presence & Website Rollout Plan](104-PUBLIC-PRESENCE-AND-README-ROLLOUT-PLAN-2026-12-15.md)
+- [104-Repository Website Owner Presence & Contact Display Standard](104-REPOSITORY-WEBSITE-OWNER-PRESENCE-STANDARD.md)
 - [Merged Owner Builder Presence & Ethical Monetization Standard](OWNER-BUILDER-PUBLIC-PRESENCE-AND-ETHICAL-MONETIZATION-STANDARD-2026-12-15.md)
 - [English Technical Source & Multilingual Public Policy](INTERNATIONAL-ENGLISH-ONLY-STANDARD.md)
 
 ### Presentation decision
 - Default GitHub README placement: compact Owner/project footer at the bottom, after technical content.
-- Existing Owner-controlled websites: a small Builder identity link in About/navigation where suitable and a consistent footer. Do not create a Pages site merely to inflate a portfolio count.
+- Existing Owner-controlled websites: follow the detailed website display standard for a subtle About/secondary-navigation identity link, optional accessible banner, consistent footer, canonical Owner Info/Contact links, language states, mobile behavior and acceptance evidence. Do not create a Pages site merely to inflate a portfolio count.
+- Contact controls must be real semantic links to verified destinations. The canonical Owner profile is the central contact hub; do not duplicate phone or mobile-wallet identifiers across sites.
+- TheRules defines the shared standard only. Every eligible repository/site requires its own inspection, source change, feature branch, PR, Owner review/merge and (only when separately authorized) deployment/live verification.
 - Canonical contact destination: the Owner-controlled ABU-TAHER profile. Repository footers link to it; phone and mobile-wallet identifiers are not duplicated across repositories.
 - Public-facing language baseline: English, Bangla and Italian. Technical governance/source-of-truth remains English.
 - Only repositories verified public at rollout time are eligible. The 104-repository figure is a dated inventory snapshot, not 104 public sites. Private repositories are excluded completely.
