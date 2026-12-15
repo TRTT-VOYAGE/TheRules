@@ -17,6 +17,18 @@ def canonical_path(path):
         return False
     return all(part not in ("", ".", "..") for part in path.split("/"))
 
+def canonical_repository(repository):
+    if (not isinstance(repository, str) or repository != repository.strip()
+            or repository.count("/") != 1 or "\\" in repository
+            or any(char.isspace() for char in repository)):
+        return None
+    owner, name = repository.split("/")
+    if (not re.fullmatch(r"[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?", owner)
+            or not re.fullmatch(r"[A-Za-z0-9._-]+", name)
+            or name in {".", ".."}):
+        return None
+    return owner.casefold() + "/" + name.casefold()
+
 def dependency_graph_valid(graph):
     for node, deps in graph.items():
         if node in deps or len(deps) != len(set(deps)) or any(x not in graph for x in deps):
@@ -93,8 +105,12 @@ def projection(rows):
     return out
 
 def queue_admit(task, allowed_repositories):
-    return (task.get("owner") == "TRTT-VOYAGE" and
-            task.get("repository") in allowed_repositories and canonical_path(task.get("path", "")))
+    repository = canonical_repository(task.get("repository"))
+    allowed = {canonical_repository(value) for value in allowed_repositories}
+    owner = task.get("owner")
+    return (isinstance(owner, str) and owner.casefold() == "trtt-voyage" and
+            repository is not None and repository in allowed and
+            canonical_path(task.get("path", "")))
 
 def queue_order(tasks):
     return sorted(tasks, key=lambda x: (-x["priority"], x["created_at"], x["task_id"]))
@@ -137,7 +153,21 @@ def allocate_concurrently(count):
 class PrerequisiteTests(unittest.TestCase):
     def test_wu027_canonical_path(self):
         self.assertTrue(canonical_path("docs/policy.md"))
-        for bad in ("../x", "/x", "a//b", "a/./b", "a\\b"): self.assertFalse(canonical_path(bad))
+        for bad in ("../x", "/x", "a//b", "a/./b", "a\\\\b"):
+            self.assertFalse(canonical_path(bad))
+        self.assertEqual(canonical_repository("TRTT-VOYAGE/TheRules"),
+                         "trtt-voyage/therules")
+        self.assertEqual(canonical_repository("trtt-voyage/therules"),
+                         "trtt-voyage/therules")
+        for bad in ("TRTT-VOYAGE", "/TheRules", "TRTT-VOYAGE/",
+                    "TRTT-VOYAGE//TheRules", "TRTT VOYAGE/TheRules",
+                    "TRTT-VOYAGE\\\\TheRules", "../TheRules"):
+            self.assertIsNone(canonical_repository(bad))
+        allowed = {"TRTT-VOYAGE/TheRules"}
+        task = {"owner": "trtt-voyage", "repository": "trtt-voyage/therules",
+                "path": "Docs/Policy.md"}
+        self.assertTrue(queue_admit(task, allowed))
+        self.assertFalse(queue_admit({**task, "repository": "TRTT-VOYAGE/Other"}, allowed))
 
     def test_wu028_dependency_graph(self):
         self.assertTrue(dependency_graph_valid({"a": [], "b": ["a"]}))
