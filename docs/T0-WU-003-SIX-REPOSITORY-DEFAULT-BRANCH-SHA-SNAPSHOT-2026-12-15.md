@@ -1,10 +1,10 @@
 # T-0/WU-003 — Six-Repository Default-Branch SHA Snapshot
 
-**Observed at (UTC):** 2026-12-15T16:49:02Z  
-**Owner Trigger:** `T-0`  
-**Child Work Unit:** `T-0/WU-003`  
-**Scope:** Read-only verification of the six mandatory public repositories' default-branch identities and current commit heads.  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
+**Observed at (UTC):** 2026-12-15T16:49:02Z
+**Owner Trigger:** `T-0`
+**Child Work Unit:** `T-0/WU-003`
+**Scope:** Read-only verification of the six mandatory public repositories' default-branch identities and current commit heads.
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Prepared from:** GitHub repository metadata and default-branch commit API responses.
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
