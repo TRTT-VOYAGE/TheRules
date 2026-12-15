@@ -19,6 +19,26 @@
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
+## 👑 MAIN MENU
+
+<div align="center">
+
+<img src="assets/brand/t0-public-main-menu.svg" alt="TRTT Voyage public main menu: Home, six public hubs, 104 repository count, Blog and Vercel; public links only" width="100%">
+
+</div>
+
+| MAIN MENU | Public destination |
+|---|---|
+| 🏠 Home | [TRTT Voyage](https://trttvoyage.com) |
+| 🕷️ 6 Hubs | [Six public hubs](docs/T-0-MAIN-MENU.md#six-public-hubs) |
+| 📁 104 Repos | [Public repositories](https://github.com/TRTT-VOYAGE?tab=repositories) |
+| 📝 Blog | [TRTT Voyage Blog](https://trttvoyage.com) |
+| 🌐 Vercel | [Vercel](https://vercel.com) |
+
+**Public menu only. Private repository data excluded.**
+
+[Open the Main Menu blueprint](docs/T-0-MAIN-MENU.md)
+
 ## Core Operating Mantra
 
 <div align="center">
