@@ -321,33 +321,43 @@
   ],
   "workflow_evidence": {
     "d1_readiness_ci": {
-      "run_id": 49495332762,
+      "run_id": 49496078380,
       "conclusion": "success",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762"
+      "checks": [
+        "git diff --check",
+        "JSON syntax",
+        "registry validator",
+        "reliability contract validator",
+        "6 reliability tests",
+        "7 registry tests",
+        "worker tests"
+      ],
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078380"
     },
     "security_automation_config": {
-      "run_id": 49495332595,
+      "run_id": 49496078193,
       "conclusion": "success",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595"
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078193"
     },
     "local_brain_starter_ci": {
-      "run_id": 49495332722,
+      "run_id": 49496078345,
       "conclusion": "success",
       "python_tests": 531,
       "native_c_sanitizer_tests": "success",
       "browser_syntax": "success",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722"
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078345"
     },
     "independent_code_review_gate": {
-      "run_id": 49495332596,
+      "run_id": 49496078214,
       "conclusion": "success",
       "mode": "solo_owner_mode_not_independent_human_review",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596"
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078214"
     },
     "owner_gated_green_merger_scenario": {
-      "run_id": 49495332677,
-      "conclusion": "skipped",
-      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677"
+      "run_id": 49496078200,
+      "conclusion": "success",
+      "note": "Gate passed while explicitly retaining Owner review; no merge was performed.",
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078200"
     }
   },
   "not_tested_or_not_verified": [
@@ -384,11 +394,11 @@
     "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49178632247",
     "https://github.com/TRTT-VOYAGE/TheRules/blob/trigger/t0-master-consolidation-2026-12-14/docs/DK-003-D1-READINESS-RESULT-2026-12-15.md",
     "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/586",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332762",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332595",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332722",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332596",
-    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49495332677"
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078380",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078193",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078345",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078214",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49496078200"
   ],
   "target_repository_change_scope": "feature_branch_and_open_pr_only; default_branch_unchanged",
   "remediation_pr": {
@@ -399,7 +409,7 @@
     "mergeable": true,
     "merged": false,
     "branch": "fix/dk003-d1-consolidated-remediation-2026-12-15",
-    "head_sha": "f131781544497f43ef1f5117b01a24c9a367d0be",
+    "head_sha": "dd893cd07e975bb1272e4b81c64c859c2c6730d3",
     "base_sha": "20248539771c315edd163df1bac7a6688508f8fd"
   }
 }
