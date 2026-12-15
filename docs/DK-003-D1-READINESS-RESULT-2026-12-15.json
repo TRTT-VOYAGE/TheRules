@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.0.0",
+  "probe_id": "DK-003-D1",
+  "status": "CONDITIONAL_STOP_BEFORE_IMPLEMENTATION",
+  "observation_date": "2026-12-15",
+  "exact_observation_time_utc": null,
+  "observation_time_note": "Exact time was not captured; no timestamp inferred.",
+  "governance_repository": "TRTT-VOYAGE/TheRules",
+  "target_repository": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
+  "target_visibility": "public",
+  "target_default_branch": "main",
+  "inspected_commit_sha": "20248539771c315edd163df1bac7a6688508f8fd",
+  "inspection_mode": "read_only_github_metadata_and_source_inspection",
+  "target_repository_modified": false,
+  "dimensions": [
+    {
+      "id": "D1-01",
+      "name": "repository_identity",
+      "status": "PASS",
+      "evidence": [
+        "GitHub repository metadata",
+        "inspected commit SHA"
+      ]
+    },
+    {
+      "id": "D1-02",
+      "name": "governance_alignment",
+      "status": "PASS",
+      "evidence": [
+        "README.md",
+        "AGENTS.md",
+        "selected governance files"
+      ]
+    },
+    {
+      "id": "D1-03",
+      "name": "architecture_inventory",
+      "status": "PARTIAL",
+      "evidence": [
+        "README.md",
+        "engine map",
+        "connection matrix",
+        "selected source files"
+      ],
+      "limitations": [
+        "bounded selected-path inspection",
+        "end-to-end execution trace not established"
+      ]
+    },
+    {
+      "id": "D1-04",
+      "name": "registry_readiness",
+      "status": "PARTIAL",
+      "evidence": [
+        "governance/registry/repositories.json",
+        "governance/registry/engine-map.json",
+        "operations/scripts/validate_engine_registry.py"
+      ],
+      "limitations": [
+        "fresh inventory reconciliation not run",
+        "validator not executed"
+      ]
+    },
+    {
+      "id": "D1-05",
+      "name": "execution_readiness",
+      "status": "PARTIAL",
+      "evidence": [
+        "operations/scripts/os_ai_worker.py"
+      ],
+      "limitations": [
+        "single allowlisted health-report command",
+        "full retry/idempotency/recovery not verified"
+      ]
+    },
+    {
+      "id": "D1-06",
+      "name": "integration_readiness",
+      "status": "PARTIAL",
+      "evidence": [
+        "governance/contracts/engine-integration.schema.json",
+        "governance/docs/ENGINE-CONNECTION-MATRIX.md"
+      ],
+      "limitations": [
+        "external integrations not verified as operational"
+      ]
+    },
+    {
+      "id": "D1-07",
+      "name": "security_and_privacy",
+      "status": "PARTIAL",
+      "evidence": [
+        "governance/repository-docs/SECURITY.md",
+        ".github/workflows/security-automation-config-validation.yml",
+        ".github/dependabot.yml"
+      ],
+      "limitations": [
+        "two static path mismatches",
+        "no comprehensive security scan run"
+      ]
+    },
+    {
+      "id": "D1-08",
+      "name": "testability_and_reliability",
+      "status": "NOT TESTED",
+      "evidence": [
+        "operations/tests/test_os_ai_worker.py"
+      ],
+      "limitations": [
+        "test source inspected; test suite not executed"
+      ]
+    },
+    {
+      "id": "D1-09",
+      "name": "operations_and_observability",
+      "status": "NOT VERIFIED",
+      "evidence": [
+        "worker source"
+      ],
+      "limitations": [
+        "production telemetry, backup/restore and alerting not verified"
+      ]
+    },
+    {
+      "id": "D1-10",
+      "name": "cost_and_external_dependencies",
+      "status": "NOT VERIFIED",
+      "evidence": [],
+      "limitations": [
+        "complete dependency and cost review not performed"
+      ]
+    },
+    {
+      "id": "D1-11",
+      "name": "documentation_and_onboarding",
+      "status": "PARTIAL",
+      "evidence": [
+        "README.md",
+        "AGENTS.md",
+        "connection matrix",
+        "security handbook"
+      ],
+      "limitations": [
+        "end-to-end setup and test instructions not validated"
+      ]
+    },
+    {
+      "id": "D1-12",
+      "name": "release_gate",
+      "status": "BLOCKED",
+      "evidence": [],
+      "limitations": [
+        "no synthetic pilot evidence",
+        "no separate target write authorization"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-01",
+      "status": "FAIL",
+      "priority": "P0",
+      "summary": "Security workflow expects root SECURITY.md while inspected policy is governance/repository-docs/SECURITY.md."
+    },
+    {
+      "id": "F-02",
+      "status": "FAIL",
+      "priority": "P0",
+      "summary": "Security workflow expects npm directory /products/trtt-world-racing while Dependabot config uses /apps/workspaces/games-simulation/trtt-world-racing."
+    },
+    {
+      "id": "F-03",
+      "status": "PASS_LIMITED",
+      "priority": "INFO",
+      "summary": "Auto-Pilot push workflow run 49178632247 succeeded, but its command step only runs echo; not an application test."
+    },
+    {
+      "id": "F-04",
+      "status": "NOT_VERIFIED",
+      "priority": "P1",
+      "summary": "Registry reconciliation snapshot is dated 2026-12-08; no fresh owner-scoped reconciliation was performed."
+    },
+    {
+      "id": "F-05",
+      "status": "PARTIAL",
+      "priority": "P1",
+      "summary": "Worker is a constrained health-report worker, not a general production executor."
+    },
+    {
+      "id": "F-06",
+      "status": "NOT_TESTED",
+      "priority": "P1",
+      "summary": "Worker unit-test source exists but tests were not run."
+    }
+  ],
+  "gates": [
+    {
+      "id": "G0",
+      "status": "PASS",
+      "reason": "Read-only scope respected."
+    },
+    {
+      "id": "G1",
+      "status": "PASS",
+      "reason": "Repository identity and inspected SHA confirmed."
+    },
+    {
+      "id": "G2",
+      "status": "PASS",
+      "reason": "Inspected governance boundary preserved."
+    },
+    {
+      "id": "G3",
+      "status": "PARTIAL_STOP",
+      "reason": "Critical architecture path is not fully traced."
+    },
+    {
+      "id": "G4",
+      "status": "PARTIAL_STOP",
+      "reason": "Registry exists; fresh reconciliation and executed validation evidence absent."
+    },
+    {
+      "id": "G5",
+      "status": "PARTIAL_STOP",
+      "reason": "Constrained worker exists; full execution lifecycle not verified."
+    },
+    {
+      "id": "G6",
+      "status": "PARTIAL_STOP",
+      "reason": "Two static security configuration mismatches."
+    },
+    {
+      "id": "G7",
+      "status": "NOT_TESTED_STOP",
+      "reason": "Required tests were not executed."
+    },
+    {
+      "id": "G8",
+      "status": "BLOCKED",
+      "reason": "No bounded synthetic pilot or separate target write authorization."
+    }
+  ],
+  "remediation": [
+    {
+      "id": "R-01",
+      "priority": "P0",
+      "status": "PLANNED_WAITING_FOR_OWNER_AUTHORIZATION",
+      "action": "Choose canonical security policy path and align workflow filters/assertion."
+    },
+    {
+      "id": "R-02",
+      "priority": "P0",
+      "status": "PLANNED_WAITING_FOR_OWNER_AUTHORIZATION",
+      "action": "Verify actual Racing manifest/lockfile path and align Dependabot/workflow."
+    },
+    {
+      "id": "R-03",
+      "priority": "P1",
+      "status": "PLANNED_WAITING_FOR_OWNER_AUTHORIZATION",
+      "action": "Refresh owner-scoped inventory and reconcile registry."
+    },
+    {
+      "id": "R-04",
+      "priority": "P1",
+      "status": "PLANNED_WAITING_FOR_OWNER_AUTHORIZATION",
+      "action": "Add meaningful PR CI for registry validation and Python tests."
+    },
+    {
+      "id": "R-05",
+      "priority": "P1",
+      "status": "PLANNED_WAITING_FOR_OWNER_AUTHORIZATION",
+      "action": "Verify branch protection and required review settings."
+    },
+    {
+      "id": "R-06",
+      "priority": "P1",
+      "status": "PLANNED_WAITING_FOR_OWNER_AUTHORIZATION",
+      "action": "Validate schema depth, fixtures and cross-file consistency."
+    },
+    {
+      "id": "R-07",
+      "priority": "P2",
+      "status": "PLANNED_WAITING_FOR_OWNER_AUTHORIZATION",
+      "action": "Specify and test lifecycle, ordering, idempotency, retries, pause/cancel and recovery."
+    },
+    {
+      "id": "R-08",
+      "priority": "P2",
+      "status": "PLANNED_WAITING_FOR_OWNER_AUTHORIZATION",
+      "action": "Establish observability, privacy-safe audit, backup/restore and cost evidence."
+    },
+    {
+      "id": "R-09",
+      "priority": "P2",
+      "status": "BLOCKED_PENDING_SEPARATE_PILOT_APPROVAL",
+      "action": "Run bounded synthetic pilot only after P0/P1 gates pass."
+    },
+    {
+      "id": "R-10",
+      "priority": "P3",
+      "status": "BLOCKED_PENDING_PER_REPOSITORY_AUTHORIZATION",
+      "action": "Add adapters only after stable contracts and per-repository authorization."
+    }
+  ],
+  "workflow_evidence": {
+    "run_id": 49178632247,
+    "event": "push",
+    "conclusion": "success",
+    "command_step": "echo DR-DK Auto-Pilot is Watching!",
+    "interpretation": "Workflow execution succeeded; application and security tests were not demonstrated."
+  },
+  "not_tested_or_not_verified": [
+    "Python unit tests",
+    "registry validator execution",
+    "full integration and end-to-end tests",
+    "concurrency, retry and recovery tests",
+    "dependency vulnerability and license scans",
+    "secret scanning and historical secret exposure",
+    "branch protection and ruleset enforcement",
+    "runtime inference and external APIs",
+    "Telegram, Blogger, payment, database/auth and deployment",
+    "backup/restore, monitoring and alerting",
+    "fresh repository inventory reconciliation",
+    "local git diff review and git diff --check"
+  ],
+  "owner_decisions_required": [
+    "Authorize one scoped remediation PR in DR-DK-SOVEREIGN-AI-OS for R-01 through R-08.",
+    "Confirm canonical security policy path and Racing package directory during implementation review.",
+    "Separately authorize any synthetic pilot.",
+    "Separately authorize production runtime, deployment or external publication if ever proposed."
+  ],
+  "disposition": {
+    "read_only_probe": "COMPLETED_BOUNDED_SOURCE_INSPECTION",
+    "human_report": "PUBLISHED_AND_READ_BACK",
+    "machine_report": "PENDING_READ_BACK",
+    "target_repository_changes": "NONE",
+    "target_write_authorization": "NOT_GRANTED",
+    "merge_release_deployment": "WAITING_FOR_OWNER"
+  },
+  "evidence_urls": [
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/commit/20248539771c315edd163df1bac7a6688508f8fd",
+    "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/actions/runs/49178632247",
+    "https://github.com/TRTT-VOYAGE/TheRules/blob/trigger/t0-master-consolidation-2026-12-14/docs/DK-003-D1-READINESS-RESULT-2026-12-15.md"
+  ]
+}
