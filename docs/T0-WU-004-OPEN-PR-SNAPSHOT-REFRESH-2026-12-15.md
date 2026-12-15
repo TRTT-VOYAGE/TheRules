@@ -1,10 +1,10 @@
 # T-0/WU-004 — Six-Repository Open Pull Request Snapshot
 
-**Observed:** 2026-12-15T20:07:37.986Z (UTC)  
-**Method:** GitHub REST repository metadata, default-branch commit, open-pull-request collection, and open-issue collection; each open issue collection was filtered to exclude pull requests.  
-**Scope:** the six mandatory public repositories only.  
-**Authority:** TheRules is the only repository authorized for writes in this batch; the other five remain read-only.  
-**Master PR:** [TheRules #185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
+**Observed:** 2026-12-15T20:07:37.986Z (UTC)
+**Method:** GitHub REST repository metadata, default-branch commit, open-pull-request collection, and open-issue collection; each open issue collection was filtered to exclude pull requests.
+**Scope:** the six mandatory public repositories only.
+**Authority:** TheRules is the only repository authorized for writes in this batch; the other five remain read-only.
+**Master PR:** [TheRules #185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **PR branch head at preparation:** `f2bc849c75e2c2ee67295308f4ea47996f45ea86`
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
