@@ -49,6 +49,8 @@ def validate_catalog(catalog: dict, repo_root: Path) -> list[str]:
     registry = model.get("registry_layout", {})
     if registry.get("shard_count", 0) * registry.get("max_records_per_shard", 0) != EXPECTED_CAPACITY:
         errors.append("registry shard capacity must reconcile to 1,000,000")
+    if registry.get("maximum_capacity") != EXPECTED_CAPACITY:
+        errors.append("registry maximum_capacity must remain 1,000,000")
     if registry.get("status") != "DESIGN_ONLY":
         errors.append("registry layout must remain DESIGN_ONLY")
 
