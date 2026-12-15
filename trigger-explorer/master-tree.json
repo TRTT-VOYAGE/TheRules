@@ -69,5 +69,274 @@
     "EXPLODED_PARTS"
   ],
   "generation": "IDs and hierarchy coordinates are deterministically derived by the Explorer; records are not materialized as one million duplicated JSON objects.",
-  "id_policy_reference": "registry/triggers-registry-index.json"
+  "id_policy_reference": "registry/triggers-registry-index.json",
+  "domain_catalog": [
+    {
+      "domain_id": "DOM-01",
+      "domain_number": 1,
+      "name": "Operations",
+      "path": "trigger-explorer/domains/domain-01.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-01.svg",
+      "id_range": {
+        "from": "T-000001",
+        "to": "T-050000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-02",
+      "domain_number": 2,
+      "name": "AI & Intelligence",
+      "path": "trigger-explorer/domains/domain-02.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-02.svg",
+      "id_range": {
+        "from": "T-050001",
+        "to": "T-100000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-03",
+      "domain_number": 3,
+      "name": "Development & Code",
+      "path": "trigger-explorer/domains/domain-03.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-03.svg",
+      "id_range": {
+        "from": "T-100001",
+        "to": "T-150000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-04",
+      "domain_number": 4,
+      "name": "Business & ERP",
+      "path": "trigger-explorer/domains/domain-04.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-04.svg",
+      "id_range": {
+        "from": "T-150001",
+        "to": "T-200000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-05",
+      "domain_number": 5,
+      "name": "CRM & Customers",
+      "path": "trigger-explorer/domains/domain-05.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-05.svg",
+      "id_range": {
+        "from": "T-200001",
+        "to": "T-250000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-06",
+      "domain_number": 6,
+      "name": "Travel & Publishing",
+      "path": "trigger-explorer/domains/domain-06.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-06.svg",
+      "id_range": {
+        "from": "T-250001",
+        "to": "T-300000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-07",
+      "domain_number": 7,
+      "name": "Automation & Workflow",
+      "path": "trigger-explorer/domains/domain-07.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-07.svg",
+      "id_range": {
+        "from": "T-300001",
+        "to": "T-350000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-08",
+      "domain_number": 8,
+      "name": "Security & Privacy",
+      "path": "trigger-explorer/domains/domain-08.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-08.svg",
+      "id_range": {
+        "from": "T-350001",
+        "to": "T-400000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-09",
+      "domain_number": 9,
+      "name": "Data & Analytics",
+      "path": "trigger-explorer/domains/domain-09.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-09.svg",
+      "id_range": {
+        "from": "T-400001",
+        "to": "T-450000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-10",
+      "domain_number": 10,
+      "name": "Knowledge & Memory",
+      "path": "trigger-explorer/domains/domain-10.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-10.svg",
+      "id_range": {
+        "from": "T-450001",
+        "to": "T-500000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-11",
+      "domain_number": 11,
+      "name": "Communication",
+      "path": "trigger-explorer/domains/domain-11.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-11.svg",
+      "id_range": {
+        "from": "T-500001",
+        "to": "T-550000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-12",
+      "domain_number": 12,
+      "name": "Health & Daily Life",
+      "path": "trigger-explorer/domains/domain-12.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-12.svg",
+      "id_range": {
+        "from": "T-550001",
+        "to": "T-600000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-13",
+      "domain_number": 13,
+      "name": "Finance & Accounting",
+      "path": "trigger-explorer/domains/domain-13.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-13.svg",
+      "id_range": {
+        "from": "T-600001",
+        "to": "T-650000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-14",
+      "domain_number": 14,
+      "name": "Logistics & Operations",
+      "path": "trigger-explorer/domains/domain-14.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-14.svg",
+      "id_range": {
+        "from": "T-650001",
+        "to": "T-700000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-15",
+      "domain_number": 15,
+      "name": "Testing & Quality",
+      "path": "trigger-explorer/domains/domain-15.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-15.svg",
+      "id_range": {
+        "from": "T-700001",
+        "to": "T-750000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-16",
+      "domain_number": 16,
+      "name": "Recovery & Backup",
+      "path": "trigger-explorer/domains/domain-16.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-16.svg",
+      "id_range": {
+        "from": "T-750001",
+        "to": "T-800000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-17",
+      "domain_number": 17,
+      "name": "Integrations",
+      "path": "trigger-explorer/domains/domain-17.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-17.svg",
+      "id_range": {
+        "from": "T-800001",
+        "to": "T-850000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-18",
+      "domain_number": 18,
+      "name": "User Experience",
+      "path": "trigger-explorer/domains/domain-18.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-18.svg",
+      "id_range": {
+        "from": "T-850001",
+        "to": "T-900000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-19",
+      "domain_number": 19,
+      "name": "Research & Innovation",
+      "path": "trigger-explorer/domains/domain-19.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-19.svg",
+      "id_range": {
+        "from": "T-900001",
+        "to": "T-950000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    },
+    {
+      "domain_id": "DOM-20",
+      "domain_number": 20,
+      "name": "Future Systems",
+      "path": "trigger-explorer/domains/domain-20.json",
+      "svg_path": "assets/brand/trigger-explorer/domains/domain-20.svg",
+      "id_range": {
+        "from": "T-950001",
+        "to": "T-1000000"
+      },
+      "trigger_slots": 50000,
+      "status": "STRUCTURE_ONLY"
+    }
+  ],
+  "allocation_policy": {
+    "domain_slots": 50000,
+    "branch_slots": 5000,
+    "module_slots": 500,
+    "sequence_order": "Domain ascending, then branch ascending, then module ascending, then slot ascending",
+    "registry_relationship": "Domain allocation is a structural coordinate map. A Trigger exists only when its record is present in the canonical registry index and referenced shard."
+  }
 }

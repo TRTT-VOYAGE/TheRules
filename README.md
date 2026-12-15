@@ -25,6 +25,8 @@
 - [Interactive Trigger Explorer source](trigger-explorer/index.html)
 - [Trigger hierarchy contract (JSON)](trigger-explorer/master-tree.json)
 - [One-million Trigger architecture SVG](assets/brand/trigger-explorer-master-tree.svg)
+- [20 Domain SVG maps](assets/brand/trigger-explorer/domains/)
+- [20 Domain hierarchy JSON files](trigger-explorer/domains/)
 
 ## GITHUB STANDARD
 
