@@ -1,10 +1,10 @@
 # T-0/WU-021–030 — Blueprint Evidence Audit and Reconciliation
 
-**Observed:** 2026-12-15  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Branch:** `trigger/t0-master-consolidation-2026-12-14`  
-**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)  
-**Current registry schema blob read back:** `440b23e59c848aeef82498f065cc1d978497a415`  
+**Observed:** 2026-12-15
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Branch:** `trigger/t0-master-consolidation-2026-12-14`
+**Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
+**Current registry schema blob read back:** `440b23e59c848aeef82498f065cc1d978497a415`
 **Purpose:** inspect the first-batch blueprint evidence and reconcile statuses without deleting historical material or claiming runtime capability.
 
 ## 1. Executive result
