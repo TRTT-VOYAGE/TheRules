@@ -1,6 +1,6 @@
 # DK-003 — D1 Readiness Probe Blueprint
 
-**Status:** BLUEPRINT / PR-READY FOR OWNER REVIEW · IMPLEMENTATION NOT STARTED
+**Status:** D1 READ-ONLY INSPECTION COMPLETED · REMEDIATION PLAN RECORDED · TARGET IMPLEMENTATION NOT AUTHORIZED
 **Date:** 2026-12-15
 **Governance repository:** `TRTT-VOYAGE/TheRules`
 **Target system:** `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (read-only under the current authorization boundary)
@@ -149,26 +149,113 @@ This blueprint is ready for Owner review when:
 
 D1 probe execution is complete only after:
 
-- [ ] The target's exact current commit SHA and observation time are recorded.
-- [ ] All relevant target instructions and architecture/source paths are inspected.
-- [ ] All twelve dimensions have evidence-backed statuses.
-- [ ] All critical gates have explicit PASS/FAIL/NOT TESTED/NOT VERIFIED/BLOCKED outcomes.
-- [ ] Dependency edges cite their evidence; inferred edges are labelled.
-- [ ] The report is read back from GitHub and its diff is reviewed.
+- [x] The inspected target commit SHA and observation date are recorded; exact observation time was not captured and is explicitly not inferred.
+- [x] The relevant target instructions and selected architecture/source paths listed in the D1 report were inspected; this was a bounded, not exhaustive, inventory.
+- [x] All twelve dimensions have evidence-backed statuses, including PARTIAL / NOT TESTED / NOT VERIFIED / BLOCKED where evidence is incomplete.
+- [x] All critical gates G0–G8 have explicit outcomes; G3–G8 remain partial, untested or blocked.
+- [ ] Every dependency edge has a directly cited source path; inferred/undemonstrated runtime edges are labelled as unverified.
+- [x] The report was read back from GitHub. A full Git diff review and local git diff --check were not available and remain NOT TESTED.
 - [ ] The Owner accepts the result and separately authorizes any next-stage write scope.
 
 ## 9. Current status and limitations
 
 - Blueprint document: **IMPLEMENTED IN THIS PR BRANCH** once committed and read back.
-- D1 probe execution against OS-AI: **NOT STARTED / NOT TESTED**.
-- OS-AI source-code architecture inventory: **NOT TESTED** in this artifact.
-- Registry and execution runtime: **NOT VERIFIED** by this blueprint.
+- D1 read-only probe execution against OS-AI: **COMPLETED AT BOUNDED SOURCE-INSPECTION LEVEL**; runtime and test execution remain NOT TESTED.
+- OS-AI architecture/source inventory: **PARTIAL**; selected paths inspected, exhaustive inventory and end-to-end runtime trace NOT VERIFIED.
+- Registry validation execution and execution runtime: **NOT TESTED / NOT VERIFIED**.
 - Security certification, production readiness and million-trigger capacity: **NOT CLAIMED**.
 - Target-repository changes: **BLOCKED** pending separate explicit Owner authorization.
 - Merge, deployment, publication and production changes: **NOT AUTHORIZED**.
 
 ## 10. Owner decision requested
 
-Review this D1 probe blueprint. If accepted, issue a separate explicit authorization for a read-only D1 inspection of `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` (or confirm that the existing read-only boundary remains). Any implementation in OS-AI must be separately scoped and authorized, then delivered through its own repository-specific PR.
+Review the linked [D1 Readiness Result](DK-003-D1-READINESS-RESULT-2026-12-15.md) and [machine-readable result](DK-003-D1-READINESS-RESULT-2026-12-15.json). The read-only inspection has been performed. The next step is to authorize a separately scoped OS-AI remediation PR for the consolidated actions in Section 11 below. Runtime activation, production rollout and protected actions still require separate approval.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 11. Consolidated D1 completion and remediation register
+
+The read-only inspection is complete at the bounded source-evidence level. The report and machine-readable record are the evidence sources. This section replaces the earlier probe-not-started status; it does not convert untested or blocked items into PASS.
+
+### 11.1 Completed in the current authorized scope
+
+- [x] Confirm target repository identity, visibility, default branch and inspected commit SHA.
+- [x] Read target README and AGENTS instructions.
+- [x] Inspect the selected registry, engine map, integration schema, connection matrix, validator, worker, worker test source, security policy, workflows and Dependabot configuration.
+- [x] Record all twelve readiness dimension statuses and G0–G8 outcomes.
+- [x] Record the two static security/Dependabot path mismatches.
+- [x] Record the limited successful Auto-Pilot workflow run without presenting its echo step as an application test.
+- [x] Record test, runtime, branch-protection, inventory-freshness and external-integration evidence gaps.
+- [x] Publish and read back the human-readable D1 result and machine-readable D1 result in this TheRules branch.
+- [ ] Full local Git diff review and `git diff --check`: NOT TESTED; no local checkout/diff evidence was available.
+- [ ] Owner acceptance: WAITING FOR OWNER.
+
+### 11.2 One consolidated remediation package for the target OS-AI repository
+
+The following work is grouped into one scoped target-repository remediation PR after separate explicit Owner authorization. The target repository remains read-only until that authorization is recorded.
+
+| ID | Priority | Consolidated action | Acceptance evidence |
+|---|---|---|---|
+| R-01 | P0 | Resolve the canonical security policy path; align the policy file, workflow path filters and validation assertion without duplicating or silently moving policy. | One canonical policy path; workflow checks that exact path; relevant PR workflow passes. |
+| R-02 | P0 | Inspect actual Racing package manifest and lockfile locations; align Dependabot npm directory and workflow expectation to the real path. | Path exists and contains supported manifest/lockfile; YAML and path validation pass. |
+| R-03 | P1 | Refresh owner-scoped repository inventory and reconcile registry counts, IDs, visibility and historical aliases. | Fresh timestamped source snapshot; validator run; all counts and IDs reconcile. |
+| R-04 | P1 | Add meaningful PR CI for registry validation and deterministic Python worker tests. | Exact commands, environment, exit codes and workflow run links; no echo-only test claims. |
+| R-05 | P1 | Verify branch protection/rulesets and required review enforcement using authorized metadata. | Captured settings evidence and documented gaps; no settings changed without separate approval. |
+| R-06 | P1 | Validate integration schema depth, registry contract fixtures and cross-file consistency. | Positive/negative fixtures; duplicate/unknown IDs, unsafe operations and invalid references rejected. |
+| R-07 | P2 | Specify and test execution lifecycle, dependency ordering, idempotency, bounded retries, dead-letter handling, pause/cancel and recovery. | State/sequence contracts and reproducible synthetic tests; no production side effects. |
+| R-08 | P2 | Establish operations/observability, privacy-safe audit, backup/restore and cost/dependency evidence. | Runbook, telemetry fields, recovery fixture results and zero-cost boundary review. |
+| R-09 | P2 | Run a bounded synthetic pilot only after P0/P1 gates pass and a separate pilot authorization is recorded. | Isolated test environment, test data, stop/rollback criteria and Owner-reviewed evidence. |
+| R-10 | P3 | Add CRM, ERP, Publishing, Telegram, GitHub or other adapters only after stable core contracts and per-repository authorization. | Versioned adapter contracts, least-privilege scope and contract-conformance tests. |
+
+### 11.3 Dependency order and stop conditions
+
+```text
+Owner authorization for OS-AI remediation PR
+                 |
+                 v
+        R-01 Security path decision
+                 |
+                 v
+        R-02 Manifest/path verification
+                 |
+                 v
+        R-03 Registry refresh -----> R-06 Contract validation
+                 |                          |
+                 +------------+-------------+
+                              v
+                   R-04 Meaningful PR CI
+                              |
+                              v
+                  R-05 Governance verification
+                              |
+                              v
+               R-07 Execution/recovery contracts
+                              |
+                              v
+                 R-08 Operations and cost gate
+                              |
+                              v
+                  Owner-approved synthetic pilot
+                              |
+                              v
+                  Separately authorized adapters
+```
+
+- A failed P0 item blocks dependent implementation.
+- A missing test result remains NOT TESTED, not PASS.
+- A missing GitHub setting result remains NOT VERIFIED.
+- No production runtime, external publishing, payment, messaging, deployment or always-on automation is enabled by this plan.
+- No capacity claim is made from synthetic profiles or source code alone.
+- The target repository's `main` branch remains untouched; any authorized changes must be delivered through one focused repository-scoped PR and await Owner merge.
+
+### 11.4 Current disposition
+
+- Read-only D1 inspection: **COMPLETED (bounded evidence scope)**.
+- Human-readable result: **PUBLISHED AND READ BACK**.
+- Machine-readable result: **PUBLISHED AND READ BACK**.
+- Target remediation R-01–R-10: **PLANNED / WAITING FOR SEPARATE OWNER WRITE AUTHORIZATION**.
+- Test execution, runtime activation and production readiness: **NOT TESTED / NOT VERIFIED**.
+- Owner acceptance and merge: **WAITING FOR OWNER**.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
