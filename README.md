@@ -51,8 +51,8 @@
 | 📰 Blog | [TRTT Voyage](https://trttvoyage.com) |
 | 🌐 Vercel | [Vercel Dashboard](https://vercel.com/dashboard) |
 
-**Public inventory snapshot:** 89 verified public, non-fork repositories.
-Private records and forked repositories are excluded.
+**Owner-declared portfolio:** 104 repositories, excluding forks.
+**Public index:** 89 verified public, non-fork repositories listed. Private repository names and details remain excluded.
 
 [Open the complete T-1 Public Side Menu](docs/T-1-PUBLIC-SIDE-MENU.md)
 
