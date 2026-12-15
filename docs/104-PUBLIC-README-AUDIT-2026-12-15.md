@@ -1,9 +1,9 @@
 # Public README Fleet Audit — 2026-12-15
 
-**Status:** READ-ONLY STATIC README REVIEW · NOT A FULL REPOSITORY AUDIT  
-**Control repository:** `TRTT-VOYAGE/TheRules`  
-**Inspection branch:** `trigger/t0-master-consolidation-2026-12-14`  
-**Portfolio query:** `user:TRTT-VOYAGE fork:false`  
+**Status:** READ-ONLY STATIC README REVIEW · NOT A FULL REPOSITORY AUDIT
+**Control repository:** `TRTT-VOYAGE/TheRules`
+**Inspection branch:** `trigger/t0-master-consolidation-2026-12-14`
+**Portfolio query:** `user:TRTT-VOYAGE fork:false`
 **Snapshot:** 2026-12-15 (GitHub repository search and default-branch README fetch)
 
 ## 1. Scope and privacy
