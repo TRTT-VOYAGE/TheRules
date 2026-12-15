@@ -1,0 +1,23 @@
+{
+ "valid_review": {
+  "content_id":"cnt_sardinia_guide_01","schema_version":"1.0.0","topic":"A synthetic guide to coastal walking routes","audience":"Independent travellers","destination":"https://trttvoyage.com/travel/coastal-walks","requested_language":"en",
+  "sources":[{"source_id":"src_demo_01","canonical_url":"https://example.org/coastal-walks","publisher":"Example Research Publisher","retrieved_at":"2026-12-14T10:00:00Z","claims":["The sample route description is illustrative and synthetic."]}],
+  "research":{"status":"EVIDENCE_GATHERED","unresolved_questions":[]},"draft":{"language":"en","revision_id":"rev_demo_01","content_ref":"synthetic://drafts/cnt_sardinia_guide_01/rev_demo_01"},
+  "translation":{"source_language":"en","target_language":"it","glossary":[{"source_term":"coastal path","target_term":"sentiero costiero"}],"uncertain_terms":[]},"editorial_state":"REVIEW",
+  "seo":{"review_state":"IN_REVIEW","structured_data_eligible":false},"assets":[{"asset_ref":"synthetic://assets/coast-01","provenance":"Synthetic illustration generated for schema testing","license_evidence":"Synthetic fixture; no external asset used","alt_text":"Illustrative coastline placeholder"}],
+  "approval":{"approver_ref":null,"approved_at":null,"approved_revision":null},"publication_authorization":{"authorized":false,"authorization_ref":null,"authorized_revision":null},"audit":{"event_refs":["evt_synthetic_001"],"error_refs":[],"retry_count":0}
+ },
+ "valid_approved_not_published": {
+  "content_id":"cnt_sardinia_guide_01","schema_version":"1.0.0","topic":"A synthetic guide to coastal walking routes","audience":"Independent travellers","destination":"https://trttvoyage.com/travel/coastal-walks","requested_language":"en",
+  "sources":[{"source_id":"src_demo_01","canonical_url":"https://example.org/coastal-walks","publisher":"Example Research Publisher","retrieved_at":"2026-12-14T10:00:00Z","claims":["The sample route description is illustrative and synthetic."]}],
+  "research":{"status":"EVIDENCE_GATHERED","unresolved_questions":[]},"draft":{"language":"en","revision_id":"rev_demo_01","content_ref":"synthetic://drafts/cnt_sardinia_guide_01/rev_demo_01"},
+  "translation":{"source_language":"en","target_language":"it","glossary":[],"uncertain_terms":[]},"editorial_state":"APPROVED",
+  "seo":{"review_state":"PASS","structured_data_eligible":false},"assets":[],"approval":{"approver_ref":"synthetic-reviewer","approved_at":"2026-12-14T10:30:00Z","approved_revision":"rev_demo_01"},
+  "publication_authorization":{"authorized":false,"authorization_ref":null,"authorized_revision":null},"audit":{"event_refs":[],"error_refs":[],"retry_count":0}
+ },
+ "invalid_unknown_property": {"$case":"valid_review","unapproved_extra":"no"},
+ "invalid_missing_provenance": {"$case":"valid_review","remove":"sources.0.canonical_url"},
+ "invalid_workflow_state": {"$case":"valid_review","set":{"editorial_state":"PUBLISHED"}},
+ "invalid_publication_without_authorization": {"$case":"valid_review","set":{"publication_authorization":{"authorized":true,"authorization_ref":null,"authorized_revision":null}}},
+ "invalid_empty_sources": {"$case":"valid_review","set":{"sources":[]}}
+}

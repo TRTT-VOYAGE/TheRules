@@ -41,10 +41,24 @@ jobs:
           python -m unittest discover -s gstack/tests -v
           PYTHONPATH=ashes-diamond python -m unittest discover -s ashes-diamond/tests -v
           PYTHONPATH=trtt-skill-engine python -m unittest discover -s trtt-skill-engine/tests -v
+          python scripts/validate_trigger_registry_index.py --index registry/triggers-registry-index.json --test
+          python scripts/verify_t0_evidence_and_scale.py
+          python scripts/verify_gitops_blueprint.py
       - name: Audit root npm dependency graph
         run: |
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
           npm audit
+
+      - name: Enforce SVG previews on changed Markdown pages
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: python scripts/validate_markdown_svg_previews.py --base "$BASE_SHA" --head "$HEAD_SHA"
+
+      - name: Validate Trigger Explorer SVG XML and accessibility
+        run: python scripts/validate_trigger_explorer_assets.py
+
       - name: Check pull request patch whitespace
         if: github.event_name == 'pull_request'
         env:

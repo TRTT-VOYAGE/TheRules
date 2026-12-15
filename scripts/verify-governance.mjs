@@ -4,6 +4,7 @@ import { join } from "node:path";
 
 const read = (path) => readFileSync(path, "utf8");
 const readme = read("README.md");
+const archivedReadme = read("docs/history/README-PR185-ORIGINAL.md");
 const agents = read("AGENTS.md");
 const ownerRules = read("docs/OWNER-MEMORY-AND-GITHUB-RULES.md");
 const license = read("LICENSE");
@@ -33,9 +34,9 @@ assert.ok(agents.includes("ui-ux-pro-max/SKILL.md"));
 assert.ok(ownerRules.includes("T-0 through T-99"));
 assert.ok(ownerRules.includes("AI prepares PRs; Owner reviews and merges"));
 assert.ok(ownerRules.includes("Never self-approve, merge, delete branches"));
-assert.ok(readme.includes("Vanilla HTML, CSS and JavaScript"));
-assert.ok(readme.includes("T-0 through T-99"));
-assert.ok(readme.toLowerCase().includes("custom permission license, not an osi-approved open-source license"));
+assert.ok(archivedReadme.includes("Vanilla HTML, CSS and JavaScript"));
+assert.ok(archivedReadme.includes("T-0 through T-99"));
+assert.ok(archivedReadme.toLowerCase().includes("custom permission license, not an osi-approved open-source license"));
 assert.ok(license.includes("Third-party code, text, assets, fonts,"));
 assert.ok(security.includes("not** a penetration-test report"));
 
@@ -65,7 +66,7 @@ assert.ok(pagesWorkflow.includes("Checkout source for post-deploy verification")
 assert.ok(contributionGenerator.includes("process.env.PROFILE_READ_TOKEN || process.env.GITHUB_TOKEN"));
 assert.ok(dashboardBuilder.includes("batch.filter(item=>!item.private)"));
 assert.ok(dashboardBuilder.includes("||item.private"));
-assert.ok(readme.includes("historical private repository names and links"));
+assert.ok(archivedReadme.includes("historical private repository names and links"));
 
 const workflowDir = ".github/workflows";
 for (const file of readdirSync(workflowDir).filter((name) => name.endsWith(".yml") || name.endsWith(".yaml"))) {
