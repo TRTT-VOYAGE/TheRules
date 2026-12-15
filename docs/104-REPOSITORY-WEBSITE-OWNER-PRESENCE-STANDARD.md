@@ -35,8 +35,9 @@ Use the following hierarchy, adapting to each site's actual role and existing de
 
 - Keep the product or project name and primary user task first.
 - Add a small **About the Builder** or **Owner** text link in the About/author area or secondary navigation when appropriate.
-- Avoid a large promotional header that pushes the product's main action below the fold.
-- Keep the navigation keyboard accessible and usable on narrow mobile screens.
+- Include a clearly labelled **Social Connect** entry in the desktop header navigation. It opens the complete approved public channel directory; keep the product's primary action ahead of social links.
+- The same **Social Connect** entry and complete destination set must also appear inside the mobile/compact navigation menu. Do not hide channels on small screens or require hover.
+- Keep expandable menus keyboard accessible, touch-friendly and usable on narrow mobile screens.
 
 ### 3.2 Hero / identity banner (optional)
 
@@ -47,17 +48,25 @@ Use the following hierarchy, adapting to each site's actual role and existing de
 - Prefer optimized, responsive SVG or raster assets. Avoid external scripts, tracking pixels, embedded forms, or remote executable content inside SVG.
 - Preserve the repository's existing Diamond artwork and its actual visual identity.
 
-### 3.3 Footer
+### 3.3 Diamond identity placement
+
+- Where an approved Diamond emblem/artwork is already part of the site's identity area, place the **Social Connect** block directly underneath that Diamond artwork.
+- The Diamond remains the visual identity anchor; Social Connect follows beneath it as the contact/navigation layer.
+- Do not replace, redraw, obscure or claim ownership of protected or repository-specific Diamond/Falcon artwork. Adapt only with verified provenance and permission.
+- Keep the Owner and AI assistant identities distinct: the Diamond King assistant-builder identity must not be presented as the human Owner Ashes King.
+
+### 3.4 Footer
 
 Where suitable, include a compact footer containing:
 - The current product/project name and its canonical source repository.
 - Accurate Owner/maintainer attribution.
 - **Owner Info / Contact** link to the canonical profile: https://github.com/TRTT-VOYAGE/ABU-TAHER
 - TheRules governance link: https://github.com/TRTT-VOYAGE/TheRules
+- A **Social Connect** footer group containing the same approved public channel destinations used in the desktop and mobile menus.
 - A language selector only for languages actually available and reviewed.
 - Relevant privacy, terms, accessibility or support links where they exist.
 
-Keep the footer visually quiet and do not duplicate the site's main navigation or add irrelevant social links to products where they do not help users.
+Keep the footer visually quiet. The footer Social Connect group is a useful repeated access point, not a replacement for the header/mobile menu or Diamond-underlay placement.
 
 ## 4. Contact buttons and link behavior
 
@@ -69,7 +78,16 @@ Recommended canonical actions:
 - **TRTT Voyage** → https://trttvoyage.com
 - **TheRules** → https://github.com/TRTT-VOYAGE/TheRules
 
-Additional channels may be linked from the canonical Owner profile after their current ownership, destination and public-display approval are verified. Do not copy personal phone numbers, wallet/payment identifiers, private addresses or raw contact details into every repository or website. Do not invent direct payment URLs or expose credentials, OTPs, PINs or account secrets.
+Approved public channel destinations for the Social Connect directory:
+- **LinkedIn** → https://www.linkedin.com/in/trttvoyage787950/
+- **Facebook** → https://www.facebook.com/profile.php?id=61595319351601
+- **Pinterest** → https://pin.it/6HmlpBGuS
+- **Telegram** → https://t.me/TRTTVoyage
+- **Telegram News** → https://t.me/trttnews24bd
+- **WhatsApp Channel** → https://whatsapp.com/channel/0029Vb8co9VDeONEz0B5e51M
+- **Email** → mailto:engrtaher2017@gmail.com
+
+Use the same approved destination set in desktop header, mobile navigation, the block directly beneath the Diamond artwork, and footer menus, subject to the site's actual audience and relevance. Do not silently omit a destination from one surface while claiming a complete, consistent directory. Do not copy personal phone numbers, wallet/payment identifiers, private addresses or raw contact details into every repository or website. Do not invent direct payment URLs or expose credentials, OTPs, PINs or account secrets.
 
 Behavior requirements:
 - Links open the intended destination and have clear labels; do not use ambiguous labels such as "Click here".
@@ -150,7 +168,6 @@ Use the evidence vocabulary: **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED
 A standard is not an implementation. A PR is not a merge. A merge is not a deployment. A deployment is not proof of correct links or a usable website until the live journey is tested.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
-
 
 ## 10. Human Owner and AI assistant identity boundary
 
