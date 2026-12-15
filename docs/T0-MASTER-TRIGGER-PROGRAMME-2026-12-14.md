@@ -54,6 +54,16 @@ The current authority is [T-0 Owner Trigger — 100 Child Work Unit Batch Protoc
 
 **Canonical source of truth:** the Owner batch protocol plus the current Child Work Unit register. If a historical section conflicts with either, preserve it as history and follow the current protocol.
 
+## 4A. Owner strategic scale-up directive
+
+The Owner's 2026-12-15 direction is to use the evidence-backed results of the **1,000,000 Programme Trigger** phase as the blueprint foundation for a possible future **1,000,000,000 Trigger** programme.
+
+- The 1M phase is the current programme target and must be completed through distinct, independently verified outcomes.
+- The 1B phase is a future architecture/scale blueprint, not an active execution target, quota, allocation or permission to create work now.
+- The future blueprint must be derived from measured throughput, failure/recovery evidence, security, cost, data retention, human approval capacity and operational limits from the 1M phase.
+- The Owner will increase Trigger activity progressively, one explicit Owner Trigger at a time. The assistant must not autonomously increase the trigger sequence or batch count.
+- A 1B proposal requires a separate Owner decision after the 1M evidence is reviewed.
+
 ## 5. T-0 master consolidation ledger
 
 This administrative ledger tracks the consolidated TheRules PR and batch governance. It is separate from the 100 Child Work Units in the canonical T-0 register.
