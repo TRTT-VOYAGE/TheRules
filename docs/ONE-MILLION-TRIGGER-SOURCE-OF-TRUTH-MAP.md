@@ -12,6 +12,10 @@ This document reconciles the existing one-million Trigger programme data already
 
 The source catalogue is `registry/programme-source-catalog.json`. Every entry points to an existing GitHub file and records the blob SHA observed from GitHub. The validator checks source paths and exact Git blob identities in a local checkout.
 
+## Programme visual map
+
+![One-Million Trigger programme mission map](../assets/brand/1m-mission-map.svg)
+
 ## Canonical programme model
 
 | Concept | Canonical meaning | Evidence source |
