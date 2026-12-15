@@ -24,7 +24,7 @@ text{font-family:Inter,Arial,sans-serif;fill:#fff}.ey{font-size:17px;font-weight
 <path d="M310 680V730H800M800 680V730M1290 680V730H800V770" class="line"/>
 <rect x="260" y="770" width="1080" height="120" rx="20" class="card gold"/>
 <text x="800" y="814" text-anchor="middle" class="ey">LEVEL 5 · TRIGGER SLOT</text>
-<text x="800" y="853" text-anchor="middle" class="head">T-0000001 … T-1000000</text>
+<text x="800" y="853" text-anchor="middle" class="head">T-000001 … T-1000000</text>
 <text x="800" y="925" text-anchor="middle" class="sub">Each slot can expand into identity · purpose · inputs · parts · dependencies · execution · validation · evidence · recovery</text>
 <rect x="70" y="980" width="1460" height="135" rx="18" fill="#11152D" stroke="#E98BAF" stroke-width="2"/>
 <text x="105" y="1024" class="head">IMPORTANT · STATUS MODEL</text>
