@@ -2,6 +2,8 @@
 
 ![PR #185 — Visual Preview](assets/brand/pr-185-visual-first-repository-map.svg)
 
+![One-million Trigger architecture](assets/brand/trigger-explorer-master-tree.svg)
+
 # THE RULES · TRTT VOYAGE
 
 **TRUTH · CODE · RESPECT · LOVE · CONTRIBUTION**
@@ -20,6 +22,9 @@
 - [Registry](registry/)
 - [Quality workflow](.github/workflows/quality.yml)
 - [Evidence records](evidence/)
+- [Interactive Trigger Explorer source](trigger-explorer/index.html)
+- [Trigger hierarchy contract (JSON)](trigger-explorer/master-tree.json)
+- [One-million Trigger architecture SVG](assets/brand/trigger-explorer-master-tree.svg)
 
 ## GITHUB STANDARD
 
