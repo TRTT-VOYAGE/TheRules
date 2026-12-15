@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
 <title id="title">TRTT Voyage Public Main Menu</title>
-<desc id="desc">Public navigation for Home, six public hubs, the 104 repository count, Blog and Vercel. Only public destinations are linked; no private repository information is shown.</desc>
+<desc id="desc">Public navigation for Home, six public hubs, Owner count: 104 (Unverified), Blog and Vercel. Only public destinations are linked; no private repository information is shown.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#252B50"/></linearGradient>
   <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
@@ -32,7 +32,7 @@
 <text x="1070" y="252" text-anchor="middle" class="label">🕷️ 6 Hubs</text>
 <text x="1070" y="284" text-anchor="middle" class="hint">Public hub links only</text>
 <rect x="130" y="480" width="480" height="112" rx="18" class="node"/>
-<text x="370" y="527" text-anchor="middle" class="label">📁 104 Repos</text>
+<text x="370" y="527" text-anchor="middle" class="label">📁 Owner count: 104 (Unverified)</text>
 <text x="370" y="559" text-anchor="middle" class="hint">Public links only</text>
 <rect x="830" y="480" width="480" height="112" rx="18" class="node"/>
 <text x="1070" y="527" text-anchor="middle" class="label">📝 Blog</text>
