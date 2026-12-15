@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<img src="assets/brand/t0-public-main-menu.svg" alt="TRTT Voyage public main menu: Home, six public hubs, 104 repository count, Blog and Vercel; public links only" width="100%">
+<img src="assets/brand/t0-public-main-menu.svg" alt="TRTT Voyage public main menu: Home, six public hubs, Owner count: 104 (Unverified), Blog and Vercel; public links only" width="100%">
 
 </div>
 
@@ -31,7 +31,7 @@
 |---|---|
 | 🏠 Home | [TRTT Voyage](https://trttvoyage.com) |
 | 🕷️ 6 Hubs | [Six public hubs](docs/T-0-MAIN-MENU.md#six-public-hubs) |
-| 📁 104 Repos | [Public repositories](https://github.com/TRTT-VOYAGE?tab=repositories) |
+| 📁 Owner count: 104 (Unverified) | [Public repositories](https://github.com/TRTT-VOYAGE?tab=repositories) |
 | 📝 Blog | [TRTT Voyage Blog](https://trttvoyage.com) |
 | 🌐 Vercel | [Vercel](https://vercel.com) |
 
@@ -51,7 +51,7 @@
 | 📰 Blog | [TRTT Voyage](https://trttvoyage.com) |
 | 🌐 Vercel | [Vercel Dashboard](https://vercel.com/dashboard) |
 
-**Owner-declared portfolio:** 104 repositories, excluding forks.
+**Owner count: 104 (Unverified).** Forks are excluded from the verified public index.
 **Public index:** 89 verified public, non-fork repositories listed. Private repository names and details remain excluded.
 
 [Open the complete T-1 Public Side Menu](docs/T-1-PUBLIC-SIDE-MENU.md)
