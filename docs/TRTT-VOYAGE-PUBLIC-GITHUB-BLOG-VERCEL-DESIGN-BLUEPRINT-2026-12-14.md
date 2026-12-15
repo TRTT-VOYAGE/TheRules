@@ -340,4 +340,3 @@ The Owner's narrow design-source authorization has been used:
 The SVG shows the separate VoyageHub App in desktop and mobile layouts, with a Live Diamond motif and reduced-motion handling. It labels the app as a design preview and does not claim that search, booking, data integrations or deployment are live.
 
 This artifact is stored in the Publishing Website repository because the Owner explicitly requested that placement. The runtime/product boundary remains unchanged: main website = Blog + Docs + Proof; Vercel VoyageHub = separate app; Blogger XML = separate theme repository. No production code, Blogger theme, Vercel settings, DNS, domain, deployment or publication changed.
-
