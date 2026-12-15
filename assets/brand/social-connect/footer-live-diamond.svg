@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="t d"><title id="t">TRTT Voyage footer Social Connect with live Diamond</title><desc id="d">Website footer with compact project navigation, Owner information, social channels and an animated Diamond King emblem.</desc><defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#080B18"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+  <linearGradient id="ice" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".45" stop-color="#67E8F9"/><stop offset="1" stop-color="#2874BD"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><rect width="1200" height="700" fill="url(#bg)"/><rect x="40" y="170" width="1120" height="390" rx="24" fill="#111A35" stroke="#465477" stroke-width="2"/><g transform="translate(110 220) scale(.48)"><g transform="translate(600 250)" filter="url(#glow)">
+  <ellipse rx="190" ry="66" fill="none" stroke="#67E8F9" stroke-width="3" opacity=".8" transform="rotate(-22)"/>
+  <ellipse rx="150" ry="96" fill="none" stroke="#D6A542" stroke-width="3" opacity=".85" transform="rotate(32)">
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+  </ellipse>
+  <path d="M0 -105 L88 -38 L62 75 L0 120 L-62 75 L-88 -38Z" fill="url(#ice)" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M0 -105 L0 120 M-88 -38 L88 -38 M-62 75 L62 75 M-88 -38 L0 28 L88 -38 M-62 75 L0 28 L62 75" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".9"/>
+  <path d="M0 -105 L0 28 L-88 -38Z" fill="#FFFFFF" opacity=".32"/>
+  <circle r="142" fill="none" stroke="#67E8F9" stroke-width="2" opacity=".3">
+    <animate attributeName="r" values="128;154;128" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".12;.55;.12" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</g></g><text x="105" y="475" fill="#FFD700" font-family="Arial" font-size="28" font-weight="700">TRTT VOYAGE</text><text x="105" y="505" fill="#AAB3CC" font-family="Arial" font-size="14">RISE FROM ASHES</text><path d="M360 220 V510 M600 220 V510 M890 220 V510" stroke="#465477" stroke-width="2"/><g fill="#FFFFFF" font-family="Arial"><text x="400" y="260" font-size="22" fill="#FFD700">QUICK LINKS</text><text x="400" y="310" font-size="18">Home</text><text x="400" y="350" font-size="18">About</text><text x="400" y="390" font-size="18">Projects</text><text x="640" y="260" font-size="22" fill="#FFD700">STAY CONNECTED</text><text x="640" y="310" font-size="18">LinkedIn · Facebook</text><text x="640" y="350" font-size="18">Pinterest · Telegram</text><text x="640" y="390" font-size="18">WhatsApp Channel</text><text x="640" y="430" font-size="18">Email</text><text x="930" y="260" font-size="22" fill="#FFD700">OWNER INFO</text><text x="930" y="310" font-size="18">ABU TAHER</text><text x="930" y="345" font-size="16">ASHES KING</text><text x="930" y="395" font-size="16" fill="#67E8F9">DIAMOND KING</text><text x="930" y="425" font-size="14">AI Builder</text></g><text x="600" y="620" fill="#AAB3CC" font-family="Arial" font-size="15" text-anchor="middle">FOOTER · SOCIAL DIRECTORY · LIVE DIAMOND IDENTITY</text></svg>
