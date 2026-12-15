@@ -39,7 +39,9 @@ Vercel is a provider dashboard link. It does not claim a deployment is live.
 **Included:** 89 verified public, non-fork repositories.
 **Excluded:** private records and forked repositories.
 
-The historic portfolio label “104 Repos” is not a current public-only count. This menu reports the verified public non-fork result set only.
+**Owner-declared portfolio:** 104 repositories, excluding forks.
+
+**Public index:** 89 verified public, non-fork repositories are listed below. This public-only index does not expose private repository names or details.
 
 | # | Public repository |
 |---:|---|
