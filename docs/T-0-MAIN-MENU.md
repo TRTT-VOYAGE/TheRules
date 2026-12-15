@@ -1,7 +1,7 @@
 # 👑 T-0 · Public Main Menu
 
-**Repository:** TRTT-VOYAGE/TheRules  
-**Scope:** Main menu only  
+**Repository:** TRTT-VOYAGE/TheRules
+**Scope:** Main menu only
 **OS-AI:** Read-only; untouched
 
 ![TRTT Voyage public main menu](../assets/brand/t0-public-main-menu.svg)
