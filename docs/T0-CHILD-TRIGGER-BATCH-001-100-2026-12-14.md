@@ -5,7 +5,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — 12 IMPLEMENTED; 30 TESTED; 3 NOT VERIFIED; 0 BLOCKED; 55 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
+**Register status:** IN PROGRESS — 12 IMPLEMENTED; 31 TESTED; 2 NOT VERIFIED; 0 BLOCKED; 55 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -75,7 +75,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-024 | Define non-reuse rules for cancelled Programme Trigger IDs. | WU-021 | Cancellation fixture preserves the ID and prevents reassignment. [Non-reuse policy](T0-WU-024-CANCELLED-PROGRAMME-ID-NON-REUSE-RULES-2026-12-14.md); observed 2026-12-14T11:33:56.925Z. **NOT TESTED:** documentation contract only. | IMPLEMENTED |
 | T-0/WU-025 | Define sequence allocation atomicity requirements. | WU-021 |Concurrency contract specifies collision-free allocation and failure behaviour. [Atomicity requirements](T0-WU-025-SEQUENCE-ALLOCATION-ATOMICITY-REQUIREMENTS-2026-12-14.md); observed 2026-12-14. **NOT TESTED:** documentation contract only. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-026 | Define record versioning and forward-compatibility policy. | WU-021 | Version bump, migration and unsupported-version behaviour are documented. [Versioning policy](T0-WU-026-RECORD-VERSIONING-FORWARD-COMPATIBILITY-POLICY-2026-12-14.md); **NOT TESTED:** documentation contract only. | IMPLEMENTED |
-| T-0/WU-027 | Define repository and path scope canonicalization. | WU-008, WU-021 | Path separator/traversal fixtures pass; case-normalization and repository-identity fixtures remain TODO. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md); [acceptance gap audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). | NOT VERIFIED |
+| T-0/WU-027 | Define repository and path scope canonicalization. | WU-008, WU-021 | Path separator/traversal, case-normalization and repository-identity fixtures pass. [WU-027 canonicalization evidence](T0-WU-027-REPOSITORY-PATH-CANONICALIZATION-2026-12-15.md). | TESTED |
 | T-0/WU-028 | Define dependency reference validation. | WU-021 |Unknown, duplicate, self-referential and cyclic dependencies are rejected or explicitly handled. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-029 | Define batch manifest reconciliation for exactly 100 slots. | WU-023 |A manifest accounts for all 100 positions as assigned or unassigned with no duplicates. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-030 | Define registry import/export integrity rules. | WU-021, WU-029 | Small id/status round-trip and checksum generation tested; dependencies/evidence preservation and tampered-checksum rejection remain unverified. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md); [acceptance gap audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). | NOT VERIFIED |
@@ -230,6 +230,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 12/100 implemented; 30/100 tested; 3/100 NOT VERIFIED; 55/100 planned; 0/100 blocked; 0/100 PR-READY; 0/100 merged; 0/100 verified.** [Current reconciliation](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md).
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 12/100 implemented; 31/100 tested; 2/100 NOT VERIFIED; 55/100 planned; 0/100 blocked; 0/100 PR-READY; 0/100 merged; 0/100 verified.** [Current reconciliation](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md).
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
