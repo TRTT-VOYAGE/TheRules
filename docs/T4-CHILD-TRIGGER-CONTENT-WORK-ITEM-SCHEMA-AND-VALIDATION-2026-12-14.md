@@ -1,3 +1,11 @@
+
+
+<div align="center">
+
+![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
+
+</div>
+
 # T-4 — Child Trigger: Content Work Item Schema and Offline Validation
 
 **Sequence identity:** `T-4`
