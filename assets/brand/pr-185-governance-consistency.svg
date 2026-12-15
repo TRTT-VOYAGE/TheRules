@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">PR 185 Governance and SVG Semantic Consistency Audit</title>
+<desc id="desc">Evidence-based static review of 117 documentation paths and 46 SVG assets in TheRules pull request 185. TheRules current policy is consistent internally, while three cross-repository governance drifts remain recorded. Two SVG labels need clearer dating and naming. No files were deleted and no merge was performed.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#24233F"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#202747"/><stop offset="1" stop-color="#171D38"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#E98BAF" stop-opacity=".22"/><stop offset="1" stop-color="#E98BAF" stop-opacity="0"/></radialGradient>
+ <style>
+ .brand{font:700 20px Arial,sans-serif;letter-spacing:5px;fill:#D6A542}
+ .title{font:700 48px Arial,sans-serif;fill:#fff}
+ .sub{font:600 17px Arial,sans-serif;letter-spacing:2px;fill:#67E8F9}
+ .head{font:700 24px Arial,sans-serif;fill:#fff}
+ .body{font:500 19px Arial,sans-serif;fill:#E6E8F2}
+ .small{font:500 15px Arial,sans-serif;fill:#B9BED4}
+ .tiny{font:600 13px Arial,sans-serif;letter-spacing:1px;fill:#B9BED4}
+ .gold{fill:#D6A542}.pink{fill:#E98BAF}.cyan{fill:#67E8F9}.white{fill:#fff}
+ .pass{fill:#67E8F9}.review{fill:#E98BAF}.line{stroke:#FFFFFF;stroke-opacity:.15}
+ </style>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<circle cx="1650" cy="120" r="520" fill="url(#glow)"/>
+<path d="M70 70H1850" class="line" stroke-width="2"/>
+<text x="90" y="115" class="brand">TRTT VOYAGE  /  THE RULES  /  DIAMOND KING</text>
+<text x="90" y="195" class="title">GOVERNANCE + SVG CONSISTENCY</text>
+<text x="92" y="238" class="sub">PR #185  ·  STATIC SOURCE AUDIT  ·  2026-12-15</text>
+<rect x="1390" y="105" width="430" height="118" rx="22" fill="#1B2141" stroke="#D6A542" stroke-width="2"/>
+<text x="1425" y="151" class="tiny gold">PULL REQUEST SNAPSHOT</text>
+<text x="1425" y="188" class="head">176 FILES  ·  0 BEHIND</text>
+<text x="90" y="286" class="small">Audited branch head: 76eee8e5e89f746efe04221ac65c9aa03cb2674a  ·  OPEN / UNMERGED</text>
+
+<!-- Canonical policy -->
+<rect x="80" y="330" width="850" height="285" rx="26" fill="url(#panel)" stroke="#67E8F9" stroke-opacity=".65" stroke-width="2"/>
+<text x="120" y="382" class="tiny cyan">01  /  CANONICAL THE RULES POLICY</text>
+<text x="120" y="430" class="head">INTERNAL MODEL — CONSISTENT</text>
+<circle cx="130" cy="478" r="6" fill="#67E8F9"/><text x="154" y="485" class="body">1,000,000 Programme Trigger target — not completion.</text>
+<circle cx="130" cy="522" r="6" fill="#67E8F9"/><text x="154" y="529" class="body">One Owner Trigger = 100 Child Work Unit slots.</text>
+<circle cx="130" cy="566" r="6" fill="#67E8F9"/><text x="154" y="573" class="body">Old T-0…T-99 freeze = historical / superseded.</text>
+<text x="120" y="598" class="tiny">THE RULES ONLY · AGENTS.MD + MASTER LEDGER READ-BACK</text>
+
+<!-- Cross-repo drift -->
+<rect x="970" y="330" width="870" height="285" rx="26" fill="url(#panel)" stroke="#E98BAF" stroke-opacity=".8" stroke-width="2"/>
+<text x="1010" y="382" class="tiny pink">02  /  RECORDED CROSS-REPOSITORY DRIFT</text>
+<text x="1010" y="430" class="head">THREE OWNER-ROUTED REMEDIATIONS</text>
+<text x="1010" y="478" class="body"><tspan class="pink">01</tspan><tspan dx="14">AI-OS AGENTS: 100,000 vs TheRules 1,000,000 target.</tspan></text>
+<text x="1010" y="522" class="body"><tspan class="pink">02</tspan><tspan dx="14">Publishing AGENTS: obsolete T-0 through T-99 freeze.</tspan></text>
+<text x="1010" y="566" class="body"><tspan class="pink">03</tspan><tspan dx="14">Spider Web README: legacy 13-repo Master Control Plane wording.</tspan></text>
+<text x="1010" y="598" class="tiny">RECORDED IN WU-009 / T-81–T-100 · NOT RE-FETCHED FROM THOSE REPOS IN THIS PASS</text>
+
+<!-- SVG findings -->
+<rect x="80" y="650" width="850" height="265" rx="26" fill="url(#panel)" stroke="#D6A542" stroke-opacity=".75" stroke-width="2"/>
+<text x="120" y="702" class="tiny gold">03  /  SVG SEMANTIC FINDINGS</text>
+<text x="120" y="750" class="head">TWO CLARITY FIXES RECOMMENDED</text>
+<text x="120" y="797" class="body">MAIN MENU: “Owner count: 104 (Unverified)” is ambiguous.</text>
+<text x="120" y="840" class="body">SPIDER WEB: 89 unique repo URLs; 96 anchors; no snapshot date.</text>
+<text x="120" y="884" class="small">Keep the 89-node claim date-bound; 7 repeated anchors include hub/control links.</text>
+
+<!-- Safe action -->
+<rect x="970" y="650" width="870" height="265" rx="26" fill="url(#panel)" stroke="#67E8F9" stroke-opacity=".65" stroke-width="2"/>
+<text x="1010" y="702" class="tiny cyan">04  /  SAFE CHANGE BOUNDARY</text>
+<text x="1010" y="750" class="head">NO DELETION  ·  NO MERGE  ·  NO EXTERNAL WRITES</text>
+<text x="1010" y="797" class="body">TheRules internal historical records stay preserved.</text>
+<text x="1010" y="840" class="body">Cross-repo fixes require separate Owner-authorized PRs.</text>
+<text x="1010" y="884" class="small">No automatic rewrite of archive docs or SVG source assets.</text>
+
+<!-- Scope and limitations -->
+<rect x="80" y="950" width="1760" height="78" rx="18" fill="#151B34" stroke="#FFFFFF" stroke-opacity=".16"/>
+<text x="115" y="982" class="tiny gold">COVERAGE</text>
+<text x="270" y="982" class="small">117 docs paths scanned (114 diff patches available; 3 large patches unavailable)  ·  46 SVG sources scanned</text>
+<text x="270" y="1008" class="small">10 core docs + 5 key SVGs read back  ·  Browser render, accessibility, and all 89 destination checks NOT TESTED</text>
+<text x="90" y="1060" class="tiny gold">HUMAN LEADS  ·  AI ASSISTS  ·  GITHUB PROVES</text>
+<text x="1830" y="1060" text-anchor="end" class="tiny">ABU TAHER — OWNER REVIEW REQUIRED</text>
+</svg>
