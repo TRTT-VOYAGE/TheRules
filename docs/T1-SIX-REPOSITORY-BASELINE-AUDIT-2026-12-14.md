@@ -223,3 +223,17 @@ The SVG is a static desktop/mobile concept for the separate VoyageHub App. Sourc
 
 No Blogger XML/theme, main website runtime, API route, Vercel project setting, environment variable, domain, DNS or production configuration was changed. PR #229 awaits Owner review.
 
+
+
+## 9. T-3 registry contract — static re-inspection (2026-12-15)
+
+The historical T-3 contract is already merged as [PR #184](https://github.com/TRTT-VOYAGE/TheRules/pull/184). Its two files remain contract documentation and a Draft 2020-12 schema; they do not implement a runtime registry.
+
+Read-only source review of schema blob `ae724cfc9b983b719388ef92c7722c0998fd1228` identified structural risks to address in a later, separately authorized schema revision:
+- conditional `if/then` rules lack required discriminator/property-presence constraints;
+- Programme ID digits are not cross-checked against the numeric sequence;
+- child slot IDs are not restricted to 001–100 or bound to the same batch ID;
+- approval fields are not globally required despite being referenced by policy conditions;
+- URI/date-time format assertion behavior is not pinned to a validator configuration.
+
+These are static observations, not executed test results. No JSON parser/validator, schema fixture, transition test, concurrency test or capacity test was run. Under the Owner's explicit release gate, all validation is BLOCKED until the required Blueprint PRs merge. No source/runtime or deployment changes were made.
