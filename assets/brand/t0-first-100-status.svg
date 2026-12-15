@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" role="img" aria-labelledby="t d">
+<title id="t">T-0 First 100 Child Work Units — evidence status</title>
+<desc id="d">A 10 by 10 grid of 100 work units: 13 implemented, 30 tested, 2 not verified, and 55 planned. No unit is merged or verified.</desc>
+<defs><style>
+text{font-family:Inter,Segoe UI,Arial,sans-serif}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.diamond{transform-origin:500px 45px;animation:orbit 12s linear infinite}
+@media(prefers-reduced-motion:reduce){.diamond{animation:none}}
+</style></defs>
+<rect width="560" height="520" rx="24" fill="#0B0E1C"/>
+<path d="M24 86H536" stroke="#303956"/>
+<text x="36" y="42" fill="#FFFFFF" font-size="21" font-weight="700">T-0 / FIRST 100</text>
+<text x="36" y="65" fill="#AEB8D0" font-size="11" letter-spacing="2">CHILD WORK UNIT EVIDENCE MAP</text>
+<g class="diamond"><circle cx="500" cy="45" r="20" fill="none" stroke="#67E8F9" stroke-opacity=".5"/><path d="M500 28L516 45L500 62L484 45Z" fill="#D6A542"/><path d="M500 34L510 45L500 56L490 45Z" fill="#FFFFFF"/></g>
+<rect x="44" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-001: IMPLEMENTED</title></rect>
+<rect x="86" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-002: IMPLEMENTED</title></rect>
+<rect x="128" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-003: IMPLEMENTED</title></rect>
+<rect x="170" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-004: IMPLEMENTED</title></rect>
+<rect x="212" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-005: IMPLEMENTED</title></rect>
+<rect x="254" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-006: IMPLEMENTED</title></rect>
+<rect x="296" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-007: IMPLEMENTED</title></rect>
+<rect x="338" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-008: IMPLEMENTED</title></rect>
+<rect x="380" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-009: IMPLEMENTED</title></rect>
+<rect x="422" y="116" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-010: IMPLEMENTED</title></rect>
+<rect x="44" y="150" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-011: IMPLEMENTED</title></rect>
+<rect x="86" y="150" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-012: IMPLEMENTED</title></rect>
+<rect x="128" y="150" width="32" height="24" rx="5" fill="#D6A542" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-013: IMPLEMENTED</title></rect>
+<rect x="170" y="150" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-014: TESTED</title></rect>
+<rect x="212" y="150" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-015: TESTED</title></rect>
+<rect x="254" y="150" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-016: TESTED</title></rect>
+<rect x="296" y="150" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-017: TESTED</title></rect>
+<rect x="338" y="150" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-018: TESTED</title></rect>
+<rect x="380" y="150" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-019: TESTED</title></rect>
+<rect x="422" y="150" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-020: TESTED</title></rect>
+<rect x="44" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-021: TESTED</title></rect>
+<rect x="86" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-022: TESTED</title></rect>
+<rect x="128" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-023: TESTED</title></rect>
+<rect x="170" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-024: TESTED</title></rect>
+<rect x="212" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-025: TESTED</title></rect>
+<rect x="254" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-026: TESTED</title></rect>
+<rect x="296" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-027: TESTED</title></rect>
+<rect x="338" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-028: TESTED</title></rect>
+<rect x="380" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-029: TESTED</title></rect>
+<rect x="422" y="184" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-030: TESTED</title></rect>
+<rect x="44" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-031: TESTED</title></rect>
+<rect x="86" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-032: TESTED</title></rect>
+<rect x="128" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-033: TESTED</title></rect>
+<rect x="170" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-034: TESTED</title></rect>
+<rect x="212" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-035: TESTED</title></rect>
+<rect x="254" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-036: TESTED</title></rect>
+<rect x="296" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-037: TESTED</title></rect>
+<rect x="338" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-038: TESTED</title></rect>
+<rect x="380" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-039: TESTED</title></rect>
+<rect x="422" y="218" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-040: TESTED</title></rect>
+<rect x="44" y="252" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-041: TESTED</title></rect>
+<rect x="86" y="252" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-042: TESTED</title></rect>
+<rect x="128" y="252" width="32" height="24" rx="5" fill="#67E8F9" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-043: TESTED</title></rect>
+<rect x="170" y="252" width="32" height="24" rx="5" fill="#E98BAF" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-044: NOT VERIFIED</title></rect>
+<rect x="212" y="252" width="32" height="24" rx="5" fill="#E98BAF" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-045: NOT VERIFIED</title></rect>
+<rect x="254" y="252" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-046: PLANNED</title></rect>
+<rect x="296" y="252" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-047: PLANNED</title></rect>
+<rect x="338" y="252" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-048: PLANNED</title></rect>
+<rect x="380" y="252" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-049: PLANNED</title></rect>
+<rect x="422" y="252" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-050: PLANNED</title></rect>
+<rect x="44" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-051: PLANNED</title></rect>
+<rect x="86" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-052: PLANNED</title></rect>
+<rect x="128" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-053: PLANNED</title></rect>
+<rect x="170" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-054: PLANNED</title></rect>
+<rect x="212" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-055: PLANNED</title></rect>
+<rect x="254" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-056: PLANNED</title></rect>
+<rect x="296" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-057: PLANNED</title></rect>
+<rect x="338" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-058: PLANNED</title></rect>
+<rect x="380" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-059: PLANNED</title></rect>
+<rect x="422" y="286" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-060: PLANNED</title></rect>
+<rect x="44" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-061: PLANNED</title></rect>
+<rect x="86" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-062: PLANNED</title></rect>
+<rect x="128" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-063: PLANNED</title></rect>
+<rect x="170" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-064: PLANNED</title></rect>
+<rect x="212" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-065: PLANNED</title></rect>
+<rect x="254" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-066: PLANNED</title></rect>
+<rect x="296" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-067: PLANNED</title></rect>
+<rect x="338" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-068: PLANNED</title></rect>
+<rect x="380" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-069: PLANNED</title></rect>
+<rect x="422" y="320" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-070: PLANNED</title></rect>
+<rect x="44" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-071: PLANNED</title></rect>
+<rect x="86" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-072: PLANNED</title></rect>
+<rect x="128" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-073: PLANNED</title></rect>
+<rect x="170" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-074: PLANNED</title></rect>
+<rect x="212" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-075: PLANNED</title></rect>
+<rect x="254" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-076: PLANNED</title></rect>
+<rect x="296" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-077: PLANNED</title></rect>
+<rect x="338" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-078: PLANNED</title></rect>
+<rect x="380" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-079: PLANNED</title></rect>
+<rect x="422" y="354" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-080: PLANNED</title></rect>
+<rect x="44" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-081: PLANNED</title></rect>
+<rect x="86" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-082: PLANNED</title></rect>
+<rect x="128" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-083: PLANNED</title></rect>
+<rect x="170" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-084: PLANNED</title></rect>
+<rect x="212" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-085: PLANNED</title></rect>
+<rect x="254" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-086: PLANNED</title></rect>
+<rect x="296" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-087: PLANNED</title></rect>
+<rect x="338" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-088: PLANNED</title></rect>
+<rect x="380" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-089: PLANNED</title></rect>
+<rect x="422" y="388" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-090: PLANNED</title></rect>
+<rect x="44" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-091: PLANNED</title></rect>
+<rect x="86" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-092: PLANNED</title></rect>
+<rect x="128" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-093: PLANNED</title></rect>
+<rect x="170" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-094: PLANNED</title></rect>
+<rect x="212" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-095: PLANNED</title></rect>
+<rect x="254" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-096: PLANNED</title></rect>
+<rect x="296" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-097: PLANNED</title></rect>
+<rect x="338" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-098: PLANNED</title></rect>
+<rect x="380" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-099: PLANNED</title></rect>
+<rect x="422" y="422" width="32" height="24" rx="5" fill="#303956" stroke="#FFFFFF" stroke-opacity=".12"><title>WU-100: PLANNED</title></rect>
+<g font-size="12" fill="#FFFFFF">
+<rect x="36" y="474" width="10" height="10" rx="2" fill="#D6A542"/><text x="52" y="483">13 Implemented</text>
+<rect x="160" y="474" width="10" height="10" rx="2" fill="#67E8F9"/><text x="176" y="483">30 Tested</text>
+<rect x="265" y="474" width="10" height="10" rx="2" fill="#E98BAF"/><text x="281" y="483">2 Not verified</text>
+<rect x="402" y="474" width="10" height="10" rx="2" fill="#303956"/><text x="418" y="483">55 Planned</text>
+</g>
+<text x="36" y="505" fill="#AEB8D0" font-size="10">0 MERGED · 0 VERIFIED · OWNER REVIEW REQUIRED</text>
+</svg>
