@@ -93,3 +93,25 @@ The earlier Section 6 accounting table (14 IMPLEMENTED / 10 TESTED / 74 PLANNED 
 - Corrected-head commit: `d6071ecf9e125c53ee19526339ef16a75fa9e5f9`.
 - Repository Quality workflow run `49548337339`: **PASS / SUCCESS**.
 - This confirms the workflow on that exact head only; it does not imply merge, production validation, or completion of the 100 Child Work Units.
+
+
+## Addendum — WU-027 evidence and full-register reconciliation (2026-12-15)
+
+The earlier Section 5 roll-up is superseded by the current register read-back. It omitted the independently recorded WU-004 open-PR evidence gap and counted one additional IMPLEMENTED row.
+
+- WU-027 repository/path canonicalization was completed and tested. Repository identities are validated as `owner/repository`, normalized case-insensitively for identity comparison, and checked against the allowed repository set. Git path case remains preserved because repository paths are case-sensitive.
+- Evidence: [WU-027 canonicalization report](T0-WU-027-REPOSITORY-PATH-CANONICALIZATION-2026-12-15.md).
+- Commit: `c55cd406895b4b6de67147461a2b9de345c43c62`.
+- Repository Quality workflow [#49557971725](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/49557971725): **SUCCESS**; the Python test-suite step completed successfully.
+
+**Corrected full T-0 register roll-up (read back from the current register):**
+
+| Status | Count | Unit IDs |
+|---|---:|---|
+| IMPLEMENTED | 12 | WU-001–003, WU-005–010, WU-023, WU-024, WU-026 |
+| TESTED | 31 | WU-011–022, WU-025, WU-027–029, WU-031–036, WU-038–046 |
+| NOT VERIFIED | 2 | WU-004, WU-030 |
+| PLANNED | 55 | WU-037, WU-047–100 |
+| **Total** | **100** | **All child slots accounted for** |
+
+The earlier Section 5 table is retained as historical audit output; this addendum and the live T-0 register are authoritative for the corrected roll-up. WU-030 remains NOT VERIFIED; no checksum-tamper or full dependencies/evidence round-trip claim is made.
