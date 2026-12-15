@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Social Connect 03 — Footer Directory</title>
+<desc id="desc">A premium website footer with a social channel directory, owner identity and navigation columns.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#202746"/><stop offset="1" stop-color="#11152D"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#FFF1A8"/><stop offset=".5" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+ <style>.ui{font-family:Inter,Arial,sans-serif}.orbit{transform-origin:1190px 190px;animation:turn 16s linear infinite}.spark{animation:blink 2.6s ease-in-out infinite}@keyframes turn{to{transform:rotate(360deg)}}@keyframes blink{50%{opacity:.35}}</style>
+</defs>
+<rect width="1440" height="900" rx="32" fill="#11152D"/>
+<rect x="45" y="45" width="1350" height="810" rx="28" fill="url(#bg)" stroke="#D6A542" stroke-opacity=".5"/>
+<path d="M45 180H1395" stroke="#FFFFFF" stroke-opacity=".12"/>
+<text x="100" y="112" class="ui" fill="#E98BAF" font-size="17" font-weight="800" letter-spacing="5">TRTT VOYAGE</text>
+<text x="100" y="153" class="ui" fill="#FFFFFF" font-size="30" font-weight="850">RISE FROM ASHES · BUILD WITH TRUTH</text>
+<g class="orbit"><ellipse cx="1190" cy="112" rx="72" ry="28" fill="none" stroke="#E98BAF" stroke-width="2" stroke-dasharray="6 8"/><circle cx="1190" cy="84" r="5" fill="#67E8F9"/></g>
+<path d="M1190 55l27 38-27 48-27-48z" fill="url(#gold)" stroke="#FFF1A8" stroke-width="1.5"/>
+<path d="M1163 93h54l-27 48z" fill="#B77991" opacity=".7"/>
+<text x="100" y="245" class="ui" fill="#FFD700" font-size="15" font-weight="800" letter-spacing="4">SOCIAL CONNECT</text>
+<text x="100" y="290" class="ui" fill="#FFFFFF" font-size="34" font-weight="850">Find the official TRTT communities.</text>
+<text x="100" y="326" class="ui" fill="#AAB2CF" font-size="18">One directory. Clear destinations. No hidden channels.</text>
+<g class="ui">
+ <text x="100" y="410" fill="#FFFFFF" font-size="19" font-weight="800">SOCIAL CHANNELS</text>
+ <g fill="#D6A542"><circle cx="112" cy="462" r="5"/><circle cx="112" cy="514" r="5"/><circle cx="112" cy="566" r="5"/><circle cx="112" cy="618" r="5"/></g>
+ <g fill="#FFFFFF" font-size="20" font-weight="650"><text x="135" y="469">LinkedIn</text><text x="135" y="521">Facebook</text><text x="135" y="573">Pinterest</text><text x="135" y="625">Telegram</text></g>
+ <text x="500" y="410" fill="#FFFFFF" font-size="19" font-weight="800">COMMUNITY</text>
+ <g fill="#AAB2CF" font-size="18"><text x="500" y="469">Telegram News Channel</text><text x="500" y="521">WhatsApp Channel</text><text x="500" y="573">Email</text><text x="500" y="625">Official updates</text></g>
+ <text x="940" y="410" fill="#FFFFFF" font-size="19" font-weight="800">OWNER &amp; PROJECT</text>
+ <text x="940" y="469" fill="#FFFFFF" font-size="20" font-weight="750">ABU TAHER — ASHES KING</text>
+ <text x="940" y="503" fill="#AAB2CF" font-size="16">Human Owner · TRTT VOYAGE</text>
+ <text x="940" y="566" fill="#FFFFFF" font-size="18">Truth · Code · Respect · Love</text>
+ <text x="940" y="602" fill="#AAB2CF" font-size="16">Human leads. AI assists. GitHub proves.</text>
+</g>
+<path d="M100 700H1340" stroke="#FFFFFF" stroke-opacity=".15"/>
+<text x="100" y="755" class="ui" fill="#AAB2CF" font-size="15">© TRTT VOYAGE · Social Connect footer concept</text>
+<text x="1340" y="755" text-anchor="end" class="ui" fill="#FFD700" font-size="15" font-weight="750">TRUTH FIRST</text>
+<circle class="spark" cx="1320" cy="810" r="4" fill="#67E8F9"/>
+</svg>
