@@ -13,7 +13,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — 16 IMPLEMENTED; 40 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 43 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
+**Register status:** IN PROGRESS — 16 IMPLEMENTED; 41 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 42 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -129,7 +129,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-055 | Define public evidence redaction requirements. | WU-054 | [Public evidence redaction evidence](T0-WU-055-PUBLIC-EVIDENCE-REDACTION-REQUIREMENTS-2026-12-16.md): eight synthetic fixtures PASS on GitHub-fetched, Git-blob-hash-matched script/fixture bytes; safe public evidence URLs preserved; production scanning and arbitrary secret formats NOT TESTED. | TESTED |
 | T-0/WU-056 | Define untrusted repository-content handling. | WU-041, WU-051 | [Untrusted-content handling evidence](T0-WU-056-UNTRUSTED-REPOSITORY-CONTENT-HANDLING-2026-12-16.md): eight synthetic adversarial/benign fixtures PASS; repository content remains data-only and cannot grant authority; live injection resistance NOT TESTED. | TESTED |
 | T-0/WU-057 | Define branch protection and default-branch write prohibition. | WU-051, WU-052 | [Branch-protection policy evidence](T0-WU-057-BRANCH-PROTECTION-DEFAULT-BRANCH-WRITE-PROHIBITION-2026-12-16.md): 12 local offline tests PASS; default-branch writes, direct push, force-push, branch deletion, agent merge and deploy are rejected; live GitHub ruleset enforcement NOT TESTED. | TESTED |
-| T-0/WU-058 | Define dependency and supply-chain review gate. | WU-041 | New dependency requires license, maintenance, provenance and vulnerability review record. | PLANNED |
+| T-0/WU-058 | Define dependency and supply-chain review gate. | WU-041 | [Dependency/supply-chain gate evidence](T0-WU-058-DEPENDENCY-AND-SUPPLY-CHAIN-REVIEW-GATE-2026-12-16.md): 11 synthetic offline cases PASS; unknown/paid cost, license, provenance, maintenance, vulnerability or Owner approval fails closed; live fleet scan NOT TESTED. | TESTED |
 | T-0/WU-059 | Define rate-limit and API quota safety controls. | WU-047 | 403/429/5xx simulation pauses or backs off within a documented retry budget. | PLANNED |
 | T-0/WU-060 | Define privacy-safe audit log content and access rules. | WU-033, WU-054 | Audit record captures accountability without storing secrets or unnecessary personal data. | PLANNED |
 
