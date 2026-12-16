@@ -838,8 +838,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "nextjs_web_application_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-nextjs-web-application-framework/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a React and Next.js web application development workspace; upstream source has not been imported and implementation verification is pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-proofdesk",
@@ -862,8 +869,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "python_engineering_learning_repository",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-Python-100/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README documents reusable Python examples, a standard-library text validation module, unittest coverage, and PR CI. The README describes the repository's stated foundation, not independent test execution in this pass."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-python-django-backend-framework",
@@ -874,8 +888,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "python_django_backend_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-python-django-backend-framework/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a Python and Django backend development workspace; upstream source has not been imported and implementation verification is pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-react-ui-component-library",
@@ -886,8 +907,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "react_ui_component_design_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-react-ui-component-library/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a React UI component and design-system workspace; upstream source has not been imported and implementation verification is pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-schema-markup-generator",
@@ -898,8 +926,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "schema_markup_jsonld_toolkit",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-schema-markup-generator/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a Schema.org and JSON-LD toolkit intended to generate accurate structured data without inventing reviews, ratings, products, or business facts; implementation remains unverified."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
@@ -910,8 +945,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "technical_seo_audit_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-seo-technical-audit-engine/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes an authorized-site technical SEO audit workspace covering indexability, canonical URLs, metadata, broken links, and performance signals; implementation remains unverified."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Agent-Engine",
@@ -1042,8 +1084,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "tailwind_css_design_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-tailwind-css-design-framework/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a utility-first responsive CSS design workspace; upstream source has not been imported and implementation verification is pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
@@ -1054,8 +1103,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "telegram_bot_miniapp_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes consent-based Telegram bot and Mini App workflows for news, support, translation, and approved account experiences; implementation remains unverified."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
@@ -1066,8 +1122,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "text_to_diagram_flowchart_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a text-based diagram and flowchart workspace; upstream source has not been imported and implementation verification is pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
@@ -1078,8 +1141,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "travel_affiliate_link_governance_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-travel-affiliate-link-manager/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes governance and performance tracking for approved travel affiliate links, destination references, disclosures, and click reporting; implementation remains unverified."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
@@ -1090,8 +1160,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "affiliate_campaign_planning_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a planning and operations workspace for affiliate partners, tracked links, campaigns, placements, and provider-reported metrics; live integrations and production service are explicitly unverified."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",

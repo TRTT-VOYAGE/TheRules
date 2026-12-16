@@ -85,12 +85,33 @@
 | [trtt-legacy](https://github.com/TRTT-VOYAGE/trtt-legacy/blob/main/README.md) | `legacy_creative_artifact` | README identifies a standalone animated HTML canvas tree artwork preserved as a legacy creative artifact, not a production application or active service. |
 | [trtt-local-ai-model-runner](https://github.com/TRTT-VOYAGE/trtt-local-ai-model-runner/blob/main/README.md) | `local_ai_model_runner_workspace` | README describes a workspace for running local and self-hosted AI models; upstream source has not been imported and independent implementation verification is pending. |
 
+## README classification pass 4
+
+- 11 additional public repository READMEs inspected and classified from explicit purpose or implementation-status text.
+- 35 public repositories remain `NOT_CLASSIFIED`; ambiguous or title-only READMEs are not guessed.
+- Category labels do not imply completed software, verified tests, integrations, or production readiness.
+- No code, security, dependency, license, test, build, deployment, runtime, or SEO audit is implied.
+
+| Repository | README-backed category | Evidence basis |
+|---|---|---|
+| [trtt-nextjs-web-application-framework](https://github.com/TRTT-VOYAGE/trtt-nextjs-web-application-framework/blob/main/README.md) | `nextjs_web_application_workspace` | README describes a React and Next.js web application development workspace; upstream source has not been imported and implementation verification is pending. |
+| [TRTT-Python-100](https://github.com/TRTT-VOYAGE/TRTT-Python-100/blob/main/README.md) | `python_engineering_learning_repository` | README documents reusable Python examples, a standard-library text validation module, unittest coverage, and PR CI. The README describes the repository's stated foundation, not independent test execution in this pass. |
+| [trtt-python-django-backend-framework](https://github.com/TRTT-VOYAGE/trtt-python-django-backend-framework/blob/main/README.md) | `python_django_backend_workspace` | README describes a Python and Django backend development workspace; upstream source has not been imported and implementation verification is pending. |
+| [trtt-react-ui-component-library](https://github.com/TRTT-VOYAGE/trtt-react-ui-component-library/blob/main/README.md) | `react_ui_component_design_workspace` | README describes a React UI component and design-system workspace; upstream source has not been imported and implementation verification is pending. |
+| [trtt-schema-markup-generator](https://github.com/TRTT-VOYAGE/trtt-schema-markup-generator/blob/main/README.md) | `schema_markup_jsonld_toolkit` | README describes a Schema.org and JSON-LD toolkit intended to generate accurate structured data without inventing reviews, ratings, products, or business facts; implementation remains unverified. |
+| [trtt-seo-technical-audit-engine](https://github.com/TRTT-VOYAGE/trtt-seo-technical-audit-engine/blob/main/README.md) | `technical_seo_audit_workspace` | README describes an authorized-site technical SEO audit workspace covering indexability, canonical URLs, metadata, broken links, and performance signals; implementation remains unverified. |
+| [trtt-tailwind-css-design-framework](https://github.com/TRTT-VOYAGE/trtt-tailwind-css-design-framework/blob/main/README.md) | `tailwind_css_design_workspace` | README describes a utility-first responsive CSS design workspace; upstream source has not been imported and implementation verification is pending. |
+| [trtt-telegram-bot-miniapp-platform](https://github.com/TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform/blob/main/README.md) | `telegram_bot_miniapp_workspace` | README describes consent-based Telegram bot and Mini App workflows for news, support, translation, and approved account experiences; implementation remains unverified. |
+| [trtt-text-to-diagram-flowchart-engine](https://github.com/TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine/blob/main/README.md) | `text_to_diagram_flowchart_workspace` | README describes a text-based diagram and flowchart workspace; upstream source has not been imported and implementation verification is pending. |
+| [trtt-travel-affiliate-link-manager](https://github.com/TRTT-VOYAGE/trtt-travel-affiliate-link-manager/blob/main/README.md) | `travel_affiliate_link_governance_workspace` | README describes governance and performance tracking for approved travel affiliate links, destination references, disclosures, and click reporting; implementation remains unverified. |
+| [TRTT-VOYAGE-AFFILIATE-COMPASS](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS/blob/main/README.md) | `affiliate_campaign_planning_workspace` | README describes a planning and operations workspace for affiliate partners, tracked links, campaigns, placements, and provider-reported metrics; live integrations and production service are explicitly unverified. |
+
 ## Relationship boundary
 
 The existing graph edges remain public portfolio listing links only. No technical dependency or runtime integration edge is inferred from README gallery links or cross-references.
 
 ## Next stage
 
-Continue the same README-first review for the remaining 46 public repositories. Only after a repository's source and interface evidence is inspected may a technical dependency edge be considered. LICENSE terms remain unchanged; any future LICENSE presentation work must preserve the legal text exactly.
+Continue the same README-first review for the remaining 35 public repositories. Only after a repository's source and interface evidence is inspected may a technical dependency edge be considered. LICENSE terms remain unchanged; any future LICENSE presentation work must preserve the legal text exactly.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
