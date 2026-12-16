@@ -122,7 +122,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 
 | Child ID | Bounded outcome | Dependency | Acceptance condition | Initial status |
 |---|---|---|---|---|
-| T-0/WU-051 | Define least-privilege repository access policy. | WU-008 | Read/write permissions are repository- and action-specific with default deny. | PLANNED |
+| T-0/WU-051 | Define least-privilege repository access policy. | WU-008 | [Policy definition](T0-WU-051-LEAST-PRIVILEGE-REPOSITORY-ACCESS-POLICY-2026-12-16.md) specifies default-deny repository/action/path grants, expiry/revocation and fail-closed decisions; runtime enforcement remains NOT TESTED. | IMPLEMENTED |
 | T-0/WU-052 | Define explicit Owner approval record for protected actions. | WU-033, WU-051 | Approval binds exact action, repository, paths, branch and expiry/revocation. | PLANNED |
 | T-0/WU-053 | Test that read-only repositories reject proposed write operations. | WU-051 | Five mandatory read-only repos remain unchanged in a policy simulation. | PLANNED |
 | T-0/WU-054 | Define secret and sensitive-data exclusion rules. | WU-021, WU-051 | Schema and sample fixtures contain no credential fields or private customer data. | PLANNED |
