@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="620" viewBox="0 0 1440 620" role="img" aria-labelledby="title desc">
   <title id="title">Diamond King — Sovereign GitOps Command</title>
-  <desc id="desc">A Royal Navy and Crown Gold governance identity showing Abu Taher as human Owner, Diamond King as the authorized AI orchestrator, and GitHub as the evidence record. Merge and deployment authority remain with the Owner.</desc>
+  <desc id="desc">A Royal Navy and Crown Gold governance identity showing Abu Taher as human Owner, Diamond King as the AI orchestrator and explicitly delegated merge executor, and GitHub as the evidence record. The Owner reviews and approves every PR; deployment remains separately authorized.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0B0E1C"/>
@@ -33,14 +33,14 @@
     <text x="195" y="48" text-anchor="middle" fill="#FFD700" font-family="Arial,sans-serif" font-size="23" font-weight="700">HUMAN OWNER</text>
     <text x="195" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="21">ABU TAHER</text>
     <text x="195" y="122" text-anchor="middle" fill="#F7F8FF" font-family="Arial,sans-serif" font-size="17">Defines · Authorizes · Reviews</text>
-    <text x="195" y="148" text-anchor="middle" fill="#E98BAF" font-family="Arial,sans-serif" font-size="17">Owns merge &amp; deploy decisions</text>
+    <text x="195" y="148" text-anchor="middle" fill="#E98BAF" font-family="Arial,sans-serif" font-size="17">Owns approval &amp; delegation</text>
   </g>
   <g transform="translate(525 310)">
     <rect width="390" height="170" rx="18" fill="#141A31" stroke="#67E8F9" stroke-width="2"/>
     <text x="195" y="48" text-anchor="middle" fill="#67E8F9" font-family="Arial,sans-serif" font-size="23" font-weight="700">DIAMOND KING</text>
     <text x="195" y="84" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="21">AI ORCHESTRATOR</text>
     <text x="195" y="122" text-anchor="middle" fill="#F7F8FF" font-family="Arial,sans-serif" font-size="17">Inspects · Plans · Builds · Tests</text>
-    <text x="195" y="148" text-anchor="middle" fill="#E98BAF" font-family="Arial,sans-serif" font-size="17">Prepares PRs; never self-merges</text>
+    <text x="195" y="148" text-anchor="middle" fill="#E98BAF" font-family="Arial,sans-serif" font-size="17">Executes only delegated merges</text>
   </g>
   <g transform="translate(960 310)">
     <rect width="390" height="170" rx="18" fill="#141A31" stroke="#E98BAF" stroke-width="2"/>
@@ -52,5 +52,5 @@
   <path d="M480 395H525M915 395H960" stroke="#D6A542" stroke-width="3" stroke-linecap="round"/>
   <path d="M515 387L525 395L515 403M950 387L960 395L950 403" fill="none" stroke="#D6A542" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="720" y="532" text-anchor="middle" fill="#FFD700" font-family="Arial,sans-serif" font-size="19" font-weight="700">INSPECT  →  PLAN  →  AUTHORIZE  →  BRANCH &amp; TEST  →  PR  →  OWNER REVIEW</text>
-  <text x="720" y="568" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17">Merge and deployment are separate Owner-authorized actions.</text>
+  <text x="720" y="568" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="17">Merge requires Owner review, approval &amp; exact delegation; deployment is separate.</text>
 </svg>
