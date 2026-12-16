@@ -142,3 +142,62 @@ The TRTT Voyage ecosystem follows the layered architecture proposed in the [DR-D
 - **Unclear scope:** stop and ask the Owner rather than infer ownership, permission or dependencies.
 
 **Governing principle: HUMAN LEADS. AI EXECUTES WITHIN AUTHORIZATION. GITHUB PROVIDES THE EVIDENCE.**
+
+---
+
+## BATCH-01 — SYSTEM MAP ROLLOUT PLAN
+
+**Batch ID:** `BATCH-01-SYSTEM-MAP`  
+**Purpose:** prepare a consistent System Map visual and caption for the Owner-designated repository portfolio.  
+**Delivery rule:** one repository, one focused pull request, one repository-appropriate caption per PR.
+
+### Shared visual and caption standard
+
+Use the canonical DIAMOND KING / SOVEREIGN GITOPS COMMAND System Map artwork maintained in this repository's `assets/brand/` directory. Each repository README must identify the map as a portfolio architecture reference, not as proof that every depicted integration, branch, release, automation or runtime is active.
+
+**Caption template:**
+
+> **TRTT VOYAGE SYSTEM MAP — BATCH 01**  
+> This map provides a visual reference to the repository's place in the TRTT Voyage ecosystem. It describes intended portfolio relationships and governance boundaries; it does not, by itself, prove runtime integration, shared data flow, deployment coupling, active releases or production behavior. Verify each connection against repository-specific evidence.
+
+### Owner-proposed rollout groups
+
+| Work IDs | Group | Planned slots |
+|---|---|---:|
+| PR 001–006 | Hub Group — six named core repositories | 6 |
+| PR 007–030 | Voyage Group — `TRTT-VOYAGE-007` through `TRTT-VOYAGE-030` | 24 |
+| PR 031–050 | Client Group — `TRTT-CLIENT-031` through `TRTT-CLIENT-050` | 20 |
+| PR 051–075 | SEO Group — `TRTT-SEO-051` through `TRTT-SEO-075` | 25 |
+| PR 076–104 | Support Group — `TRTT-SUPPORT-076` through `TRTT-SUPPORT-104` | 29 |
+| **Total** | **Owner-proposed rollout slots** | **104** |
+
+### Six named Hub targets
+
+| Work ID | Repository target | Proposed branch |
+|---|---|---|
+| PR 001 | `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` | `batch-01-system-map` |
+| PR 002 | `TRTT-VOYAGE/TheRules` | `batch-01-system-map` |
+| PR 003 | `TRTT-VOYAGE/TRTT-CLIENTFLOW` | `batch-01-system-map` |
+| PR 004 | `TRTT-VOYAGE/GitHub-SEO-Spider-Web-` | `batch-01-system-map` |
+| PR 005 | `TRTT-VOYAGE/TRTTVOYAGE` — canonical main-repository identity to confirm | `batch-01-system-map` |
+| PR 006 | `TRTT-VOYAGE/TRTT-Voyage-Publishing-Website` | `batch-01-system-map` |
+
+### PR numbering and repository identity rules
+
+- `PR 001` through `PR 104` are **Batch work-item IDs**, not GitHub pull-request numbers. Each real GitHub PR receives its own repository-generated number and URL.
+- The numbered Voyage, Client, SEO and Support names above are **Owner-proposed group labels**, not verified canonical GitHub repository names. Resolve every slot against the live repository inventory before creating a branch or PR.
+- Do not create a repository, rename a repository, or guess a mapping to fill a slot.
+- Inspect each repository's instructions, README, default branch, existing branches and open PRs first. Reuse an appropriate open PR where possible; do not create duplicate work.
+- Use one PR per repository. Never combine changes across repositories in one PR.
+- Preserve all existing files, branches, PRs and history. No deletion, force-push, default-branch write, merge, release or deployment is part of this plan.
+- A repeated branch name is only a naming proposal; confirm whether it already exists and use a safe repository-specific branch if necessary.
+- Each repository must have its own accurate caption describing its role. Keep the shared map artwork consistent, but do not imply every repository has identical capabilities or integrations.
+
+### Execution and evidence gates
+
+For every work item, record: canonical repository URL, default branch, inspected head SHA, feature branch, actual GitHub PR URL/number, changed README path, map asset source, caption read-back, checks run, untested items and Owner review status.
+
+**Status vocabulary:** `NOT STARTED`, `INSPECTED`, `PR-READY`, `WAITING FOR OWNER`, `MERGED`, `VERIFIED`, `BLOCKED`. A planned slot is not a completed PR. A PR is not a merge. A merge is not proof of deployment or runtime integration.
+
+**Authorization boundary:** this README records the proposed batch plan only. It does not grant blanket write permission across the portfolio. Follow TheRules and the current repository-specific Owner authorization boundary for every target. Owner review and merge remain mandatory.
+
