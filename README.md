@@ -60,6 +60,7 @@
 - [Quality workflow](.github/workflows/quality.yml)
 - [Evidence records](evidence/)
 - [Interactive Trigger Explorer source](trigger-explorer/index.html)
+- [Trigger Explorer module guide](trigger-explorer/README.md)
 - [Spider Web runtime guide](spider_web/README.md)
 - [Deterministic routing implementation](spider_web/router.py)
 - [Spider Web architecture](docs/architecture/ONE-MILLION-TRIGGER-SPIDER-WEB.md)
@@ -68,6 +69,7 @@
 - [Trigger hierarchy contract (JSON)](trigger-explorer/master-tree.json)
 - [One-million Trigger architecture SVG](assets/brand/trigger-explorer-master-tree.svg)
 - [20 Domain SVG maps](assets/brand/trigger-explorer/domains/)
+- [20-domain visual gallery](docs/architecture/ONE-MILLION-TRIGGER-DOMAIN-GALLERY.md)
 - [20 Domain hierarchy JSON files](trigger-explorer/domains/)
 
 ## GITHUB STANDARD
