@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **13 IMPLEMENTED; 36 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 50 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. Counts are read from the register after the schema range correction.
+- Current canonical T-0 child register: **14 IMPLEMENTED; 36 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 49 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 is IMPLEMENTED as a policy definition only; runtime enforcement is NOT TESTED.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
@@ -1151,3 +1151,16 @@ Latest read-back:
 - Vercel production project remains `live=false`; latest production deployment remains ERROR due to the observed 13-entrypoint / 12-function Hobby limit.
 
 Accordingly, the programme ledger must continue to record the release gate as **BLOCKED / WAITING FOR OWNER**. Do not count automated PR-preview success as a T-0/T-1/T-2/T-3 acceptance PASS. Do not start schema validation, 1M-scale tests, runtime deployment, Blogger cutover or production release until the required Blueprint merges and a separate Owner-issued validation trigger.
+
+
+## T-0/WU-051 — Least-Privilege Repository Access Policy (2026-12-16)
+
+- [WU-051 policy definition](T0-WU-051-LEAST-PRIVILEGE-REPOSITORY-ACCESS-POLICY-2026-12-16.md).
+- WU-008 remains the authority baseline: TheRules scoped T-0 documentation write preparation; five other mandatory repositories READ-ONLY.
+- Policy defines default-deny repository/action/path grants, stable grant identity, exact branch/path/change scope, base-SHA binding, expiry/revocation, fail-closed decisions, and append-only non-secret audit evidence.
+- **IMPLEMENTED:** policy definition recorded and linked from the canonical child register.
+- **NOT TESTED:** executable policy enforcement, adversarial fixtures, token/App permission enforcement, or Spider Web runtime integration.
+- **NOT VERIFIED:** complete current 104-repository inventory and per-repository grants.
+- **BLOCKED:** cross-repository writes remain outside the current authorization contract. No other repository was changed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
