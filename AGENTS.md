@@ -1,5 +1,10 @@
 # Agent instructions — TheRules
 
+> **Governance visual:** Diamond King sovereign GitOps authority model.
+
+![Diamond King sovereign GitOps authority model](assets/brand/diamond-king-sovereign-gitops.svg)
+
+
 Before changing code, read this file and the relevant project rules in `README.md`.
 
 ## Required project skills

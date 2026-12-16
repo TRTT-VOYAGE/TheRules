@@ -1,5 +1,10 @@
 # Owner Memory & GitHub Operating Rules
 
+> **Governance visual:** Diamond King sovereign GitOps authority model.
+
+![Diamond King sovereign GitOps authority model](../assets/brand/diamond-king-sovereign-gitops.svg)
+
+
 **Owner:** Abu Taher · TRTT Voyage
 **Canonical constitution:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)
 **Canonical orchestration:** [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)

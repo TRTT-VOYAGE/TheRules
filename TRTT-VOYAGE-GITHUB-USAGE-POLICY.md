@@ -1,5 +1,10 @@
 # TRTT Voyage GitHub Usage Policy Rules
 
+> **Governance visual:** Diamond King sovereign GitOps authority model.
+
+![Diamond King sovereign GitOps authority model](assets/brand/diamond-king-sovereign-gitops.svg)
+
+
 **Policy owner:** Abu Taher — Founder, TRTT Voyage  
 **Governance source:** [TRTT-VOYAGE/The-Rules](https://github.com/TRTT-VOYAGE/The-Rules)  
 **Status:** Submitted for GitHub review and Owner approval  
