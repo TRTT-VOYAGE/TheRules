@@ -16,7 +16,7 @@
   },
   {
     "id": "private-key-block",
-    "input": "-----BEGIN PRIVATE KEY-----\\nSYNTHETIC_PRIVATE_KEY_MATERIAL\\n-----END PRIVATE KEY-----",
+    "input": "-----BEGIN PRIVATE KEY-----\nSYNTHETIC_PRIVATE_KEY_MATERIAL\n-----END PRIVATE KEY-----",
     "expected": "[REDACTED_PRIVATE_KEY_BLOCK]"
   },
   {
