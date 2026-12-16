@@ -1,5 +1,7 @@
 # T-0/WU-057 — Branch Protection and Default-Branch Write Prohibition
 
+![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
+
 **Status:** TESTED — 12 local offline policy tests pass.
 **Dependencies:** WU-051 (least-privilege repository access); WU-052 (exact-scope Owner approval).
 **Repository:** `TRTT-VOYAGE/TheRules`
