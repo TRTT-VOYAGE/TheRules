@@ -39,6 +39,7 @@
 
 - [Architecture and delivery standard](docs/PR-185-VISUAL-FIRST-DELIVERY-STANDARD.md)
 - [Governance documentation](docs/)
+- [T-0 first-50 Child Work Unit gate reconciliation](docs/T0-WU-030-037-047-050-OFFLINE-GATES-2026-12-16.md)
 - [SVG source assets](assets/brand/)
 
 ## PRESERVED ARCHIVES
