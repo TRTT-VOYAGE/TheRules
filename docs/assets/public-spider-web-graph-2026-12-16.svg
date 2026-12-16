@@ -16,7 +16,7 @@
 <text x="700" y="96" text-anchor="middle" class="sub">LIVE GITHUB INVENTORY SNAPSHOT · 16 DECEMBER 2026</text>
 <g class="edge">
  <path d="M700 390 L700 210 M700 390 L1060 250 M700 390 L1060 560 M700 390 L700 680 M700 390 L340 560 M700 390 L340 250"/>
- <path d="M700 390 L130 390 M700 390 L1270 390"/>
+ 
 </g>
 <rect x="510" y="315" width="380" height="150" rx="22" fill="#22294B" stroke="url(#gold)" stroke-width="4"/>
 <text x="700" y="360" text-anchor="middle" class="hubtext" style="font-size:27px">SPIDER WEB DIRECTORY</text>
@@ -32,7 +32,7 @@
 </g>
 <g>
  <rect x="45" y="345" width="170" height="90" rx="13" class="node"/><text x="130" y="380" text-anchor="middle" class="hubtext">83</text><text x="130" y="407" text-anchor="middle" class="tiny">Unclassified</text>
- <rect x="1185" y="345" width="170" height="90" rx="13" class="node"/><text x="1270" y="380" text-anchor="middle" class="hubtext">PRIVATE</text><text x="1270" y="407" text-anchor="middle" class="tiny">Excluded</text>
+
 </g>
 <rect x="220" y="755" width="960" height="42" rx="12" fill="#171D3C" stroke="#67E8F9" stroke-width="1.5"/>
 <text x="700" y="782" text-anchor="middle" class="small">Directory links are not technical dependencies · README/source audits pending</text>
