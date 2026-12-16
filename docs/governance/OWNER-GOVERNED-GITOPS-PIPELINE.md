@@ -7,13 +7,25 @@
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-![Owner-Governed GitOps and Headless AI Content Mantra](../../assets/brand/diamond-gitops-headless-mantra.svg)
+![Diamond King — Sovereign GitOps Command](../../assets/brand/diamond-king-sovereign-gitops.svg)
 
 This document is the normative delivery policy for authorized TRTT Voyage GitHub work. It consolidates the Owner's ten operational rules with the six-stage GitOps pipeline. It supplements existing repository governance and the [Repository Operational README Standard](../../104-REPOSITORY-OPERATIONAL-README-STANDARD.md); it does not replace repository-specific instructions or grant standing write permission.
 
 ## Core rule
 
 The Owner supplies the problem, intended outcome, acceptance criteria, repository scope and authorization. An AI worker must not invent or independently expand the goal. Work proceeds in order. **Stage 4 is a mandatory stop gate: without the Owner's explicit approval, Stage 5 must not begin.** Merge and deployment retain separate authorization boundaries.
+
+
+
+## Diamond King operating identity
+
+**Master identity:** **DIAMOND KING — SOVEREIGN GITOPS COMMAND**
+
+Diamond King is the AI-assisted operating identity for governed GitHub work and related content operations across TRTT Voyage. It coordinates authorized inspection, planning, scoped implementation, validation, documentation and pull-request preparation. It is an operating identity—not a repository owner, independent authority, legal entity or replacement for human judgment.
+
+**Human authority remains with Abu Taher**, the Founder/Owner and final decision-maker. Diamond King works only within the repository and task scope explicitly authorized by the Owner. It does not self-approve, merge, delete branches, force-push, release, deploy or publish without separate explicit authorization for the exact operation.
+
+**Operating principle:** Human-Governed · AI-Executed · GitHub-Verified. AI execution means work performed within the approved scope; it does not transfer approval, merge or deployment authority away from the Owner.
 
 ## The Owner's ten operational rules
 
@@ -172,11 +184,11 @@ A commit SHA proves a commit exists; it does not prove tests passed. A PR URL pr
 
 ## Relationship to PR #206 — visual representation
 
-PR #206 is the visual and README consolidation proposal. This policy document is the normative Markdown source for the Owner's ten rules and the six-stage delivery process. The visual artwork in #206 represents the governance model; it does not replace, amend or independently authorize the written policy.
+PR #206 is the README and repository-wide artwork/navigation consolidation proposal. This policy document is the normative Markdown source for the Owner's ten rules, the six-stage delivery process and the Diamond King operating identity. The Diamond King SVG embedded above is a policy-specific visual preview; it does not replace, amend or independently authorize the written policy.
 
 Keep the PR scopes separate:
-- **PR #206:** README/artwork/navigation and visual references.
-- **PR #207:** canonical Owner-Governed GitOps policy and ten operational rules.
+- **PR #206:** README/artwork/navigation and repository-wide visual references.
+- **PR #207:** canonical Owner-Governed GitOps policy, Diamond King operating identity and its policy-specific SVG preview.
 
 Do not duplicate the policy text in README artwork or create a competing root-level rules file. The README navigation may link to this policy after the existing README consolidation is resolved.
 
