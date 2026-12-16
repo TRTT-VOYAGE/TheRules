@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">T-0 Spider Web fleet authorization flow</title>
+  <desc id="desc">Owner approval and verified repository inventory gate an isolated feature branch, exact-path changes and pull request. The Owner reviews and merges. Default branch writes, deployment and unauthorized actions are denied.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#20294A"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E98BAF"/><stop offset="1" stop-color="#D6A542"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#67E8F9"/></marker>
+    <style>
+      .h{font:700 24px system-ui,sans-serif;fill:#fff}.s{font:500 15px system-ui,sans-serif;fill:#DCE5FF}.k{font:700 12px system-ui,sans-serif;letter-spacing:1.2px;fill:#67E8F9}.box{fill:#18213E;stroke:#59698F;stroke-width:1.5}.good{fill:#172F3A;stroke:#67E8F9;stroke-width:1.5}.owner{fill:#35283B;stroke:#E98BAF;stroke-width:1.5}.deny{fill:#35252D;stroke:#B77991;stroke-width:1.5}.line{stroke:#67E8F9;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="420" rx="22" fill="url(#bg)"/>
+  <text x="44" y="48" class="k">TRTT VOYAGE • T-0 GOVERNED DELIVERY</text>
+  <text x="44" y="82" class="h">Spider Web — Fleet Write Authorization</text>
+  <rect x="44" y="130" width="190" height="100" rx="14" class="owner"/>
+  <text x="139" y="166" text-anchor="middle" class="k">OWNER GATE</text><text x="139" y="193" text-anchor="middle" class="h">Approval</text><text x="139" y="215" text-anchor="middle" class="s">Exact scope + expiry</text>
+  <rect x="280" y="130" width="190" height="100" rx="14" class="box"/>
+  <text x="375" y="166" text-anchor="middle" class="k">INVENTORY GATE</text><text x="375" y="193" text-anchor="middle" class="h">104 Repos</text><text x="375" y="215" text-anchor="middle" class="s">Identity + App scope</text>
+  <rect x="516" y="130" width="190" height="100" rx="14" class="good"/>
+  <text x="611" y="166" text-anchor="middle" class="k">ISOLATION</text><text x="611" y="193" text-anchor="middle" class="h">Feature Branch</text><text x="611" y="215" text-anchor="middle" class="s">Exact paths + base SHA</text>
+  <rect x="752" y="130" width="170" height="100" rx="14" class="good"/>
+  <text x="837" y="166" text-anchor="middle" class="k">DELIVERY</text><text x="837" y="193" text-anchor="middle" class="h">Commit + PR</text><text x="837" y="215" text-anchor="middle" class="s">Evidence + checks</text>
+  <rect x="968" y="130" width="188" height="100" rx="14" class="owner"/>
+  <text x="1062" y="166" text-anchor="middle" class="k">OWNER CONTROL</text><text x="1062" y="193" text-anchor="middle" class="h">Review + Merge</text><text x="1062" y="215" text-anchor="middle" class="s">Human only</text>
+  <path d="M234 180 H274 M470 180 H510 M706 180 H746 M922 180 H962" class="line"/>
+  <rect x="280" y="286" width="642" height="74" rx="12" class="deny"/>
+  <text x="601" y="316" text-anchor="middle" class="k" style="fill:#F4B7C7">DENY BY DEFAULT</text>
+  <text x="601" y="342" text-anchor="middle" class="s">Main push • force-push • branch deletion • self-merge • deploy • unknown grant</text>
+  <path d="M611 230 V280" stroke="#B77991" stroke-width="2.5" stroke-dasharray="7 6" fill="none"/>
+  <text x="44" y="394" class="s">No verified inventory or exact Owner grant = no write. Policy merge does not configure GitHub App permissions.</text>
+</svg>
