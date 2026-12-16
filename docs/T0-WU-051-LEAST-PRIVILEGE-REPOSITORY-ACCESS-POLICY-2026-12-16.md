@@ -106,3 +106,28 @@ A separate repository-specific PR may be prepared only for `PR_REQUIRED` after t
 This WU is a policy-definition deliverable only. It must not be described as a running access-control system or as authorization to create PRs across the fleet.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 9. Owner-requested 104-repository activation path (2026-12-16)
+
+The Owner requested that this policy be prepared for write-capable Spider Web operation across the intended 104-repository fleet, with the Owner retaining merge authority. The implementation path is documented in [Fleet Write Authorization Activation Checklist](T0-FLEET-WRITE-AUTHORIZATION-ACTIVATION-CHECKLIST-2026-12-16.md).
+
+This changes the policy design from a permanent five-repository read-only assumption to a **grantable, per-repository activation model**. It does not silently activate those grants:
+
+- The five repositories in the current WU-008 matrix remain read-only until their exact grant rows pass all gates.
+- The other fleet repositories are not inferred from memory, search samples, or a target count.
+- Exactly 104 unique repository identities, repository IDs, default branches, current base SHAs, and App installation selections must be verified before fleet activation.
+- Each repository requires its own exact actions, paths, feature branch, Child Trigger, change scope, base SHA, expiry, revocation and evidence fields.
+- Allowed automation actions are limited to feature-branch creation, exact-path file create/update, and PR create/update. Merge, self-approval, default-branch write, force-push, branch deletion, deploy, publish, settings, secrets and Actions remain denied.
+- A single Owner approval envelope may contain 104 exact rows for review convenience; it is not a wildcard grant and cannot omit any row-level field.
+
+**PR merge effect:** Owner merge adopts this policy/checklist. It does not configure GitHub App permissions, select repositories in an installation, or substitute for the 104 exact grant records.
+
+- **PASS:** activation procedure and exact-scope grant model documented.
+- **NOT TESTED:** live GitHub App permission/installation configuration, live enforcement, pilot repository write/PR flow and Spider Web runtime dispatch.
+- **NOT VERIFIED:** complete 104-repository inventory, installation coverage, branch protection and per-repository grants.
+- **BLOCKED:** cross-repository writes remain blocked until the Owner completes the activation gates and verified grant evidence exists.
+
+No platform settings, App permissions, other repositories or runtime services were changed.
