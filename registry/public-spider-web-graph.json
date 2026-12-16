@@ -1179,8 +1179,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "ai_operations_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README explicitly states the repository is reserved for the DR-DK Sovereign AI OS and references automated GitOps workflows and a headless AI-powered content pipeline; no runtime completion is inferred."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
@@ -1272,8 +1279,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "human_ai_project_command_center",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes an owner-facing command center and version-controlled knowledge archive for project memory, workflows, instructions, development history, and collaboration."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
@@ -1509,8 +1523,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "repository_contribution_graph_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTTcontributions/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README explicitly describes a contribution target and a graph of repositories; implementation and actual contribution totals are not established by this text."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",

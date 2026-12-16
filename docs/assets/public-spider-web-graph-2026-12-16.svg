@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
 <title id="title">TRTT Voyage public Spider Web graph snapshot</title>
-<desc id="desc">A verified public portfolio graph with 89 public repository nodes, six documented hub roles, 21 not yet classified repositories, and 88 directory listing edges. Private repositories are excluded. Edges represent navigation only, not technical dependencies.</desc>
+<desc id="desc">A verified public portfolio graph with 89 public repository nodes, six documented hub roles, 18 not yet classified repositories, and 88 directory listing edges. Private repositories are excluded. Edges represent navigation only, not technical dependencies.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#090D1B"/></linearGradient>
  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
@@ -31,9 +31,9 @@
  <rect x="180" y="205" width="320" height="90" rx="15" class="hub"/><text x="340" y="240" text-anchor="middle" class="hubtext">GOVERNANCE</text><text x="340" y="268" text-anchor="middle" class="tiny">TheRules and evidence</text>
 </g>
 <g>
- <rect x="45" y="345" width="170" height="90" rx="13" class="node"/><text x="130" y="380" text-anchor="middle" class="hubtext">21</text><text x="130" y="407" text-anchor="middle" class="tiny">Not classified</text>
+ <rect x="45" y="345" width="170" height="90" rx="13" class="node"/><text x="130" y="380" text-anchor="middle" class="hubtext">18</text><text x="130" y="407" text-anchor="middle" class="tiny">Not classified</text>
 
 </g>
 <rect x="220" y="755" width="960" height="42" rx="12" fill="#158D3C" stroke="#67E8F9" stroke-width="1.5"/>
-<text x="700" y="782" text-anchor="middle" class="small">Directory links are not technical dependencies · 68 classified · 21 unclassified</text>
+<text x="700" y="782" text-anchor="middle" class="small">Directory links are not technical dependencies · 71 classified · 18 unclassified</text>
 </svg>
