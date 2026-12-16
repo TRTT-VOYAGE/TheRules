@@ -70,11 +70,12 @@
 - [One-million Trigger architecture SVG](assets/brand/trigger-explorer-master-tree.svg)
 - [20 Domain SVG maps](assets/brand/trigger-explorer/domains/)
 - [20-domain visual gallery](docs/architecture/ONE-MILLION-TRIGGER-DOMAIN-GALLERY.md)
-- [20 Domain hierarchy JSON files](trigger-explorer/domains/)
 
 ## GITHUB STANDARD
 
+- [Owner-Governed GitOps Pipeline — canonical ten rules and delivery gates](docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md)
 - [Architecture and delivery standard](docs/PR-185-VISUAL-FIRST-DELIVERY-STANDARD.md)
+- [Repository Operational README Standard](104-REPOSITORY-OPERATIONAL-README-STANDARD.md)
 - [Governance documentation](docs/)
 - [T-0 first-50 Child Work Unit gate reconciliation](docs/T0-WU-030-037-047-050-OFFLINE-GATES-2026-12-16.md)
 - [104-repository fleet write authorization activation checklist](docs/T0-FLEET-WRITE-AUTHORIZATION-ACTIVATION-CHECKLIST-2026-12-16.md)
