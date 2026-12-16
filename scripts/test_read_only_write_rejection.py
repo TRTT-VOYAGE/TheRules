@@ -61,7 +61,7 @@ def authorize(
     """Fail-closed reference evaluator; no GitHub calls or repository mutations."""
     if not isinstance(repository, str) or not repository.strip():
         return "DENY_INVALID_REPOSITORY"
-    if action not in WRITE_ACTIONS:
+    if not isinstance(action, str) or action not in WRITE_ACTIONS:
         return "DENY_UNSUPPORTED_ACTION"
     if action not in PREPARATION_ACTIONS:
         return "DENY_OWNER_ONLY_ACTION"
@@ -74,7 +74,8 @@ def authorize(
         return "DENY_SCOPE_MISMATCH"
     granted_actions = explicit_grant["actions"]
     if (not isinstance(granted_actions, list) or not granted_actions or
-            any(item not in PREPARATION_ACTIONS for item in granted_actions)):
+            any(not isinstance(item, str) or item not in PREPARATION_ACTIONS
+                for item in granted_actions)):
         return "DENY_UNSAFE_ACTION_SCOPE"
     if action not in granted_actions:
         return "DENY_ACTION_NOT_GRANTED"
@@ -304,6 +305,14 @@ class FleetWriteAuthorizationTests(unittest.TestCase):
         self.assertEqual(authorize("", "create_file"), "DENY_INVALID_REPOSITORY")
         self.assertEqual(authorize("TRTT-VOYAGE/UNKNOWN", "read_file"),
                          "DENY_UNSUPPORTED_ACTION")
+        self.assertEqual(authorize("TRTT-VOYAGE/UNKNOWN", {}),
+                         "DENY_UNSUPPORTED_ACTION")
+        grant = valid_grant("TRTT-VOYAGE/UNKNOWN")
+        grant["actions"] = [[]]
+        self.assertEqual(authorize(grant["repository"], "create_file",
+                                   path="docs/approved.md", branch=grant["branch"],
+                                   base_sha=grant["base_sha"], explicit_grant=grant,
+                                   now=self.NOW), "DENY_UNSAFE_ACTION_SCOPE")
 
 
 if __name__ == "__main__":
