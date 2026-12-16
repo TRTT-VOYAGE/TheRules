@@ -33,6 +33,18 @@
 
 </div>
 
+## OWNER PROFILE WORKFLOW REFERENCE
+
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/ABU-TAHER/blob/main/Flow.jpeg">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Flow.jpeg" alt="ABU TAHER — Owner Profile Governed Workflow Flowchart" width="100%" />
+</a>
+
+<sub>Owner profile workflow artwork · Source: TRTT-VOYAGE/ABU-TAHER / Flow.jpeg</sub>
+
+</div>
+
 ## REAL CODE
 
 - [Application and repository source](.)
