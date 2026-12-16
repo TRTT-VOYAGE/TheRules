@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **16 IMPLEMENTED; 39 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 44 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; WU-055 redaction fixtures and WU-056 untrusted-content fixtures are TESTED; production enforcement remains NOT TESTED.
+- Current canonical T-0 child register: **16 IMPLEMENTED; 40 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 43 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; WU-055 redaction fixtures, WU-056 untrusted-content fixtures and WU-057 branch-protection fixtures are TESTED; production enforcement remains NOT TESTED.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
@@ -1226,5 +1226,17 @@ Accordingly, the programme ledger must continue to record the release gate as **
 - **NOT TESTED:** live prompt-injection resistance, encoded/multilingual/indirect attacks, command-execution isolation and runtime Spider Web enforcement.
 - **NOT VERIFIED:** full inspection of all files, issues, workflows, artifacts and historical commits across the 104-repository inventory.
 - No repository code was executed, no permissions were expanded, and no workflow/runtime/other-repository changes were made.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 75. T-0/WU-057 — Branch Protection and Default-Branch Write Prohibition
+
+- [WU-057 policy and offline evidence](T0-WU-057-BRANCH-PROTECTION-DEFAULT-BRANCH-WRITE-PROHIBITION-2026-12-16.md) specifies default-branch write denial, prohibited direct push/force-push/branch deletion/agent merge/deploy, and exact-scope feature-branch prerequisites.
+- Added a standard-library-only reference evaluator and 12 synthetic fixture records. Coverage includes main/master write rejection, prohibited operations, missing scope/Owner approval, unknown action and invalid request.
+- **PASS:** 12 local offline unittest methods passed; the fixture-matrix test evaluates all 12 fixture records.
+- **NOT TESTED:** live GitHub branch protection/ruleset configuration, administrator bypass, GitHub App/token enforcement, required checks and concurrent ref updates.
+- **NOT VERIFIED:** branch protection state across the full 104-repository inventory.
+- No GitHub Actions, platform ruleset, other repository, merge, deployment or branch deletion was changed or performed.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
