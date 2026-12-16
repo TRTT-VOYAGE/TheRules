@@ -62,12 +62,35 @@
 | [trtt-deals-hub](https://github.com/TRTT-VOYAGE/trtt-deals-hub/blob/main/README.md) | `travel_deals_and_personal_recommendations` | README describes personal travel, eSIM, hotel, and luggage-related deal/story routes; no claim of a general ecommerce storefront is inferred. |
 | [trtt-erp-crm-business-platform](https://github.com/TRTT-VOYAGE/trtt-erp-crm-business-platform/blob/main/README.md) | `erp_crm_business_platform_workspace` | README describes a modular ERP/CRM workspace for customer, sales, inventory, invoicing, and business workflows; product implementation is explicitly unverified. |
 
+## README classification pass 3
+
+- 12 additional public repository READMEs inspected.
+- 12 README-backed categories recorded with direct source links and evidence summaries.
+- 46 public repositories remain `NOT_CLASSIFIED` pending README inspection.
+- Workspace, legacy, and unverified implementation states are preserved; category labels do not imply completed software.
+- No code, security, dependency, test, build, deployment, runtime, license, or SEO audit is implied.
+
+| Repository | README-backed category | Evidence basis |
+|---|---|---|
+| [TRTT-AIOS-FACTORY-CONTROL-PLANE](https://github.com/TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE/blob/main/README.md) | `ai_factory_control_plane` | README documents the six operational hubs and describes the AI Factory/GitOps role as inventory orchestration, quality gates, tests, and PR preparation; links are explicitly navigation rather than proof of integration. |
+| [TRTT-AIOS-GITOPS-ENGINE](https://github.com/TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE/blob/main/README.md) | `gitops_engine_workspace` | README documents the six operational hubs and GitOps responsibilities, while explicitly stating cross-repository links do not prove runtime integration or deployment. |
+| [TRTT-EvidenceLedger](https://github.com/TRTT-VOYAGE/TRTT-EvidenceLedger/blob/main/README.md) | `decision_evidence_memory_workspace` | README describes a workspace turning AI conversations into verified project records with source links, timestamps, and human sign-off. |
+| [trtt-free-api-directory](https://github.com/TRTT-VOYAGE/trtt-free-api-directory/blob/main/README.md) | `free_api_directory_workspace` | README describes a directory workspace for discovering public APIs and developer resources; upstream source import and independent implementation verification are pending. |
+| [trtt-free-programming-books-library](https://github.com/TRTT-VOYAGE/trtt-free-programming-books-library/blob/main/README.md) | `attributed_programming_books_directory` | README describes an attributed directory of free programming books; upstream source has not been imported and implementation verification is pending. |
+| [trtt-free-programming-learning-platform](https://github.com/TRTT-VOYAGE/trtt-free-programming-learning-platform/blob/main/README.md) | `programming_education_workspace` | README describes a programming education and learning-resources workspace; upstream source has not been imported and implementation verification is pending. |
+| [trtt-github-gitops-pr-governance](https://github.com/TRTT-VOYAGE/trtt-github-gitops-pr-governance/blob/main/README.md) | `github_actions_pr_governance_workspace` | README describes evidence-first GitHub Actions workflows for checks, release gates, PR readiness, audit trails, and human Owner approval; implementation remains unverified. |
+| [trtt-gitops-evidence-ledger](https://github.com/TRTT-VOYAGE/trtt-gitops-evidence-ledger/blob/main/README.md) | `gitops_evidence_registry` | README describes a public evidence registry for repository, commit, PR, workflow, test, deployment, Owner approval, and blocker records. |
+| [trtt-google-search-console-insights](https://github.com/TRTT-VOYAGE/trtt-google-search-console-insights/blob/main/README.md) | `search_console_analytics_workspace` | README describes an analytics workspace for authorized Search Console data, including clicks, impressions, CTR, queries, pages, and trends; implementation remains unverified. |
+| [trtt-headless-content-publishing-pipeline](https://github.com/TRTT-VOYAGE/trtt-headless-content-publishing-pipeline/blob/main/README.md) | `headless_content_publishing_workspace` | README describes human-approved editorial workflows from approved sources to reviewable publishing outputs; product code and production readiness remain unverified. |
+| [trtt-legacy](https://github.com/TRTT-VOYAGE/trtt-legacy/blob/main/README.md) | `legacy_creative_artifact` | README identifies a standalone animated HTML canvas tree artwork preserved as a legacy creative artifact, not a production application or active service. |
+| [trtt-local-ai-model-runner](https://github.com/TRTT-VOYAGE/trtt-local-ai-model-runner/blob/main/README.md) | `local_ai_model_runner_workspace` | README describes a workspace for running local and self-hosted AI models; upstream source has not been imported and independent implementation verification is pending. |
+
 ## Relationship boundary
 
 The existing graph edges remain public portfolio listing links only. No technical dependency or runtime integration edge is inferred from README gallery links or cross-references.
 
 ## Next stage
 
-Continue the same README-first review for the remaining 58 public repositories. Only after a repository's source and interface evidence is inspected may a technical dependency edge be considered. LICENSE terms remain unchanged; any future LICENSE presentation work must preserve the legal text exactly.
+Continue the same README-first review for the remaining 46 public repositories. Only after a repository's source and interface evidence is inspected may a technical dependency edge be considered. LICENSE terms remain unchanged; any future LICENSE presentation work must preserve the legal text exactly.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

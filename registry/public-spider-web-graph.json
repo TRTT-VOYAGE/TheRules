@@ -397,8 +397,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "ai_factory_control_plane",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README documents the six operational hubs and describes the AI Factory/GitOps role as inventory orchestration, quality gates, tests, and PR preparation; links are explicitly navigation rather than proof of integration."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
@@ -409,8 +416,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "gitops_engine_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README documents the six operational hubs and GitOps responsibilities, while explicitly stating cross-repository links do not prove runtime integration or deployment."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
@@ -610,8 +624,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "decision_evidence_memory_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-EvidenceLedger/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a workspace turning AI conversations into verified project records with source links, timestamps, and human sign-off."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-free-api-directory",
@@ -622,8 +643,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "free_api_directory_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-free-api-directory/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a directory workspace for discovering public APIs and developer resources; upstream source import and independent implementation verification are pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-free-programming-books-library",
@@ -634,8 +662,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "attributed_programming_books_directory",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-free-programming-books-library/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes an attributed directory of free programming books; upstream source has not been imported and implementation verification is pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
@@ -646,8 +681,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "programming_education_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-free-programming-learning-platform/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a programming education and learning-resources workspace; upstream source has not been imported and implementation verification is pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
@@ -658,8 +700,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "github_actions_pr_governance_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-github-gitops-pr-governance/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes evidence-first GitHub Actions workflows for checks, release gates, PR readiness, audit trails, and human Owner approval; implementation remains unverified."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-GitHub-Studio",
@@ -682,8 +731,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "gitops_evidence_registry",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-gitops-evidence-ledger/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a public evidence registry for repository, commit, PR, workflow, test, deployment, Owner approval, and blocker records."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-google-search-console-insights",
@@ -694,8 +750,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "search_console_analytics_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-google-search-console-insights/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes an analytics workspace for authorized Search Console data, including clicks, impressions, CTR, queries, pages, and trends; implementation remains unverified."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
@@ -706,8 +769,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "headless_content_publishing_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-headless-content-publishing-pipeline/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes human-approved editorial workflows from approved sources to reviewable publishing outputs; product code and production readiness remain unverified."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-legacy",
@@ -718,8 +788,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "legacy_creative_artifact",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-legacy/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README identifies a standalone animated HTML canvas tree artwork preserved as a legacy creative artifact, not a production application or active service."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-local-ai-model-runner",
@@ -730,8 +807,15 @@
       "archived": false,
       "fork": false,
       "hub": null,
-      "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "local_ai_model_runner_workspace",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/trtt-local-ai-model-runner/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a workspace for running local and self-hosted AI models; upstream source has not been imported and independent implementation verification is pending."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-motherbox-survival",
