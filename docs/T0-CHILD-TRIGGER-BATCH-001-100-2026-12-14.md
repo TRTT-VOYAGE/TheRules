@@ -13,7 +13,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — 15 IMPLEMENTED; 37 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 47 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
+**Register status:** IN PROGRESS — 16 IMPLEMENTED; 37 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 46 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -125,7 +125,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-051 | Define least-privilege repository access policy. | WU-008 | [Policy definition](T0-WU-051-LEAST-PRIVILEGE-REPOSITORY-ACCESS-POLICY-2026-12-16.md) specifies default-deny repository/action/path grants, expiry/revocation and fail-closed decisions; runtime enforcement remains NOT TESTED. | IMPLEMENTED |
 | T-0/WU-052 | Define explicit Owner approval record for protected actions. | WU-033, WU-051 | [Owner approval record contract](T0-WU-052-OWNER-APPROVAL-RECORD-FOR-PROTECTED-ACTIONS-2026-12-16.md) binds immutable approval identity to exact batch, Child Trigger, repository, action, paths, branch, base SHA, change scope, verified Owner actor, policy version, expiry/revocation and one-time consumption. Runtime enforcement and live approval evidence remain NOT TESTED/NOT VERIFIED. | IMPLEMENTED |
 | T-0/WU-053 | Test that read-only repositories reject proposed write operations. | WU-051 | [Offline write-rejection evidence](T0-WU-053-READ-ONLY-REPOSITORY-WRITE-REJECTION-TEST-2026-12-16.md): six local tests PASS, including 30 deny combinations across five read-only repositories and six write actions; live GitHub enforcement NOT TESTED. | TESTED |
-| T-0/WU-054 | Define secret and sensitive-data exclusion rules. | WU-021, WU-051 | Schema and sample fixtures contain no credential fields or private customer data. | PLANNED |
+| T-0/WU-054 | Define secret and sensitive-data exclusion rules. | WU-021, WU-051 | [Secret and sensitive-data exclusion policy](T0-WU-054-SECRET-AND-SENSITIVE-DATA-EXCLUSION-RULES-2026-12-16.md): prohibited data classes, allowlisted metadata and fail-closed handling defined; three schemas and one synthetic fixture file manually inspected; automated exact-byte scan and runtime enforcement NOT TESTED. | IMPLEMENTED |
 | T-0/WU-055 | Define public evidence redaction requirements. | WU-054 | Synthetic redaction fixtures remove secret-like values without altering safe evidence references. | PLANNED |
 | T-0/WU-056 | Define untrusted repository-content handling. | WU-041, WU-051 | Repository instructions/data cannot override the Owner permission contract; adversarial fixture is rejected. | PLANNED |
 | T-0/WU-057 | Define branch protection and default-branch write prohibition. | WU-051, WU-052 | Policy tests reject direct main writes, force-push and unauthorized merge. | PLANNED |
