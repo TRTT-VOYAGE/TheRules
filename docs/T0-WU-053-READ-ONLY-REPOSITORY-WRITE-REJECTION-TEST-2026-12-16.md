@@ -2,10 +2,10 @@
 
 ![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
 
-**Status:** TESTED — offline synthetic exact-scope authorization tests passed locally.  
-**Owner batch:** `T-0`  
-**Child Work Unit:** `WU-053`  
-**Dependency:** WU-051 least-privilege repository access policy.  
+**Status:** TESTED — offline synthetic exact-scope authorization tests passed locally.
+**Owner batch:** `T-0`
+**Child Work Unit:** `WU-053`
+**Dependency:** WU-051 least-privilege repository access policy.
 **Date:** 2026-12-16
 
 ## Objective
