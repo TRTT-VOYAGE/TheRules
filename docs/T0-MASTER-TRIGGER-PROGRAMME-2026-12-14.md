@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **15 IMPLEMENTED; 36 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 48 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 is IMPLEMENTED as a policy definition only; runtime enforcement is NOT TESTED.
+- Current canonical T-0 child register: **15 IMPLEMENTED; 37 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 47 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 is IMPLEMENTED as a policy definition only; runtime enforcement is NOT TESTED.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
@@ -1177,5 +1177,18 @@ Accordingly, the programme ledger must continue to record the release gate as **
 - **NOT VERIFIED:** no live Owner approval record or verified approval evidence is asserted.
 - **BLOCKED:** protected actions remain blocked without both the applicable WU-051 grant and a separately verified exact-scope Owner approval.
 - No other repository was changed; no GitHub Actions, merge, deployment or protected action was performed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## T-0/WU-053 — Read-Only Repository Write-Rejection Test (2026-12-16)
+
+- [WU-053 offline test evidence](T0-WU-053-READ-ONLY-REPOSITORY-WRITE-REJECTION-TEST-2026-12-16.md).
+- Added `scripts/test_read_only_write_rejection.py`, a standard-library-only synthetic authorization reference model and unittest suite.
+- Local offline execution: **PASS — 6 tests, 0 failures, 0 errors**. The suite covers 30 deny combinations across the five WU-008/WU-051 read-only repositories and six write actions, plus fail-closed negative cases.
+- **TESTED:** synthetic policy model only. No real GitHub write operation was attempted.
+- **NOT TESTED:** live GitHub App/connector permission enforcement, production dispatcher integration, concurrency/race handling, and the remaining 98 repositories.
+- **NOT VERIFIED:** full 104-repository inventory and live permission state.
+- **BLOCKED:** cross-repository writes remain outside the current Owner authorization contract. No other repository was modified.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
