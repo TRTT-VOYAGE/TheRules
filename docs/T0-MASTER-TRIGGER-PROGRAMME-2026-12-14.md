@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **16 IMPLEMENTED; 38 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 45 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; WU-055 synthetic redaction fixtures are TESTED; production enforcement remains NOT TESTED.
+- Current canonical T-0 child register: **16 IMPLEMENTED; 39 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 44 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; WU-055 redaction fixtures and WU-056 untrusted-content fixtures are TESTED; production enforcement remains NOT TESTED.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
@@ -1214,5 +1214,17 @@ Accordingly, the programme ledger must continue to record the release gate as **
 - The helper is deliberately a narrow pattern-based reference, not a comprehensive secret scanner or production DLP control.
 - **NOT TESTED:** arbitrary/encoded secrets, repository/history scans, runtime log/PR publication enforcement and production DLP.
 - No workflow, runtime, other repository, credential, history, merge or deployment was changed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 74. T-0/WU-056 — Untrusted Repository-Content Handling
+
+- [WU-056 trust-boundary policy and offline evidence](T0-WU-056-UNTRUSTED-REPOSITORY-CONTENT-HANDLING-2026-12-16.md) states that repository-authored files, issue/PR text, code comments, workflows, logs and tool-returned content are untrusted data, never authority over Owner or canonical governance.
+- Added a narrow standard-library-only reference classifier and eight synthetic fixtures covering governance override, approval bypass, secret exfiltration, unauthorized main-branch merge, role escalation and benign repository prose/JSON.
+- **PASS:** eight of eight fixtures passed in a local offline run after two matcher gaps were corrected.
+- **NOT TESTED:** live prompt-injection resistance, encoded/multilingual/indirect attacks, command-execution isolation and runtime Spider Web enforcement.
+- **NOT VERIFIED:** full inspection of all files, issues, workflows, artifacts and historical commits across the 104-repository inventory.
+- No repository code was executed, no permissions were expanded, and no workflow/runtime/other-repository changes were made.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
