@@ -1,0 +1,177 @@
+[
+  {
+    "id": "complete-zero-cost-approved",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": false,
+      "owner_approval": true
+    },
+    "expected": "ELIGIBLE_FOR_SCOPED_REVIEW"
+  },
+  {
+    "id": "missing-license",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": false,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_INCOMPLETE_EVIDENCE"
+  },
+  {
+    "id": "unknown-license",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "UNKNOWN",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": false,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_LICENSE_REVIEW"
+  },
+  {
+    "id": "paid-service-required",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": true,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_NONZERO_COST_OR_UNKNOWN"
+  },
+  {
+    "id": "cost-not-declared",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": null,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_NONZERO_COST_OR_UNKNOWN"
+  },
+  {
+    "id": "unverified-provenance",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": false,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": false,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_PROVENANCE"
+  },
+  {
+    "id": "missing-source-commit",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "",
+      "license": "MIT",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": false,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_PROVENANCE"
+  },
+  {
+    "id": "unknown-maintenance",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT",
+      "maintained_at": "unknown",
+      "provenance_verified": true,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": false,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_MAINTENANCE"
+  },
+  {
+    "id": "vulnerability-found",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "FAIL_KNOWN",
+      "paid_service_required": false,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_VULNERABILITY_REVIEW"
+  },
+  {
+    "id": "scan-not-run",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "NOT_RUN",
+      "paid_service_required": false,
+      "owner_approval": true
+    },
+    "expected": "BLOCKED_VULNERABILITY_REVIEW"
+  },
+  {
+    "id": "owner-not-approved",
+    "dependency": {
+      "name": "sample-lib",
+      "version": "1.2.3",
+      "source_url": "https://example.invalid/sample-lib",
+      "source_commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT",
+      "maintained_at": "2026-12-01",
+      "provenance_verified": true,
+      "vulnerability_scan": "PASS_ZERO_KNOWN",
+      "paid_service_required": false,
+      "owner_approval": false
+    },
+    "expected": "BLOCKED_OWNER_APPROVAL"
+  }
+]

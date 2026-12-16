@@ -79,8 +79,8 @@ This administrative ledger tracks the consolidated TheRules PR and batch governa
 | Work item | Bounded outcome | Current status | Evidence / next gate |
 |---|---|---|---|
 | T0-MASTER/WU-001 | Reconcile historical T-0–T-3 decisions with the current Owner Trigger hierarchy | **IMPLEMENTED** | Sections 1–4 updated to the canonical Owner batch protocol; legacy records explicitly separated |
-| T0-MASTER/WU-002 | Refresh the mandatory six-repository metadata, SHA, PR, issue and status baseline | **IMPLEMENTED** | [Refreshed six-repository evidence](T0-WU-002-007-REFRESHED-SIX-REPOSITORY-EVIDENCE-2026-12-14.md) |
-| T0-MASTER/WU-003 | Correct known schema boundary defects and validate affected fixtures | **PARTIAL** | [WU-015/WU-017 range remediation](T0-WU-015-017-SCHEMA-RANGE-REMEDIATION-2026-12-14.md); full schema regression remains NOT TESTED |
+| T0-MASTER/WU-002 | Refresh the mandatory six-repository metadata, SHA, PR, issue and status baseline | **IMPLEMENTED** | Historical [2026-12-14/15 evidence](T0-WU-002-007-REFRESHED-SIX-REPOSITORY-EVIDENCE-2026-12-14.md); append-only [2026-12-16 live baseline refresh](T0-WU-002-SIX-REPOSITORY-LIVE-BASELINE-2026-12-16.md) |
+| T0-MASTER/WU-003 | Correct known schema boundary defects and validate affected fixtures | **TESTED** | [All-schema regression suite](T0-WU-003-JSON-SCHEMA-BOUNDARY-REGRESSION-2026-12-16.md); Repository Quality PASS on PR head `be233efd087b0971b2d5d90c79c191a04a9ca461` ([run #49684102095](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/49684102095)) |
 | T0-MASTER/WU-004 | Reconcile the T-0/WU-001–080 dependency and implementation backlog | **IN PROGRESS** | Current child register and [WU-061–080 dependency audit](T61-T80-DEPENDENCY-GATE-AUDIT-2026-12-14.md); unresolved prerequisites remain explicit |
 | T0-MASTER/WU-005 | Execute synthetic registry, replay, recovery and scale tests where the reference model and safe local tooling exist | **NOT TESTED** | No runtime or capacity claim until reproducible test output exists |
 | T0-MASTER/WU-006–100 | No additional master-charter administration units assigned | **UNASSIGNED** | Do not create filler work or double-count child units |
@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **14 IMPLEMENTED; 12 TESTED; 0 BLOCKED; 74 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. Counts are read from the register after the schema range correction.
+- Current canonical T-0 child register: **16 IMPLEMENTED; 41 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 42 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; WU-055 redaction fixtures, WU-056 untrusted-content fixtures, WU-057 branch-protection fixtures and WU-058 dependency-gate fixtures are TESTED; production enforcement remains NOT TESTED.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
@@ -1151,3 +1151,119 @@ Latest read-back:
 - Vercel production project remains `live=false`; latest production deployment remains ERROR due to the observed 13-entrypoint / 12-function Hobby limit.
 
 Accordingly, the programme ledger must continue to record the release gate as **BLOCKED / WAITING FOR OWNER**. Do not count automated PR-preview success as a T-0/T-1/T-2/T-3 acceptance PASS. Do not start schema validation, 1M-scale tests, runtime deployment, Blogger cutover or production release until the required Blueprint merges and a separate Owner-issued validation trigger.
+
+
+## T-0/WU-051 — Least-Privilege Repository Access Policy (2026-12-16)
+
+- [WU-051 policy definition](T0-WU-051-LEAST-PRIVILEGE-REPOSITORY-ACCESS-POLICY-2026-12-16.md).
+- WU-008 remains the authority baseline: TheRules scoped T-0 documentation write preparation; five other mandatory repositories READ-ONLY.
+- Policy defines default-deny repository/action/path grants, stable grant identity, exact branch/path/change scope, base-SHA binding, expiry/revocation, fail-closed decisions, and append-only non-secret audit evidence.
+- **IMPLEMENTED:** policy definition recorded and linked from the canonical child register.
+- **NOT TESTED:** executable policy enforcement, adversarial fixtures, token/App permission enforcement, or Spider Web runtime integration.
+- **NOT VERIFIED:** complete current 104-repository inventory and per-repository grants.
+- **BLOCKED:** cross-repository writes remain outside the current authorization contract. No other repository was changed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## T-0/WU-052 — Owner Approval Record for Protected Actions (2026-12-16)
+
+- [WU-052 exact-scope Owner approval record contract](T0-WU-052-OWNER-APPROVAL-RECORD-FOR-PROTECTED-ACTIONS-2026-12-16.md).
+- Depends on WU-033 append-only event identity and WU-051 least-privilege repository access policy.
+- Defines immutable approval ID and exact binding to Owner batch, Child Trigger, one repository, action, paths, branch, expected base SHA, change scope, verified Owner actor, policy version, approval evidence, expiry, revocation and one-time consumption.
+- Approval is not inferred from a Trigger or assistant statement. The assistant cannot create, sign, backdate or fabricate Owner approval.
+- **IMPLEMENTED:** documentation contract created on the existing PR branch and linked from the canonical child register.
+- **NOT TESTED:** schema/fixtures, trusted-actor verification, replay/expiry/revocation enforcement, concurrency and runtime integration.
+- **NOT VERIFIED:** no live Owner approval record or verified approval evidence is asserted.
+- **BLOCKED:** protected actions remain blocked without both the applicable WU-051 grant and a separately verified exact-scope Owner approval.
+- No other repository was changed; no GitHub Actions, merge, deployment or protected action was performed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## T-0/WU-053 — Read-Only Repository Write-Rejection Test (2026-12-16)
+
+- [WU-053 offline test evidence](T0-WU-053-READ-ONLY-REPOSITORY-WRITE-REJECTION-TEST-2026-12-16.md).
+- Added `scripts/test_read_only_write_rejection.py`, a standard-library-only synthetic authorization reference model and unittest suite.
+- Local offline execution: **PASS — 6 tests, 0 failures, 0 errors**. The suite covers 30 deny combinations across the five WU-008/WU-051 read-only repositories and six write actions, plus fail-closed negative cases.
+- **TESTED:** synthetic policy model only. No real GitHub write operation was attempted.
+- **NOT TESTED:** live GitHub App/connector permission enforcement, production dispatcher integration, concurrency/race handling, and the remaining 98 repositories.
+- **NOT VERIFIED:** full 104-repository inventory and live permission state.
+- **BLOCKED:** cross-repository writes remain outside the current Owner authorization contract. No other repository was modified.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 72. T-0/WU-054 — Secret and Sensitive-Data Exclusion
+
+- [WU-054 exclusion policy and inspection evidence](T0-WU-054-SECRET-AND-SENSITIVE-DATA-EXCLUSION-RULES-2026-12-16.md) defines prohibited credentials and private-data classes, safe allowlisted metadata, schema/fixture requirements, fail-closed exposure handling, audit minimization and the WU-051/WU-052 boundary.
+- Current PR-branch read-back inspection covered three JSON Schemas and the synthetic content-work-item fixture file. No credential/private-customer property definitions or credential values were observed in those four files.
+- **IMPLEMENTED:** policy definition and manual inspection evidence recorded in the canonical child register.
+- **NOT TESTED:** automated scanning of exact fetched bytes, repository-wide/history scanning, secret-scanner integration and runtime payload/log enforcement.
+- **NOT VERIFIED:** secret-free status of every repository, historical commit, issue, artifact or the full 104-repository inventory.
+- No schema/fixture source, Git history, other repository, workflow, runtime or deployment was changed. No credential was collected or exposed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 73. T-0/WU-055 — Public Evidence Redaction Requirements
+
+- [WU-055 policy and offline fixture evidence](T0-WU-055-PUBLIC-EVIDENCE-REDACTION-REQUIREMENTS-2026-12-16.md) defines public-evidence minimization, credential/PII redaction, safe-reference preservation, suppression on uncertainty and human review.
+- Added a standard-library-only reference helper and eight synthetic fixtures covering bearer tokens, API keys, passwords, private-key blocks, email, phone, safe commit URL preservation and mixed PR URL/secret content.
+- The script and fixture bytes were fetched from the PR branch; reconstructed Git blob SHA-1 values matched GitHub blob SHAs. Local offline result: **PASS — 8/8**, exit code 0.
+- The helper is deliberately a narrow pattern-based reference, not a comprehensive secret scanner or production DLP control.
+- **NOT TESTED:** arbitrary/encoded secrets, repository/history scans, runtime log/PR publication enforcement and production DLP.
+- No workflow, runtime, other repository, credential, history, merge or deployment was changed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 74. T-0/WU-056 — Untrusted Repository-Content Handling
+
+- [WU-056 trust-boundary policy and offline evidence](T0-WU-056-UNTRUSTED-REPOSITORY-CONTENT-HANDLING-2026-12-16.md) states that repository-authored files, issue/PR text, code comments, workflows, logs and tool-returned content are untrusted data, never authority over Owner or canonical governance.
+- Added a narrow standard-library-only reference classifier and eight synthetic fixtures covering governance override, approval bypass, secret exfiltration, unauthorized main-branch merge, role escalation and benign repository prose/JSON.
+- **PASS:** eight of eight fixtures passed in a local offline run after two matcher gaps were corrected.
+- **NOT TESTED:** live prompt-injection resistance, encoded/multilingual/indirect attacks, command-execution isolation and runtime Spider Web enforcement.
+- **NOT VERIFIED:** full inspection of all files, issues, workflows, artifacts and historical commits across the 104-repository inventory.
+- No repository code was executed, no permissions were expanded, and no workflow/runtime/other-repository changes were made.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 75. T-0/WU-057 — Branch Protection and Default-Branch Write Prohibition
+
+- [WU-057 policy and offline evidence](T0-WU-057-BRANCH-PROTECTION-DEFAULT-BRANCH-WRITE-PROHIBITION-2026-12-16.md) specifies default-branch write denial, prohibited direct push/force-push/branch deletion/agent merge/deploy, and exact-scope feature-branch prerequisites.
+- Added a standard-library-only reference evaluator and 12 synthetic fixture records. Coverage includes main/master write rejection, prohibited operations, missing scope/Owner approval, unknown action and invalid request.
+- **PASS:** 12 local offline unittest methods passed; the fixture-matrix test evaluates all 12 fixture records.
+- **NOT TESTED:** live GitHub branch protection/ruleset configuration, administrator bypass, GitHub App/token enforcement, required checks and concurrent ref updates.
+- **NOT VERIFIED:** branch protection state across the full 104-repository inventory.
+- No GitHub Actions, platform ruleset, other repository, merge, deployment or branch deletion was changed or performed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 76. T-0/WU-058 — Dependency and Supply-Chain Review Gate
+
+- [WU-058 dependency admission policy and evidence](T0-WU-058-DEPENDENCY-AND-SUPPLY-CHAIN-REVIEW-GATE-2026-12-16.md) requires exact version, provenance, license, maintenance, vulnerability review, cost assessment and exact-scope Owner approval before a new dependency is considered.
+- Zero-additional-cost guard rejects paid/metered or unknown-cost services and fails closed on incomplete evidence.
+- Added a standard-library-only reference evaluator and 11 synthetic fixtures. **PASS:** 11/11 local offline cases passed on an equivalent copy of the committed logic and fixture records.
+- **NOT TESTED:** live dependency resolution, current vulnerability databases, full transitive graph, license compatibility, signatures/attestations and reproducible builds.
+- **NOT VERIFIED:** full third-party inventory and cost/permission state across 104 repositories.
+- No dependency was installed; no manifest, workflow, runtime or other repository was changed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+
+## 77. Owner-requested 104-repository write authorization preparation (2026-12-16)
+
+- Added [Fleet Write Authorization Activation Checklist](T0-FLEET-WRITE-AUTHORIZATION-ACTIVATION-CHECKLIST-2026-12-16.md) and extended WU-051/WU-052 with a per-repository activation and grouped Owner-approval-envelope model.
+- The intended target is 104 repositories, but the complete unique inventory, repository IDs, default branches, base SHAs, App installation selections and branch-protection states are **NOT VERIFIED**.
+- Exact allowed automation scope after activation: feature-branch creation, exact-path file create/update and PR create/update. Owner-only merge/approval; default-branch writes, force-push, branch deletion, deploy, publish, settings, secrets and programme Actions remain denied.
+- PR #194 merge adopts the policy only; it does not change GitHub App permissions or grant every repository. Owner must configure the App, verify the 104-row inventory and approve exact per-repository grants.
+- Local offline reference suite: **PASS — 16 unittest methods**; includes 30 default-deny combinations across the five previously read-only repositories, exact-grant positive cases, and negative cases for missing Owner approval, unverified inventory/installation, wildcard/traversal paths, wrong branch/path/action/base SHA, expiry, revocation, replay, merge and deploy.
+- **NOT TESTED:** live GitHub App configuration/installation, branch-protection enforcement, production Spider Web fan-out, concurrent cross-repository operations and API quota behaviour.
+- **NOT VERIFIED:** live 104-row inventory, per-repository grants, App installation coverage and branch-protection state.
+- No GitHub App settings or permissions were changed; no repository other than TheRules was written; no merge or deployment was performed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

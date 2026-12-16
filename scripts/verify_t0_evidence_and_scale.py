@@ -247,6 +247,104 @@ def backup_restore_model(snapshot: dict) -> dict:
     return {"restored": restored, "before_sha256": before, "after_sha256": snapshot_checksum(restored)}
 
 
+def verify_snapshot_checksum(snapshot: dict, expected_sha256: str) -> bool:
+    """Return whether a snapshot matches a well-formed SHA-256 checksum."""
+    if not isinstance(expected_sha256, str) or not re.fullmatch(r"[0-9a-f]{64}", expected_sha256):
+        return False
+    return snapshot_checksum(snapshot) == expected_sha256
+
+
+def idempotency_replay(existing_record: dict | None, incoming_key: str, incoming_payload: dict) -> str:
+    """Accept new intent, replay identical intent, and reject conflicting key reuse."""
+    if not isinstance(incoming_key, str) or not incoming_key.strip():
+        raise ValueError("idempotency key is required")
+    if existing_record is None or existing_record.get("idempotency_key") != incoming_key:
+        return "ACCEPT_NEW"
+    if existing_record.get("payload") == incoming_payload:
+        return "REPLAY_EXISTING"
+    raise ValueError("idempotency key cannot be reused with a different payload")
+
+
+RETRYABLE_STATUS_CODES = {408, 425, 429, 500, 502, 503, 504}
+
+
+def retry_decision(attempt: int, max_attempts: int, status_code: int) -> str:
+    """Choose a bounded retry action without sleeping or making network calls."""
+    if attempt < 1 or max_attempts < 1 or attempt > max_attempts:
+        raise ValueError("attempt must be within the positive retry budget")
+    if status_code not in RETRYABLE_STATUS_CODES:
+        return "FAIL_FAST"
+    return "PAUSE" if attempt == max_attempts else "RETRY"
+
+
+def dead_letter_record(task_id: str, failure_code: str, attempts: int, payload: dict, evidence_url: str) -> dict:
+    """Build a reviewable terminal-failure record; retain payload/evidence and never auto-requeue."""
+    parsed = urlparse(evidence_url if isinstance(evidence_url, str) else "")
+    if not task_id or not failure_code or attempts < 1:
+        raise ValueError("task ID, failure code and positive attempt count are required")
+    if not isinstance(payload, dict):
+        raise ValueError("dead-letter payload must be an object")
+    if parsed.scheme != "https" or parsed.hostname != "github.com" or parsed.username or parsed.password:
+        raise ValueError("dead-letter evidence must be a public-safe GitHub HTTPS URL")
+    return {
+        "task_id": task_id,
+        "failure_code": failure_code,
+        "attempts": attempts,
+        "payload": copy.deepcopy(payload),
+        "evidence_url": evidence_url,
+        "status": "BLOCKED",
+        "owner_review_required": True,
+        "automatic_requeue": False,
+    }
+
+
+def reenter_dead_letter(record: dict, owner_approved: bool = False) -> dict:
+    """Authorize manual re-entry only; this does not dispatch or requeue work."""
+    if not isinstance(record, dict) or record.get("status") != "BLOCKED":
+        raise ValueError("only a blocked dead-letter record can be reviewed")
+    if owner_approved is not True:
+        raise ValueError("explicit Owner approval is required for re-entry")
+    updated = copy.deepcopy(record)
+    updated["status"] = "REENTRY_AUTHORIZED"
+    updated["owner_review_required"] = False
+    updated["reentry_authorized"] = True
+    updated["automatic_requeue"] = False
+    return updated
+
+
+def session_handoff(task_id: str, completed_step: str, next_step: str, wakeup_mode: str = "manual") -> dict:
+    """Describe an interaction-bound handoff; background wake-up is unsupported."""
+    if not all(isinstance(value, str) and value.strip() for value in (task_id, completed_step, next_step)):
+        raise ValueError("task ID and handoff steps are required")
+    if wakeup_mode != "manual":
+        raise ValueError("only manual, interaction-bound session handoff is supported")
+    return {
+        "task_id": task_id,
+        "completed_step": completed_step,
+        "next_step": next_step,
+        "wakeup_mode": "manual",
+        "background_wakeup": False,
+    }
+
+
+def transition_batch(batch: dict, action: str) -> dict:
+    """Apply a safe batch-level pause/resume/cancel without changing child history."""
+    if not isinstance(batch, dict) or batch.get("state") not in {"ACTIVE", "PAUSED", "CANCELLED"}:
+        raise ValueError("batch must have a supported lifecycle state")
+    transitions = {
+        ("ACTIVE", "PAUSE"): "PAUSED",
+        ("PAUSED", "RESUME"): "ACTIVE",
+        ("ACTIVE", "CANCEL"): "CANCELLED",
+        ("PAUSED", "CANCEL"): "CANCELLED",
+    }
+    key = (batch["state"], action)
+    if key not in transitions:
+        raise ValueError("invalid batch state transition")
+    updated = copy.deepcopy(batch)
+    updated["state"] = transitions[key]
+    return updated
+
+
 def capacity_release_gate(manifest: dict) -> tuple[bool, list[str]]:
     required = ("environment", "commit_sha", "dataset_records", "runs",
                 "python_version", "measured_fields", "soak_evidence",
@@ -379,6 +477,69 @@ class EvidenceScaleTests(unittest.TestCase):
         result = backup_restore_model({"records":[1,2,3],"events":["a","b"]})
         self.assertEqual(result["before_sha256"], result["after_sha256"])
         self.assertEqual(result["restored"]["records"], [1,2,3])
+
+    def test_snapshot_checksum_rejects_tampering(self):
+        snapshot = {"records": [1, 2, 3], "events": ["a", "b"]}
+        checksum = snapshot_checksum(snapshot)
+        self.assertTrue(verify_snapshot_checksum(snapshot, checksum))
+        self.assertFalse(verify_snapshot_checksum({"records": [1, 2, 4], "events": ["a", "b"]}, checksum))
+        self.assertFalse(verify_snapshot_checksum(snapshot, "bad-checksum"))
+
+    def test_idempotency_rejects_conflicting_payload_reuse(self):
+        existing = {"idempotency_key": "intent-001", "payload": {"repo": "TheRules", "path": "docs/a.md"}}
+        self.assertEqual(idempotency_replay(existing, "intent-001", existing["payload"]), "REPLAY_EXISTING")
+        self.assertEqual(idempotency_replay(existing, "intent-002", {"repo": "TheRules"}), "ACCEPT_NEW")
+        original = copy.deepcopy(existing)
+        with self.assertRaises(ValueError):
+            idempotency_replay(existing, "intent-001", {"repo": "other/repo"})
+        self.assertEqual(existing, original)
+
+    def test_retry_budget_pauses_without_unbounded_retry(self):
+        self.assertEqual(retry_decision(1, 3, 429), "RETRY")
+        self.assertEqual(retry_decision(3, 3, 503), "PAUSE")
+        self.assertEqual(retry_decision(1, 3, 400), "FAIL_FAST")
+        with self.assertRaises(ValueError):
+            retry_decision(4, 3, 503)
+
+    def test_dead_letter_requires_owner_review_and_authorized_reentry(self):
+        payload = {"repo": "TheRules", "path": "docs/a.md"}
+        record = dead_letter_record("task-1", "RETRY_EXHAUSTED", 3,
+                                    payload, "https://github.com/acme/app/issues/9")
+        self.assertEqual(record["status"], "BLOCKED")
+        self.assertEqual(record["payload"], payload)
+        self.assertEqual(record["evidence_url"], "https://github.com/acme/app/issues/9")
+        self.assertTrue(record["owner_review_required"])
+        self.assertFalse(record["automatic_requeue"])
+        with self.assertRaises(ValueError):
+            reenter_dead_letter(record)
+        approved = reenter_dead_letter(record, owner_approved=True)
+        self.assertEqual(approved["status"], "REENTRY_AUTHORIZED")
+        self.assertTrue(approved["reentry_authorized"])
+        self.assertFalse(approved["automatic_requeue"])
+        self.assertEqual(record["status"], "BLOCKED")
+        with self.assertRaises(ValueError):
+            dead_letter_record("task-1", "RETRY_EXHAUSTED", 3, payload,
+                               "https://evil.example/issue/9")
+
+    def test_session_handoff_is_manual_only(self):
+        result = session_handoff("task-1", "validate", "owner-review")
+        self.assertFalse(result["background_wakeup"])
+        self.assertEqual(result["wakeup_mode"], "manual")
+        with self.assertRaises(ValueError):
+            session_handoff("task-1", "validate", "resume", wakeup_mode="background")
+
+    def test_batch_pause_resume_cancel_preserves_child_states(self):
+        original = {"state": "ACTIVE", "child_statuses": {"WU-001": "TESTED", "WU-002": "PLANNED"}}
+        paused = transition_batch(original, "PAUSE")
+        resumed = transition_batch(paused, "RESUME")
+        cancelled = transition_batch(resumed, "CANCEL")
+        self.assertEqual(paused["state"], "PAUSED")
+        self.assertEqual(resumed["state"], "ACTIVE")
+        self.assertEqual(cancelled["state"], "CANCELLED")
+        self.assertEqual(cancelled["child_statuses"], original["child_statuses"])
+        self.assertEqual(original["state"], "ACTIVE")
+        with self.assertRaises(ValueError):
+            transition_batch(cancelled, "RESUME")
 
     def test_capacity_gate_blocks_incomplete_claims(self):
         self.assertFalse(capacity_release_gate({})[0])
