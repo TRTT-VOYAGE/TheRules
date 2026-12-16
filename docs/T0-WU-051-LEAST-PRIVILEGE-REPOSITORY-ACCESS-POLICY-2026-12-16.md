@@ -1,10 +1,10 @@
 # T-0/WU-051 — Least-Privilege Repository Access Policy
 
-**Status:** IMPLEMENTED — policy definition only  
-**Observed:** 2026-12-16  
-**Owner batch:** T-0  
-**Dependency:** WU-008 repository/path authorization matrix  
-**Canonical routing plane:** existing Spider Web  
+**Status:** IMPLEMENTED — policy definition only
+**Observed:** 2026-12-16
+**Owner batch:** T-0
+**Dependency:** WU-008 repository/path authorization matrix
+**Canonical routing plane:** existing Spider Web
 **Master PR:** [#194](https://github.com/TRTT-VOYAGE/TheRules/pull/194)
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
