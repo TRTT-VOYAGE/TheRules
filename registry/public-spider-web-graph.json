@@ -37,7 +37,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "founder_profile",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/ABU-TAHER/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "Founder profile and TRTT Voyage identity README."
+      }
     },
     {
       "id": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
@@ -49,7 +56,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "affiliate_transparency",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes verification of partner links, deals, prices, and commission disclosure."
+      }
     },
     {
       "id": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
@@ -61,7 +75,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "ai_content_verification",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes checking AI-generated claims against primary sources before publication."
+      }
     },
     {
       "id": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
@@ -73,7 +94,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "os_kernel",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README documents shared policy, command validation, task state, audit core, and tests."
+      }
     },
     {
       "id": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
@@ -85,7 +113,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "memory_governance",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-MEMORY-VAULT/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes memory vault and links the six operational hub responsibilities."
+      }
     },
     {
       "id": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
@@ -97,7 +132,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "free_utility_tools",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README identifies TRTT Voyage Free Tools and describes utility-tool scope."
+      }
     },
     {
       "id": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
@@ -109,7 +151,14 @@
       "fork": false,
       "hub": "factory",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "ai_os_factory",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README identifies the Sovereign AI OS and documents the six operational hubs."
+      }
     },
     {
       "id": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
@@ -121,7 +170,14 @@
       "fork": false,
       "hub": "discovery",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "public_repository_discovery",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a public repository directory and evidence-led navigation surface."
+      }
     },
     {
       "id": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
@@ -133,7 +189,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "audit_evidence",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes an append-only JSONL audit log with hash-chain verification."
+      }
     },
     {
       "id": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
@@ -145,7 +208,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "github_navigation_console",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a mobile-first interface for opening GitHub repositories, PRs, and Actions."
+      }
     },
     {
       "id": "TRTT-VOYAGE/news-automation",
@@ -157,7 +227,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "publishing_automation",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/news-automation/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes RSS-based Bengali rewrite and optional Facebook/Blogger publishing paths."
+      }
     },
     {
       "id": "TRTT-VOYAGE/potential-octo-computing-machine",
@@ -169,7 +246,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "privacy_first_utility_concept",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/potential-octo-computing-machine/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes single-purpose utilities with no ads or trackers."
+      }
     },
     {
       "id": "TRTT-VOYAGE/Privacy-Ownership-Controls",
@@ -181,7 +265,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "privacy_ownership_concept",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/Privacy-Ownership-Controls/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes a privacy, sharing, permissions, and portable-export concept."
+      }
     },
     {
       "id": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
@@ -193,7 +284,14 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "utility_hub",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README describes Bangladesh-first practical utilities and current calculator/conversion features."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TheRules",
@@ -205,7 +303,14 @@
       "fork": false,
       "hub": "governance",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "governance",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "README links governance rules, validators, schemas, registry, evidence, and Spider Web architecture."
+      }
     },
     {
       "id": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
