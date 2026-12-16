@@ -1,8 +1,8 @@
 # T-0 First-50 Child Trigger Spider Web Fan-Out Contract
 
-**Status:** OWNER-DIRECTED DESIGN / NOT ACTIVATED  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Canonical routing plane:** the existing Spider Web architecture and router  
+**Status:** OWNER-DIRECTED DESIGN / NOT ACTIVATED
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Canonical routing plane:** the existing Spider Web architecture and router
 **Scope:** the existing first-50 Child Work Units in the canonical T-0 register
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
