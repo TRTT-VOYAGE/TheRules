@@ -13,7 +13,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — 13 IMPLEMENTED; 31 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 55 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
+**Register status:** IN PROGRESS — 13 IMPLEMENTED; 36 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 50 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -98,7 +98,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-034 | Specify event immutability and tamper-detection strategy. | WU-033 |Alteration is detectable in a synthetic chain-integrity test. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-035 | Define stable idempotency key derivation. | WU-021, WU-033 |Same immutable intent yields the same key; changed intent cannot silently reuse it. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-036 | Test duplicate command replay semantics. | WU-035 |Repeated identical commands return one logical result and create no duplicate side effect. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
-| T-0/WU-037 | Test conflicting payload reuse under one idempotency key. | WU-035 | Conflicting payload is rejected and leaves the original record unchanged. | PLANNED |
+| T-0/WU-037 | Test conflicting payload reuse under one idempotency key. | WU-035 | Conflicting payload is rejected and the original record remains unchanged. | TESTED |
 | T-0/WU-038 | Specify atomic event append and concurrent transition handling. | WU-033 |Competing transitions produce one accepted transition or an explicit conflict. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-039 | Specify current-state projection rebuild from event history. | WU-033 |Rebuild from a fixture event log matches the expected current-state view. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-040 | Define event retention, archival and audit retrieval rules. | WU-034, WU-039 |Retention policy preserves auditability and documents retrieval/restore procedures. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
@@ -113,10 +113,10 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-044 | Define lease expiry and safe task reclamation. | WU-043 |Expired claim can be recovered without duplicating an accepted side effect. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-045 | Define execution checkpoint record fields. | WU-021, WU-033 |Checkpoint captures branch, SHA, completed step, next step, checks and blocker. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
 | T-0/WU-046 | Define restart/resume behaviour from a saved checkpoint. | WU-045 |Synthetic restart resumes at the next incomplete step and preserves prior evidence. [Offline reference validation](T0-WU-025-046-OFFLINE-REFERENCE-VALIDATION-2026-12-14.md).| TESTED |
-| T-0/WU-047 | Define bounded retry policy and retry budget. | WU-036, WU-046 | Retry exhaustion pauses safely and never changes status to PASS. | PLANNED |
-| T-0/WU-048 | Define dead-letter and manual-review handling. | WU-047 | Terminal failures retain payload/evidence references and require authorized re-entry. | PLANNED |
-| T-0/WU-049 | Define manual ChatGPT execution boundary and session handoff. | WU-045 | Documentation clearly states interaction-bound execution; no background wake-up is implied. | PLANNED |
-| T-0/WU-050 | Define batch pause, resume and cancellation semantics. | WU-031, WU-045 | Batch controls preserve child-level states and prevent silent cancellation of completed work. | PLANNED |
+| T-0/WU-047 | Define bounded retry policy and retry budget. | WU-036, WU-046 | Retry exhaustion pauses safely and never changes status to PASS. | TESTED |
+| T-0/WU-048 | Define dead-letter and manual-review handling. | WU-047 | Terminal failures retain payload/evidence references; re-entry requires explicit Owner approval and never auto-requeues. | TESTED |
+| T-0/WU-049 | Define manual ChatGPT execution boundary and session handoff. | WU-045 | Documentation clearly states interaction-bound execution; no background wake-up is implied. | TESTED |
+| T-0/WU-050 | Define batch pause, resume and cancellation semantics. | WU-031, WU-045 | Batch controls preserve child-level states and prevent silent cancellation of completed work. | TESTED |
 
 ### Track F — Security, authorization and privacy controls
 
@@ -238,6 +238,6 @@ A track may be worked in dependency order; the table's dependency field is autho
 
 T-0 is complete only when all 100 Child Work Units have a truthful terminal or accepted state with evidence. A unit may be explicitly blocked or cancelled only with a documented reason and Owner decision; such a state does not count as successful completion. The final report must show successful, blocked, cancelled and not-tested counts separately.
 
-**Current T-0 batch state: IN PROGRESS — 100/100 defined; 12/100 implemented; 31/100 tested; 2/100 NOT VERIFIED; 55/100 planned; 0/100 blocked; 0/100 PR-READY; 0/100 merged; 0/100 verified.** [Current reconciliation](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md).
+**Current T-0 batch state: IN PROGRESS — 100/100 defined; 13/100 implemented; 36/100 tested; 1/100 NOT VERIFIED; 50/100 planned; 0/100 blocked; 0/100 PR-READY; 0/100 merged; 0/100 verified.** [Current reconciliation](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md).
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
