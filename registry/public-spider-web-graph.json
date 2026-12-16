@@ -478,7 +478,13 @@
       "fork": false,
       "hub": "crm_product",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "crm_product",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "Existing six-hub documentation identifies this repository as the CRM Product hub."
+      }
     },
     {
       "id": "TRTT-VOYAGE/trtt-deals-hub",
@@ -1078,7 +1084,13 @@
       "fork": false,
       "hub": "publishing",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "publishing_platform",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "Existing six-hub documentation identifies this repository as the Publishing hub."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
@@ -1174,7 +1186,13 @@
       "fork": false,
       "hub": "presentation",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": "presentation_theme",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
+        "reviewed_at": "2026-12-16",
+        "basis": "Existing six-hub documentation identifies this repository as the Presentation hub."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTTVOYAGE",
