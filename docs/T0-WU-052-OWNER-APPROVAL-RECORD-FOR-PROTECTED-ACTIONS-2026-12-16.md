@@ -1,10 +1,10 @@
 # T-0/WU-052 — Owner Approval Record for Protected Actions
 
-**Status:** IMPLEMENTED — approval-record contract defined; no Owner approval is created by this document.  
-**Owner batch:** `T-0`  
-**Child Work Unit:** `WU-052`  
-**Dependencies:** WU-033 (append-only event identity and authorization evidence); WU-051 (least-privilege repository access policy).  
-**Repository:** `TRTT-VOYAGE/TheRules`  
+**Status:** IMPLEMENTED — approval-record contract defined; no Owner approval is created by this document.
+**Owner batch:** `T-0`
+**Child Work Unit:** `WU-052`
+**Dependencies:** WU-033 (append-only event identity and authorization evidence); WU-051 (least-privilege repository access policy).
+**Repository:** `TRTT-VOYAGE/TheRules`
 **Date:** 2026-12-16
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
