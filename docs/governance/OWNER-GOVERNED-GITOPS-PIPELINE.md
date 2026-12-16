@@ -7,6 +7,8 @@
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
+![Owner-Governed GitOps and Headless AI Content Mantra](../../assets/brand/diamond-gitops-headless-mantra.svg)
+
 This document is the normative delivery policy for authorized TRTT Voyage GitHub work. It consolidates the Owner's ten operational rules with the six-stage GitOps pipeline. It supplements existing repository governance and the [Repository Operational README Standard](../../104-REPOSITORY-OPERATIONAL-README-STANDARD.md); it does not replace repository-specific instructions or grant standing write permission.
 
 ## Core rule
