@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 PATTERNS = [
-    re.compile(r"(?i)(\b(?:authorization\s*:\s*bearer|bearer)\s+)[A-Za-z0-9._~+/-]+=*"),
+    re.compile(r"(?i)(\bauthorization\s*:\s*)(?:bearer\s+)?[A-Za-z0-9._~+/-]+=*"),
     re.compile(r"(?i)(\b(?:access_token|refresh_token|token|api[_-]?key|client_secret|password|passwd|secret)\s*[=:]\s*)[^\s&,;]+"),
     re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----[\s\S]*?-----END (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"),
     re.compile(r"(?i)\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b"),
