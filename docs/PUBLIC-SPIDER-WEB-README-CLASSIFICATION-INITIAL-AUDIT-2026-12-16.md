@@ -106,6 +106,30 @@
 | [trtt-travel-affiliate-link-manager](https://github.com/TRTT-VOYAGE/trtt-travel-affiliate-link-manager/blob/main/README.md) | `travel_affiliate_link_governance_workspace` | README describes governance and performance tracking for approved travel affiliate links, destination references, disclosures, and click reporting; implementation remains unverified. |
 | [TRTT-VOYAGE-AFFILIATE-COMPASS](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS/blob/main/README.md) | `affiliate_campaign_planning_workspace` | README describes a planning and operations workspace for affiliate partners, tracked links, campaigns, placements, and provider-reported metrics; live integrations and production service are explicitly unverified. |
 
+## README classification pass 5
+
+- 14 additional public repository READMEs inspected and classified from explicit purpose, scope, or status text.
+- 21 public repositories remain `NOT_CLASSIFIED`; empty, title-only, and ambiguous README files are not guessed.
+- Categories describe README evidence only and do not imply completed software, verified tests, integrations, or production readiness.
+- No code, security, dependency, license, test, build, deployment, runtime, or SEO audit is implied.
+
+| Repository | README-backed category | Evidence basis |
+|---|---|---|
+| [TRTT-VOYAGE-AMAZON](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AMAZON/blob/main/README.md) | `amazon_picks_directory` | README documents a static, responsive directory of six Owner-approved Amazon items, with exact affiliate URLs, disclosure, filters, and validation; live deployment is not claimed. |
+| [TRTT-VOYAGE-animated-computing-machine](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine/blob/main/README.md) | `founder_portfolio_profile_hub` | README describes a founder profile and portfolio gateway linking the TRTT Voyage website, organization, and selected projects; it is a profile/presentation resource, not a software product claim. |
+| [TRTT-VOYAGE-Decision-Evidence-Logs](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs/blob/main/README.md) | `decision_evidence_log_workspace` | README describes capturing project decisions with owners, dates, context, and evidence links. |
+| [TRTT-VOYAGE-DIAMOND-GIFT-STUDIO](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO/blob/main/README.md) | `creative_learning_microsite` | README describes a standalone creative and learning microsite / Thinking Room keepsake, with deployment access limitations explicitly noted. |
+| [TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML/blob/main/README.md) | `standalone_command_center_presentation` | README describes a standalone HTML command-center presentation page and explicitly distinguishes it from the canonical project memory repository. |
+| [TRTT-VOYAGE-DIAMOND-MEMORY-DIARY](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY/blob/main/README.md) | `ai_transparency_keepsake_page` | README describes a single-page creative keepsake explaining human and AI roles and AI transparency. |
+| [TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-/blob/main/README.md) | `public_learning_journal_workspace` | README describes a public learning journal and human-AI project journey, explicitly not a live SaaS or automatic chat archive. |
+| [TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION/blob/main/README.md) | `open_source_contribution_governance_hub` | README describes an evidence-backed workflow for evaluating public open-source tasks, licenses, policies, authorization, PRs, and maintainer outcomes. |
+| [TRTT-VOYAGE-Travelpayout](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout/blob/main/README.md) | `travel_booking_affiliate_partner_directory` | README describes a free static mobile-first directory of Owner-supplied travel partners with affiliate disclosures and link-integrity boundaries. |
+| [TRTT-VOYAGE-urban-octo-lamp](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp/blob/main/README.md) | `mobile_pull_request_review_workspace` | README describes a pocket control panel concept for inspecting diffs, enforcing security rules, and approving pull requests from a phone. |
+| [TRTT-VoyageKit-](https://github.com/TRTT-VOYAGE/TRTT-VoyageKit-/blob/main/README.md) | `travel_affiliate_microtools_workspace` | README describes a travel-affiliate micro-tools workspace including travel planners, flight-delay calculators, and curated partner catalogs. |
+| [trtt-website-sitemap-robots-manager](https://github.com/TRTT-VOYAGE/trtt-website-sitemap-robots-manager/blob/main/README.md) | `sitemap_robots_management_workspace` | README describes tools for generating and validating XML sitemaps and robots.txt rules for Owner-authorized websites; implementation remains unverified. |
+| [TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE/blob/main/README.md) | `ecosystem_hub_planning_workspace` | README describes the proposed central public entry point and visitor-route plan for the TRTT Voyage ecosystem, explicitly marking production hub routes and integrations as not implemented or unverified. |
+| [Zero-Trust-Secret-Backup-Guardian](https://github.com/TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian/blob/main/README.md) | `zero_trust_secret_backup_architecture_workspace` | README describes a security-focused project concept for credential exposure prevention and independent repository backup/recovery; engine, encryption, scheduler, and runtime are explicitly not implemented or verified. |
+
 ## Relationship boundary
 
 The existing graph edges remain public portfolio listing links only. No technical dependency or runtime integration edge is inferred from README gallery links or cross-references.
