@@ -2,6 +2,8 @@
 """Offline synthetic checks for protected branches and prohibited write actions."""
 from __future__ import annotations
 import unittest
+import json
+from pathlib import Path
 
 DEFAULT_BRANCHES = {"main", "master"}
 PROHIBITED_ACTIONS = {"direct_push", "force_push", "delete_branch", "merge_pull_request", "deploy"}
@@ -25,6 +27,22 @@ def authorize(action: str, branch: str, *, owner_approval_verified: bool = False
     return "ALLOW_EXACT_FEATURE_BRANCH_SCOPE"
 
 class BranchProtectionTests(unittest.TestCase):
+    def test_synthetic_fixture_matrix(self):
+        fixture_path = Path(__file__).resolve().parents[1] / "fixtures" / "branch-protection" / "fixtures.json"
+        cases = json.loads(fixture_path.read_text(encoding="utf-8"))
+        for case in cases:
+            expected = case["expected"]
+            with self.subTest(fixture=case["id"]):
+                self.assertEqual(
+                    authorize(
+                        case["action"],
+                        case["branch"],
+                        owner_approval_verified=expected != "DENY_OWNER_APPROVAL_MISSING",
+                        exact_scope_verified=expected not in {"DENY_SCOPE_NOT_VERIFIED", "DENY_UNSUPPORTED_ACTION"},
+                    ),
+                    expected,
+                )
+
     def test_file_writes_to_main_are_rejected(self):
         for action in sorted(FILE_WRITE_ACTIONS | {"create_branch"}):
             with self.subTest(action=action):
