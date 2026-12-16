@@ -8,6 +8,8 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
+
 ## 1. Purpose
 
 Prepare a safe, zero-additional-cost path for the Owner to authorize Spider Web write preparation across the intended 104-repository fleet. This checklist describes the actions needed to activate that authority without pretending that a policy document or merged PR changes GitHub App installation permissions.
