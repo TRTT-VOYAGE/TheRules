@@ -1,5 +1,7 @@
 # T-0/WU-055 — Public Evidence Redaction Requirements and Offline Fixtures
 
+![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
+
 **Status:** TESTED — 8/8 synthetic offline fixtures PASS on GitHub-fetched file bytes.
 **Dependency:** WU-054 — Secret and Sensitive-Data Exclusion Rules.
 **Repository:** `TRTT-VOYAGE/TheRules`
