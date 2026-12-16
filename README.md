@@ -79,3 +79,16 @@ This directory link does not assert a runtime, API, package, shared-data, deploy
 [![TRTT Voyage Spider Web system map](https://raw.githubusercontent.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/main/SYSTEM%20MAP.jpeg)](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/SYSTEM%20MAP.jpeg)
 
 The system map is a visual reference for the public TRTT Voyage repository ecosystem. It represents discovery and navigation context, not proof of runtime integration, shared data, deployment coupling or technical dependency.
+
+
+## System Map Governance Reference
+
+The TRTT Voyage ecosystem follows the layered architecture proposed in the [DR-DK SOVEREIGN AI OS System Map PR #596](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/pull/596). That proposal is pending Owner review and merge; this section records TheRules' governance responsibilities without duplicating the full architecture.
+
+- **Layer 0 — Owner:** Abu Taher retains final decision authority, PR review and merge approval.
+- **Governance hub:** TheRules defines the Owner/AI authority boundary, policies, schemas, evidence rules and repository-level change controls.
+- **AI boundary:** AI may inspect, plan, implement within explicit authorization, test and prepare PRs. AI must not self-approve, merge, delete branches, force-push or deploy without the required separate Owner authorization.
+- **Repository boundary:** each repository retains its own purpose and source of truth. Cross-repository links are not proof of runtime, API, shared-data or deployment integration.
+- **Unclear scope:** stop and ask the Owner rather than infer ownership, permission or dependencies.
+
+**Governing principle: HUMAN LEADS. AI EXECUTES WITHIN AUTHORIZATION. GITHUB PROVIDES THE EVIDENCE.**
