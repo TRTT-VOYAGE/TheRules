@@ -26,6 +26,10 @@
 
 ## DIAMOND KING COMMAND CENTER
 
+![DIAMOND KING — Sovereign GitOps Command Center](assets/brand/diamond-king-sovereign-gitops-command-center.svg)
+
+<sub>Original, repository-owned SVG · Owner authority, AI execution boundaries and GitHub evidence model. The 104-repository figure is Owner-stated and the live inventory remains unverified; signatures are claimed only when independently verified.</sub>
+
 <a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/blob/main/diamond-king-command-center.png.png">
   <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/main/diamond-king-command-center.png.png" alt="Diamond King Command Center — Owner-facing sovereign GitOps command interface" width="100%" />
 </a>
