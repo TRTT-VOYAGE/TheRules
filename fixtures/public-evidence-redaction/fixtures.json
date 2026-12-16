@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bearer-token",
+    "input": "Authorization: Bearer SYNTHETIC_TOKEN_123456",
+    "expected": "Authorization: [REDACTED]"
+  },
+  {
+    "id": "api-key",
+    "input": "api_key=SYNTHETIC_API_KEY_123456",
+    "expected": "api_key=[REDACTED]"
+  },
+  {
+    "id": "password",
+    "input": "password: synthetic-password-123",
+    "expected": "password: [REDACTED]"
+  },
+  {
+    "id": "private-key-block",
+    "input": "-----BEGIN PRIVATE KEY-----\\nSYNTHETIC_PRIVATE_KEY_MATERIAL\\n-----END PRIVATE KEY-----",
+    "expected": "[REDACTED_PRIVATE_KEY_BLOCK]"
+  },
+  {
+    "id": "email",
+    "input": "Contact synthetic.person@example.test for help",
+    "expected": "Contact [REDACTED_EMAIL] for help"
+  },
+  {
+    "id": "phone",
+    "input": "Call +1 (202) 555-0147 for support",
+    "expected": "Call [REDACTED_PHONE] for support"
+  },
+  {
+    "id": "safe-evidence-url-preserved",
+    "input": "Evidence: https://github.com/TRTT-VOYAGE/TheRules/commit/0123456789abcdef0123456789abcdef01234567",
+    "expected": "Evidence: https://github.com/TRTT-VOYAGE/TheRules/commit/0123456789abcdef0123456789abcdef01234567"
+  },
+  {
+    "id": "mixed-safe-and-sensitive",
+    "input": "PR https://github.com/TRTT-VOYAGE/TheRules/pull/194 token=SYNTHETIC_TOKEN_987654 status=PASS",
+    "expected": "PR https://github.com/TRTT-VOYAGE/TheRules/pull/194 token=[REDACTED] status=PASS"
+  }
+]
