@@ -42,7 +42,7 @@ Command: `python scripts/test_read_only_write_rejection.py`
 Result: **PASS — 16 unittest methods, 0 failures, 0 errors.** The suite includes:
 - 30 default-deny combinations across five repositories and six write actions.
 - Exact-scope positive cases for the four permitted preparation actions.
-- Negative cases for missing Owner approval, unverified inventory/App installation, repository/action mismatch, path escape/wildcard, default branch, stale/malformed SHA, expiry, revocation, replay, merge and deploy.
+- Negative cases for missing Owner approval, unverified inventory/App installation, repository/action mismatch, path escape/wildcard, default branch, stale/malformed SHA, malformed action types, expiry, revocation, replay, merge and deploy.
 
 The test uses synthetic inputs only. No GitHub API write, repository mutation, branch creation, commit, PR, merge or deployment was attempted.
 
