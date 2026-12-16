@@ -7,6 +7,10 @@
 
 > This is a point-in-time audit record. It distinguishes organization-wide inventory from the deeper inspection actually completed. It is not a merge approval.
 
+![Evidence Ledger — audit claims linked to sources and verification states](assets/ideas/05-evidence-ledger.svg)
+
+*Visual reference: the audit records evidence states; this illustration is not itself proof of any PR passing checks.*
+
 ## 1. Organization inventory
 
 - Open PRs returned: **93**.
