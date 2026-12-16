@@ -14,6 +14,12 @@
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
+<a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/Rules.jpeg">
+  <img src="Rules.jpeg" alt="TheRules — Truth, Code, Respect, Love, Contribution" width="100%" />
+</a>
+
+<sub>Owner-provided Rules.jpeg · The visual constitution of TRTT Voyage</sub>
+
 <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Human-Governed%2C%20AI-Executed%2C%20GitHub-Verified!.jpeg" alt="Human-Governed, AI-Executed, GitHub-Verified" width="100%" />
 
 </div>
