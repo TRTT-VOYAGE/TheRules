@@ -1,5 +1,7 @@
 # T-0/WU-056 — Untrusted Repository-Content Handling
 
+![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
+
 **Status:** TESTED — eight synthetic adversarial/benign fixtures pass the offline reference classifier.
 **Dependencies:** WU-041 (repository-content trust boundary); WU-051 (least-privilege repository access).
 **Repository:** `TRTT-VOYAGE/TheRules`
