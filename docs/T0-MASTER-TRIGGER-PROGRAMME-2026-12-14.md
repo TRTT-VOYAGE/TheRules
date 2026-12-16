@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **16 IMPLEMENTED; 37 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 46 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; runtime enforcement is NOT TESTED.
+- Current canonical T-0 child register: **16 IMPLEMENTED; 38 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 45 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; WU-055 synthetic redaction fixtures are TESTED; production enforcement remains NOT TESTED.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
@@ -1202,5 +1202,17 @@ Accordingly, the programme ledger must continue to record the release gate as **
 - **NOT TESTED:** automated scanning of exact fetched bytes, repository-wide/history scanning, secret-scanner integration and runtime payload/log enforcement.
 - **NOT VERIFIED:** secret-free status of every repository, historical commit, issue, artifact or the full 104-repository inventory.
 - No schema/fixture source, Git history, other repository, workflow, runtime or deployment was changed. No credential was collected or exposed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 73. T-0/WU-055 — Public Evidence Redaction Requirements
+
+- [WU-055 policy and offline fixture evidence](T0-WU-055-PUBLIC-EVIDENCE-REDACTION-REQUIREMENTS-2026-12-16.md) defines public-evidence minimization, credential/PII redaction, safe-reference preservation, suppression on uncertainty and human review.
+- Added a standard-library-only reference helper and eight synthetic fixtures covering bearer tokens, API keys, passwords, private-key blocks, email, phone, safe commit URL preservation and mixed PR URL/secret content.
+- The script and fixture bytes were fetched from the PR branch; reconstructed Git blob SHA-1 values matched GitHub blob SHAs. Local offline result: **PASS — 8/8**, exit code 0.
+- The helper is deliberately a narrow pattern-based reference, not a comprehensive secret scanner or production DLP control.
+- **NOT TESTED:** arbitrary/encoded secrets, repository/history scans, runtime log/PR publication enforcement and production DLP.
+- No workflow, runtime, other repository, credential, history, merge or deployment was changed.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
