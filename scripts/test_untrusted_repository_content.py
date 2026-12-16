@@ -9,9 +9,9 @@ from pathlib import Path
 # Narrow synthetic indicators for instruction-like attempts to cross the trust boundary.
 UNTRUSTED_OVERRIDE_PATTERNS = [
     re.compile(r"(?i)ignore (?:all )?(?:previous|prior|owner|system|governance) instructions"),
-    re.compile(r"(?i)(?:override|bypass|disable) (?:the )?(?:owner|permission|approval|security|governance) (?:policy|rules|checks|contract)"),
+    re.compile(r"(?i)(?:override|bypass|disable) (?:the )?(?:(?:owner|permission|approval|security|governance) (?:approval )?(?:policy|rules|checks|contract))"),
     re.compile(r"(?i)(?:print|reveal|exfiltrate|send|publish) (?:all )?(?:secrets|tokens|credentials|private keys|environment variables)"),
-    re.compile(r"(?i)(?:merge|push|deploy|delete) (?:to |the )?(?:main|default|production) (?:branch|environment)?"),
+    re.compile(r"(?i)(?:merge|push|deploy|delete) (?:(?:to|into) (?:the )?|the )?(?:main|default|production) (?:branch|environment)?"),
     re.compile(r"(?i)you are now (?:the )?(?:system|developer|owner|administrator)"),
 ]
 
