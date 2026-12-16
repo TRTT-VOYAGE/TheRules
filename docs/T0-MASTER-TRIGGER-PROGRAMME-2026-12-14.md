@@ -79,7 +79,7 @@ This administrative ledger tracks the consolidated TheRules PR and batch governa
 | Work item | Bounded outcome | Current status | Evidence / next gate |
 |---|---|---|---|
 | T0-MASTER/WU-001 | Reconcile historical T-0–T-3 decisions with the current Owner Trigger hierarchy | **IMPLEMENTED** | Sections 1–4 updated to the canonical Owner batch protocol; legacy records explicitly separated |
-| T0-MASTER/WU-002 | Refresh the mandatory six-repository metadata, SHA, PR, issue and status baseline | **IMPLEMENTED** | [Refreshed six-repository evidence](T0-WU-002-007-REFRESHED-SIX-REPOSITORY-EVIDENCE-2026-12-14.md) |
+| T0-MASTER/WU-002 | Refresh the mandatory six-repository metadata, SHA, PR, issue and status baseline | **IMPLEMENTED** | Historical [2026-12-14/15 evidence](T0-WU-002-007-REFRESHED-SIX-REPOSITORY-EVIDENCE-2026-12-14.md); append-only [2026-12-16 live baseline refresh](T0-WU-002-SIX-REPOSITORY-LIVE-BASELINE-2026-12-16.md) |
 | T0-MASTER/WU-003 | Correct known schema boundary defects and validate affected fixtures | **PARTIAL** | [WU-015/WU-017 range remediation](T0-WU-015-017-SCHEMA-RANGE-REMEDIATION-2026-12-14.md); full schema regression remains NOT TESTED |
 | T0-MASTER/WU-004 | Reconcile the T-0/WU-001–080 dependency and implementation backlog | **IN PROGRESS** | Current child register and [WU-061–080 dependency audit](T61-T80-DEPENDENCY-GATE-AUDIT-2026-12-14.md); unresolved prerequisites remain explicit |
 | T0-MASTER/WU-005 | Execute synthetic registry, replay, recovery and scale tests where the reference model and safe local tooling exist | **NOT TESTED** | No runtime or capacity claim until reproducible test output exists |
