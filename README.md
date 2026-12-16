@@ -14,6 +14,8 @@
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
+<img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Human-Governed%2C%20AI-Executed%2C%20GitHub-Verified!.jpeg" alt="Human-Governed, AI-Executed, GitHub-Verified" width="100%" />
+
 </div>
 
 ---
