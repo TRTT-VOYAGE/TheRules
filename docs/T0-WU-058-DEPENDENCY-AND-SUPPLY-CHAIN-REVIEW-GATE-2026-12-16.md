@@ -1,5 +1,7 @@
 # T-0/WU-058 — Dependency and Supply-Chain Review Gate
 
+![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
+
 **Status:** TESTED — 11 synthetic dependency-admission cases pass in a local offline reference-model run.
 **Dependency:** WU-041 (repository-content trust boundary).
 **Repository:** `TRTT-VOYAGE/TheRules`
