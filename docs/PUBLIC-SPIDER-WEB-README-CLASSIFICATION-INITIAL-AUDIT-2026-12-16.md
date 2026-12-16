@@ -2,9 +2,9 @@
 
 ![Public Spider Web overview: 89 public repositories, 18 classified nodes, 71 not-yet-classified nodes, and navigation-only relationships](assets/public-spider-web-graph-2026-12-16.svg)
 
-**Observed:** 2026-12-16  
-**Source:** Public repository README files on each repository's `main` branch  
-**Governance:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
+**Observed:** 2026-12-16
+**Source:** Public repository README files on each repository's `main` branch
+**Governance:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)
 **Registry:** [public-spider-web-graph.json](../registry/public-spider-web-graph.json)
 
 ## Scope and result
