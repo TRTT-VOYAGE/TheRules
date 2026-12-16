@@ -1,5 +1,7 @@
 # T-0/WU-004 — Six-Repository Open Pull Request Snapshot
 
+![Spider Web execution architecture](../assets/brand/one-million-trigger-spider-web.svg)
+
 **Observed:** 2026-12-16 (GitHub REST read-back; UTC timestamp not supplied by the connector)
 **Method:** GitHub REST `GET /repos/{owner}/{repo}/pulls?state=open&per_page=100` for each repository.
 **Scope:** the same six mandatory public repositories recorded in the prior WU-004 snapshot.
