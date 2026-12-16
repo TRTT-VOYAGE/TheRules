@@ -7,6 +7,8 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
+
 ## 1. Owner direction
 
 The Owner's requested operating model is:
