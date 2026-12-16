@@ -1,5 +1,7 @@
 # T-0/WU-053 — Read-Only Repository Write-Rejection Test
 
+![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
+
 **Status:** TESTED — offline synthetic exact-scope authorization tests passed locally.  
 **Owner batch:** `T-0`  
 **Child Work Unit:** `WU-053`  
