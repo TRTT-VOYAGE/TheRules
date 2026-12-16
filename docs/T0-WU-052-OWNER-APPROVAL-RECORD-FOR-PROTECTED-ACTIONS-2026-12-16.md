@@ -101,3 +101,32 @@ The public audit record MUST contain no secrets or sensitive personal data. A pu
 This deliverable changes only TheRules documentation on the existing T-0 PR branch. It does not change the canonical Blueprint, grant cross-repository write access, execute protected actions, modify other repositories, add GitHub Actions, merge a PR, or deploy software.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 10. Fleet approval envelope and per-repository grant rows (2026-12-16)
+
+For the Owner-requested 104-repository activation, one Owner-facing approval envelope may group the proposed rows, but authorization is evaluated independently for every repository/Child Trigger/action tuple.
+
+Each row must bind:
+
+`approval_id + owner_batch_id + child_trigger_id + repository_id + repository_full_name + actions + allowed_paths + branch + expected_base_sha + change_scope_id + policy_version + approval_actor + approved_at + expires_at + inventory_evidence_ref + installation_evidence_ref + evidence_ref`
+
+The envelope is valid only when:
+
+1. All 104 repository rows are unique and independently verified against the Owner-approved inventory.
+2. Every row has exact non-wildcard actions, paths and feature branch.
+3. The current GitHub App installation is verified to include that exact repository with the minimum required permission set.
+4. Owner identity and approval evidence are verified through the trusted Owner channel.
+5. The expected base SHA is still current immediately before the action.
+6. The grant is unexpired, unrevoked, unconsumed and bound to the current policy version.
+
+A PR merge approves the policy text only. It is not a signed fleet grant and must not be interpreted as a grant for every repository. The Owner must explicitly approve the exact envelope after the inventory and App installation evidence are available.
+
+The agent may prepare an envelope template and validate synthetic rows, but must not populate missing repository names, fabricate Owner approval, or treat a boolean field in an offline fixture as cryptographic identity verification.
+
+- **PASS:** row-level approval binding and grouped-envelope rules defined.
+- **NOT TESTED:** schema enforcement, trusted-channel identity verification, cryptographic signatures, one-time consumption, expiry/revocation and concurrency in production.
+- **NOT VERIFIED:** live 104-row approval envelope and its Owner evidence.
+- **BLOCKED:** no protected cross-repository action is authorized by this document alone.
