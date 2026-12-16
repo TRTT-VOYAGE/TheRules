@@ -130,6 +130,19 @@
 | [TRTTVOYAGE](https://github.com/TRTT-VOYAGE/TRTTVOYAGE/blob/main/README.md) | `ecosystem_hub_planning_workspace` | README describes the proposed central public entry point and visitor-route plan for the TRTT Voyage ecosystem, explicitly marking production hub routes and integrations as not implemented or unverified. |
 | [Zero-Trust-Secret-Backup-Guardian](https://github.com/TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian/blob/main/README.md) | `zero_trust_secret_backup_architecture_workspace` | README describes a security-focused project concept for credential exposure prevention and independent repository backup/recovery; engine, encryption, scheduler, and runtime are explicitly not implemented or verified. |
 
+## README classification pass 6
+
+- Three additional public repositories have enough explicit README evidence for cautious category labels.
+- 18 public repositories remain `NOT_CLASSIFIED`; title-only, blank, generic, and ambiguous README files are not guessed.
+- Categories describe README evidence only and do not imply completed software, verified tests, integrations, or production readiness.
+- No code, security, dependency, license, test, build, deployment, runtime, or SEO audit is implied.
+
+| Repository | README-backed category | Evidence basis |
+|---|---|---|
+| [TRTT-VOYAGE-AGENT-WORK](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK/blob/main/README.md) | `ai_operations_workspace` | README explicitly states the repository is reserved for the DR-DK Sovereign AI OS and references automated GitOps workflows and a headless AI-powered content pipeline; no runtime completion is inferred. |
+| [TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/blob/main/README.md) | `human_ai_project_command_center` | README describes an owner-facing command center and version-controlled knowledge archive for project memory, workflows, instructions, development history, and collaboration. |
+| [TRTTcontributions](https://github.com/TRTT-VOYAGE/TRTTcontributions/blob/main/README.md) | `repository_contribution_graph_workspace` | README explicitly describes a contribution target and a graph of repositories; implementation and actual contribution totals are not established by this text. |
+
 ## Relationship boundary
 
 The existing graph edges remain public portfolio listing links only. No technical dependency or runtime integration edge is inferred from README gallery links or cross-references.
