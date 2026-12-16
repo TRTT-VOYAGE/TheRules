@@ -13,7 +13,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Programme target:** 1,000,000 independently verifiable Programme Triggers
 **Batch size:** 100 Child Work Unit slots
-**Register status:** IN PROGRESS — 16 IMPLEMENTED; 38 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 45 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
+**Register status:** IN PROGRESS — 16 IMPLEMENTED; 39 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 44 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED. Current reconciliation: [WU-021–030 Blueprint Evidence Audit](T0-WU-021-030-BLUEPRINT-EVIDENCE-AUDIT-2026-12-15.md). The 100 Child Work Units are defined; no child unit is merged or verified.
 **Master PR:** [#185](https://github.com/TRTT-VOYAGE/TheRules/pull/185)
 **Date:** 2026-12-14
 
@@ -127,7 +127,7 @@ A status may advance only when its acceptance condition is met and evidence is l
 | T-0/WU-053 | Test that read-only repositories reject proposed write operations. | WU-051 | [Offline write-rejection evidence](T0-WU-053-READ-ONLY-REPOSITORY-WRITE-REJECTION-TEST-2026-12-16.md): six local tests PASS, including 30 deny combinations across five read-only repositories and six write actions; live GitHub enforcement NOT TESTED. | TESTED |
 | T-0/WU-054 | Define secret and sensitive-data exclusion rules. | WU-021, WU-051 | [Secret and sensitive-data exclusion policy](T0-WU-054-SECRET-AND-SENSITIVE-DATA-EXCLUSION-RULES-2026-12-16.md): prohibited data classes, allowlisted metadata and fail-closed handling defined; three schemas and one synthetic fixture file manually inspected; automated exact-byte scan and runtime enforcement NOT TESTED. | IMPLEMENTED |
 | T-0/WU-055 | Define public evidence redaction requirements. | WU-054 | [Public evidence redaction evidence](T0-WU-055-PUBLIC-EVIDENCE-REDACTION-REQUIREMENTS-2026-12-16.md): eight synthetic fixtures PASS on GitHub-fetched, Git-blob-hash-matched script/fixture bytes; safe public evidence URLs preserved; production scanning and arbitrary secret formats NOT TESTED. | TESTED |
-| T-0/WU-056 | Define untrusted repository-content handling. | WU-041, WU-051 | Repository instructions/data cannot override the Owner permission contract; adversarial fixture is rejected. | PLANNED |
+| T-0/WU-056 | Define untrusted repository-content handling. | WU-041, WU-051 | [Untrusted-content handling evidence](T0-WU-056-UNTRUSTED-REPOSITORY-CONTENT-HANDLING-2026-12-16.md): eight synthetic adversarial/benign fixtures PASS; repository content remains data-only and cannot grant authority; live injection resistance NOT TESTED. | TESTED |
 | T-0/WU-057 | Define branch protection and default-branch write prohibition. | WU-051, WU-052 | Policy tests reject direct main writes, force-push and unauthorized merge. | PLANNED |
 | T-0/WU-058 | Define dependency and supply-chain review gate. | WU-041 | New dependency requires license, maintenance, provenance and vulnerability review record. | PLANNED |
 | T-0/WU-059 | Define rate-limit and API quota safety controls. | WU-047 | 403/429/5xx simulation pauses or backs off within a documented retry budget. | PLANNED |
