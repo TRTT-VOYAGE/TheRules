@@ -80,7 +80,7 @@ This administrative ledger tracks the consolidated TheRules PR and batch governa
 |---|---|---|---|
 | T0-MASTER/WU-001 | Reconcile historical T-0–T-3 decisions with the current Owner Trigger hierarchy | **IMPLEMENTED** | Sections 1–4 updated to the canonical Owner batch protocol; legacy records explicitly separated |
 | T0-MASTER/WU-002 | Refresh the mandatory six-repository metadata, SHA, PR, issue and status baseline | **IMPLEMENTED** | Historical [2026-12-14/15 evidence](T0-WU-002-007-REFRESHED-SIX-REPOSITORY-EVIDENCE-2026-12-14.md); append-only [2026-12-16 live baseline refresh](T0-WU-002-SIX-REPOSITORY-LIVE-BASELINE-2026-12-16.md) |
-| T0-MASTER/WU-003 | Correct known schema boundary defects and validate affected fixtures | **IMPLEMENTED / CI PENDING** | [WU-015/WU-017 range remediation](T0-WU-015-017-SCHEMA-RANGE-REMEDIATION-2026-12-14.md); [all-schema regression suite](T0-WU-003-JSON-SCHEMA-BOUNDARY-REGRESSION-2026-12-16.md) — require latest PR CI PASS before TESTED |
+| T0-MASTER/WU-003 | Correct known schema boundary defects and validate affected fixtures | **TESTED** | [All-schema regression suite](T0-WU-003-JSON-SCHEMA-BOUNDARY-REGRESSION-2026-12-16.md); Repository Quality PASS on PR head `be233efd087b0971b2d5d90c79c191a04a9ca461` ([run #49684102095](https://github.com/TRTT-VOYAGE/TheRules/actions/runs/49684102095)) |
 | T0-MASTER/WU-004 | Reconcile the T-0/WU-001–080 dependency and implementation backlog | **IN PROGRESS** | Current child register and [WU-061–080 dependency audit](T61-T80-DEPENDENCY-GATE-AUDIT-2026-12-14.md); unresolved prerequisites remain explicit |
 | T0-MASTER/WU-005 | Execute synthetic registry, replay, recovery and scale tests where the reference model and safe local tooling exist | **NOT TESTED** | No runtime or capacity claim until reproducible test output exists |
 | T0-MASTER/WU-006–100 | No additional master-charter administration units assigned | **UNASSIGNED** | Do not create filler work or double-count child units |
@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **14 IMPLEMENTED; 12 TESTED; 0 BLOCKED; 74 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. Counts are read from the register after the schema range correction.
+- Current canonical T-0 child register: **13 IMPLEMENTED; 36 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 50 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. Counts are read from the register after the schema range correction.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
