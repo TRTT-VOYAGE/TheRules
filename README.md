@@ -22,6 +22,16 @@
 
 <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/ABU-TAHER/main/Human-Governed%2C%20AI-Executed%2C%20GitHub-Verified!.jpeg" alt="Human-Governed, AI-Executed, GitHub-Verified" width="100%" />
 
+
+
+## DIAMOND KING COMMAND CENTER
+
+<a href="https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/blob/main/diamond-king-command-center.png.png">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/main/diamond-king-command-center.png.png" alt="Diamond King Command Center — Owner-facing sovereign GitOps command interface" width="100%" />
+</a>
+
+<sub>Owner-facing Diamond King Command Center artwork · Source: TRTT-VOYAGE Diamond King Command Center repository.</sub>
+
 </div>
 
 ---
