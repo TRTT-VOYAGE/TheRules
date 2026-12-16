@@ -1,5 +1,7 @@
 # T-0/WU-054 — Secret and Sensitive-Data Exclusion Rules
 
+![T-0 Spider Web fleet authorization flow](assets/t0-fleet-authorization-flow.svg)
+
 **Status:** IMPLEMENTED — exclusion contract documented; live secret scanning and runtime enforcement are NOT TESTED.
 **Owner batch:** `T-0`
 **Child Work Unit:** `WU-054`
