@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **16 IMPLEMENTED; 40 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 43 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; WU-055 redaction fixtures, WU-056 untrusted-content fixtures and WU-057 branch-protection fixtures are TESTED; production enforcement remains NOT TESTED.
+- Current canonical T-0 child register: **16 IMPLEMENTED; 41 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 42 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; WU-055 redaction fixtures, WU-056 untrusted-content fixtures, WU-057 branch-protection fixtures and WU-058 dependency-gate fixtures are TESTED; production enforcement remains NOT TESTED.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
@@ -1238,5 +1238,17 @@ Accordingly, the programme ledger must continue to record the release gate as **
 - **NOT TESTED:** live GitHub branch protection/ruleset configuration, administrator bypass, GitHub App/token enforcement, required checks and concurrent ref updates.
 - **NOT VERIFIED:** branch protection state across the full 104-repository inventory.
 - No GitHub Actions, platform ruleset, other repository, merge, deployment or branch deletion was changed or performed.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 76. T-0/WU-058 — Dependency and Supply-Chain Review Gate
+
+- [WU-058 dependency admission policy and evidence](T0-WU-058-DEPENDENCY-AND-SUPPLY-CHAIN-REVIEW-GATE-2026-12-16.md) requires exact version, provenance, license, maintenance, vulnerability review, cost assessment and exact-scope Owner approval before a new dependency is considered.
+- Zero-additional-cost guard rejects paid/metered or unknown-cost services and fails closed on incomplete evidence.
+- Added a standard-library-only reference evaluator and 11 synthetic fixtures. **PASS:** 11/11 local offline cases passed on an equivalent copy of the committed logic and fixture records.
+- **NOT TESTED:** live dependency resolution, current vulnerability databases, full transitive graph, license compatibility, signatures/attestations and reproducible builds.
+- **NOT VERIFIED:** full third-party inventory and cost/permission state across 104 repositories.
+- No dependency was installed; no manifest, workflow, runtime or other repository was changed.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
