@@ -1,8 +1,8 @@
 # Owner-Governed GitOps Pipeline
 
-**Owner:** Abu Taher  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Policy status:** Proposed for Owner review  
+**Owner:** Abu Taher
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Policy status:** Proposed for Owner review
 **Authority:** The Owner defines the goal and retains approval, merge, and deployment authority.
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -51,11 +51,11 @@ Every active repository README must show a concise, role-specific caption contai
 Suggested Markdown shape:
 
 ```markdown
-> **Repo Name:** OWNER/REPOSITORY  
-> **Job:** Verified repository responsibility  
-> **Connects To:** Verified relationship(s); state "none verified" when appropriate  
-> **Input:** Actual input(s)  
-> **Output:** Actual output(s)  
+> **Repo Name:** OWNER/REPOSITORY
+> **Job:** Verified repository responsibility
+> **Connects To:** Verified relationship(s); state "none verified" when appropriate
+> **Input:** Actual input(s)
+> **Output:** Actual output(s)
 > **Rule:** [TheRules — Owner-Governed GitOps Pipeline](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md)
 ```
 
@@ -117,7 +117,7 @@ The AI must not self-approve, impersonate the Owner or treat silence as approval
 
 ## Stage 5 — Owner-authorized merge and GitHub record
 
-**Accountable:** Abu Taher (Human Owner)  
+**Accountable:** Abu Taher (Human Owner)
 **Platform evidence:** GitHub
 
 - Only the Owner or a separately authorized human may approve and merge.
@@ -131,7 +131,7 @@ The AI must not self-approve, impersonate the Owner or treat silence as approval
 
 ## Stage 6 — Authorized deployment and proof
 
-**Accountable:** Owner-authorized deployer  
+**Accountable:** Owner-authorized deployer
 **Evidence:** Actual deployment platform and live destination
 
 - Deployment is a separate operation and requires explicit authorization; a merge alone does not authorize deployment.
