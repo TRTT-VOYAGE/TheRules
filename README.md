@@ -18,6 +18,19 @@
 
 ---
 
+## GOVERNED WORKFLOW REFERENCE
+
+
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/Flow.jpeg">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/Flow.jpeg" alt="DR-DK SOVEREIGN AI OS — Governed Workflow Flowchart" width="100%" />
+</a>
+
+<sub>Canonical workflow artwork · Source: DR-DK SOVEREIGN AI OS / Flow.jpeg</sub>
+
+</div>
+
 ## REAL CODE
 
 - [Application and repository source](.)
