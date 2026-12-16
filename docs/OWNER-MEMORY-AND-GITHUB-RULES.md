@@ -12,13 +12,13 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 
 ## 1. Owner authority
 - Abu Taher is the human Founder/Owner and final decision-maker.
-- AI systems are workers/assistants, not CEO, Owner, legal partner, independent approver or merge authority.
+- AI systems are workers/assistants, not CEO, Owner, legal partner or independent approver. Merge execution may be delegated by the Owner for exact PRs after the Owner's personal review and approval.
 - AI may inspect, plan, draft, code within authorization, test, review, document and prepare PRs.
-- **AI prepares PRs; Owner reviews and merges.** Never self-approve, merge, delete branches, force-push, release or deploy without a separate explicit Owner instruction for that exact action.
+- **Owner reviews and approves every PR; AI prepares PRs and may execute specifically delegated merges.** The Owner must separately authorize the exact PR number(s) or a finite enumerated batch. Never self-approve, merge without that delegation, delete branches, force-push, release or deploy without separate explicit authorization.
 - Human judgment retains final say on product, architecture, legal/financial, publication and production decisions.
 
 ## 2. Current workflow
-`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → READ-BACK → OWNER REVIEW → OWNER MERGE → POST-MERGE VERIFY`
+`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → READ-BACK → OWNER REVIEW & APPROVAL → OWNER MERGE OR EXPLICIT AI-DELEGATED MERGE → POST-MERGE VERIFY`
 
 - Inspect repository ownership, default branch, files, existing work, open PRs, workflows, licensing and security before editing.
 - Use a scoped feature branch and focused PR; never push directly to the default branch.
@@ -31,7 +31,7 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - Clarify plan and acceptance criteria before implementation.
 - Obtain explicit Owner authorization for scoped implementation and scope changes.
 - Keep test-design and implementation approvals distinct where the project workflow requires them.
-- Separate approval is required for merge, release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments.
+- Owner review and approval are mandatory for every merge. If the Owner delegates execution to AI, the authorization must name exact PR number(s) or a finite enumerated batch. Release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments remain separately authorized operations.
 - This documentation task does not authorize protected operations.
 
 ## 4. Trigger programme — latest Owner directive
@@ -130,7 +130,7 @@ This snapshot consolidates currently available, repository-relevant project memo
 6. Testing — explicit acceptance criteria and reproducible checks.
 7. Security — threat, privacy, permissions and least-privilege review.
 8. Business — ethical business models, costs and commercial considerations.
-9. GitHub — repository governance, branches, pull requests, review and owner-controlled merge.
+9. GitHub — repository governance, branches, pull requests, Owner review/approval and explicitly delegated merge execution.
 
 ### 11.4 Repository ecosystem — remembered roles, not live status
 The following names describe the Owner's established project map. Verify repository existence, visibility, ownership, default branch and current activity from GitHub before taking action; this list is not a live audit.
@@ -165,9 +165,9 @@ For each authorized task:
 5. Run relevant checks and inspect the complete diff.
 6. Read back the changed files from GitHub.
 7. Open one coherent PR with commit SHA, changed-file summary, checks and links, limitations, risks and the exact Owner action required.
-8. Wait for Owner review and merge; verify the default branch after the Owner merges.
+8. Wait for Owner review and approval; the Owner may merge directly or delegate exact merge execution to AI in a finite, auditable authorization. Verify the default branch after the merge.
 
-Never merge, self-approve, delete branches, force-push, release, deploy, publish or change account/security/DNS settings without separate explicit authorization for that exact action.
+Never self-approve or merge without separate explicit Owner delegation naming the exact PR(s) or finite batch. Before delegated merge, verify the approved head SHA, base, mergeability, required checks/reviews and absence of blockers. Never delete branches, force-push, release, deploy, publish or change account/security/DNS settings without separate explicit authorization.
 
 ### 11.7 Status vocabulary
 - **PASS** — the named check ran and its result was inspected.

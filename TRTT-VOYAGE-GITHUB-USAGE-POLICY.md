@@ -40,7 +40,7 @@
 - Make changes on a clearly named feature branch. Do not push directly to `main`.
 - Submit one coherent pull request for one coordinated task where practical.
 - Explain the purpose, files changed, tests run, risks, and outstanding blockers in the PR.
-- Do not merge a PR on the Owner's behalf. The Owner reviews and authorizes merge.
+- The Owner personally reviews and approves every PR. The Owner may execute the merge or explicitly delegate execution to an AI worker for exact PR number(s) or a finite enumerated batch. AI must never self-approve, bypass required checks/reviews, or merge a changed head SHA without fresh Owner approval.
 - After merge, read back the merged files and verify the resulting commit.
 
 ## 7. Security, privacy, and licensing

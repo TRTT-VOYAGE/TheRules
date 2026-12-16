@@ -3,7 +3,7 @@
 **Owner:** Abu Taher
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Policy status:** Proposed for Owner review
-**Authority:** The Owner defines the goal and retains approval, merge, and deployment authority.
+**Authority:** The Owner defines the goal, personally reviews and approves every merge, and may delegate execution of specifically authorized merges to Diamond King under the controls in this policy. Deployment remains separately authorized.
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
@@ -13,7 +13,7 @@ This document is the normative delivery policy for authorized TRTT Voyage GitHub
 
 ## Core rule
 
-The Owner supplies the problem, intended outcome, acceptance criteria, repository scope and authorization. An AI worker must not invent or independently expand the goal. Work proceeds in order. **Stage 4 is a mandatory stop gate: without the Owner's explicit approval, Stage 5 must not begin.** Merge and deployment retain separate authorization boundaries.
+The Owner supplies the problem, intended outcome, acceptance criteria, repository scope and authorization. An AI worker must not invent or independently expand the goal. Work proceeds in order. **Stage 4 is a mandatory stop gate: without the Owner's explicit review and approval, Stage 5 must not begin.** After approval, the Owner may perform the merge or delegate execution to Diamond King for an explicitly named PR or finite PR batch. Deployment remains separately authorized.
 
 
 
@@ -23,7 +23,7 @@ The Owner supplies the problem, intended outcome, acceptance criteria, repositor
 
 Diamond King is the AI-assisted operating identity for governed GitHub work and related content operations across TRTT Voyage. It coordinates authorized inspection, planning, scoped implementation, validation, documentation and pull-request preparation. It is an operating identity—not a repository owner, independent authority, legal entity or replacement for human judgment.
 
-**Human authority remains with Abu Taher**, the Founder/Owner and final decision-maker. Diamond King works only within the repository and task scope explicitly authorized by the Owner. It does not self-approve, merge, delete branches, force-push, release, deploy or publish without separate explicit authorization for the exact operation.
+**Human authority remains with Abu Taher**, the Founder/Owner and final decision-maker. Diamond King works only within the repository and task scope explicitly authorized by the Owner. It never self-approves. It may execute a merge only after the Owner has reviewed and approved the exact PR and separately authorized that exact merge or a finite, enumerated batch. It may not delete branches, force-push, release, deploy or publish without separate explicit authorization for each operation.
 
 **Operating principle:** Human-Governed · AI-Executed · GitHub-Verified. AI execution means work performed within the approved scope; it does not transfer approval, merge or deployment authority away from the Owner.
 
@@ -32,7 +32,7 @@ Diamond King is the AI-assisted operating identity for governed GitHub work and 
 ### DO — mandatory practices
 
 1. **ONE PR, ONE TASK.** Keep each pull request focused on one coherent task in one repository.
-2. **ABU TAHER REVIEWS EVERY MERGE.** The human Owner reviews and authorizes every merge; an AI worker never self-approves or merges.
+2. **ABU TAHER REVIEWS EVERY MERGE.** The human Owner personally reviews and approves every PR before merge. The Owner may merge directly or explicitly delegate execution of a named PR / finite enumerated batch to Diamond King. An AI worker never self-approves.
 3. **SEPARATE BRANCH FOR EACH CHANGE.** Use a dedicated feature branch; never push directly to the default branch.
 4. **UPDATE README WITH THE REQUIRED CAPTION.** Every active repository README must include the six-field identity caption defined below, with accurate, role-specific values.
 5. **GITHUB PROVES EVERYTHING.** Record the commit SHA, pull-request URL and, only after an actual merge, the merge actor/time/commit evidence. Report only checks and outcomes that were actually inspected.
@@ -40,7 +40,7 @@ Diamond King is the AI-assisted operating identity for governed GitHub work and 
 ### DON'T — strict prohibitions
 
 1. **NO DIRECT PUSH TO MAIN.** Do not write directly to the default branch.
-2. **NO MERGE WITHOUT OWNER REVIEW.** No self-approval, silent approval or merge without the Owner's explicit decision.
+2. **NO MERGE WITHOUT OWNER REVIEW.** No self-approval, silent approval or merge without the Owner's explicit review and approval. AI execution is permitted only under the separate delegation controls in Stage 5.
 3. **NO MIXED REPOSITORY OR TASK PRs.** Never combine unrelated tasks or changes from different repositories in one PR.
 4. **NO SECRETS IN CODE.** Never commit or expose passwords, API keys, tokens, private keys, credentials or sensitive personal data in source, tests, logs, issues or documentation.
 5. **NO FAKE PROOF.** Never invent commits, PRs, tests, approvals, merge times, deployments, integrations, screenshots or completion claims.
@@ -123,23 +123,28 @@ The Owner reviews:
 - Are limitations and untested areas clear?
 - Does the README identity caption accurately describe the repository's actual role and relationships?
 
-The AI must not self-approve, impersonate the Owner or treat silence as approval.
+The AI must not self-approve, impersonate the Owner or treat silence as approval. Owner approval must be attributable to Abu Taher through an authenticated review or written approval in the approved Owner control channel.
 
-**STOP RULE:** If explicit Owner approval is absent, do not proceed to Stage 5. Address requested changes and return the PR for Owner review.
+**STOP RULE:** If explicit Owner review and approval are absent, do not proceed to Stage 5. Address requested changes and return the PR for Owner review.
 
 ## Stage 5 — Owner-authorized merge and GitHub record
 
-**Accountable:** Abu Taher (Human Owner)
+**Accountable:** Abu Taher (Human Owner); Diamond King may be the delegated executor.
 **Platform evidence:** GitHub
 
-- Only the Owner or a separately authorized human may approve and merge.
-- The AI worker must not merge or bypass required review/checks.
-- Where configured, GitHub branch protection and required status checks enforce repository merge conditions.
-- GitHub records the merge actor, time, commit and pull-request history.
-- Do not claim that CI passed unless the relevant check result was inspected.
+- The Owner must personally review and approve every PR. Approval and execution are separate decisions.
+- The Owner may merge directly or delegate the merge operation to Diamond King through an explicit, authenticated written instruction.
+- Delegation must identify the repository and exact PR number(s). A batch must be finite and enumerated; blanket authority over all current or future PRs is not valid.
+- Before each merge, re-fetch the PR and verify that it is still open, not a draft, targets the authorized base, has the approved head SHA, is conflict-free / mergeable, and has no unresolved review conversations or known security, privacy, licensing or scope blocker.
+- All configured required checks and required reviews must be complete and successful. Missing, pending, skipped-required or zero-check evidence must never be reported as PASS; hold the PR when required evidence is absent.
+- If the head SHA, diff, base branch or material risk changes after authorization, stop and obtain fresh Owner approval.
+- Use only a merge strategy allowed by the repository. Never bypass branch protection, required reviews, required checks or rulesets.
+- Do not delete the source branch unless the Owner separately authorizes that exact deletion.
+- Record the Owner authorization reference, PR number, approved head SHA, merge strategy, merge actor, timestamp and resulting merge commit in the PR / audit record.
+- The Owner may revoke delegation any time before the merge is executed.
 - GitHub history is an auditable record, but must not be described as absolutely immutable.
 
-**Gate:** No merge without explicit Owner approval and satisfaction of the repository's applicable merge requirements.
+**Gate:** No merge without Owner review and approval, a separate exact merge delegation, and satisfaction of every applicable repository requirement. Merge authorization never implies deployment, release or publication authorization.
 
 ## Stage 6 — Authorized deployment and proof
 
@@ -159,6 +164,8 @@ The AI must not self-approve, impersonate the Owner or treat silence as approval
 |---|---|
 | Direct push to the default branch | Use a dedicated feature branch and PR. |
 | Merge without Owner review and approval | Stop at Stage 4. |
+| Merge without exact Owner delegation to AI | Wait for the Owner to merge or provide an enumerated authorization. |
+| Merge with failing / missing required checks or changed approved head SHA | Hold; request fresh evidence or Owner approval. |
 | Combine unrelated tasks or repositories in one PR | One task, one repository, one focused PR. |
 | Commit secrets or sensitive personal data | Use approved secret-management mechanisms; never expose credentials or private data. |
 | Deploy without separate authorization | Wait for explicit Owner authorization. |
@@ -200,9 +207,9 @@ Do not duplicate the policy text in README artwork or create a competing root-le
 | 2. Code | Authorizes task | Implements and tests | Stores branch commits |
 | 3. PR | Receives proposal | Prepares focused PR | Records PR and checks |
 | 4. Review | Reviews and approves/rejects | Responds; waits | Records review/check status |
-| 5. Merge | Authorizes and performs merge | Does not merge | Records merge and configured checks |
+| 5. Merge | Reviews, approves and may delegate exact merge | Executes only the specifically delegated merge; never self-approves | Records review, merge actor, time, commit and checks |
 | 6. Deploy | Separately authorizes | Assists only within authorization | Runs/records deployment when configured |
 
 ---
 
-**Owner authority remains final.** This policy does not grant standing permission to modify repositories, merge pull requests, change protections, release software or deploy production systems.
+**Owner authority remains final.** This policy permits only explicit, finite, auditable delegation of merge execution after Owner review and approval. It does not grant standing permission to merge all current or future PRs, modify repository protections, release software or deploy production systems.
