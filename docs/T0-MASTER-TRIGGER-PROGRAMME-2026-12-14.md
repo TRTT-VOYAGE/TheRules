@@ -132,7 +132,7 @@ The consolidated PR may be presented as ready only when:
 ## 10. Current truthful state
 
 - T-0 Owner Trigger batch protocol: **DEFINED** and linked to merged PR #181.
-- Current canonical T-0 child register: **15 IMPLEMENTED; 37 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 47 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 is IMPLEMENTED as a policy definition only; runtime enforcement is NOT TESTED.
+- Current canonical T-0 child register: **16 IMPLEMENTED; 37 TESTED; 1 NOT VERIFIED; 0 BLOCKED; 46 PLANNED; 0 PR-READY; 0 MERGED; 0 VERIFIED**. WU-051 and WU-054 are IMPLEMENTED as policy definitions only; runtime enforcement is NOT TESTED.
 - WU-015 and WU-017: **TESTED** — the eight affected Owner-batch/child-slot boundary cases pass under Python `jsonschema 4.26.0` / Draft 2020-12.
 - Full T-3 schema regression suite after the range correction: **NOT TESTED**.
 - WU-023, WU-024 and WU-026: **IMPLEMENTED** as documentation contracts; runtime behavior remains **NOT TESTED**. WU-025: **TESTED** in the process-local concurrent allocation reference test.
@@ -1190,5 +1190,17 @@ Accordingly, the programme ledger must continue to record the release gate as **
 - **NOT TESTED:** live GitHub App/connector permission enforcement, production dispatcher integration, concurrency/race handling, and the remaining 98 repositories.
 - **NOT VERIFIED:** full 104-repository inventory and live permission state.
 - **BLOCKED:** cross-repository writes remain outside the current Owner authorization contract. No other repository was modified.
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 72. T-0/WU-054 — Secret and Sensitive-Data Exclusion
+
+- [WU-054 exclusion policy and inspection evidence](T0-WU-054-SECRET-AND-SENSITIVE-DATA-EXCLUSION-RULES-2026-12-16.md) defines prohibited credentials and private-data classes, safe allowlisted metadata, schema/fixture requirements, fail-closed exposure handling, audit minimization and the WU-051/WU-052 boundary.
+- Current PR-branch read-back inspection covered three JSON Schemas and the synthetic content-work-item fixture file. No credential/private-customer property definitions or credential values were observed in those four files.
+- **IMPLEMENTED:** policy definition and manual inspection evidence recorded in the canonical child register.
+- **NOT TESTED:** automated scanning of exact fetched bytes, repository-wide/history scanning, secret-scanner integration and runtime payload/log enforcement.
+- **NOT VERIFIED:** secret-free status of every repository, historical commit, issue, artifact or the full 104-repository inventory.
+- No schema/fixture source, Git history, other repository, workflow, runtime or deployment was changed. No credential was collected or exposed.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
