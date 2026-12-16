@@ -277,22 +277,39 @@ def retry_decision(attempt: int, max_attempts: int, status_code: int) -> str:
     return "PAUSE" if attempt == max_attempts else "RETRY"
 
 
-def dead_letter_record(task_id: str, failure_code: str, attempts: int, evidence_url: str) -> dict:
-    """Build a reviewable terminal-failure record; never auto-requeue it."""
+def dead_letter_record(task_id: str, failure_code: str, attempts: int, payload: dict, evidence_url: str) -> dict:
+    """Build a reviewable terminal-failure record; retain payload/evidence and never auto-requeue."""
     parsed = urlparse(evidence_url if isinstance(evidence_url, str) else "")
     if not task_id or not failure_code or attempts < 1:
         raise ValueError("task ID, failure code and positive attempt count are required")
+    if not isinstance(payload, dict):
+        raise ValueError("dead-letter payload must be an object")
     if parsed.scheme != "https" or parsed.hostname != "github.com" or parsed.username or parsed.password:
         raise ValueError("dead-letter evidence must be a public-safe GitHub HTTPS URL")
     return {
         "task_id": task_id,
         "failure_code": failure_code,
         "attempts": attempts,
+        "payload": copy.deepcopy(payload),
         "evidence_url": evidence_url,
         "status": "BLOCKED",
         "owner_review_required": True,
         "automatic_requeue": False,
     }
+
+
+def reenter_dead_letter(record: dict, owner_approved: bool = False) -> dict:
+    """Authorize manual re-entry only; this does not dispatch or requeue work."""
+    if not isinstance(record, dict) or record.get("status") != "BLOCKED":
+        raise ValueError("only a blocked dead-letter record can be reviewed")
+    if owner_approved is not True:
+        raise ValueError("explicit Owner approval is required for re-entry")
+    updated = copy.deepcopy(record)
+    updated["status"] = "REENTRY_AUTHORIZED"
+    updated["owner_review_required"] = False
+    updated["reentry_authorized"] = True
+    updated["automatic_requeue"] = False
+    return updated
 
 
 def session_handoff(task_id: str, completed_step: str, next_step: str, wakeup_mode: str = "manual") -> dict:
@@ -472,8 +489,10 @@ class EvidenceScaleTests(unittest.TestCase):
         existing = {"idempotency_key": "intent-001", "payload": {"repo": "TheRules", "path": "docs/a.md"}}
         self.assertEqual(idempotency_replay(existing, "intent-001", existing["payload"]), "REPLAY_EXISTING")
         self.assertEqual(idempotency_replay(existing, "intent-002", {"repo": "TheRules"}), "ACCEPT_NEW")
+        original = copy.deepcopy(existing)
         with self.assertRaises(ValueError):
             idempotency_replay(existing, "intent-001", {"repo": "other/repo"})
+        self.assertEqual(existing, original)
 
     def test_retry_budget_pauses_without_unbounded_retry(self):
         self.assertEqual(retry_decision(1, 3, 429), "RETRY")
@@ -482,14 +501,25 @@ class EvidenceScaleTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             retry_decision(4, 3, 503)
 
-    def test_dead_letter_requires_owner_review(self):
-        record = dead_letter_record("task-1", "RETRY_EXHAUSTED",
-                                    3, "https://github.com/acme/app/issues/9")
+    def test_dead_letter_requires_owner_review_and_authorized_reentry(self):
+        payload = {"repo": "TheRules", "path": "docs/a.md"}
+        record = dead_letter_record("task-1", "RETRY_EXHAUSTED", 3,
+                                    payload, "https://github.com/acme/app/issues/9")
         self.assertEqual(record["status"], "BLOCKED")
+        self.assertEqual(record["payload"], payload)
+        self.assertEqual(record["evidence_url"], "https://github.com/acme/app/issues/9")
         self.assertTrue(record["owner_review_required"])
         self.assertFalse(record["automatic_requeue"])
         with self.assertRaises(ValueError):
-            dead_letter_record("task-1", "RETRY_EXHAUSTED", 3, "https://evil.example/issue/9")
+            reenter_dead_letter(record)
+        approved = reenter_dead_letter(record, owner_approved=True)
+        self.assertEqual(approved["status"], "REENTRY_AUTHORIZED")
+        self.assertTrue(approved["reentry_authorized"])
+        self.assertFalse(approved["automatic_requeue"])
+        self.assertEqual(record["status"], "BLOCKED")
+        with self.assertRaises(ValueError):
+            dead_letter_record("task-1", "RETRY_EXHAUSTED", 3, payload,
+                               "https://evil.example/issue/9")
 
     def test_session_handoff_is_manual_only(self):
         result = session_handoff("task-1", "validate", "owner-review")
