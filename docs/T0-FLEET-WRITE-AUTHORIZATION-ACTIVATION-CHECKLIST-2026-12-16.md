@@ -1,9 +1,9 @@
 # T-0 — Fleet Write Authorization Activation Checklist
 
-**Owner:** Abu Taher  
-**Governance repository:** `TRTT-VOYAGE/TheRules`  
-**Master PR:** [#194](https://github.com/TRTT-VOYAGE/TheRules/pull/194)  
-**Date:** 2026-12-16  
+**Owner:** Abu Taher
+**Governance repository:** `TRTT-VOYAGE/TheRules`
+**Master PR:** [#194](https://github.com/TRTT-VOYAGE/TheRules/pull/194)
+**Date:** 2026-12-16
 **Status:** IMPLEMENTED — activation procedure and offline reference gate; live fleet grants NOT VERIFIED.
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
