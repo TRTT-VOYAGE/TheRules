@@ -53,7 +53,7 @@ Commit status contexts and Actions check runs are separate GitHub API surfaces; 
 
 | Repository | Commit status contexts | Check runs | Evidence classification |
 |---|---|---:|---|
-| Publishing Website | Vercel: **failure** | 11; 2 failed (`safe-check`, `ingest-explicit-drafts`), remaining 9 successful | **FAIL** — deployment status failure; separate check-run failures |
+| Publishing Website | Vercel: **failure** | 12; 3 failed (`generate-editorial-draft`, `safe-check`, `ingest-explicit-drafts`), remaining 9 successful | **FAIL** — deployment status failure; separate check-run failures |
 | ABU-TAHER | No contexts returned | 5; all completed success | **NOT VERIFIED** — no commit-status contexts |
 | ClientFlow | No contexts returned | 3; all completed success | **NOT VERIFIED** — no commit-status contexts |
 | TheRules | No contexts returned | 9; 1 failed (`update-ledger`), remaining 8 successful | **NOT VERIFIED** — no commit-status contexts; separate check-run failure |
@@ -75,6 +75,6 @@ A zero/empty commit-status context list is **NOT VERIFIED**, not PASS. Successfu
 
 **PASS — snapshot refreshed and recorded** for the six mandatory repositories: identity, visibility, archive state, default branch, main SHA, open PRs, open issues, commit-status contexts and check-run summaries.
 
-**Outstanding findings are preserved, not hidden:** Publishing Website has a failing Vercel status and two failed check runs; TheRules has one failed `update-ledger` check run; four repositories have no commit-status contexts and remain NOT VERIFIED.
+**Outstanding findings are preserved, not hidden:** Publishing Website has a failing Vercel status and three failed check runs; TheRules has one failed `update-ledger` check run; four repositories have no commit-status contexts and remain NOT VERIFIED.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
