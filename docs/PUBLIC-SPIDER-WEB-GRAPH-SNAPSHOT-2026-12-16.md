@@ -1,5 +1,7 @@
 # TRTT Voyage Public Spider Web — Live Graph Snapshot
 
+![TRTT Voyage public Spider Web graph showing 89 public repositories, six documented hub roles, 83 unclassified nodes, and navigation-only relationships](assets/public-spider-web-graph-2026-12-16.svg)
+
 **Observed:** 2026-12-16  
 **Source:** GitHub repository search `user:TRTT-VOYAGE fork:false`, two pages  
 **Governance:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)  
