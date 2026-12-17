@@ -1,9 +1,9 @@
 # DIAMOND KING GPU ENGINE — Workflow Blueprint
 
-**Owner:** Abu Taher  
-**Operating identity:** DIAMOND KING — SOVEREIGN GITOPS COMMAND  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** Blueprint proposal — Owner review required  
+**Owner:** Abu Taher
+**Operating identity:** DIAMOND KING — SOVEREIGN GITOPS COMMAND
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Status:** Blueprint proposal — Owner review required
 **Version:** 0.1.0
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -185,10 +185,10 @@ The GPU Engine must follow `docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md` a
 
 ## 10. First proof-of-work pilot
 
-**Pilot name:** GPU Engine Documentation and Governance Pilot  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Scope:** this workflow blueprint only.  
-**Delivery:** one focused documentation PR.  
+**Pilot name:** GPU Engine Documentation and Governance Pilot
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Scope:** this workflow blueprint only.
+**Delivery:** one focused documentation PR.
 **Excluded:** production automation, autonomous multi-repository writes, new credentials, branch-protection changes, merge, release, and deployment.
 
 Pilot acceptance criteria:
