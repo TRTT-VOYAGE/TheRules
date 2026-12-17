@@ -10,6 +10,14 @@
 
 > **ONE BLUEPRINT. ONE MILLION LOGICAL TRIGGER IDs. SHORT COMMANDS. OWNER-CONTROLLED EXECUTION.**
 
+
+## Architecture preview
+
+The diagram below is the visual companion to this contract. It describes the proposed control-plane and registry architecture; it does not assert that the GUP scheduler, controller fleet, or runtime is deployed.
+
+![Master Spider Web, GUP and GitOps architecture](../../assets/architecture/master-spider-web-gup-blueprint.svg)
+
+
 ## 1. Purpose and governing interpretation
 
 This contract makes the Owner's Master Trigger Blueprint executable as a command-resolution and governance specification. The Owner should not need to repeat long instructions when a short command already has a defined meaning in the canonical Owner-controlled Blueprint and the active task context.
