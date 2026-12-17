@@ -2,8 +2,8 @@
 
 ![Diamond King — Sovereign GitOps Command](../assets/brand/diamond-king-sovereign-gitops.svg)
 
-**Canonical file:** `registry/public-spider-web-graph.json`  
-**Repository:** `TRTT-VOYAGE/TheRules`  
+**Canonical file:** `registry/public-spider-web-graph.json`
+**Repository:** `TRTT-VOYAGE/TheRules`
 **Owner:** Abu Taher
 
 ## Purpose
