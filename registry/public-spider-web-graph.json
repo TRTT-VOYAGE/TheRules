@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
   "graph_id": "trtt-voyage-public-spider-web",
-  "observed_date": "2026-12-16",
+  "observed_date": "2026-12-17",
   "source": {
-    "type": "GitHub repository search",
-    "query": "user:TRTT-VOYAGE fork:false",
-    "pages": 2,
-    "returned_non_fork_records": 104,
+    "type": "GitHub public user repositories REST API",
+    "query": "GET /users/TRTT-VOYAGE/repos?type=public&sort=updated&per_page=100",
+    "pages": 4,
+    "returned_non_fork_records": 89,
     "public_records_included": 89,
     "private_records": "EXCLUDED_WITHOUT_PUBLIC_IDENTIFIERS_OR_COUNTS"
   },
@@ -37,14 +37,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "founder_profile",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/ABU-TAHER/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "Founder profile and TRTT Voyage identity README."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
@@ -56,14 +56,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "affiliate_transparency",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes verification of partner links, deals, prices, and commission disclosure."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
@@ -75,14 +75,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "ai_content_verification",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes checking AI-generated claims against primary sources before publication."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
@@ -94,14 +94,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "os_kernel",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-CORE-KERNEL/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README documents shared policy, command validation, task state, audit core, and tests."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
@@ -113,14 +113,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "memory_governance",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-MEMORY-VAULT/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes memory vault and links the six operational hub responsibilities."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
@@ -132,14 +132,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "free_utility_tools",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SAAS-NEW/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README identifies TRTT Voyage Free Tools and describes utility-tool scope."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
@@ -151,14 +151,14 @@
       "fork": false,
       "hub": "factory",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "ai_os_factory",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README identifies the Sovereign AI OS and documents the six operational hubs."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
@@ -170,14 +170,14 @@
       "fork": false,
       "hub": "discovery",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "public_repository_discovery",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a public repository directory and evidence-led navigation surface."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
@@ -189,14 +189,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "audit_evidence",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes an append-only JSONL audit log with hash-chain verification."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
@@ -208,14 +208,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "github_navigation_console",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a mobile-first interface for opening GitHub repositories, PRs, and Actions."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/news-automation",
@@ -227,14 +227,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "publishing_automation",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/news-automation/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes RSS-based Bengali rewrite and optional Facebook/Blogger publishing paths."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/potential-octo-computing-machine",
@@ -246,14 +246,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "privacy_first_utility_concept",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/potential-octo-computing-machine/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes single-purpose utilities with no ads or trackers."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/Privacy-Ownership-Controls",
@@ -265,14 +265,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "privacy_ownership_concept",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/Privacy-Ownership-Controls/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a privacy, sharing, permissions, and portable-export concept."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
@@ -284,14 +284,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "utility_hub",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes Bangladesh-first practical utilities and current calculator/conversion features."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TheRules",
@@ -303,14 +303,14 @@
       "fork": false,
       "hub": "governance",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "governance",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README links governance rules, validators, schemas, registry, evidence, and Spider Web architecture."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
@@ -322,14 +322,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "private_by_default_journal",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a static-export Next.js workspace for private-by-default thinking notes and a local project journal; entries remain in browser local storage."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-ai-model-framework",
@@ -341,14 +341,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "ai_model_framework_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-ai-model-framework/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README identifies a transformer-based machine-learning workspace, explicitly states upstream source has not been imported, and marks implementation verification pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
@@ -360,14 +360,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "web_crawling_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README identifies a web-crawling and structured-data-extraction workspace, explicitly states upstream source has not been imported, and marks implementation verification pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
@@ -379,14 +379,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "blueprint_engine",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README states its purpose as blueprint creation, versioning, validation, and implementation planning."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
@@ -398,14 +398,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "ai_factory_control_plane",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README documents the six operational hubs and describes the AI Factory/GitOps role as inventory orchestration, quality gates, tests, and PR preparation; links are explicitly navigation rather than proof of integration."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
@@ -417,14 +417,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "gitops_engine_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README documents the six operational hubs and GitOps responsibilities, while explicitly stating cross-repository links do not prove runtime integration or deployment."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
@@ -436,14 +436,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "engineering_quality_gates",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes reusable code-quality, security, testing, and release-readiness checks."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
@@ -455,14 +455,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "repository_inventory_registry",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes repository inventory, ownership, classification, provenance, and lifecycle registry responsibilities."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
@@ -474,14 +474,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "github_actions_proof_site",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a static landing page and evidence for a specific GitHub Actions repository-creation operation; it explicitly limits the scope of the proof."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
@@ -493,14 +493,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "bangladesh_payment_platform_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a Bangladesh-focused payment hub for bKash, Nagad, Rocket, and SSLCommerz, using Python and PHP."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
@@ -512,14 +512,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "blogger_publishing_automation_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-blogger-publishing-automation/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes planned Blogger API workflows for drafts, metadata, labels, images, and Owner-approved publishing; implementation and production readiness are explicitly unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
@@ -531,14 +531,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "responsive_web_framework_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README identifies a mobile-first responsive web-interface workspace and explicitly states upstream Bootstrap source has not been imported."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-BUSINESS-OS",
@@ -550,14 +550,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "erp_business_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-BUSINESS-OS/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README maps ERP core, PDF invoice, seeder, and cleaner components and links related ERP repositories."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-CLIENTFLOW",
@@ -569,13 +569,14 @@
       "fork": false,
       "hub": "crm_product",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "crm_product",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "Existing six-hub documentation identifies this repository as the CRM Product hub."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-deals-hub",
@@ -587,14 +588,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "travel_deals_and_personal_recommendations",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-deals-hub/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes personal travel, eSIM, hotel, and luggage-related deal/story routes; no claim of a general ecommerce storefront is inferred."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
@@ -606,14 +607,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "erp_crm_business_platform_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-erp-crm-business-platform/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a modular ERP/CRM workspace for customer, sales, inventory, invoicing, and business workflows; product implementation is explicitly unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-EvidenceLedger",
@@ -625,14 +626,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "decision_evidence_memory_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-EvidenceLedger/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a workspace turning AI conversations into verified project records with source links, timestamps, and human sign-off."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-free-api-directory",
@@ -644,14 +645,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "free_api_directory_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-free-api-directory/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a directory workspace for discovering public APIs and developer resources; upstream source import and independent implementation verification are pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-free-programming-books-library",
@@ -663,14 +664,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "attributed_programming_books_directory",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-free-programming-books-library/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes an attributed directory of free programming books; upstream source has not been imported and implementation verification is pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
@@ -682,14 +683,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "programming_education_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-free-programming-learning-platform/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a programming education and learning-resources workspace; upstream source has not been imported and implementation verification is pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
@@ -701,14 +702,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "github_actions_pr_governance_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-github-gitops-pr-governance/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes evidence-first GitHub Actions workflows for checks, release gates, PR readiness, audit trails, and human Owner approval; implementation remains unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-GitHub-Studio",
@@ -720,7 +721,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
@@ -732,14 +735,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "gitops_evidence_registry",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-gitops-evidence-ledger/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a public evidence registry for repository, commit, PR, workflow, test, deployment, Owner approval, and blocker records."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-google-search-console-insights",
@@ -751,14 +754,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "search_console_analytics_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-google-search-console-insights/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes an analytics workspace for authorized Search Console data, including clicks, impressions, CTR, queries, pages, and trends; implementation remains unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
@@ -770,14 +773,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "headless_content_publishing_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-headless-content-publishing-pipeline/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes human-approved editorial workflows from approved sources to reviewable publishing outputs; product code and production readiness remain unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-legacy",
@@ -789,14 +792,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "legacy_creative_artifact",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-legacy/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README identifies a standalone animated HTML canvas tree artwork preserved as a legacy creative artifact, not a production application or active service."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-local-ai-model-runner",
@@ -808,14 +811,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "local_ai_model_runner_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-local-ai-model-runner/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a workspace for running local and self-hosted AI models; upstream source has not been imported and independent implementation verification is pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-motherbox-survival",
@@ -827,7 +830,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
@@ -839,14 +844,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "nextjs_web_application_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-nextjs-web-application-framework/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a React and Next.js web application development workspace; upstream source has not been imported and implementation verification is pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-proofdesk",
@@ -858,7 +863,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Python-100",
@@ -870,14 +877,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "python_engineering_learning_repository",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-Python-100/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README documents reusable Python examples, a standard-library text validation module, unittest coverage, and PR CI. The README describes the repository's stated foundation, not independent test execution in this pass."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-python-django-backend-framework",
@@ -889,14 +896,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "python_django_backend_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-python-django-backend-framework/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a Python and Django backend development workspace; upstream source has not been imported and implementation verification is pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-react-ui-component-library",
@@ -908,14 +915,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "react_ui_component_design_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-react-ui-component-library/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a React UI component and design-system workspace; upstream source has not been imported and implementation verification is pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-schema-markup-generator",
@@ -927,14 +934,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "schema_markup_jsonld_toolkit",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-schema-markup-generator/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a Schema.org and JSON-LD toolkit intended to generate accurate structured data without inventing reviews, ratings, products, or business facts; implementation remains unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
@@ -946,14 +953,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "technical_seo_audit_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-seo-technical-audit-engine/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes an authorized-site technical SEO audit workspace covering indexability, canonical URLs, metadata, broken links, and performance signals; implementation remains unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Agent-Engine",
@@ -965,7 +972,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
@@ -977,7 +986,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
@@ -989,7 +1000,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-GitHub-Insights",
@@ -1001,7 +1014,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Graph-Engine",
@@ -1013,7 +1028,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
@@ -1025,7 +1042,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Project-Directory",
@@ -1037,7 +1056,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
@@ -1049,7 +1070,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
@@ -1061,7 +1084,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Spider-Web-Framework",
@@ -1073,7 +1098,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
@@ -1085,14 +1112,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "tailwind_css_design_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-tailwind-css-design-framework/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a utility-first responsive CSS design workspace; upstream source has not been imported and implementation verification is pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
@@ -1104,14 +1131,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "telegram_bot_miniapp_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes consent-based Telegram bot and Mini App workflows for news, support, translation, and approved account experiences; implementation remains unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
@@ -1123,14 +1150,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "text_to_diagram_flowchart_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a text-based diagram and flowchart workspace; upstream source has not been imported and implementation verification is pending."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
@@ -1142,14 +1169,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "travel_affiliate_link_governance_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-travel-affiliate-link-manager/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes governance and performance tracking for approved travel affiliate links, destination references, disclosures, and click reporting; implementation remains unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
@@ -1161,14 +1188,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "affiliate_campaign_planning_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a planning and operations workspace for affiliate partners, tracked links, campaigns, placements, and provider-reported metrics; live integrations and production service are explicitly unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
@@ -1180,14 +1207,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "ai_operations_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README explicitly states the repository is reserved for the DR-DK Sovereign AI OS and references automated GitOps workflows and a headless AI-powered content pipeline; no runtime completion is inferred."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
@@ -1199,14 +1226,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "amazon_picks_directory",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-AMAZON/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README documents a static, responsive directory of six Owner-approved Amazon items, with exact affiliate URLs, disclosure, filters, and validation; live deployment is not claimed."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
@@ -1218,14 +1245,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "founder_portfolio_profile_hub",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a founder profile and portfolio gateway linking the TRTT Voyage website, organization, and selected projects; it is a profile/presentation resource, not a software product claim."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
@@ -1237,7 +1264,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
@@ -1249,7 +1278,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
@@ -1261,14 +1292,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "decision_evidence_log_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes capturing project decisions with owners, dates, context, and evidence links."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
@@ -1280,14 +1311,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "human_ai_project_command_center",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes an owner-facing command center and version-controlled knowledge archive for project memory, workflows, instructions, development history, and collaboration."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
@@ -1299,14 +1330,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "creative_learning_microsite",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a standalone creative and learning microsite / Thinking Room keepsake, with deployment access limitations explicitly noted."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
@@ -1318,14 +1349,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "standalone_command_center_presentation",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a standalone HTML command-center presentation page and explicitly distinguishes it from the canonical project memory repository."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
@@ -1337,14 +1368,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "ai_transparency_keepsake_page",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a single-page creative keepsake explaining human and AI roles and AI transparency."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
@@ -1356,14 +1387,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "public_learning_journal_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a public learning journal and human-AI project journey, explicitly not a live SaaS or automatic chat archive."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
@@ -1375,7 +1406,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION",
@@ -1387,14 +1420,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "open_source_contribution_governance_hub",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes an evidence-backed workflow for evaluating public open-source tasks, licenses, policies, authorization, PRs, and maintainer outcomes."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
@@ -1406,13 +1439,14 @@
       "fork": false,
       "hub": "publishing",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "publishing_platform",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "Existing six-hub documentation identifies this repository as the Publishing hub."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
@@ -1424,7 +1458,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
@@ -1436,14 +1472,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "travel_booking_affiliate_partner_directory",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a free static mobile-first directory of Owner-supplied travel partners with affiliate disclosures and link-integrity boundaries."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
@@ -1455,14 +1491,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "mobile_pull_request_review_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a pocket control panel concept for inspecting diffs, enforcing security rules, and approving pull requests from a phone."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
@@ -1474,7 +1510,9 @@
       "fork": false,
       "hub": null,
       "classification": "NOT_CLASSIFIED",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VoyageKit-",
@@ -1486,14 +1524,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "travel_affiliate_microtools_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTT-VoyageKit-/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a travel-affiliate micro-tools workspace including travel planners, flight-delay calculators, and curated partner catalogs."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
@@ -1505,14 +1543,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "sitemap_robots_management_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/trtt-website-sitemap-robots-manager/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes tools for generating and validating XML sitemaps and robots.txt rules for Owner-authorized websites; implementation remains unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTTcontributions",
@@ -1524,14 +1562,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "repository_contribution_graph_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTTcontributions/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README explicitly describes a contribution target and a graph of repositories; implementation and actual contribution totals are not established by this text."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
@@ -1543,13 +1581,14 @@
       "fork": false,
       "hub": "presentation",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "presentation_theme",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "Existing six-hub documentation identifies this repository as the Presentation hub."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "readme_review_status": "NOT_REVIEWED"
     },
     {
       "id": "TRTT-VOYAGE/TRTTVOYAGE",
@@ -1561,14 +1600,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "ecosystem_hub_planning_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/TRTTVOYAGE/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes the proposed central public entry point and visitor-route plan for the TRTT Voyage ecosystem, explicitly marking production hub routes and integrations as not implemented or unverified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
@@ -1580,14 +1619,14 @@
       "fork": false,
       "hub": null,
       "classification": "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "project_category": "zero_trust_secret_backup_architecture_workspace",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
         "source_url": "https://github.com/TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian/blob/main/README.md",
         "reviewed_at": "2026-12-16",
         "basis": "README describes a security-focused project concept for credential exposure prevention and independent repository backup/recovery; engine, encryption, scheduler, and runtime are explicitly not implemented or verified."
-      }
+      },
+      "audit_status": "METADATA_ONLY_NOT_AUDITED"
     }
   ],
   "edges": [
