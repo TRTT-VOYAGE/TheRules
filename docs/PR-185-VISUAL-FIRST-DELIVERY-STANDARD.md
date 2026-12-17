@@ -10,6 +10,8 @@
 
 ![PR #185 visual-first architecture](../assets/brand/pr-185-visual-first-repository-map.svg)
 
+![One-Million Trigger master tree](../assets/brand/trigger-explorer-master-tree.svg)
+
 ## Architecture and source of truth
 Canonical SVG files live in `assets/brand/`. Every changed Markdown page embeds an SVG preview directly; it does not merely link to an asset folder. Existing source code, schemas, fixtures and evidence remain authoritative. Diagrams explain the implementation and never replace it.
 
@@ -18,6 +20,14 @@ The standard applies to README pages, architecture documents, workflow documenta
 
 ## Workflow rendering constraint
 GitHub renders Markdown image previews in Markdown files. A YAML workflow file is rendered as code, so it cannot display an inline SVG as a rendered preview. The workflow's visual companion is this Markdown document; the executable workflow remains `.github/workflows/quality.yml`.
+
+## One-Million Trigger visual set
+
+The structural tree, routing architecture, 20 domain SVGs and interactive explorer are separate views of the documented model. Reserved slots are hierarchy metadata, not active automation records.
+
+- [20-domain SVG gallery](architecture/ONE-MILLION-TRIGGER-DOMAIN-GALLERY.md)
+- [Interactive Trigger Explorer](../trigger-explorer/index.html)
+- [Trigger Explorer module guide](../trigger-explorer/README.md)
 
 ## Executable enforcement
 The validator checks changed Markdown files in the PR diff and fails when a changed page has no SVG preview.

@@ -2,9 +2,15 @@
 
 ![One-Million Trigger Spider Web](../../assets/brand/one-million-trigger-spider-web.svg)
 
+![One-Million Trigger master tree](../../assets/brand/trigger-explorer-master-tree.svg)
+
 # ONE-MILLION TRIGGER SPIDER WEB
 
 **ARCHITECTURE · ROUTING · GOVERNANCE · EXECUTION BOUNDARIES**
+
+**Visual navigation:** [20-domain SVG gallery](ONE-MILLION-TRIGGER-DOMAIN-GALLERY.md) · [Interactive Trigger Explorer](../../trigger-explorer/index.html) · [Module guide](../../trigger-explorer/README.md).
+
+> Model boundary: the 20-domain tree describes structural taxonomy; the Spider Web capacity profiles describe a separate routing model. Neither is evidence that one million automations are active.
 
 </div>
 
