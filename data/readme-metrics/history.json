@@ -25,14 +25,14 @@
     },
     {
       "date_italy": "2026-12-17",
-      "captured_at_utc": "2026-12-17T19:29:29.288Z",
-      "captured_at_italy": "17 Dec 2026, 20:29:29 CET",
-      "total_prs": 221,
+      "captured_at_utc": "2026-12-17T19:43:20.929Z",
+      "captured_at_italy": "17 Dec 2026, 20:43:20 CET",
+      "total_prs": 222,
       "open_prs": 0,
-      "merged_prs": 187,
+      "merged_prs": 188,
       "closed_without_merge": 34,
-      "opened_today": 12,
-      "merged_today": 13,
+      "opened_today": 13,
+      "merged_today": 14,
       "first_captured_at_utc": "2026-12-17T02:00:34.318Z"
     }
   ],
@@ -2686,6 +2686,18 @@
       "merged_at": "2026-12-17T19:28:53Z",
       "closed_at": "2026-12-17T19:28:53Z",
       "updated_at": "2026-12-17T19:28:59Z",
+      "created_date_italy": "2026-12-17",
+      "merged_date_italy": "2026-12-17"
+    },
+    {
+      "number": 223,
+      "title": "[TheRules] Switch command legend to emoji-first interface with assistant SVG",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/223",
+      "state": "closed",
+      "created_at": "2026-12-17T19:32:06Z",
+      "merged_at": "2026-12-17T19:43:05Z",
+      "closed_at": "2026-12-17T19:43:05Z",
+      "updated_at": "2026-12-17T19:43:13Z",
       "created_date_italy": "2026-12-17",
       "merged_date_italy": "2026-12-17"
     }
