@@ -25,14 +25,14 @@
     },
     {
       "date_italy": "2026-12-17",
-      "captured_at_utc": "2026-12-17T16:30:17.448Z",
-      "captured_at_italy": "17 Dec 2026, 17:30:17 CET",
-      "total_prs": 214,
-      "open_prs": 0,
-      "merged_prs": 183,
+      "captured_at_utc": "2026-12-17T18:03:03.030Z",
+      "captured_at_italy": "17 Dec 2026, 19:03:03 CET",
+      "total_prs": 218,
+      "open_prs": 3,
+      "merged_prs": 184,
       "closed_without_merge": 31,
-      "opened_today": 5,
-      "merged_today": 9,
+      "opened_today": 9,
+      "merged_today": 10,
       "first_captured_at_utc": "2026-12-17T02:00:34.318Z"
     }
   ],
@@ -2602,6 +2602,54 @@
       "merged_at": "2026-12-17T16:30:02Z",
       "closed_at": "2026-12-17T16:30:02Z",
       "updated_at": "2026-12-17T16:30:08Z",
+      "created_date_italy": "2026-12-17",
+      "merged_date_italy": "2026-12-17"
+    },
+    {
+      "number": 216,
+      "title": "[TheRules] Define the One-Million Trigger Engineering Challenge",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/216",
+      "state": "open",
+      "created_at": "2026-12-17T17:19:53Z",
+      "merged_at": null,
+      "closed_at": null,
+      "updated_at": "2026-12-17T17:56:54Z",
+      "created_date_italy": "2026-12-17",
+      "merged_date_italy": null
+    },
+    {
+      "number": 217,
+      "title": "[TheRules] Record Owner Review and Accept Spider Web + GUP Challenge",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/217",
+      "state": "open",
+      "created_at": "2026-12-17T17:41:11Z",
+      "merged_at": null,
+      "closed_at": null,
+      "updated_at": "2026-12-17T17:56:56Z",
+      "created_date_italy": "2026-12-17",
+      "merged_date_italy": null
+    },
+    {
+      "number": 218,
+      "title": "[TheRules] Add Owner-Led One-Commit Coordinated Batch Rules",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/218",
+      "state": "open",
+      "created_at": "2026-12-17T17:52:22Z",
+      "merged_at": null,
+      "closed_at": null,
+      "updated_at": "2026-12-17T18:02:51Z",
+      "created_date_italy": "2026-12-17",
+      "merged_date_italy": null
+    },
+    {
+      "number": 219,
+      "title": "[TheRules] Fix Markdown Whitespace in PR #218",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/219",
+      "state": "closed",
+      "created_at": "2026-12-17T17:53:56Z",
+      "merged_at": "2026-12-17T18:02:51Z",
+      "closed_at": "2026-12-17T18:02:51Z",
+      "updated_at": "2026-12-17T18:02:51Z",
       "created_date_italy": "2026-12-17",
       "merged_date_italy": "2026-12-17"
     }
