@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+<title id="title">PR 185 Duplicate Text Audit</title>
+<desc id="desc">A duplicate-text audit of pull request 185. The available diff patches cover 131 changed files and 5,636 added lines; 82 conversation comments were checked. 108 unique exact added lines recur across files. The repeated text is largely shared report boilerplate and templates. No content was deleted. Full semantic duplicate review remains not tested.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#252B50"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+  <style>
+    .h{font:800 42px system-ui,sans-serif;fill:#fff;letter-spacing:1px}
+    .sub{font:600 17px system-ui,sans-serif;fill:#D6A542;letter-spacing:2px}
+    .metric{font:800 48px system-ui,sans-serif;fill:#FFD700}
+    .label{font:700 19px system-ui,sans-serif;fill:#fff}
+    .body{font:500 16px system-ui,sans-serif;fill:#D9DDF0}
+    .small{font:500 13px system-ui,sans-serif;fill:#AEB6D1}
+    .card{fill:#191F3D;stroke:#596184;stroke-width:1.5}
+    .line{stroke:#596184;stroke-width:1}
+    .cyan{fill:#67E8F9}
+    .pink{fill:#E98BAF}
+  </style>
+</defs>
+<rect width="1600" height="1000" rx="28" fill="url(#bg)"/>
+<circle cx="1450" cy="105" r="220" fill="none" stroke="#394365" stroke-width="2"/>
+<circle cx="1450" cy="105" r="170" fill="none" stroke="#394365" stroke-width="2" stroke-dasharray="8 12"/>
+<text x="90" y="82" class="sub">TRTT VOYAGE · THE RULES · OWNER REVIEW</text>
+<text x="90" y="145" class="h">PR #185 — DUPLICATE TEXT AUDIT</text>
+<text x="90" y="184" class="body">Evidence-led scan of the current pull-request diff and conversation</text>
+
+<g>
+ <rect x="90" y="230" width="330" height="150" rx="18" class="card"/>
+ <text x="125" y="292" class="metric">131</text><text x="125" y="330" class="label">Changed files</text><text x="125" y="356" class="small">GitHub PR files endpoint</text>
+ <rect x="445" y="230" width="330" height="150" rx="18" class="card"/>
+ <text x="480" y="292" class="metric">5,636</text><text x="480" y="330" class="label">Added patch lines checked</text><text x="480" y="356" class="small">Available diff additions · line scan</text>
+ <rect x="800" y="230" width="330" height="150" rx="18" class="card"/>
+ <text x="835" y="292" class="metric">108</text><text x="835" y="330" class="label">Repeated exact lines</text><text x="835" y="356" class="small">Unique line texts recurring across files</text>
+ <rect x="1155" y="230" width="355" height="150" rx="18" class="card"/>
+ <text x="1190" y="292" class="metric">82</text><text x="1190" y="330" class="label">PR comments checked</text><text x="1190" y="356" class="small">No exact duplicate full comment bodies</text>
+</g>
+
+<rect x="90" y="420" width="700" height="300" rx="18" class="card"/>
+<text x="125" y="470" class="label">WHAT REPEATS</text>
+<circle cx="137" cy="520" r="6" fill="#67E8F9"/>
+<text x="160" y="526" class="body">Master PR reference appears in 43 report files.</text>
+<circle cx="137" cy="570" r="6" fill="#67E8F9"/>
+<text x="160" y="576" class="body">Repository Passport batches reuse standard scope and limits.</text>
+<circle cx="137" cy="620" r="6" fill="#67E8F9"/>
+<text x="160" y="626" class="body">Repeated table headers and evidence wording are template text.</text>
+<circle cx="137" cy="670" r="6" fill="#E98BAF"/>
+<text x="160" y="676" class="body">Five comments repeat a “not found / waiting for Owner” opener.</text>
+
+<rect x="820" y="420" width="690" height="300" rx="18" class="card"/>
+<text x="855" y="470" class="label">DUPLICATE DISPOSITION</text>
+<rect x="855" y="500" width="190" height="38" rx="10" fill="#173D48" stroke="#67E8F9"/>
+<text x="950" y="525" text-anchor="middle" class="label cyan">TEMPLATE REUSE</text>
+<text x="1070" y="525" class="body">Likely intentional; preserve shared governance wording.</text>
+<rect x="855" y="560" width="190" height="38" rx="10" fill="#3C2940" stroke="#E98BAF"/>
+<text x="950" y="585" text-anchor="middle" class="label pink">REVIEW FLAG</text>
+<text x="1070" y="585" class="body">Check repeated status openers for stale wording.</text>
+<rect x="855" y="620" width="190" height="38" rx="10" fill="#3B3522" stroke="#D6A542"/>
+<text x="950" y="645" text-anchor="middle" class="label" fill="#FFD700">NO AUTO-DELETE</text>
+<text x="1070" y="645" class="body">No lines or files removed by this audit.</text>
+
+<rect x="90" y="760" width="1420" height="145" rx="18" fill="#141A33" stroke="#D6A542" stroke-width="2"/>
+<text x="125" y="810" class="label">TRUTH &amp; LIMITS</text>
+<text x="125" y="850" class="body">PASS — exact repeated-line scan of available PR diff patches; 82 comments checked for exact full-body duplicates.</text>
+<text x="125" y="880" class="body">NOT TESTED — full semantic/paragraph comparison of every complete file and attachment. Repeated wording is not proof of duplicate documents.</text>
+<text x="90" y="955" class="small">PR #185 remains OPEN / UNMERGED · No merge, deployment, branch deletion or existing-content deletion performed.</text>
+<text x="1510" y="955" text-anchor="end" class="small">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
+</svg>

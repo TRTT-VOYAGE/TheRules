@@ -1,0 +1,1144 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "TRIGGER_DOMAIN_STRUCTURE",
+  "status": "STRUCTURE_ONLY",
+  "domain_id": "DOM-19",
+  "domain_number": 19,
+  "name": "Research & Innovation",
+  "purpose": "Structural grouping only; branch and module names are numbered placeholders until owner-approved definitions exist.",
+  "id_range": {
+    "from": "T-900001",
+    "to": "T-950000"
+  },
+  "capacity": {
+    "branches": 10,
+    "modules_per_branch": 10,
+    "slots_per_module": 500,
+    "modules": 100,
+    "trigger_slots": 50000
+  },
+  "canonical_registry": "registry/triggers-registry-index.json",
+  "registry_note": "Hierarchy coordinates only. This file does not create Trigger records or override the canonical registry.",
+  "branches": [
+    {
+      "branch_id": "DOM-19-BR-01",
+      "branch_number": 1,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-900001",
+        "to": "T-905000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-01-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-900001",
+            "to": "T-900500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-900501",
+            "to": "T-901000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-901001",
+            "to": "T-901500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-901501",
+            "to": "T-902000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-902001",
+            "to": "T-902500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-902501",
+            "to": "T-903000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-903001",
+            "to": "T-903500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-903501",
+            "to": "T-904000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-904001",
+            "to": "T-904500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-01-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-904501",
+            "to": "T-905000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-02",
+      "branch_number": 2,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-905001",
+        "to": "T-910000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-02-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-905001",
+            "to": "T-905500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-905501",
+            "to": "T-906000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-906001",
+            "to": "T-906500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-906501",
+            "to": "T-907000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-907001",
+            "to": "T-907500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-907501",
+            "to": "T-908000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-908001",
+            "to": "T-908500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-908501",
+            "to": "T-909000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-909001",
+            "to": "T-909500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-02-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-909501",
+            "to": "T-910000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-03",
+      "branch_number": 3,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-910001",
+        "to": "T-915000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-03-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-910001",
+            "to": "T-910500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-910501",
+            "to": "T-911000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-911001",
+            "to": "T-911500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-911501",
+            "to": "T-912000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-912001",
+            "to": "T-912500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-912501",
+            "to": "T-913000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-913001",
+            "to": "T-913500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-913501",
+            "to": "T-914000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-914001",
+            "to": "T-914500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-03-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-914501",
+            "to": "T-915000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-04",
+      "branch_number": 4,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-915001",
+        "to": "T-920000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-04-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-915001",
+            "to": "T-915500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-915501",
+            "to": "T-916000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-916001",
+            "to": "T-916500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-916501",
+            "to": "T-917000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-917001",
+            "to": "T-917500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-917501",
+            "to": "T-918000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-918001",
+            "to": "T-918500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-918501",
+            "to": "T-919000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-919001",
+            "to": "T-919500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-04-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-919501",
+            "to": "T-920000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-05",
+      "branch_number": 5,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-920001",
+        "to": "T-925000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-05-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-920001",
+            "to": "T-920500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-920501",
+            "to": "T-921000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-921001",
+            "to": "T-921500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-921501",
+            "to": "T-922000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-922001",
+            "to": "T-922500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-922501",
+            "to": "T-923000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-923001",
+            "to": "T-923500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-923501",
+            "to": "T-924000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-924001",
+            "to": "T-924500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-05-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-924501",
+            "to": "T-925000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-06",
+      "branch_number": 6,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-925001",
+        "to": "T-930000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-06-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-925001",
+            "to": "T-925500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-925501",
+            "to": "T-926000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-926001",
+            "to": "T-926500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-926501",
+            "to": "T-927000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-927001",
+            "to": "T-927500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-927501",
+            "to": "T-928000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-928001",
+            "to": "T-928500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-928501",
+            "to": "T-929000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-929001",
+            "to": "T-929500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-06-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-929501",
+            "to": "T-930000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-07",
+      "branch_number": 7,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-930001",
+        "to": "T-935000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-07-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-930001",
+            "to": "T-930500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-930501",
+            "to": "T-931000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-931001",
+            "to": "T-931500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-931501",
+            "to": "T-932000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-932001",
+            "to": "T-932500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-932501",
+            "to": "T-933000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-933001",
+            "to": "T-933500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-933501",
+            "to": "T-934000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-934001",
+            "to": "T-934500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-07-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-934501",
+            "to": "T-935000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-08",
+      "branch_number": 8,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-935001",
+        "to": "T-940000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-08-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-935001",
+            "to": "T-935500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-935501",
+            "to": "T-936000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-936001",
+            "to": "T-936500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-936501",
+            "to": "T-937000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-937001",
+            "to": "T-937500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-937501",
+            "to": "T-938000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-938001",
+            "to": "T-938500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-938501",
+            "to": "T-939000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-939001",
+            "to": "T-939500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-08-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-939501",
+            "to": "T-940000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-09",
+      "branch_number": 9,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-940001",
+        "to": "T-945000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-09-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-940001",
+            "to": "T-940500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-940501",
+            "to": "T-941000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-941001",
+            "to": "T-941500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-941501",
+            "to": "T-942000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-942001",
+            "to": "T-942500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-942501",
+            "to": "T-943000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-943001",
+            "to": "T-943500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-943501",
+            "to": "T-944000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-944001",
+            "to": "T-944500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-09-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-944501",
+            "to": "T-945000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    },
+    {
+      "branch_id": "DOM-19-BR-10",
+      "branch_number": 10,
+      "module_count": 10,
+      "trigger_slots": 5000,
+      "id_range": {
+        "from": "T-945001",
+        "to": "T-950000"
+      },
+      "modules": [
+        {
+          "module_id": "DOM-19-BR-10-MOD-01",
+          "module_number": 1,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-945001",
+            "to": "T-945500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-02",
+          "module_number": 2,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-945501",
+            "to": "T-946000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-03",
+          "module_number": 3,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-946001",
+            "to": "T-946500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-04",
+          "module_number": 4,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-946501",
+            "to": "T-947000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-05",
+          "module_number": 5,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-947001",
+            "to": "T-947500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-06",
+          "module_number": 6,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-947501",
+            "to": "T-948000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-07",
+          "module_number": 7,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-948001",
+            "to": "T-948500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-08",
+          "module_number": 8,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-948501",
+            "to": "T-949000"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-09",
+          "module_number": 9,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-949001",
+            "to": "T-949500"
+          },
+          "status": "STRUCTURE_ONLY"
+        },
+        {
+          "module_id": "DOM-19-BR-10-MOD-10",
+          "module_number": 10,
+          "trigger_slots": 500,
+          "id_range": {
+            "from": "T-949501",
+            "to": "T-950000"
+          },
+          "status": "STRUCTURE_ONLY"
+        }
+      ]
+    }
+  ]
+}

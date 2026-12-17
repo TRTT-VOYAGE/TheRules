@@ -1,0 +1,975 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "registry_name": "TRTT-VOYAGE Logical Trigger Registry",
+  "registry_version": "1.0.0",
+  "status": "DESIGN_ONLY",
+  "owner": "Abu Taher",
+  "governance_rule": "HUMAN LEADS. AI ASSISTS. GITHUB PROVES.",
+  "existence_rules": [
+    "Registry-তে নেই = Trigger নেই",
+    "Index-এ নেই = Trigger নেই"
+  ],
+  "id_policy": {
+    "pattern": "^T-(?:[0-9]{6}|1000000)$",
+    "first_id": "T-000001",
+    "last_id": "T-1000000",
+    "unique_globally": true,
+    "one_id_per_trigger": true,
+    "ids_reusable": false,
+    "archived_ids_remain_reserved": true,
+    "numeric_min": 1,
+    "numeric_max": 1000000
+  },
+  "logical_registry": {
+    "count": 1,
+    "authoritative_index": "registry/triggers-registry-index.json",
+    "physical_layout": "100 ID-range shards",
+    "records_are_authoritative_only_when_reachable_from_index": true
+  },
+  "lookup_policy": {
+    "resolve_id": "Find exactly one indexed shard whose inclusive ID range contains the requested ID; then require the exact record to exist in that shard.",
+    "missing_index_entry": "NOT A TRIGGER",
+    "missing_record": "NOT A TRIGGER",
+    "duplicate_id": "INVALID REGISTRY; fail closed",
+    "page_scope": "Page ID is a required record attribute and a query/filter dimension; global ID-range sharding remains canonical."
+  },
+  "record_contract": {
+    "required_fields": [
+      "id",
+      "name",
+      "page_id",
+      "status",
+      "evidence_link",
+      "owner",
+      "created_at",
+      "updated_at"
+    ],
+    "allowed_lifecycle": [
+      "DRAFT",
+      "REVIEW",
+      "APPROVED",
+      "ACTIVE",
+      "PAUSED",
+      "ARCHIVED"
+    ],
+    "active_requires": [
+      "Owner approval evidence",
+      "implementation commit SHA/link",
+      "acceptance/test evidence",
+      "deployment/live evidence when the record claims live execution"
+    ],
+    "ai_permissions": "AI may draft and propose changes only; it cannot approve or activate."
+  },
+  "shard_policy": {
+    "shard_count": 100,
+    "records_per_shard_max": 10000,
+    "range_boundaries_inclusive": true,
+    "deterministic_sort": "Ascending numeric Trigger ID",
+    "no_placeholder_records": true,
+    "no_automatic_creation_of_missing_records": true,
+    "updates": "Update shard content and index reference atomically in one reviewed Git commit; readers reject inconsistent index/shard state.",
+    "integrity": "Validate schema, range membership, unique IDs, shard checksum and index references before accepting a registry release."
+  },
+  "shards": [
+    {
+      "shard_id": "SHARD-000001-010000",
+      "id_range": {
+        "from": "T-000001",
+        "to": "T-010000"
+      },
+      "path": "registry/shards/triggers-shard-000001-010000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-010001-020000",
+      "id_range": {
+        "from": "T-010001",
+        "to": "T-020000"
+      },
+      "path": "registry/shards/triggers-shard-010001-020000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-020001-030000",
+      "id_range": {
+        "from": "T-020001",
+        "to": "T-030000"
+      },
+      "path": "registry/shards/triggers-shard-020001-030000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-030001-040000",
+      "id_range": {
+        "from": "T-030001",
+        "to": "T-040000"
+      },
+      "path": "registry/shards/triggers-shard-030001-040000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-040001-050000",
+      "id_range": {
+        "from": "T-040001",
+        "to": "T-050000"
+      },
+      "path": "registry/shards/triggers-shard-040001-050000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-050001-060000",
+      "id_range": {
+        "from": "T-050001",
+        "to": "T-060000"
+      },
+      "path": "registry/shards/triggers-shard-050001-060000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-060001-070000",
+      "id_range": {
+        "from": "T-060001",
+        "to": "T-070000"
+      },
+      "path": "registry/shards/triggers-shard-060001-070000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-070001-080000",
+      "id_range": {
+        "from": "T-070001",
+        "to": "T-080000"
+      },
+      "path": "registry/shards/triggers-shard-070001-080000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-080001-090000",
+      "id_range": {
+        "from": "T-080001",
+        "to": "T-090000"
+      },
+      "path": "registry/shards/triggers-shard-080001-090000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-090001-100000",
+      "id_range": {
+        "from": "T-090001",
+        "to": "T-100000"
+      },
+      "path": "registry/shards/triggers-shard-090001-100000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-100001-110000",
+      "id_range": {
+        "from": "T-100001",
+        "to": "T-110000"
+      },
+      "path": "registry/shards/triggers-shard-100001-110000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-110001-120000",
+      "id_range": {
+        "from": "T-110001",
+        "to": "T-120000"
+      },
+      "path": "registry/shards/triggers-shard-110001-120000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-120001-130000",
+      "id_range": {
+        "from": "T-120001",
+        "to": "T-130000"
+      },
+      "path": "registry/shards/triggers-shard-120001-130000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-130001-140000",
+      "id_range": {
+        "from": "T-130001",
+        "to": "T-140000"
+      },
+      "path": "registry/shards/triggers-shard-130001-140000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-140001-150000",
+      "id_range": {
+        "from": "T-140001",
+        "to": "T-150000"
+      },
+      "path": "registry/shards/triggers-shard-140001-150000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-150001-160000",
+      "id_range": {
+        "from": "T-150001",
+        "to": "T-160000"
+      },
+      "path": "registry/shards/triggers-shard-150001-160000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-160001-170000",
+      "id_range": {
+        "from": "T-160001",
+        "to": "T-170000"
+      },
+      "path": "registry/shards/triggers-shard-160001-170000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-170001-180000",
+      "id_range": {
+        "from": "T-170001",
+        "to": "T-180000"
+      },
+      "path": "registry/shards/triggers-shard-170001-180000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-180001-190000",
+      "id_range": {
+        "from": "T-180001",
+        "to": "T-190000"
+      },
+      "path": "registry/shards/triggers-shard-180001-190000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-190001-200000",
+      "id_range": {
+        "from": "T-190001",
+        "to": "T-200000"
+      },
+      "path": "registry/shards/triggers-shard-190001-200000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-200001-210000",
+      "id_range": {
+        "from": "T-200001",
+        "to": "T-210000"
+      },
+      "path": "registry/shards/triggers-shard-200001-210000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-210001-220000",
+      "id_range": {
+        "from": "T-210001",
+        "to": "T-220000"
+      },
+      "path": "registry/shards/triggers-shard-210001-220000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-220001-230000",
+      "id_range": {
+        "from": "T-220001",
+        "to": "T-230000"
+      },
+      "path": "registry/shards/triggers-shard-220001-230000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-230001-240000",
+      "id_range": {
+        "from": "T-230001",
+        "to": "T-240000"
+      },
+      "path": "registry/shards/triggers-shard-230001-240000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-240001-250000",
+      "id_range": {
+        "from": "T-240001",
+        "to": "T-250000"
+      },
+      "path": "registry/shards/triggers-shard-240001-250000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-250001-260000",
+      "id_range": {
+        "from": "T-250001",
+        "to": "T-260000"
+      },
+      "path": "registry/shards/triggers-shard-250001-260000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-260001-270000",
+      "id_range": {
+        "from": "T-260001",
+        "to": "T-270000"
+      },
+      "path": "registry/shards/triggers-shard-260001-270000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-270001-280000",
+      "id_range": {
+        "from": "T-270001",
+        "to": "T-280000"
+      },
+      "path": "registry/shards/triggers-shard-270001-280000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-280001-290000",
+      "id_range": {
+        "from": "T-280001",
+        "to": "T-290000"
+      },
+      "path": "registry/shards/triggers-shard-280001-290000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-290001-300000",
+      "id_range": {
+        "from": "T-290001",
+        "to": "T-300000"
+      },
+      "path": "registry/shards/triggers-shard-290001-300000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-300001-310000",
+      "id_range": {
+        "from": "T-300001",
+        "to": "T-310000"
+      },
+      "path": "registry/shards/triggers-shard-300001-310000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-310001-320000",
+      "id_range": {
+        "from": "T-310001",
+        "to": "T-320000"
+      },
+      "path": "registry/shards/triggers-shard-310001-320000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-320001-330000",
+      "id_range": {
+        "from": "T-320001",
+        "to": "T-330000"
+      },
+      "path": "registry/shards/triggers-shard-320001-330000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-330001-340000",
+      "id_range": {
+        "from": "T-330001",
+        "to": "T-340000"
+      },
+      "path": "registry/shards/triggers-shard-330001-340000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-340001-350000",
+      "id_range": {
+        "from": "T-340001",
+        "to": "T-350000"
+      },
+      "path": "registry/shards/triggers-shard-340001-350000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-350001-360000",
+      "id_range": {
+        "from": "T-350001",
+        "to": "T-360000"
+      },
+      "path": "registry/shards/triggers-shard-350001-360000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-360001-370000",
+      "id_range": {
+        "from": "T-360001",
+        "to": "T-370000"
+      },
+      "path": "registry/shards/triggers-shard-360001-370000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-370001-380000",
+      "id_range": {
+        "from": "T-370001",
+        "to": "T-380000"
+      },
+      "path": "registry/shards/triggers-shard-370001-380000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-380001-390000",
+      "id_range": {
+        "from": "T-380001",
+        "to": "T-390000"
+      },
+      "path": "registry/shards/triggers-shard-380001-390000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-390001-400000",
+      "id_range": {
+        "from": "T-390001",
+        "to": "T-400000"
+      },
+      "path": "registry/shards/triggers-shard-390001-400000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-400001-410000",
+      "id_range": {
+        "from": "T-400001",
+        "to": "T-410000"
+      },
+      "path": "registry/shards/triggers-shard-400001-410000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-410001-420000",
+      "id_range": {
+        "from": "T-410001",
+        "to": "T-420000"
+      },
+      "path": "registry/shards/triggers-shard-410001-420000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-420001-430000",
+      "id_range": {
+        "from": "T-420001",
+        "to": "T-430000"
+      },
+      "path": "registry/shards/triggers-shard-420001-430000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-430001-440000",
+      "id_range": {
+        "from": "T-430001",
+        "to": "T-440000"
+      },
+      "path": "registry/shards/triggers-shard-430001-440000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-440001-450000",
+      "id_range": {
+        "from": "T-440001",
+        "to": "T-450000"
+      },
+      "path": "registry/shards/triggers-shard-440001-450000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-450001-460000",
+      "id_range": {
+        "from": "T-450001",
+        "to": "T-460000"
+      },
+      "path": "registry/shards/triggers-shard-450001-460000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-460001-470000",
+      "id_range": {
+        "from": "T-460001",
+        "to": "T-470000"
+      },
+      "path": "registry/shards/triggers-shard-460001-470000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-470001-480000",
+      "id_range": {
+        "from": "T-470001",
+        "to": "T-480000"
+      },
+      "path": "registry/shards/triggers-shard-470001-480000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-480001-490000",
+      "id_range": {
+        "from": "T-480001",
+        "to": "T-490000"
+      },
+      "path": "registry/shards/triggers-shard-480001-490000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-490001-500000",
+      "id_range": {
+        "from": "T-490001",
+        "to": "T-500000"
+      },
+      "path": "registry/shards/triggers-shard-490001-500000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-500001-510000",
+      "id_range": {
+        "from": "T-500001",
+        "to": "T-510000"
+      },
+      "path": "registry/shards/triggers-shard-500001-510000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-510001-520000",
+      "id_range": {
+        "from": "T-510001",
+        "to": "T-520000"
+      },
+      "path": "registry/shards/triggers-shard-510001-520000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-520001-530000",
+      "id_range": {
+        "from": "T-520001",
+        "to": "T-530000"
+      },
+      "path": "registry/shards/triggers-shard-520001-530000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-530001-540000",
+      "id_range": {
+        "from": "T-530001",
+        "to": "T-540000"
+      },
+      "path": "registry/shards/triggers-shard-530001-540000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-540001-550000",
+      "id_range": {
+        "from": "T-540001",
+        "to": "T-550000"
+      },
+      "path": "registry/shards/triggers-shard-540001-550000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-550001-560000",
+      "id_range": {
+        "from": "T-550001",
+        "to": "T-560000"
+      },
+      "path": "registry/shards/triggers-shard-550001-560000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-560001-570000",
+      "id_range": {
+        "from": "T-560001",
+        "to": "T-570000"
+      },
+      "path": "registry/shards/triggers-shard-560001-570000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-570001-580000",
+      "id_range": {
+        "from": "T-570001",
+        "to": "T-580000"
+      },
+      "path": "registry/shards/triggers-shard-570001-580000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-580001-590000",
+      "id_range": {
+        "from": "T-580001",
+        "to": "T-590000"
+      },
+      "path": "registry/shards/triggers-shard-580001-590000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-590001-600000",
+      "id_range": {
+        "from": "T-590001",
+        "to": "T-600000"
+      },
+      "path": "registry/shards/triggers-shard-590001-600000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-600001-610000",
+      "id_range": {
+        "from": "T-600001",
+        "to": "T-610000"
+      },
+      "path": "registry/shards/triggers-shard-600001-610000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-610001-620000",
+      "id_range": {
+        "from": "T-610001",
+        "to": "T-620000"
+      },
+      "path": "registry/shards/triggers-shard-610001-620000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-620001-630000",
+      "id_range": {
+        "from": "T-620001",
+        "to": "T-630000"
+      },
+      "path": "registry/shards/triggers-shard-620001-630000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-630001-640000",
+      "id_range": {
+        "from": "T-630001",
+        "to": "T-640000"
+      },
+      "path": "registry/shards/triggers-shard-630001-640000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-640001-650000",
+      "id_range": {
+        "from": "T-640001",
+        "to": "T-650000"
+      },
+      "path": "registry/shards/triggers-shard-640001-650000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-650001-660000",
+      "id_range": {
+        "from": "T-650001",
+        "to": "T-660000"
+      },
+      "path": "registry/shards/triggers-shard-650001-660000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-660001-670000",
+      "id_range": {
+        "from": "T-660001",
+        "to": "T-670000"
+      },
+      "path": "registry/shards/triggers-shard-660001-670000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-670001-680000",
+      "id_range": {
+        "from": "T-670001",
+        "to": "T-680000"
+      },
+      "path": "registry/shards/triggers-shard-670001-680000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-680001-690000",
+      "id_range": {
+        "from": "T-680001",
+        "to": "T-690000"
+      },
+      "path": "registry/shards/triggers-shard-680001-690000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-690001-700000",
+      "id_range": {
+        "from": "T-690001",
+        "to": "T-700000"
+      },
+      "path": "registry/shards/triggers-shard-690001-700000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-700001-710000",
+      "id_range": {
+        "from": "T-700001",
+        "to": "T-710000"
+      },
+      "path": "registry/shards/triggers-shard-700001-710000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-710001-720000",
+      "id_range": {
+        "from": "T-710001",
+        "to": "T-720000"
+      },
+      "path": "registry/shards/triggers-shard-710001-720000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-720001-730000",
+      "id_range": {
+        "from": "T-720001",
+        "to": "T-730000"
+      },
+      "path": "registry/shards/triggers-shard-720001-730000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-730001-740000",
+      "id_range": {
+        "from": "T-730001",
+        "to": "T-740000"
+      },
+      "path": "registry/shards/triggers-shard-730001-740000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-740001-750000",
+      "id_range": {
+        "from": "T-740001",
+        "to": "T-750000"
+      },
+      "path": "registry/shards/triggers-shard-740001-750000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-750001-760000",
+      "id_range": {
+        "from": "T-750001",
+        "to": "T-760000"
+      },
+      "path": "registry/shards/triggers-shard-750001-760000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-760001-770000",
+      "id_range": {
+        "from": "T-760001",
+        "to": "T-770000"
+      },
+      "path": "registry/shards/triggers-shard-760001-770000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-770001-780000",
+      "id_range": {
+        "from": "T-770001",
+        "to": "T-780000"
+      },
+      "path": "registry/shards/triggers-shard-770001-780000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-780001-790000",
+      "id_range": {
+        "from": "T-780001",
+        "to": "T-790000"
+      },
+      "path": "registry/shards/triggers-shard-780001-790000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-790001-800000",
+      "id_range": {
+        "from": "T-790001",
+        "to": "T-800000"
+      },
+      "path": "registry/shards/triggers-shard-790001-800000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-800001-810000",
+      "id_range": {
+        "from": "T-800001",
+        "to": "T-810000"
+      },
+      "path": "registry/shards/triggers-shard-800001-810000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-810001-820000",
+      "id_range": {
+        "from": "T-810001",
+        "to": "T-820000"
+      },
+      "path": "registry/shards/triggers-shard-810001-820000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-820001-830000",
+      "id_range": {
+        "from": "T-820001",
+        "to": "T-830000"
+      },
+      "path": "registry/shards/triggers-shard-820001-830000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-830001-840000",
+      "id_range": {
+        "from": "T-830001",
+        "to": "T-840000"
+      },
+      "path": "registry/shards/triggers-shard-830001-840000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-840001-850000",
+      "id_range": {
+        "from": "T-840001",
+        "to": "T-850000"
+      },
+      "path": "registry/shards/triggers-shard-840001-850000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-850001-860000",
+      "id_range": {
+        "from": "T-850001",
+        "to": "T-860000"
+      },
+      "path": "registry/shards/triggers-shard-850001-860000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-860001-870000",
+      "id_range": {
+        "from": "T-860001",
+        "to": "T-870000"
+      },
+      "path": "registry/shards/triggers-shard-860001-870000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-870001-880000",
+      "id_range": {
+        "from": "T-870001",
+        "to": "T-880000"
+      },
+      "path": "registry/shards/triggers-shard-870001-880000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-880001-890000",
+      "id_range": {
+        "from": "T-880001",
+        "to": "T-890000"
+      },
+      "path": "registry/shards/triggers-shard-880001-890000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-890001-900000",
+      "id_range": {
+        "from": "T-890001",
+        "to": "T-900000"
+      },
+      "path": "registry/shards/triggers-shard-890001-900000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-900001-910000",
+      "id_range": {
+        "from": "T-900001",
+        "to": "T-910000"
+      },
+      "path": "registry/shards/triggers-shard-900001-910000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-910001-920000",
+      "id_range": {
+        "from": "T-910001",
+        "to": "T-920000"
+      },
+      "path": "registry/shards/triggers-shard-910001-920000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-920001-930000",
+      "id_range": {
+        "from": "T-920001",
+        "to": "T-930000"
+      },
+      "path": "registry/shards/triggers-shard-920001-930000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-930001-940000",
+      "id_range": {
+        "from": "T-930001",
+        "to": "T-940000"
+      },
+      "path": "registry/shards/triggers-shard-930001-940000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-940001-950000",
+      "id_range": {
+        "from": "T-940001",
+        "to": "T-950000"
+      },
+      "path": "registry/shards/triggers-shard-940001-950000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-950001-960000",
+      "id_range": {
+        "from": "T-950001",
+        "to": "T-960000"
+      },
+      "path": "registry/shards/triggers-shard-950001-960000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-960001-970000",
+      "id_range": {
+        "from": "T-960001",
+        "to": "T-970000"
+      },
+      "path": "registry/shards/triggers-shard-960001-970000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-970001-980000",
+      "id_range": {
+        "from": "T-970001",
+        "to": "T-980000"
+      },
+      "path": "registry/shards/triggers-shard-970001-980000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-980001-990000",
+      "id_range": {
+        "from": "T-980001",
+        "to": "T-990000"
+      },
+      "path": "registry/shards/triggers-shard-980001-990000.json",
+      "record_count_limit": 10000
+    },
+    {
+      "shard_id": "SHARD-990001-1000000",
+      "id_range": {
+        "from": "T-990001",
+        "to": "T-1000000"
+      },
+      "path": "registry/shards/triggers-shard-990001-1000000.json",
+      "record_count_limit": 10000
+    }
+  ]
+}

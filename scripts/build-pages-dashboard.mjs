@@ -29,8 +29,16 @@ for (let page=1; page<=20; page+=1) {
   if (batch.length<100) break;
   if (page===20) throw new Error("Repository pagination safety limit reached; refusing incomplete metrics");
 }
-const uniqueRepos = [...new Map(repositories.map(item=>[item.full_name,item])).values()];
-if (uniqueRepos.length!==repositories.length) throw new Error("Duplicate public repository records detected");
+const repositoryByName = new Map();
+for (const item of repositories) {
+  const previous = repositoryByName.get(item.full_name);
+  if (previous && (previous.id !== item.id || previous.owner?.login?.toLowerCase() !== item.owner?.login?.toLowerCase() || Boolean(previous.private) !== Boolean(item.private))) {
+    throw new Error(`Conflicting duplicate repository identity detected for ${item.full_name}`);
+  }
+  repositoryByName.set(item.full_name, item);
+}
+const uniqueRepos = [...repositoryByName.values()];
+const duplicateRepositoryRecords = repositories.length - uniqueRepos.length;
 if (uniqueRepos.some(item=>item.owner?.login?.toLowerCase()!==login.toLowerCase()||item.private)) throw new Error("Unexpected owner or private repository in public data");
 const to = new Date();
 const from = new Date(to.getTime()-365*24*60*60*1000);
@@ -65,7 +73,7 @@ const payload={
  schemaVersion:1,tenant:{id:"tenant-001",name:"TRTT VOYAGE",account:login},capturedAt,
  source:{account:`https://api.github.com/users/${login}`,repositories:`https://api.github.com/users/${login}/repos`,contributions:"https://api.github.com/graphql · user.contributionsCollection",pullRequests:`https://api.github.com/repos/${repository}/pulls`,visibility:"Public repositories and GitHub contribution calendar available to configured token"},
  account:{login:profile.login,name:profile.name,avatarUrl:profile.avatar_url,url:profile.html_url,bio:profile.bio,followers:Number(profile.followers)||0,following:Number(profile.following)||0,publicRepositories:uniqueRepos.length},
- repositories:{total:uniqueRepos.length,stars:sum("stargazers_count"),forks:sum("forks_count"),languages:topLanguages,top:topRepos,recentlyUpdated:recentRepos},
+ repositories:{total:uniqueRepos.length,duplicateRecordsRemoved:duplicateRepositoryRecords,stars:sum("stargazers_count"),forks:sum("forks_count"),languages:topLanguages,top:topRepos,recentlyUpdated:recentRepos},
  contributions:{total:Number(calendar.totalContributions),from:from.toISOString(),to:to.toISOString(),days},
  pullRequests:{repository,url:`https://github.com/${repository}/pulls`,total:prs.length,open:open.length,merged:merged.length,closedWithoutMerge:closed.length,recent:prs.slice(0,12)}
 };

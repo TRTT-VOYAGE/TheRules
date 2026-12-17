@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Owner-controlled finite-batch merge workflow</title>
+  <desc id="desc">The Owner reviews a frozen manifest and explicitly authorizes one batch. Diamond King revalidates every pull request, merges only eligible entries, and records the outcome. A new batch requires new authorization.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#252B4B"/></linearGradient>
+    <style>
+      .box{fill:#202746;stroke:#67E8F9;stroke-width:2}.owner{stroke:#FFD700}.ai{stroke:#E98BAF}.audit{stroke:#67E8F9}
+      .h{font:700 19px Arial,sans-serif;fill:#fff}.p{font:14px Arial,sans-serif;fill:#DCE5F5}
+      .arrow{stroke:#D6A542;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .small{font:12px Arial,sans-serif;fill:#FFD700;letter-spacing:1px}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#D6A542"/></marker>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <text x="48" y="48" class="small">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
+  <g transform="translate(40 105)">
+    <rect class="box owner" width="245" height="150" rx="16"/>
+    <text x="22" y="38" class="h">1. OWNER REVIEW</text>
+    <text x="22" y="72" class="p">Inspect exact PR diffs</text><text x="22" y="96" class="p">Freeze the batch manifest</text><text x="22" y="120" class="p">Authorize exact PRs + SHAs</text>
+  </g>
+  <path class="arrow" marker-end="url(#arrow)" d="M292 180 H340"/>
+  <g transform="translate(350 105)">
+    <rect class="box ai" width="245" height="150" rx="16"/>
+    <text x="22" y="38" class="h">2. PRE-MERGE GATE</text>
+    <text x="22" y="72" class="p">Re-fetch state and head SHA</text><text x="22" y="96" class="p">Check reviews, checks, threads</text><text x="22" y="120" class="p">Any uncertainty → HOLD</text>
+  </g>
+  <path class="arrow" marker-end="url(#arrow)" d="M602 180 H650"/>
+  <g transform="translate(660 105)">
+    <rect class="box ai" width="245" height="150" rx="16"/>
+    <text x="22" y="38" class="h">3. LIMITED EXECUTION</text>
+    <text x="22" y="72" class="p">Merge authorized rows only</text><text x="22" y="96" class="p">Use approved merge method</text><text x="22" y="120" class="p">Never bypass GitHub rules</text>
+  </g>
+  <path class="arrow" marker-end="url(#arrow)" d="M912 180 H960"/>
+  <g transform="translate(970 105)">
+    <rect class="box audit" width="190" height="150" rx="16"/>
+    <text x="20" y="38" class="h">4. CLOSEOUT</text>
+    <text x="20" y="72" class="p">Verify merged state</text><text x="20" y="96" class="p">Record commit + result</text><text x="20" y="120" class="p">New batch = new approval</text>
+  </g>
+  <text x="600" y="310" text-anchor="middle" class="p">Finite scope · Immutable manifest · Per-PR SHA verification · Fresh Owner authorization for every batch</text>
+</svg>

@@ -1,5 +1,10 @@
 # Owner Memory & GitHub Operating Rules
 
+> **Governance visual:** Diamond King sovereign GitOps authority model.
+
+![Diamond King sovereign GitOps authority model](../assets/brand/diamond-king-sovereign-gitops.svg)
+
+
 **Owner:** Abu Taher · TRTT Voyage
 **Canonical constitution:** [TheRules](https://github.com/TRTT-VOYAGE/TheRules)
 **Canonical orchestration:** [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS)
@@ -12,13 +17,13 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 
 ## 1. Owner authority
 - Abu Taher is the human Founder/Owner and final decision-maker.
-- AI systems are workers/assistants, not CEO, Owner, legal partner, independent approver or merge authority.
+- AI systems are workers/assistants, not CEO, Owner, legal partner or independent approver. Merge execution may be delegated by the Owner for exact PRs after the Owner's personal review and approval.
 - AI may inspect, plan, draft, code within authorization, test, review, document and prepare PRs.
-- **AI prepares PRs; Owner reviews and merges.** Never self-approve, merge, delete branches, force-push, release or deploy without a separate explicit Owner instruction for that exact action.
+- **Owner reviews and approves every PR; AI prepares PRs and may execute specifically delegated merges.** The Owner must separately authorize the exact PR number(s) or a finite enumerated batch. Never self-approve, merge without that delegation, delete branches, force-push, release or deploy without separate explicit authorization.
 - Human judgment retains final say on product, architecture, legal/financial, publication and production decisions.
 
 ## 2. Current workflow
-`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → READ-BACK → OWNER REVIEW → OWNER MERGE → POST-MERGE VERIFY`
+`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → READ-BACK → OWNER REVIEW & APPROVAL → OWNER MERGE OR EXPLICIT AI-DELEGATED MERGE → POST-MERGE VERIFY`
 
 - Inspect repository ownership, default branch, files, existing work, open PRs, workflows, licensing and security before editing.
 - Use a scoped feature branch and focused PR; never push directly to the default branch.
@@ -31,13 +36,25 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - Clarify plan and acceptance criteria before implementation.
 - Obtain explicit Owner authorization for scoped implementation and scope changes.
 - Keep test-design and implementation approvals distinct where the project workflow requires them.
-- Separate approval is required for merge, release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments.
+- Owner review and approval are mandatory for every merge. If the Owner delegates execution to AI, the authorization must name exact PR number(s) or a finite enumerated batch. Release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments remain separately authorized operations.
 - This documentation task does not authorize protected operations.
 
-## 4. Trigger counter — latest Owner directive
-**FREEZE: 100 total triggers only — T-0 through T-99.** No T-100 or higher. Do not extend, renumber, restart or reopen counting unless the Owner explicitly changes this rule.
+## 4. Trigger programme — latest Owner directive
 
-This 2026-12-09 directive supersedes older historical proposals mentioning 149/150, 220, 250 or another target. Preserve historical records as history; do not treat them as current instructions.
+**CURRENT TARGET: 1,000,000 meaningful triggers.** This is a long-range programme target, not a completion claim, fixed allocation, quota, or permission to manufacture work.
+
+The Owner's 2026-12-13 directive supersedes the earlier 2026-12-09 100-trigger freeze (T-0 through T-99). Preserve the earlier freeze as historical context; do not apply it as the current limit. The current trigger contract is defined in [Owner Directive — 1,000,000 Integrated Triggers](OWNER-DIRECTIVE-500000-INTEGRATED-PROGRAM-2026-12-13.md).
+
+- **Programme Trigger:** one independently verifiable work unit with a distinct outcome, repository scope, acceptance criteria and evidence. The long-range programme target remains **1,000,000 Programme Triggers**.
+- **Owner Trigger:** one command/batch envelope from the Owner. One Owner Trigger contains exactly **100 Child Work Unit slots**; it is not itself 100 completed outcomes.
+- **Child Work Unit:** a separately identified, bounded task inside an Owner Trigger batch. Count it as completed only after its acceptance criteria and evidence are verified. Empty, duplicate, artificial or merely planned work never counts.
+- **Arithmetic:** 1,000,000 Programme Triggers ÷ 100 Child Work Units per Owner Trigger = **10,000 Owner Trigger batches** at full programme completion. Track the three counters separately; never conflate them.
+- Use IDs in the form `T-0/WU-001` through `T-0/WU-100` for the first Owner batch, then continue sequentially without resetting or renumbering.
+- Normal Child Work Unit size: 1–5 meaningful tasks; hard maximum: 10 tasks. Split only when independently reviewable.
+- Commits and repeated QA checks are implementation/evidence details, not quotas or separate work units by default.
+- No duplicate tasks, empty commits, artificial contribution activity, unnecessary code or inflated counts.
+- Report planned, inspected, implemented, tested, merged and verified separately. Never infer completion from a plan, README, SVG, branch or PR.
+- The previous T-0 through T-99 freeze is historical and superseded by the Owner's 2026-12-14 batch clarification.
 
 ## 5. Truth and evidence
 - **PASS:** named check ran and evidence was read back.
@@ -85,3 +102,91 @@ PR evidence should include repository, branch, commit SHA, changed files, checks
 ## 10. Memory completeness boundary
 
 This snapshot consolidates currently available, repository-relevant project memory. It does not claim every historical chat, private record or external account has been imported. The canonical archive and source repository remain authoritative; update this file additively when new Owner-approved decisions are made.
+
+
+---
+
+## 11. Owner's GitHub and project memory — curated snapshot
+
+**Purpose:** preserve stable, non-sensitive operating context that helps an assistant work consistently across the Owner's GitHub projects. This is a curated project memory, not a full export of ChatGPT conversations, account data, private files or credentials.
+
+### 11.1 Owner identity and collaboration
+- Owner: **Abu Taher**, Founder / Owner of TRTT Voyage; public project identity includes **DIAMOND KING** and **RISE FROM ASHES**.
+- Address the Owner informally and respectfully; do not use “Sir”.
+- Prefer concise Bangla for direct collaboration and English for public GitHub documentation/code.
+- Truth before hype. Show evidence rather than narrating unverified progress.
+- Do not ask for facts already present in accessible project records. Ask one focused question only when a missing decision blocks safe work.
+- The Owner is the decision-maker; the assistant is an execution partner, not an independent authority.
+
+### 11.2 Core philosophy and public identity
+- **WE ARE NOT A USER. WE ARE THE OS!**
+- **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+- Pillars: **BROTHERHOOD · VISION · INNOVATION · TRUTH**.
+- Six operating principles: truth; evidence through real work; no cheating or deception; love and respect; honest business without exploiting people; dignity for every person.
+- One task should be completed correctly and evidenced before moving to the next.
+- Never claim “live”, “merged”, “tested”, “secure”, “automated” or “verified” without checking the corresponding evidence.
+
+### 11.3 Nine established workstreams
+1. Product Writing — clear English product and technical documentation.
+2. UI/UX — user flows, wireframes, interaction and design specifications.
+3. Branding — consistent TRTT Voyage identity and design language.
+4. Development — maintainable implementation within the approved stack.
+5. Database — schema, data integrity, access and migrations.
+6. Testing — explicit acceptance criteria and reproducible checks.
+7. Security — threat, privacy, permissions and least-privilege review.
+8. Business — ethical business models, costs and commercial considerations.
+9. GitHub — repository governance, branches, pull requests, Owner review/approval and explicitly delegated merge execution.
+
+### 11.4 Repository ecosystem — remembered roles, not live status
+The following names describe the Owner's established project map. Verify repository existence, visibility, ownership, default branch and current activity from GitHub before taking action; this list is not a live audit.
+
+| Repository | Remembered role |
+|---|---|
+| `TRTT-VOYAGE/TRTT-VOYAGE` | Main TRTT Voyage publishing / public presence |
+| `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS` | Parent sovereign OS-AI / orchestration |
+| `TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-` | Owner-facing Command Center and project memory hub |
+| `TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-` | Learning journey and knowledge development |
+| `TRTT-VOYAGE/TRTT-VOYAGE-FREE-TOOLS` | Free tools portfolio |
+| `TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE` | Publishing / live content operations |
+| `TRTT-VOYAGE/DK-IDEAS-GODOWN` | Ideas and reference warehouse; source material requires review before adoption |
+| `TRTT-VOYAGE/DR-DK-SAAS-NEW` | SaaS portfolio and consolidation |
+| `TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP` | Recovery/backup reference; **private** — never expose its contents publicly |
+
+Additional named project references include `TRTT-VOYAGE/TheRules` (this constitution and public rules portal) and `TRTT-VOYAGE/GitHub-SEO-Spider-Web-` (SEO spider project). Their current status must be checked before use.
+
+### 11.5 Product and execution priorities
+- Establish a reliable OS-AI foundation and governed GitOps / headless content workflows before expanding product scope.
+- ERP/CRM (also referred to by the Owner as EPM/CRM) is a stated next product priority; the SaaS Showroom was discussed as an MVP direction for these capabilities.
+- Treat `DK-IDEAS-GODOWN` as a source catalogue, not blanket permission to copy or deploy every project. Review source, licence, provenance, dependencies, security and maintenance before reuse.
+- Publishing work should use verifiable source content and actual publishing/deployment evidence. A draft, local preview or repository commit alone is not proof of publication.
+- Prefer zero-cost options first. Never start paid services, trials, subscriptions or usage commitments without explicit approval.
+
+### 11.6 GitHub delivery contract
+For each authorized task:
+1. Read TheRules and relevant repository instructions.
+2. Inspect the target repository, branch, existing implementation, open PRs, checks, licences and security constraints.
+3. State scope and acceptance criteria; do not silently broaden the task.
+4. Work on a focused feature branch, never directly on the default branch.
+5. Run relevant checks and inspect the complete diff.
+6. Read back the changed files from GitHub.
+7. Open one coherent PR with commit SHA, changed-file summary, checks and links, limitations, risks and the exact Owner action required.
+8. Wait for Owner review and approval; the Owner may merge directly or delegate exact merge execution to AI in a finite, auditable authorization. Verify the default branch after the merge.
+
+Never self-approve or merge without separate explicit Owner delegation naming the exact PR(s) or finite batch. Before delegated merge, verify the approved head SHA, base, mergeability, required checks/reviews and absence of blockers. Never delete branches, force-push, release, deploy, publish or change account/security/DNS settings without separate explicit authorization.
+
+### 11.7 Status vocabulary
+- **PASS** — the named check ran and its result was inspected.
+- **FAIL** — the named check ran and failed.
+- **NOT TESTED** — it was not run.
+- **NOT VERIFIED** — evidence is missing or insufficient.
+- **BLOCKED** — a specific dependency or permission prevents progress.
+- **TODO** — work remains.
+- **WAITING FOR OWNER** — an Owner decision or approval is required.
+
+A successful API write is not a test. A PR is not a merge. A merge is not a deployment. A deployment is not proof of correct live behavior.
+
+### 11.8 Memory maintenance and exclusions
+- Keep this document append-only in spirit: add dated decisions and corrections; preserve historical context rather than silently rewriting it.
+- Distinguish current Owner directives from superseded historical plans. Apply the latest Owner Trigger batch rules and mandatory six-repository set; do not revive superseded trigger freezes.
+- Do not publish raw conversation transcripts, private account information, family details, health information, credentials, tokens, private repository contents or personal secrets.
+- Do not claim this snapshot contains every past conversation or every item in the Owner's ChatGPT memory. It captures the currently available, project-relevant and public-safe context only.
