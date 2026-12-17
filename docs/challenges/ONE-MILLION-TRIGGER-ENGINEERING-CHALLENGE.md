@@ -1,9 +1,9 @@
 # One-Million Trigger Engineering Challenge
 
-**Challenge ID:** `T-3-ONE-MILLION-TRIGGER-CHALLENGE`  
-**Owner / System Builder:** Abu Taher  
-**AI Engineering Partner:** Diamond King  
-**Repository:** `TRTT-VOYAGE/TheRules`  
+**Challenge ID:** `T-3-ONE-MILLION-TRIGGER-CHALLENGE`
+**Owner / System Builder:** Abu Taher
+**AI Engineering Partner:** Diamond King
+**Repository:** `TRTT-VOYAGE/TheRules`
 **Status:** PROPOSED — WAITING FOR OWNER REVIEW
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -71,12 +71,12 @@ The previously observed first shard path returned 404. This challenge therefore 
 
 This document defines the challenge and its acceptance criteria only. It does not implement a production runtime, claim capacity, authorize live execution or change the existing trigger architecture.
 
-**Owner decision:** WAITING FOR OWNER REVIEW.  
-**Merge:** Not performed.  
+**Owner decision:** WAITING FOR OWNER REVIEW.
+**Merge:** Not performed.
 **Deployment / activation:** Not performed.
 
 ---
 
-**ABU TAHER — SYSTEM BUILDER**  
-**DIAMOND KING — AI ENGINEERING PARTNER**  
+**ABU TAHER — SYSTEM BUILDER**
+**DIAMOND KING — AI ENGINEERING PARTNER**
 **TRUTH FIRST. EVIDENCE WINS.**
