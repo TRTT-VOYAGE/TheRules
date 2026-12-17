@@ -1,6 +1,7 @@
 # Master Trigger Contract — One Blueprint, One Million Logical IDs
 
 **Document ID:** `TRTT-MASTER-TRIGGER-CONTRACT-001`
+**Contract / registry version:** `1.0.0`
 **Owner / final authority:** ABU TAHER — TRTT-VOYAGE
 **AI Engineering Partner:** DIAMOND KING
 **Parent architecture:** [Master Spider Web + GUP GitOps Blueprint](MASTER-SPIDER-WEB-GUP-GITOPS-BLUEPRINT.md)
@@ -252,8 +253,11 @@ Never turn `DESIGNED` into `IMPLEMENTED`, `IMPLEMENTED` into `TESTED`, or `TESTE
 | H — Dependency routing | Trigger identity, dependencies, shard, and routing evidence are defined | SPECIFIED |
 | I — Evidence protocol | Status vocabulary and completion proof are explicit | SPECIFIED |
 | J — Owner authority | Merge and other Owner-only actions remain with Abu Taher | SPECIFIED |
+| K — Combined-command grammar | Emoji and system tokens compose deterministically for one active task; conflicts stop safely | SPECIFIED |
+| L — System trigger semantics | GITOPS, GUP, NPU and SPIDER WEB have explicit meanings and truth boundaries | SPECIFIED |
+| M — Version/change control | Registry version is explicit; meaning changes require an Owner-approved contract update | SPECIFIED |
 
-**Important:** `SPECIFIED` means this contract defines the requirement. It does not claim that a runtime resolver, one-million-record registry, GUP scheduler, controller fleet, or live execution engine has been implemented or tested. The aliases explicitly listed in Sections 2.1–2.2 are defined here as the current contract registry. Any unlisted alias or later change requires an Owner-approved contract update before execution.
+**Important:** `SPECIFIED` means this contract defines the requirement. It does not claim that a runtime resolver, one-million-record registry, GUP scheduler, controller fleet, or live execution engine has been implemented or tested. The aliases explicitly listed in Sections 2.1–2.2 are defined here as the current contract registry. Any unlisted alias or later change requires an Owner-approved contract update before execution. This contract is version `1.0.0`; later semantic changes must increment the version and preserve the prior review history.
 
 ## 11. Non-goals and truth boundaries
 
