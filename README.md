@@ -35,6 +35,18 @@
 
 
 
+## TRTT VOYAGE — FACEBOOK TEASER
+
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/trtt_facebook_teaser.png.png">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/trtt_facebook_teaser.png.png" alt="TRTT Voyage — Facebook teaser artwork" width="100%" />
+</a>
+
+<sub>Owner-provided TRTT Voyage Facebook teaser artwork. The image is a promotional visual and does not, by itself, verify any live service, campaign, or operational capability.</sub>
+
+</div>
+
 ## DIAMOND KING — CHATGPT 6 PROMPT & IDENTITY
 
 <div align="center">
