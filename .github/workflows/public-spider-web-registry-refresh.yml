@@ -1,0 +1,130 @@
+name: Refresh Public Spider Web Registry
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Refresh registry or validate the generated branch"
+        type: choice
+        options:
+          - refresh
+          - validate_only
+        default: refresh
+        required: true
+  pull_request:
+    paths:
+      - "registry/public-spider-web-graph.json"
+      - "scripts/refresh-public-spider-web-registry.mjs"
+      - "scripts/test-public-spider-web-registry.mjs"
+      - "docs/PUBLIC-SPIDER-WEB-REGISTRY-REFRESH.md"
+      - ".github/workflows/public-spider-web-registry-refresh.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-spider-web-registry-refresh
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'validate_only')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate source and tests
+        run: |
+          node --check scripts/refresh-public-spider-web-registry.mjs
+          node --check scripts/test-public-spider-web-registry.mjs
+          node --test scripts/test-public-spider-web-registry.mjs
+
+  refresh:
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'refresh')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate generator and tests before discovery
+        run: |
+          node --check scripts/refresh-public-spider-web-registry.mjs
+          node --test scripts/test-public-spider-web-registry.mjs
+      - name: Generate public-only registry snapshot
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_ACCOUNT_LOGIN: TRTT-VOYAGE
+          OUTPUT_FILE: registry/public-spider-web-graph.json
+        run: node scripts/refresh-public-spider-web-registry.mjs
+      - name: Prepare a dedicated proposal branch
+        id: proposal
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          PREFIX="automation/public-spider-web-registry-refresh"
+          OPEN_PR="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --head "$PREFIX" --json number --jq '.[0].number // empty')"
+          if [[ -n "$OPEN_PR" ]]; then
+            BRANCH="$PREFIX"
+            git fetch origin "$BRANCH"
+            git checkout --force-create "$BRANCH" "origin/$BRANCH"
+            git merge --no-edit origin/main
+          else
+            BRANCH="$PREFIX-$GITHUB_RUN_ID"
+            git checkout --create "$BRANCH" origin/main
+          fi
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registry/public-spider-web-graph.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Registry is unchanged; no PR update is needed."
+            exit 0
+          fi
+          git commit -m "chore: refresh public Spider Web registry"
+          git push --set-upstream origin "$BRANCH"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Open or update the Owner-review PR
+        if: steps.proposal.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ steps.proposal.outputs.branch }}
+        run: |
+          set -euo pipefail
+          cat > /tmp/registry-pr-body.md <<EOF
+          ## Purpose
+          Refresh the canonical public-only Spider Web repository metadata snapshot.
+
+          ## Safety
+          - Reads only the public GitHub user-repositories endpoint for TRTT-VOYAGE.
+          - Excludes forks and all private records; no private identifiers or counts are stored.
+          - Preserves previously reviewed category and hub metadata.
+          - New or unreviewed records remain explicitly unclassified.
+          - Updates this feature branch only. No direct write or merge to main occurs.
+
+          ## Validation
+          - Generator syntax and offline unit tests ran in the scheduled workflow.
+          - Workflow run: https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID
+          - Owner review is required before merge.
+          EOF
+          OPEN_PR="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --head "$BRANCH" --json number --jq '.[0].number // empty')"
+          if [[ -n "$OPEN_PR" ]]; then
+            gh pr edit "$OPEN_PR" --repo "$GITHUB_REPOSITORY" --title "[TheRules] Refresh public Spider Web registry" --body-file /tmp/registry-pr-body.md
+            echo "Updated existing PR #$OPEN_PR"
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "[TheRules] Refresh public Spider Web registry" --body-file /tmp/registry-pr-body.md
+          fi
