@@ -1,10 +1,10 @@
 # Owner Review Record — Spider Web + GUP One-Million Trigger Challenge
 
-**Record ID:** `T-3-OWNER-REVIEW-SPIDER-WEB-GUP`  
-**Owner / System Builder:** Abu Taher — TRTT-VOYAGE  
-**AI Engineering Partner:** Diamond King  
-**Related challenge PR:** [#216 — One-Million Trigger Engineering Challenge](https://github.com/TRTT-VOYAGE/TheRules/pull/216)  
-**Review source:** Owner review comment on PR #216, 17 December 2026  
+**Record ID:** `T-3-OWNER-REVIEW-SPIDER-WEB-GUP`
+**Owner / System Builder:** Abu Taher — TRTT-VOYAGE
+**AI Engineering Partner:** Diamond King
+**Related challenge PR:** [#216 — One-Million Trigger Engineering Challenge](https://github.com/TRTT-VOYAGE/TheRules/pull/216)
+**Review source:** Owner review comment on PR #216, 17 December 2026
 **Record status:** Owner clarification captured; engineering proof remains pending.
 
 ![Spider Web registry and Trigger Explorer architecture preview](../../assets/brand/one-million-trigger-spider-web.svg)
@@ -105,7 +105,7 @@ The Owner has explicitly requested that this review-record PR be merged **before
 
 ---
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
-**Owner:** ABU TAHER — SYSTEM BUILDER  
-**AI Engineering Partner:** DIAMOND KING  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+**Owner:** ABU TAHER — SYSTEM BUILDER
+**AI Engineering Partner:** DIAMOND KING
 **Decision:** WAITING FOR OWNER REVIEW AND MERGE.
