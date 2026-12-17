@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildRegistry, validateRegistry } from "./refresh-public-spider-web-registry.mjs";
+import { buildRegistry, validateRegistry, fetchPublicRepositories } from "./refresh-public-spider-web-registry.mjs";
 
 const existing = {
   schema_version: "1.0.0",
@@ -67,4 +67,37 @@ test("fails closed when the public discovery result is empty", () => {
 test("fails closed on duplicate identifiers", () => {
   const duplicate = [repos[0], { ...repos[0] }];
   assert.throws(() => buildRegistry(existing, duplicate, "2026-12-17", 1), /Duplicate/);
+});
+
+test("queries only the public endpoint and returns a bounded page result", async () => {
+  const calls = [];
+  const result = await fetchPublicRepositories(async (url, options) => {
+    calls.push({ url: String(url), options });
+    return {
+      ok: true,
+      json: async () => [
+        { name: "Visible", private: false, fork: false },
+        { name: "Hidden", private: true, fork: false },
+      ],
+    };
+  });
+  assert.equal(calls.length, 1);
+  assert.equal(new URL(calls[0].url).searchParams.get("type"), "public");
+  assert.equal(new URL(calls[0].url).searchParams.get("per_page"), "100");
+  assert.equal(result.pages, 1);
+  assert.equal(result.repositories.length, 1);
+});
+
+test("fails closed when the GitHub API returns an error", async () => {
+  await assert.rejects(
+    fetchPublicRepositories(async () => ({ ok: false, status: 403 })),
+    /HTTP 403/
+  );
+});
+
+test("fails closed when the GitHub API payload is malformed", async () => {
+  await assert.rejects(
+    fetchPublicRepositories(async () => ({ ok: true, json: async () => ({ repositories: [] }) })),
+    /unexpected repository payload/
+  );
 });
