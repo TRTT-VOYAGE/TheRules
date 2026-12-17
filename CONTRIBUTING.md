@@ -1,5 +1,7 @@
 # Contributing
 
+![TheRules visual-first repository map](assets/brand/pr-185-visual-first-repository-map.svg)
+
 Thank you for helping improve The-Rules.
 
 ## Principles
@@ -15,6 +17,8 @@ Contributions must uphold the repository owner's published principles: truth, ev
 5. Check the diff for accidental secrets, personal data, unrelated edits, and whitespace errors.
 6. Open a pull request describing the reason, files changed, and checks actually run.
 7. Do not merge, publish, or change repository settings on the owner's behalf.
+
+For work on the Trigger Explorer, read the [module guide](trigger-explorer/README.md) and preserve the distinction between reserved hierarchy slots and implemented Trigger records.
 
 ## Review Standard
 

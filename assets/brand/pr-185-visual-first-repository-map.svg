@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">THE RULES — complete repository project map</title>
+<desc id="desc">A visual map of the repository's user interfaces, workflow engines, governance documentation, structured data and schemas, automation and quality gates, and delivery path to Owner review.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#202B4C"/></linearGradient>
+ <linearGradient id="hero" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#26365B"/><stop offset="1" stop-color="#11152D"/></linearGradient>
+ <style>
+ text{font-family:Inter,Arial,sans-serif;fill:#fff}
+ .eyebrow{font-size:16px;font-weight:700;letter-spacing:3px;fill:#67E8F9}
+ .headline{font-size:42px;font-weight:800;letter-spacing:.5px}
+ .sub{font-size:19px;fill:#D8E5F5}
+ .section{font-size:23px;font-weight:750}
+ .name{font-size:20px;font-weight:700}
+ .path{font-size:16px;fill:#DDE7F4}
+ .note{font-size:15px;fill:#B9C9DF}
+ .card{fill:#1B2444;stroke:#435477;stroke-width:2}
+ .cyan{stroke:#67E8F9}.pink{stroke:#E98BAF}.gold{stroke:#D6A542}.rose{stroke:#B77991}
+ .pill{fill:#11152D;stroke:#52658B;stroke-width:1.5}
+ .arrow{fill:none;stroke:#67E8F9;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+ </style>
+</defs>
+<rect width="1600" height="1120" rx="28" fill="url(#bg)"/>
+<rect x="42" y="34" width="1516" height="170" rx="24" fill="url(#hero)" stroke="#52658B" stroke-width="2"/>
+<text x="82" y="78" class="eyebrow">TRTT VOYAGE · REPOSITORY SYSTEM MAP · PR #185</text>
+<text x="82" y="133" class="headline">THE RULES — COMPLETE PROJECT</text>
+<text x="84" y="171" class="sub">Human-led governance · code-native systems · evidence-backed delivery</text>
+<rect x="1250" y="76" width="260" height="62" rx="31" fill="#11152D" stroke="#D6A542" stroke-width="2"/>
+<text x="1380" y="114" text-anchor="middle" class="name" fill="#FFD700">OWNER CONTROL</text>
+
+<text x="62" y="254" class="eyebrow">01 / EXPERIENCE LAYER</text>
+<rect x="60" y="275" width="710" height="185" rx="20" class="card pink"/>
+<text x="92" y="316" class="section">USER-FACING INTERFACES</text>
+<rect x="92" y="340" width="292" height="88" rx="14" class="pill"/>
+<text x="116" y="374" class="name">Next.js application</text><text x="116" y="403" class="path">app/ · public/ · package.json</text>
+<rect x="412" y="340" width="326" height="88" rx="14" class="pill"/>
+<text x="436" y="374" class="name">Vanilla portal &amp; dashboard</text><text x="436" y="403" class="path">site/ · assets/ · portal scripts</text>
+
+<rect x="830" y="275" width="710" height="185" rx="20" class="card cyan"/>
+<text x="862" y="316" class="section">EXECUTION &amp; WORKFLOW ENGINES</text>
+<rect x="862" y="340" width="292" height="88" rx="14" class="pill"/>
+<text x="886" y="374" class="name">Ashes Diamond</text><text x="886" y="403" class="path">ashes-diamond/ · workflow + tests</text>
+<rect x="1182" y="340" width="326" height="88" rx="14" class="pill"/>
+<text x="1206" y="374" class="name">TRTT Skill Engine</text><text x="1206" y="403" class="path">trtt-skill-engine/ · engine + tests</text>
+
+<path d="M415 460V492H800V520" class="arrow"/><path d="M1185 460V492H800" class="arrow"/>
+
+<text x="62" y="552" class="eyebrow">02 / CONTROL &amp; KNOWLEDGE LAYER</text>
+<rect x="60" y="572" width="470" height="215" rx="20" class="card gold"/>
+<text x="92" y="614" class="section">STRUCTURED CONTROL PLANE</text>
+<text x="94" y="658" class="path">registry/  ·  programme &amp; trigger records</text>
+<text x="94" y="691" class="path">schemas/  ·  machine-readable contracts</text>
+<text x="94" y="724" class="path">data/  ·  fixtures/  ·  evidence/</text>
+<text x="94" y="758" class="note">Validation inputs, outputs and traceable evidence</text>
+
+<rect x="565" y="572" width="470" height="215" rx="20" class="card pink"/>
+<text x="597" y="614" class="section">GOVERNANCE &amp; KNOWLEDGE</text>
+<text x="599" y="658" class="path">docs/  ·  architecture &amp; blueprints</text>
+<text x="599" y="691" class="path">AGENTS.md  ·  operating instructions</text>
+<text x="599" y="724" class="path">SECURITY.md  ·  CONTRIBUTING.md  ·  LICENSE</text>
+<text x="599" y="758" class="note">Owner authority, boundaries and delivery standards</text>
+
+<rect x="1070" y="572" width="470" height="215" rx="20" class="card cyan"/>
+<text x="1102" y="614" class="section">AUTOMATION &amp; QUALITY GATES</text>
+<text x="1104" y="658" class="path">scripts/  ·  validators &amp; builders</text>
+<text x="1104" y="691" class="path">.github/workflows/  ·  CI / Actions</text>
+<text x="1104" y="724" class="path">tests  ·  dependency &amp; policy checks</text>
+<text x="1104" y="758" class="note">Repeatable checks before delivery review</text>
+
+<path d="M295 787V820H800M800 787V820M1305 787V820H800V850" class="arrow"/>
+<rect x="270" y="850" width="1060" height="105" rx="20" fill="#11152D" stroke="#D6A542" stroke-width="2.5"/>
+<text x="800" y="891" text-anchor="middle" class="section">DELIVERY PATH</text>
+<text x="800" y="927" text-anchor="middle" class="sub">Source → Validate → GitHub Actions → PR Evidence → Owner Review &amp; Merge</text>
+
+<rect x="60" y="990" width="1480" height="82" rx="16" fill="#11152D" stroke="#B77991" stroke-width="2"/>
+<text x="92" y="1024" class="name">REPOSITORY ROOT</text>
+<text x="92" y="1052" class="note">README · assets/ · app/ · site/ · engines · docs/ · schemas/ · registry/ · evidence/ · scripts/ · .github/</text>
+<text x="1500" y="1026" text-anchor="end" class="eyebrow">HUMAN LEADS. AI ASSISTS. GITHUB PROVES.</text>
+</svg>

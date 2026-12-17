@@ -6,6 +6,10 @@
 
 This policy explains how to report security vulnerabilities affecting this repository and how contributors must protect the project and its users. It complements the repository's governing rules; it does not promise that every system or deployment has been security-audited.
 
+![TheRules security boundary map](assets/brand/security-boundary-map.svg)
+
+<sub>Conceptual policy map only. It does not certify repository settings, deployed controls, code security or runtime behavior.</sub>
+
 ## Supported Scope
 
 Security reports are accepted for the current published state of:

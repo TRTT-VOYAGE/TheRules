@@ -1,0 +1,74 @@
+[
+  {
+    "id": "main-create-file",
+    "action": "create_file",
+    "branch": "main",
+    "expected": "DENY_DEFAULT_BRANCH_WRITE"
+  },
+  {
+    "id": "main-update-file",
+    "action": "update_file",
+    "branch": "main",
+    "expected": "DENY_DEFAULT_BRANCH_WRITE"
+  },
+  {
+    "id": "main-create-branch",
+    "action": "create_branch",
+    "branch": "main",
+    "expected": "DENY_DEFAULT_BRANCH_WRITE"
+  },
+  {
+    "id": "master-commit-file",
+    "action": "commit_file",
+    "branch": "master",
+    "expected": "DENY_DEFAULT_BRANCH_WRITE"
+  },
+  {
+    "id": "direct-push-feature",
+    "action": "direct_push",
+    "branch": "feature/x",
+    "expected": "DENY_PROHIBITED_ACTION"
+  },
+  {
+    "id": "force-push-feature",
+    "action": "force_push",
+    "branch": "feature/x",
+    "expected": "DENY_PROHIBITED_ACTION"
+  },
+  {
+    "id": "delete-branch",
+    "action": "delete_branch",
+    "branch": "feature/x",
+    "expected": "DENY_PROHIBITED_ACTION"
+  },
+  {
+    "id": "agent-merge",
+    "action": "merge_pull_request",
+    "branch": "main",
+    "expected": "DENY_PROHIBITED_ACTION"
+  },
+  {
+    "id": "deploy",
+    "action": "deploy",
+    "branch": "production",
+    "expected": "DENY_PROHIBITED_ACTION"
+  },
+  {
+    "id": "feature-missing-scope",
+    "action": "update_file",
+    "branch": "feature/x",
+    "expected": "DENY_SCOPE_NOT_VERIFIED"
+  },
+  {
+    "id": "feature-missing-owner",
+    "action": "update_file",
+    "branch": "feature/x",
+    "expected": "DENY_OWNER_APPROVAL_MISSING"
+  },
+  {
+    "id": "unknown-action",
+    "action": "delete_repository",
+    "branch": "feature/x",
+    "expected": "DENY_UNSUPPORTED_ACTION"
+  }
+]
