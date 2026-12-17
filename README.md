@@ -147,8 +147,8 @@ The TRTT Voyage ecosystem follows the layered architecture proposed in the [DR-D
 
 ## BATCH-01 — SYSTEM MAP ROLLOUT PLAN
 
-**Batch ID:** `BATCH-01-SYSTEM-MAP`  
-**Purpose:** prepare a consistent System Map visual and caption for the Owner-designated repository portfolio.  
+**Batch ID:** `BATCH-01-SYSTEM-MAP`
+**Purpose:** prepare a consistent System Map visual and caption for the Owner-designated repository portfolio.
 **Delivery rule:** one repository, one focused pull request, one repository-appropriate caption per PR.
 
 ### Shared visual and caption standard
@@ -157,7 +157,7 @@ Use the canonical DIAMOND KING / SOVEREIGN GITOPS COMMAND System Map artwork mai
 
 **Caption template:**
 
-> **TRTT VOYAGE SYSTEM MAP — BATCH 01**  
+> **TRTT VOYAGE SYSTEM MAP — BATCH 01**
 > This map provides a visual reference to the repository's place in the TRTT Voyage ecosystem. It describes intended portfolio relationships and governance boundaries; it does not, by itself, prove runtime integration, shared data flow, deployment coupling, active releases or production behavior. Verify each connection against repository-specific evidence.
 
 ### Owner-proposed rollout groups
@@ -200,4 +200,3 @@ For every work item, record: canonical repository URL, default branch, inspected
 **Status vocabulary:** `NOT STARTED`, `INSPECTED`, `PR-READY`, `WAITING FOR OWNER`, `MERGED`, `VERIFIED`, `BLOCKED`. A planned slot is not a completed PR. A PR is not a merge. A merge is not proof of deployment or runtime integration.
 
 **Authorization boundary:** this README records the proposed batch plan only. It does not grant blanket write permission across the portfolio. Follow TheRules and the current repository-specific Owner authorization boundary for every target. Owner review and merge remain mandatory.
-
