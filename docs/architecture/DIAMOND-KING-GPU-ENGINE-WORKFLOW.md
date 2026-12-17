@@ -10,6 +10,9 @@
 
 ## 1. Purpose
 
+![Diamond King GPU Engine workflow](assets/diamond-king-gpu-engine-workflow.svg)
+
+
 Define a governed orchestration pattern that can divide a large engineering goal into small, independently verifiable work units, execute compatible units concurrently, integrate their evidence, and prepare focused pull requests.
 
 **GPU ENGINE is a workflow metaphor, not a claim that ChatGPT is a physical GPU, that 100 human engineers exist, or that unlimited parallel agents are running.** Actual concurrency is limited by the tools, connected services, rate limits, repository permissions, and available execution capacity.
