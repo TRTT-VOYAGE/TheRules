@@ -571,12 +571,12 @@
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
       "project_category": "crm_product",
       "category_evidence": {
-        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
-        "reviewed_at": "2026-12-16",
-        "basis": "Existing six-hub documentation identifies this repository as the CRM Product hub."
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW/blob/main/README.md",
+        "reviewed_at": "2026-12-17",
+        "basis": "README identifies TRTT-CLIENTFLOW as the independent CRM Product hub and documents its public Spider Web directory link. The relationship is public navigation only; no runtime or data integration is claimed."
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
-      "readme_review_status": "NOT_REVIEWED"
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED"
     },
     {
       "id": "TRTT-VOYAGE/trtt-deals-hub",
