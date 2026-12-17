@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Social Connect — Desktop Header, Live Diamond</title>
+  <desc id="desc">A premium dark desktop website header with a Social Connect dropdown and an animated diamond emblem.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11152D"/>
+      <stop offset="1" stop-color="#202746"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF1A8"/>
+      <stop offset=".48" stop-color="#D6A542"/>
+      <stop offset="1" stop-color="#FFD700"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E98BAF"/>
+      <stop offset="1" stop-color="#B77991"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .ui{font-family:Inter,Arial,sans-serif}
+      .muted{fill:#AAB2CF}
+      .white{fill:#FFFFFF}
+      .social{fill:#F7F8FC;font-size:23px;font-weight:600}
+      .small{fill:#AAB2CF;font-size:16px}
+      .orbit{transform-origin:1160px 115px;animation:orbit 12s linear infinite}
+      .pulse{transform-origin:1160px 115px;animation:pulse 2.8s ease-in-out infinite}
+      @keyframes orbit{to{transform:rotate(360deg)}}
+      @keyframes pulse{0%,100%{opacity:.55;transform:scale(.94)}50%{opacity:1;transform:scale(1.08)}}
+    </style>
+  </defs>
+  <rect width="1440" height="900" rx="34" fill="url(#bg)"/>
+  <circle cx="1160" cy="115" r="205" fill="#E98BAF" opacity=".045"/>
+  <circle cx="1160" cy="115" r="150" fill="#D6A542" opacity=".045"/>
+  <text x="92" y="92" class="ui" fill="#E98BAF" font-size="17" font-weight="800" letter-spacing="5">TRTT VOYAGE</text>
+  <text x="92" y="145" class="ui white" font-size="36" font-weight="800">RISE FROM ASHES</text>
+  <text x="92" y="178" class="ui muted" font-size="17" letter-spacing="2">TRUTH · CODE · LOVE</text>
+  <g class="ui" font-size="19" font-weight="650">
+    <text x="550" y="116" class="white">Home</text>
+    <text x="650" y="116" class="white">Hubs</text>
+    <text x="744" y="116" class="white">Magazine</text>
+    <text x="885" y="116" class="white">Projects</text>
+  </g>
+  <rect x="1010" y="76" width="250" height="64" rx="18" fill="#2B3355" stroke="#E98BAF" stroke-width="1.5"/>
+  <text x="1040" y="116" class="ui white" font-size="19" font-weight="750">Social Connect</text>
+  <path d="M1218 103l8 8 8-8" fill="none" stroke="#FFD700" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="pulse" filter="url(#glow)">
+    <circle cx="1160" cy="115" r="38" fill="none" stroke="#FFD700" stroke-width="2" opacity=".65"/>
+  </g>
+  <g class="orbit">
+    <path d="M1160 55l13 17 20 7-20 8-13 18-13-18-20-8 20-7z" fill="none" stroke="#FFD700" stroke-width="2"/>
+    <circle cx="1160" cy="55" r="5" fill="#E98BAF"/>
+  </g>
+  <path d="M1142 115l18-26 18 26-18 29z" fill="url(#gold)" stroke="#FFF1A8" stroke-width="1.5"/>
+  <path d="M1142 115h36l-18 29z" fill="#B77991" opacity=".72"/>
+  <path d="M1160 89v55" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1.2"/>
+  <text x="1160" y="190" text-anchor="middle" class="ui" fill="#FFD700" font-size="12" font-weight="800" letter-spacing="3">LIVE DIAMOND</text>
+  <path d="M1135 155H1135" stroke="#FFD700"/>
+  <rect x="1008" y="164" width="286" height="420" rx="24" fill="#171D39" stroke="#D6A542" stroke-opacity=".8" stroke-width="1.5"/>
+  <text x="1042" y="211" class="ui" fill="#FFD700" font-size="14" font-weight="800" letter-spacing="3">CONNECT WITH US</text>
+  <text x="1042" y="244" class="ui white" font-size="24" font-weight="800">Social Connect</text>
+  <text x="1042" y="272" class="ui muted" font-size="15">Choose a community channel</text>
+  <g class="ui">
+    <rect x="1032" y="298" width="238" height="48" rx="13" fill="#252D4C"/>
+    <circle cx="1058" cy="322" r="11" fill="#67E8F9"/><text x="1082" y="329" class="social">LinkedIn</text>
+    <rect x="1032" y="356" width="238" height="48" rx="13" fill="#252D4C"/>
+    <circle cx="1058" cy="380" r="11" fill="#E98BAF"/><text x="1082" y="387" class="social">Facebook</text>
+    <rect x="1032" y="414" width="238" height="48" rx="13" fill="#252D4C"/>
+    <circle cx="1058" cy="438" r="11" fill="#D6A542"/><text x="1082" y="445" class="social">Pinterest</text>
+    <rect x="1032" y="472" width="238" height="48" rx="13" fill="#252D4C"/>
+    <circle cx="1058" cy="496" r="11" fill="#67E8F9"/><text x="1082" y="503" class="social">Telegram</text>
+    <rect x="1032" y="530" width="238" height="36" rx="11" fill="#252D4C"/>
+    <text x="1050" y="554" fill="#F7F8FC" font-size="16" font-weight="600">WhatsApp · Email</text>
+  </g>
+  <rect x="92" y="270" width="790" height="390" rx="28" fill="#171D39" stroke="#FFFFFF" stroke-opacity=".1"/>
+  <text x="138" y="340" class="ui" fill="#E98BAF" font-size="15" font-weight="800" letter-spacing="4">THE WORLD OF TRTT</text>
+  <text x="138" y="405" class="ui white" font-size="54" font-weight="850">One Voyage.</text>
+  <text x="138" y="468" class="ui white" font-size="54" font-weight="850">Many Connections.</text>
+  <text x="140" y="520" class="ui muted" font-size="21">A clear, welcoming gateway to every official community.</text>
+  <rect x="140" y="566" width="208" height="54" rx="15" fill="url(#pink)"/>
+  <text x="244" y="601" text-anchor="middle" class="ui" fill="#11152D" font-size="17" font-weight="850">EXPLORE TRTT</text>
+  <text x="92" y="822" class="ui muted" font-size="15" letter-spacing="1.5">SOCIAL CONNECT · CONCEPT 01 · DESKTOP HEADER</text>
+  <text x="1348" y="822" text-anchor="end" class="ui" fill="#FFD700" font-size="15" font-weight="800">ABU TAHER — HUMAN OWNER</text>
+</svg>

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TRTT-VOYAGE/TheRules/blob/main/schemas/spider-web-routing.schema.json",
+  "title": "DR-DK Spider Web Routing Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "logical_capacity",
+    "master_count_min",
+    "master_count_max",
+    "default_master_count",
+    "id_pattern",
+    "routing_status",
+    "execution_enabled"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "logical_capacity": {
+      "type": "integer",
+      "const": 1000000
+    },
+    "master_count_min": {
+      "type": "integer",
+      "const": 200
+    },
+    "master_count_max": {
+      "type": "integer",
+      "const": 500
+    },
+    "default_master_count": {
+      "type": "integer",
+      "const": 200
+    },
+    "id_pattern": {
+      "type": "string",
+      "const": "^T-(?:[0-9]{6}|1000000)$"
+    },
+    "routing_status": {
+      "type": "string",
+      "const": "ROUTED_NOT_EXECUTED"
+    },
+    "execution_enabled": {
+      "type": "boolean",
+      "const": false
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "master_count",
+          "slots_per_master",
+          "total_slots"
+        ],
+        "properties": {
+          "master_count": {
+            "type": "integer",
+            "minimum": 200,
+            "maximum": 500
+          },
+          "slots_per_master": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "total_slots": {
+            "type": "integer",
+            "const": 1000000
+          }
+        }
+      }
+    }
+  }
+}

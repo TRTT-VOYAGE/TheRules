@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trttvoyage.com/schemas/content-work-item-v1.schema.json",
+  "title": "TRTT Voyage Content Work Item",
+  "description": "Synthetic-safe contract for research, drafting, translation, review and separately authorized publication.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["content_id","schema_version","topic","audience","destination","requested_language","sources","research","draft","translation","editorial_state","seo","assets","approval","publication_authorization","audit"],
+  "properties": {
+    "content_id": {"type":"string","pattern":"^cnt_[a-z0-9][a-z0-9_-]{2,63}$"},
+    "schema_version": {"const":"1.0.0"},
+    "topic": {"type":"string","minLength":1,"maxLength":240},
+    "audience": {"type":"string","minLength":1,"maxLength":160},
+    "destination": {"type":"string","format":"uri"},
+    "requested_language": {"type":"string","pattern":"^[a-z]{2,3}(-[A-Z]{2})?$"},
+    "sources": {"type":"array","minItems":1,"items":{"type":"object","additionalProperties":false,"required":["source_id","canonical_url","publisher","retrieved_at","claims"],"properties":{
+      "source_id":{"type":"string","pattern":"^src_[a-z0-9_-]{2,48}$"},
+      "canonical_url":{"type":"string","format":"uri"},
+      "publisher":{"type":"string","minLength":1,"maxLength":160},
+      "retrieved_at":{"type":"string","format":"date-time"},
+      "claims":{"type":"array","minItems":1,"items":{"type":"string","minLength":1,"maxLength":500}}
+    }}},
+    "research":{"type":"object","additionalProperties":false,"required":["status","unresolved_questions"],"properties":{
+      "status":{"enum":["NOT_STARTED","IN_PROGRESS","EVIDENCE_GATHERED","NEEDS_CLARIFICATION"]},
+      "unresolved_questions":{"type":"array","items":{"type":"string","maxLength":500}}
+    }},
+    "draft":{"type":"object","additionalProperties":false,"required":["language","revision_id","content_ref"],"properties":{
+      "language":{"type":"string","pattern":"^[a-z]{2,3}(-[A-Z]{2})?$"},
+      "revision_id":{"type":"string","pattern":"^rev_[a-zA-Z0-9_-]{2,48}$"},
+      "content_ref":{"type":"string","minLength":1,"maxLength":500}
+    }},
+    "translation":{"type":"object","additionalProperties":false,"required":["source_language","target_language","glossary","uncertain_terms"],"properties":{
+      "source_language":{"type":"string","pattern":"^[a-z]{2,3}(-[A-Z]{2})?$"},
+      "target_language":{"type":"string","pattern":"^[a-z]{2,3}(-[A-Z]{2})?$"},
+      "glossary":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["source_term","target_term"],"properties":{"source_term":{"type":"string","minLength":1},"target_term":{"type":"string","minLength":1}}}},
+      "uncertain_terms":{"type":"array","items":{"type":"string","maxLength":200}}
+    }},
+    "editorial_state":{"enum":["INTAKE","RESEARCH","DRAFT","REVIEW","REVISION_REQUIRED","APPROVED","REJECTED"]},
+    "seo":{"type":"object","additionalProperties":false,"required":["review_state","structured_data_eligible"],"properties":{
+      "review_state":{"enum":["NOT_REVIEWED","IN_REVIEW","PASS","NEEDS_CHANGES"]},
+      "structured_data_eligible":{"type":"boolean"}
+    }},
+    "assets":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["asset_ref","provenance","license_evidence","alt_text"],"properties":{
+      "asset_ref":{"type":"string","minLength":1},
+      "provenance":{"type":"string","minLength":1,"maxLength":500},
+      "license_evidence":{"type":"string","minLength":1,"maxLength":500},
+      "alt_text":{"type":"string","minLength":1,"maxLength":300}
+    }}},
+    "approval":{"type":"object","additionalProperties":false,"required":["approver_ref","approved_at","approved_revision"],"properties":{
+      "approver_ref":{"type":["string","null"],"minLength":1,"maxLength":160},
+      "approved_at":{"type":["string","null"],"format":"date-time"},
+      "approved_revision":{"type":["string","null"],"pattern":"^rev_[a-zA-Z0-9_-]{2,48}$"}
+    }},
+    "publication_authorization":{"type":"object","additionalProperties":false,"required":["authorized","authorization_ref","authorized_revision"],"properties":{
+      "authorized":{"type":"boolean"},
+      "authorization_ref":{"type":["string","null"],"maxLength":200},
+      "authorized_revision":{"type":["string","null"],"pattern":"^rev_[a-zA-Z0-9_-]{2,48}$"}
+    }},
+    "audit":{"type":"object","additionalProperties":false,"required":["event_refs","error_refs","retry_count"],"properties":{
+      "event_refs":{"type":"array","items":{"type":"string","maxLength":200}},
+      "error_refs":{"type":"array","items":{"type":"string","maxLength":200}},
+      "retry_count":{"type":"integer","minimum":0,"maximum":20}
+    }}
+  },
+  "allOf": [
+    {"if":{"properties":{"publication_authorization":{"properties":{"authorized":{"const":true}}}},"required":["publication_authorization"]},
+     "then":{"properties":{"publication_authorization":{"properties":{"authorization_ref":{"type":"string","minLength":1},"authorized_revision":{"type":"string","minLength":1}}},"editorial_state":{"const":"APPROVED"}},"required":["editorial_state"]}},
+    {"if":{"properties":{"editorial_state":{"const":"APPROVED"}},"required":["editorial_state"]},
+     "then":{"properties":{"approval":{"properties":{"approver_ref":{"type":"string","minLength":1},"approved_at":{"type":"string","format":"date-time"},"approved_revision":{"type":"string","pattern":"^rev_[a-zA-Z0-9_-]{2,48}$"}}}}}}
+  ]
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+<title id="title">Social Connect 04 — Mobile Navigation</title>
+<desc id="desc">A mobile-first Social Connect menu with animated diamond branding and distinct channel rows.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11152D"/><stop offset="1" stop-color="#252D4C"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#FFF1A8"/><stop offset=".5" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+ <style>.ui{font-family:Inter,Arial,sans-serif}.spin{transform-origin:450px 190px;animation:rotate 13s linear infinite}.pulse{transform-origin:450px 190px;animation:pulse 2.8s ease-in-out infinite}@keyframes rotate{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:1;transform:scale(1.08)}}</style>
+</defs>
+<rect width="900" height="1200" rx="40" fill="#0B1025"/>
+<rect x="55" y="35" width="790" height="1130" rx="42" fill="url(#bg)" stroke="#D6A542" stroke-opacity=".65"/>
+<rect x="90" y="70" width="720" height="88" rx="22" fill="#171D39" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="130" y="124" class="ui" fill="#E98BAF" font-size="18" font-weight="850" letter-spacing="3">TRTT VOYAGE</text>
+<rect x="690" y="93" width="75" height="42" rx="12" fill="#2B3355"/><path d="M710 105h35M710 114h35M710 123h35" stroke="#FFD700" stroke-width="3" stroke-linecap="round"/>
+<g class="pulse"><circle cx="450" cy="190" r="72" fill="none" stroke="#FFD700" stroke-width="2" opacity=".6"/></g>
+<g class="spin"><ellipse cx="450" cy="190" rx="105" ry="38" fill="none" stroke="#E98BAF" stroke-width="2" stroke-dasharray="7 8"/><circle cx="450" cy="152" r="6" fill="#67E8F9"/></g>
+<path d="M450 125l39 57-39 72-39-72z" fill="url(#gold)" stroke="#FFF1A8" stroke-width="2"/><path d="M411 182h78l-39 72z" fill="#B77991" opacity=".7"/>
+<text x="450" y="300" text-anchor="middle" class="ui" fill="#FFD700" font-size="14" font-weight="850" letter-spacing="4">SOCIAL CONNECT</text>
+<text x="450" y="350" text-anchor="middle" class="ui" fill="#FFFFFF" font-size="34" font-weight="850">Stay Connected</text>
+<text x="450" y="382" text-anchor="middle" class="ui" fill="#AAB2CF" font-size="17">Official TRTT Voyage channels</text>
+<g class="ui">
+ <rect x="110" y="435" width="680" height="78" rx="18" fill="#252D4C"/><circle cx="155" cy="474" r="17" fill="#67E8F9"/><text x="195" y="482" fill="#FFFFFF" font-size="23" font-weight="700">LinkedIn</text><path d="M735 466l9 8-9 8" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+ <rect x="110" y="529" width="680" height="78" rx="18" fill="#252D4C"/><circle cx="155" cy="568" r="17" fill="#E98BAF"/><text x="195" y="576" fill="#FFFFFF" font-size="23" font-weight="700">Facebook</text><path d="M735 560l9 8-9 8" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+ <rect x="110" y="623" width="680" height="78" rx="18" fill="#252D4C"/><circle cx="155" cy="662" r="17" fill="#D6A542"/><text x="195" y="670" fill="#FFFFFF" font-size="23" font-weight="700">Pinterest</text><path d="M735 654l9 8-9 8" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+ <rect x="110" y="717" width="680" height="78" rx="18" fill="#252D4C"/><circle cx="155" cy="756" r="17" fill="#67E8F9"/><text x="195" y="764" fill="#FFFFFF" font-size="23" font-weight="700">Telegram</text><path d="M735 748l9 8-9 8" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+ <rect x="110" y="811" width="680" height="78" rx="18" fill="#252D4C"/><circle cx="155" cy="850" r="17" fill="#E98BAF"/><text x="195" y="858" fill="#FFFFFF" font-size="23" font-weight="700">Telegram News Channel</text><path d="M735 842l9 8-9 8" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+ <rect x="110" y="905" width="680" height="78" rx="18" fill="#252D4C"/><circle cx="155" cy="944" r="17" fill="#67E8F9"/><text x="195" y="952" fill="#FFFFFF" font-size="23" font-weight="700">WhatsApp Channel</text><path d="M735 936l9 8-9 8" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+ <rect x="110" y="999" width="680" height="78" rx="18" fill="#252D4C"/><circle cx="155" cy="1038" r="17" fill="#D6A542"/><text x="195" y="1046" fill="#FFFFFF" font-size="23" font-weight="700">Email</text><path d="M735 1030l9 8-9 8" fill="none" stroke="#FFD700" stroke-width="2.5"/>
+</g>
+<text x="450" y="1120" text-anchor="middle" class="ui" fill="#AAB2CF" font-size="14">Mobile layout concept · destinations and touch behavior NOT TESTED</text>
+</svg>
