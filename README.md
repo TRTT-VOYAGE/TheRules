@@ -200,3 +200,60 @@ For every work item, record: canonical repository URL, default branch, inspected
 **Status vocabulary:** `NOT STARTED`, `INSPECTED`, `PR-READY`, `WAITING FOR OWNER`, `MERGED`, `VERIFIED`, `BLOCKED`. A planned slot is not a completed PR. A PR is not a merge. A merge is not proof of deployment or runtime integration.
 
 **Authorization boundary:** this README records the proposed batch plan only. It does not grant blanket write permission across the portfolio. Follow TheRules and the current repository-specific Owner authorization boundary for every target. Owner review and merge remain mandatory.
+
+---
+
+<!-- README-LIVE-METRICS:START -->
+<div align="center">
+
+### 💎 TRTT VOYAGE · GITHUB INTELLIGENCE
+
+**ACCOUNT WORKSPACE · TENANT 001 · TRTT-VOYAGE**
+
+[Open GitHub Workspace](https://github.com/TRTT-VOYAGE) · [Contribution Source](https://github.com/TRTT-VOYAGE) · [PR Operations](https://github.com/TRTT-VOYAGE/TheRules/pulls)
+
+</div>
+
+| CONTRIBUTION INTELLIGENCE | PR OPERATIONS | DATA FRESHNESS |
+|:---:|:---:|:---:|
+| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **17 Dec 2026, 03:00:34 CET**<br>Europe/Rome · auto-refresh |
+
+### 📈 Account activity · rolling 12 months
+
+[![TRTT-VOYAGE GitHub contribution activity — rolling 12 months](https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/live-activity/assets/activity/github-contributions.svg)](https://github.com/TRTT-VOYAGE)
+
+<sub>Official GitHub GraphQL contribution calendar. GitHub determines which commits, pull requests, issues and reviews count. Refresh target: every 15 minutes; GitHub image/CDN caching may delay display. The default workflow token may show public contributions only. Private contribution counts require the optional <code>PROFILE_READ_TOKEN</code> secret with <code>read:user</code> scope and the account's profile visibility setting. No contribution total is hard-coded.</sub>
+
+### 🔀 Repository PR & merge operations
+
+| TOTAL PRs | OPEN | MERGED | CLOSED · NOT MERGED |
+|---:|---:|---:|---:|
+| **211** | **0** | **180** | **31** |
+
+| LATEST PR | LATEST MERGE | TODAY · OPENED | TODAY · MERGED |
+|:---|:---|---:|---:|
+| [#211](https://github.com/TRTT-VOYAGE/TheRules/pull/211) | [#211](https://github.com/TRTT-VOYAGE/TheRules/pull/211) · 17 Dec 2026, 03:00:26 CET | **2** | **6** |
+
+### 🧾 Recent PR activity · Italy time
+
+| PR | OPENED | MERGED | STATE |
+|:---|:---|:---|:---:|
+| [#211](https://github.com/TRTT-VOYAGE/TheRules/pull/211) | 17 Dec 2026, 02:54:58 CET | 17 Dec 2026, 03:00:26 CET | MERGED |
+| [#210](https://github.com/TRTT-VOYAGE/TheRules/pull/210) | 17 Dec 2026, 02:49:03 CET | 17 Dec 2026, 02:52:37 CET | MERGED |
+| [#209](https://github.com/TRTT-VOYAGE/TheRules/pull/209) | 16 Dec 2026, 22:21:21 CET | 16 Dec 2026, 23:17:48 CET | MERGED |
+| [#208](https://github.com/TRTT-VOYAGE/TheRules/pull/208) | 16 Dec 2026, 20:59:08 CET | 16 Dec 2026, 20:59:50 CET | MERGED |
+| [#207](https://github.com/TRTT-VOYAGE/TheRules/pull/207) | 16 Dec 2026, 20:38:14 CET | 16 Dec 2026, 23:36:58 CET | MERGED |
+| [#206](https://github.com/TRTT-VOYAGE/TheRules/pull/206) | 16 Dec 2026, 17:47:13 CET | 17 Dec 2026, 01:40:15 CET | MERGED |
+| [#205](https://github.com/TRTT-VOYAGE/TheRules/pull/205) | 16 Dec 2026, 17:41:07 CET | — | CLOSED |
+| [#204](https://github.com/TRTT-VOYAGE/TheRules/pull/204) | 16 Dec 2026, 16:47:27 CET | 16 Dec 2026, 16:48:24 CET | MERGED |
+
+**History:** 2 daily snapshot(s) · [Machine-readable PR history](data/readme-metrics/history.json) · [Workflow](.github/workflows/readme-live-metrics.yml)
+
+### 🧩 SaaS tenant architecture · expansion-ready
+
+`Tenant 001: TRTT-VOYAGE` is the first workspace represented by this ledger. The presentation and data contract keep account activity separate from repository PR metrics, retain source links and timestamps, and can be extended to tenant-scoped GitHub connections later.
+
+`Future expansion: GitHub OAuth → tenant/workspace identity → scoped encrypted credentials → tenant-isolated metrics/cache → scheduled refresh → dashboard/API`
+
+<sub><strong>Scope truth:</strong> This is a live, single-account GitHub README dashboard with an expansion-ready SaaS presentation—not a deployed multi-user SaaS application. OAuth onboarding, tenant database isolation, subscriptions and billing are NOT IMPLEMENTED here. Repository PR totals are not account-wide contribution totals; do not combine them. Metrics are metadata, not proof of code quality or production readiness.</sub>
+<!-- README-LIVE-METRICS:END -->
