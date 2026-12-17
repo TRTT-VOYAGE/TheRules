@@ -164,3 +164,9 @@ This protocol becomes part of TheRules only after the Owner reviews and merges t
 **Current status:** the complete live 104-repository inventory and all per-repository access/protection states are not verified by this document. This policy defines a controlled workflow; it does not grant GitHub platform permissions or prove that every repository can be modified or merged.
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## Workflow preview
+
+The diagram below summarizes the finite-batch authorization and execution boundary.
+
+![Owner-controlled finite-batch merge workflow](../assets/chat-finite-batch-merge-delegation.svg)
