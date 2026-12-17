@@ -58,16 +58,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Validate generator and tests before discovery
+      - name: Validate generator and tests
         run: |
           node --check scripts/refresh-public-spider-web-registry.mjs
           node --test scripts/test-public-spider-web-registry.mjs
-      - name: Generate public-only registry snapshot
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          GITHUB_ACCOUNT_LOGIN: TRTT-VOYAGE
-          OUTPUT_FILE: registry/public-spider-web-graph.json
-        run: node scripts/refresh-public-spider-web-registry.mjs
       - name: Prepare a dedicated proposal branch
         id: proposal
         shell: bash
@@ -76,19 +70,32 @@ jobs:
         run: |
           set -euo pipefail
           PREFIX="automation/public-spider-web-registry-refresh"
-          OPEN_PR="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --head "$PREFIX" --json number --jq '.[0].number // empty')"
-          if [[ -n "$OPEN_PR" ]]; then
-            BRANCH="$PREFIX"
+          OPEN_ROW="$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --json number,headRefName --jq '[.[] | select(.headRefName | startswith("automation/public-spider-web-registry-refresh"))][0] // empty')"
+          if [[ -n "$OPEN_ROW" ]]; then
+            BRANCH="$(printf '%s' "$OPEN_ROW" | jq -r '.headRefName')"
             git fetch origin "$BRANCH"
-            git checkout --force-create "$BRANCH" "origin/$BRANCH"
+            git switch --force-create "$BRANCH" "origin/$BRANCH"
             git merge --no-edit origin/main
           else
             BRANCH="$PREFIX-$GITHUB_RUN_ID"
-            git checkout --create "$BRANCH" origin/main
+            git switch --create "$BRANCH" origin/main
           fi
           echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Generate and validate the public-only registry snapshot
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_ACCOUNT_LOGIN: TRTT-VOYAGE
+          OUTPUT_FILE: registry/public-spider-web-graph.json
+        run: |
+          node scripts/refresh-public-spider-web-registry.mjs
+          node --test scripts/test-public-spider-web-registry.mjs
+      - name: Commit and push proposal branch
+        id: proposal_commit
+        shell: bash
+        run: |
+          set -euo pipefail
           git add registry/public-spider-web-graph.json
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -96,10 +103,10 @@ jobs:
             exit 0
           fi
           git commit -m "chore: refresh public Spider Web registry"
-          git push --set-upstream origin "$BRANCH"
+          git push --set-upstream origin "${{ steps.proposal.outputs.branch }}"
           echo "changed=true" >> "$GITHUB_OUTPUT"
       - name: Open or update the Owner-review PR
-        if: steps.proposal.outputs.changed == 'true'
+        if: steps.proposal_commit.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           BRANCH: ${{ steps.proposal.outputs.branch }}
