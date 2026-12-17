@@ -1,8 +1,8 @@
 # Owner Operating Rules — One-Commit PRs and Coordinated Batch
 
-**Owner:** Abu Taher  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** Proposed addition — Owner review required  
+**Owner:** Abu Taher
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Status:** Proposed addition — Owner review required
 **Scope:** AI-assisted GitOps, Coordinated Batch, GPU-aware scheduling concepts and Spider Web coordination.
 
 > **THE OWNER TEACHES. THE AI LISTENS, LEARNS, AND EXECUTES WITHIN AUTHORIZATION. GITHUB PROVIDES THE EVIDENCE.**
