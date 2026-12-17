@@ -112,7 +112,7 @@ export function validateRegistry(registry) {
     if (node.visibility !== "public" || node.fork !== false) {
       throw new Error("Registry contains a non-public or fork record.");
     }
-    if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(node.id || "")) {
+    if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(node.id || "") || !node.id.startsWith(`${OWNER}/`)) {
       throw new Error("Registry contains an invalid repository identifier.");
     }
     if (node.url !== `https://github.com/${node.id}`) {
