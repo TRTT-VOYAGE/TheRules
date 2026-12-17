@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080" role="img" aria-labelledby="title desc">
+  <title id="title">DIAMOND KING assistant-side emoji command map</title>
+  <desc id="desc">Nine registered emoji signals, their canonical internal command keys, meanings and permission boundaries. Human-facing signals are emojis; this SVG is the assistant-side reference.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11152D"/>
+      <stop offset="1" stop-color="#0B0E1C"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D6A542"/>
+      <stop offset="1" stop-color="#FFD700"/>
+    </linearGradient>
+    <style>
+      .heading{font:700 38px Inter,Arial,sans-serif;fill:#FFFFFF;letter-spacing:1px}
+      .sub{font:400 18px Inter,Arial,sans-serif;fill:#C8D0E8}
+      .emoji{font:48px "Apple Color Emoji","Segoe UI Emoji",sans-serif}
+      .key{font:700 18px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#67E8F9}
+      .meaning{font:400 18px Inter,Arial,sans-serif;fill:#FFFFFF}
+      .boundary{font:400 15px Inter,Arial,sans-serif;fill:#C8D0E8}
+      .footer{font:700 17px Inter,Arial,sans-serif;fill:#FFD700}
+      .card{fill:#171D3A;stroke:#394366;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1440" height="1080" rx="28" fill="url(#bg)"/>
+  <rect x="54" y="52" width="1332" height="4" rx="2" fill="url(#gold)"/>
+  <text x="72" y="122" class="heading">DIAMOND KING · ASSISTANT COMMAND MAP</text>
+  <text x="72" y="160" class="sub">Internal reference for registered emoji signals · Human-facing interface uses emoji, not shortcut lists</text>
+  <g transform="translate(72 205)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">🔥</text><text x="112" y="58" class="key">ACTIVATE</text>
+    <text x="112" y="91" class="meaning">Start the active task</text>
+    <text x="28" y="148" class="boundary">Only when already defined</text><text x="28" y="176" class="boundary">and explicitly authorized.</text>
+  </g>
+  <g transform="translate(516 205)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">👁️</text><text x="112" y="58" class="key">INSPECT</text>
+    <text x="112" y="91" class="meaning">Inspect source and evidence</text>
+    <text x="28" y="148" class="boundary">Report what is accessible;</text><text x="28" y="176" class="boundary">never invent missing evidence.</text>
+  </g>
+  <g transform="translate(960 205)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">🛠️</text><text x="112" y="58" class="key">BUILD_PREPARE</text>
+    <text x="112" y="91" class="meaning">Prepare or build the work</text>
+    <text x="28" y="148" class="boundary">Stay within the authorized</text><text x="28" y="176" class="boundary">scope; no implied publishing.</text>
+  </g>
+  <g transform="translate(72 455)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">🛡️</text><text x="112" y="58" class="key">PROTECT</text>
+    <text x="112" y="91" class="meaning">Check safety and permissions</text>
+    <text x="28" y="148" class="boundary">Check scope, secrets, risks</text><text x="28" y="176" class="boundary">and duplicate work.</text>
+  </g>
+  <g transform="translate(516 455)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">💎</text><text x="112" y="58" class="key">DIAMOND_KING_QUALITY</text>
+    <text x="112" y="91" class="meaning">Truth-first quality standard</text>
+    <text x="28" y="148" class="boundary">Evidence before claims;</text><text x="28" y="176" class="boundary">no extra authority is granted.</text>
+  </g>
+  <g transform="translate(960 455)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">👑</text><text x="112" y="58" class="key">OWNER_AUTHORITY_MARKER</text>
+    <text x="112" y="91" class="meaning">Abu Taher is the Owner</text>
+    <text x="28" y="148" class="boundary">Authority marker only;</text><text x="28" y="176" class="boundary">not approval or permission.</text>
+  </g>
+  <g transform="translate(72 705)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">✅</text><text x="112" y="58" class="key">PASS_EVIDENCE_MARKER</text>
+    <text x="112" y="91" class="meaning">Evidence-backed PASS</text>
+    <text x="28" y="148" class="boundary">Use only after the named</text><text x="28" y="176" class="boundary">check actually passes.</text>
+  </g>
+  <g transform="translate(516 705)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">⛔</text><text x="112" y="58" class="key">STOP_BLOCKED</text>
+    <text x="112" y="91" class="meaning">Stop and report the blocker</text>
+    <text x="28" y="148" class="boundary">Do not guess or bypass</text><text x="28" y="176" class="boundary">a missing precondition.</text>
+  </g>
+  <g transform="translate(960 705)">
+    <rect class="card" width="408" height="220" rx="20"/>
+    <text x="28" y="74" class="emoji">⚡💎</text><text x="112" y="58" class="key">DIAMOND_TRIGGER_MODE</text>
+    <text x="112" y="91" class="meaning">Resolve active task context</text>
+    <text x="28" y="148" class="boundary">Follow contract and inherited</text><text x="28" y="176" class="boundary">context; never bypass gates.</text>
+  </g>
+  <text x="72" y="1005" class="footer">INTENT ≠ PERMISSION  ·  PASS REQUIRES EVIDENCE  ·  OWNER RETAINS MERGE AUTHORITY</text>
+  <text x="72" y="1040" class="sub">HUMAN LEADS. AI ASSISTS. GITHUB PROVES.</text>
+</svg>

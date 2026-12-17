@@ -49,70 +49,35 @@
 
 </div>
 
-## 💎 Master Trigger & Command Legend
+## 💎 Emoji Command Interface
 
-<details>
-<summary>Show registered emoji, numeric, Bengali and system command signals</summary>
+**Human-facing signals: emoji. Assistant-side reference: SVG.**
 
-**Human input → command resolution → permission check → verified action**
-
-### Emoji signals
-
-| Signal | Registered command | Meaning |
-|---|---|---|
-| 🔥 | `ACTIVATE` | Start an already-defined, authorized task |
-| 👁️ | `INSPECT` | Inspect source, files or evidence |
-| 🛠️ | `BUILD_PREPARE` | Prepare the requested work within current authorization |
-| 🛡️ | `PROTECT` | Check security, permissions, scope and duplication |
-| 💎 | `DIAMOND_KING_QUALITY` | Apply truth-first quality and evidence standards |
-| 👑 | `OWNER_AUTHORITY_MARKER` | Marks Abu Taher as final decision-maker; not an approval |
-| ✅ | `PASS_EVIDENCE_MARKER` | PASS only after the defined check actually passes |
-| ⛔ | `STOP_BLOCKED` | Stop and report the blocker |
-| ⚡💎 | `DIAMOND_TRIGGER_MODE` | Resolve the active task through this contract and inherited context |
-
-### Numeric image-context shortcuts
-
-| Signal | Registered command | Meaning |
-|---|---|---|
-| `১` / `1` | `NOTE_IMAGE_1` | Use the first available task image as context |
-| `২` / `2` | `NOTE_IMAGE_2` | Use the second available task image as context |
-| `৩` / `3` | `NOTE_IMAGE_3` | Use the third available task image as context |
-| `৪` / `4` | `NOTE_IMAGE_4` | Use the fourth available task image as context |
-| `৫` / `5` | `NOTE_IMAGE_5` | Use the fifth available task image as context |
-
-If the requested image is missing, inaccessible or ambiguously ordered, report `BLOCKED`; never guess its contents.
-
-### Bengali text commands
-
-| Exact command | Registered meaning |
+| Emoji | Meaning |
 |---|---|
-| `রিভিউ দাও` | Evidence-based Owner Review in Bangla Mix |
-| `Merge করো` | Inspect readiness and provide merge steps; the Owner performs the merge |
-| `দাও` | Return the complete requested copy-ready artifact |
-| `সত্যি নাকি ডেমো?` | Check real implementation against demo or unverified claims |
-| `বুঝছো?` | Confirm the interpreted task in simple Bangla |
+| 🔥 | Start the already-defined, authorized task |
+| 👁️ | Inspect the relevant source, files or evidence |
+| 🛠️ | Prepare or build the requested work within authorization |
+| 🛡️ | Check safety, permissions, scope and duplication |
+| 💎 | Apply truth-first quality and evidence standards |
+| 👑 | Abu Taher is the Owner and final decision-maker; this is not an approval |
+| ✅ | Mark PASS only after the defined check actually passes |
+| ⛔ | Stop and report the blocker |
+| ⚡💎 | Resolve the active task from this contract and inherited context |
 
-### Architecture and system tokens
+### Emoji combinations
 
-| Token | Defined role | Reality boundary |
-|---|---|---|
-| `GITOPS` | GitHub-governed changes, PR review and evidence | A PR is not a merge or deployment |
-| `GUP` | Proposed Master Scheduler / Driver coordination model | No live scheduler is claimed |
-| `NPU` | Conceptual fast triage and pattern-check role | No dedicated NPU runtime is claimed |
-| `SPIDER WEB` | Trigger registry graph and dependency relationships | A graph is not a live execution engine |
+- 🔥 🛠️ — Prepare the already-authorized active task.
+- 👁️ 🛡️ — Inspect the task and apply protection checks.
+- 👑 ✅ — Owner authority plus proof-required status; not automatic approval or completion.
 
-### Combined-command examples
+**Assistant-side command map (SVG):**
 
-- `🔥 🛠️` — Prepare the already-authorized active task.
-- `👁️ 🛡️` — Inspect the task and apply protection checks.
-- `🔥 🛠️ GITOPS GUP` — Prepare authorized work under GitOps evidence rules; GUP remains a proposed coordination model.
-- `👑 ✅` — Owner-authority marker plus proof-required marker; not automatic approval or completion.
+![Assistant-side emoji command map](assets/architecture/master-trigger-assistant-command-map.svg)
 
-**Governance:** A signal describes intent; it does not grant permission. Unlisted aliases are not commands. Abu Taher retains final authority and merge rights. DIAMOND KING acts only within explicit authorization.
+**Permission boundary:** Emoji describe intent; they do not grant permission. Abu Taher retains final authority and merge rights. DIAMOND KING acts only within explicit authorization. The canonical contract remains the source of truth for command definitions and system behavior.
 
 **DESIGNED ≠ IMPLEMENTED ≠ TESTED ≠ MEASURED**
-
-</details>
 
 ---
 
