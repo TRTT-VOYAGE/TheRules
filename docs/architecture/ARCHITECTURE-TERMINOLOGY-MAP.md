@@ -1,10 +1,10 @@
 # Architecture Terminology Map — External Concepts vs TRTT Voyage
 
-**Document ID:** `TRTT-THE-RULES-ARCH-TERMS-001`
-**Owner / System Builder:** ABU TAHER — TRTT-VOYAGE
-**AI Engineering Partner:** DIAMOND KING
-**Status:** PROPOSED — WAITING FOR OWNER REVIEW AND MERGE
-**Applies to:** GUP, Spider Web, GPU Style, NPU, GitHub Actions and repository automation
+- **Document ID:** `TRTT-THE-RULES-ARCH-TERMS-001`
+- **Owner / System Builder:** ABU TAHER — TRTT-VOYAGE
+- **AI Engineering Partner:** DIAMOND KING
+- **Status:** PROPOSED — WAITING FOR OWNER REVIEW AND MERGE
+- **Applies to:** GUP, Spider Web, GPU Style, NPU, GitHub Actions and repository automation
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
