@@ -1,10 +1,10 @@
 # Master Trigger Contract — One Blueprint, One Million Logical IDs
 
-**Document ID:** `TRTT-MASTER-TRIGGER-CONTRACT-001`  
-**Owner / final authority:** ABU TAHER — TRTT-VOYAGE  
-**AI Engineering Partner:** DIAMOND KING  
-**Parent architecture:** [Master Spider Web + GUP GitOps Blueprint](MASTER-SPIDER-WEB-GUP-GITOPS-BLUEPRINT.md)  
-**Repository:** `TRTT-VOYAGE/TheRules`  
+**Document ID:** `TRTT-MASTER-TRIGGER-CONTRACT-001`
+**Owner / final authority:** ABU TAHER — TRTT-VOYAGE
+**AI Engineering Partner:** DIAMOND KING
+**Parent architecture:** [Master Spider Web + GUP GitOps Blueprint](MASTER-SPIDER-WEB-GUP-GITOPS-BLUEPRINT.md)
+**Repository:** `TRTT-VOYAGE/TheRules`
 **Status:** CONTRACT SPECIFIED — OWNER REVIEW REQUIRED
 
 > **ONE BLUEPRINT. ONE MILLION LOGICAL TRIGGER IDs. SHORT COMMANDS. OWNER-CONTROLLED EXECUTION.**
@@ -196,6 +196,6 @@ The architecture's 1,000,000 figure remains a logical ID namespace until its reg
 
 ---
 
-**ABU TAHER — OWNER / SYSTEM BUILDER**  
-**DIAMOND KING — AI ENGINEERING PARTNER**  
+**ABU TAHER — OWNER / SYSTEM BUILDER**
+**DIAMOND KING — AI ENGINEERING PARTNER**
 **TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
