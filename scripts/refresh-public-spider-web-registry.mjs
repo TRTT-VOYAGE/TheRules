@@ -7,6 +7,8 @@
  * to GitHub. The workflow that calls it is responsible for opening a PR.
  */
 import { readFile, writeFile } from "node:fs/promises";
+import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 
 const OWNER = process.env.GITHUB_ACCOUNT_LOGIN || "TRTT-VOYAGE";
 const OUTPUT_FILE = process.env.OUTPUT_FILE || "registry/public-spider-web-graph.json";
@@ -123,6 +125,9 @@ export function validateRegistry(registry) {
   if (registry.source?.public_records_included !== registry.nodes.length) {
     throw new Error("Public record count does not match the node list.");
   }
+  for (const edge of registry.edges || []) {
+    if (!ids.has(edge.source) || !ids.has(edge.target)) throw new Error("Registry contains an edge to a missing repository.");
+  }
   if (registry.source?.private_records !== "EXCLUDED_WITHOUT_PUBLIC_IDENTIFIERS_OR_COUNTS") {
     throw new Error("Private repository data boundary is missing.");
   }
@@ -167,7 +172,7 @@ async function main() {
   console.log(`PASS: generated ${registry.nodes.length} public non-fork records across ${pages} page(s); private records were excluded.`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   main().catch((error) => {
     console.error(`FAIL: ${error.message}`);
     process.exitCode = 1;
