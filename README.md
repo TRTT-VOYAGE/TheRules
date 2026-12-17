@@ -10,6 +10,17 @@
 
 # THE RULES · TRTT VOYAGE
 
+## MASTER ARCHITECTURE — OWNER-GOVERNED SPIDER WEB + GUP
+
+**Canonical reference:** [Master Architecture Blueprint](docs/architecture/MASTER-SPIDER-WEB-GUP-GITOPS-BLUEPRINT.md) · [Architecture SVG](assets/architecture/master-spider-web-gup-blueprint.svg)
+
+![Owner-Governed Spider Web + GUP Master Architecture](assets/architecture/master-spider-web-gup-blueprint.svg)
+
+**ABU TAHER owns and directs. DIAMOND KING coordinates only authorized work. GUP is the proposed scheduler / Master Controller layer. Spider Web is the Trigger registry graph. GitHub PRs carry reviewable evidence—not one PR per Trigger.** The one-million figure is a logical Trigger ID namespace, not one million simultaneous executions or measured runtime capacity. Controller arithmetic is a design assumption until tested. Owner review and merge remain mandatory.
+
+---
+
+
 **TRUTH · CODE · RESPECT · LOVE · CONTRIBUTION**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
