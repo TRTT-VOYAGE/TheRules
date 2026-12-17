@@ -35,6 +35,18 @@
 
 
 
+## DIAMOND KING — CHATGPT 6 PROMPT & IDENTITY
+
+<div align="center">
+
+<a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/trtt_prompt_for_chatgpt6_diamond_king.png">
+  <img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/trtt_prompt_for_chatgpt6_diamond_king.png" alt="TRTT Voyage — ChatGPT 6 Diamond King prompt and identity artwork" width="100%" />
+</a>
+
+<sub>Owner-provided Diamond King prompt and identity artwork. This image documents the intended assistant identity and project direction; it is not evidence of autonomous runtime capability, permissions, or completed implementation.</sub>
+
+</div>
+
 ## DIAMOND KING COMMAND CENTER
 
 ![DIAMOND KING — Sovereign GitOps Command Center](assets/brand/diamond-king-sovereign-gitops-command-center.svg)
