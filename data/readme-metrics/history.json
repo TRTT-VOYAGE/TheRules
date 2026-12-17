@@ -25,14 +25,14 @@
     },
     {
       "date_italy": "2026-12-17",
-      "captured_at_utc": "2026-12-17T22:40:53.335Z",
-      "captured_at_italy": "17 Dec 2026, 23:40:53 CET",
-      "total_prs": 227,
+      "captured_at_utc": "2026-12-17T22:43:19.841Z",
+      "captured_at_italy": "17 Dec 2026, 23:43:19 CET",
+      "total_prs": 228,
       "open_prs": 0,
-      "merged_prs": 192,
+      "merged_prs": 193,
       "closed_without_merge": 35,
-      "opened_today": 18,
-      "merged_today": 18,
+      "opened_today": 19,
+      "merged_today": 19,
       "first_captured_at_utc": "2026-12-17T02:00:34.318Z"
     }
   ],
@@ -2758,6 +2758,18 @@
       "merged_at": "2026-12-17T22:40:40Z",
       "closed_at": "2026-12-17T22:40:40Z",
       "updated_at": "2026-12-17T22:40:44Z",
+      "created_date_italy": "2026-12-17",
+      "merged_date_italy": "2026-12-17"
+    },
+    {
+      "number": 229,
+      "title": "docs(readme): add TRTT Voyage Facebook teaser artwork",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/229",
+      "state": "closed",
+      "created_at": "2026-12-17T22:42:20Z",
+      "merged_at": "2026-12-17T22:43:09Z",
+      "closed_at": "2026-12-17T22:43:09Z",
+      "updated_at": "2026-12-17T22:43:14Z",
       "created_date_italy": "2026-12-17",
       "merged_date_italy": "2026-12-17"
     }
