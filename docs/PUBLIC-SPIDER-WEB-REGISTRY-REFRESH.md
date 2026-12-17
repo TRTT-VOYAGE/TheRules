@@ -21,7 +21,7 @@ Generate a refreshed public repository metadata snapshot for the Spider Web dire
 
 The workflow creates or updates a dedicated automation branch and opens a pull request. It does not write to `main`, merge, deploy, delete branches, or modify other repositories. Abu Taher reviews and merges the exact PR.
 
-The workflow uses the repository-scoped `GITHUB_TOKEN` with `contents: write` and `pull-requests: write` only in the refresh job. No personal access token or third-party secret is required. The token is not written to the registry or logs.
+The workflow uses the repository-scoped `GITHUB_TOKEN` with `contents: write` and `pull-requests: write` only in the refresh job. No personal access token or third-party secret is required. The token is not written to the registry or logs. GitHub repository settings must permit Actions to create pull requests; if that setting is disabled, the workflow may leave a proposal branch without opening a PR. Do not broaden that setting without Owner approval.
 
 ## Failure behavior
 
