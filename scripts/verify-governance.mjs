@@ -59,7 +59,8 @@ assert.ok(contributionWorkflow.includes("refresh-graph:\n    if: github.event_na
 assert.ok(metricsWorkflow.includes("permissions:\n  contents: read"));
 assert.ok(metricsWorkflow.includes("pull-requests: write"));
 assert.ok(!metricsWorkflow.includes("git push --force"));
-assert.ok(metricsWorkflow.includes("git merge --no-edit origin/main"));
+assert.ok(metricsWorkflow.includes("git merge --no-edit -X theirs origin/main"), "Metrics automation must resolve stale-branch conflicts in favor of current main before regenerating output.");
+assert.ok(!metricsWorkflow.includes("git push --force"));
 assert.ok(pagesWorkflow.includes("run: node scripts/verify-published-pages.mjs"));
 assert.ok(publishedVerifier.includes("45 * 60 * 1000"));
 assert.ok(publishedVerifier.includes('src="./assets/dashboard.js"'));
