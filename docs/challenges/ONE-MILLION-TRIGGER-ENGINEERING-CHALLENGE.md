@@ -8,6 +8,8 @@
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
+![One-Million Trigger Spider Web architecture preview](../../assets/brand/one-million-trigger-spider-web.svg)
+
 ## The challenge
 
 Prove, with reproducible repository evidence, whether a control plane of **200–500 Master Controllers** can deterministically coordinate a logical namespace of **1,000,000 Trigger IDs**.
