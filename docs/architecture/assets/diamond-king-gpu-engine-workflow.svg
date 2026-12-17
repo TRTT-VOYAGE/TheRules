@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Diamond King GPU Engine workflow</title>
+  <desc id="desc">Owner-defined goal flows through task decomposition, bounded parallel engineering lanes, integration and quality gates, pull request, Owner review, authorized merge, and separately authorized deployment.</desc>
+  <defs>
+    <style>
+      .bg{fill:#11152D}.panel{fill:#202744;stroke:#67E8F9;stroke-width:2}.owner{fill:#342B25;stroke:#D6A542;stroke-width:3}.gate{fill:#193B35;stroke:#67E8F9;stroke-width:2}
+      .t{font:700 23px Arial,sans-serif;fill:#fff}.s{font:16px Arial,sans-serif;fill:#DCE7F4}.gold{fill:#FFD700}.line{stroke:#67E8F9;stroke-width:3;fill:none}.muted{font:14px Arial,sans-serif;fill:#B8C6DA}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6" fill="#67E8F9"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="680" rx="24"/>
+  <text x="600" y="52" text-anchor="middle" class="t gold" font-size="30">DIAMOND KING GPU ENGINE</text>
+  <text x="600" y="80" text-anchor="middle" class="muted">Governed AI engineering orchestration · conceptual workflow</text>
+  <rect class="owner" x="390" y="105" width="420" height="66" rx="14"/>
+  <text x="600" y="134" text-anchor="middle" class="t">OWNER GOAL + AUTHORIZATION</text>
+  <text x="600" y="155" text-anchor="middle" class="s">Scope · acceptance criteria · repository</text>
+  <path class="line" marker-end="url(#arrow)" d="M600 171 V205"/>
+  <rect class="panel" x="390" y="210" width="420" height="58" rx="12"/>
+  <text x="600" y="246" text-anchor="middle" class="t">DISPATCHER + DEPENDENCY GRAPH</text>
+  <path class="line" marker-end="url(#arrow)" d="M600 268 V294 H205 V318"/>
+  <path class="line" marker-end="url(#arrow)" d="M600 294 V318"/>
+  <path class="line" marker-end="url(#arrow)" d="M600 294 H995 V318"/>
+  <rect class="panel" x="70" y="322" width="270" height="112" rx="12"/>
+  <text x="205" y="355" text-anchor="middle" class="t">ARCHITECT</text><text x="205" y="383" text-anchor="middle" class="s">Blueprint · dependencies</text><text x="205" y="408" text-anchor="middle" class="s">Acceptance criteria</text>
+  <rect class="panel" x="465" y="322" width="270" height="112" rx="12"/>
+  <text x="600" y="355" text-anchor="middle" class="t">BUILDER + TEST</text><text x="600" y="383" text-anchor="middle" class="s">Scoped implementation</text><text x="600" y="408" text-anchor="middle" class="s">Tests · self-correction</text>
+  <rect class="panel" x="860" y="322" width="270" height="112" rx="12"/>
+  <text x="995" y="355" text-anchor="middle" class="t">AUDITOR</text><text x="995" y="383" text-anchor="middle" class="s">Security · governance</text><text x="995" y="408" text-anchor="middle" class="s">Evidence · risk review</text>
+  <path class="line" marker-end="url(#arrow)" d="M205 434 V466 H600 V484"/>
+  <path class="line" marker-end="url(#arrow)" d="M600 434 V484"/>
+  <path class="line" marker-end="url(#arrow)" d="M995 434 V466 H600"/>
+  <rect class="gate" x="390" y="488" width="420" height="58" rx="12"/>
+  <text x="600" y="524" text-anchor="middle" class="t">INTEGRATE · QA · EVIDENCE GATE</text>
+  <path class="line" marker-end="url(#arrow)" d="M600 546 V570"/>
+  <rect class="panel" x="390" y="574" width="420" height="48" rx="10"/>
+  <text x="600" y="605" text-anchor="middle" class="t">FOCUSED PULL REQUEST</text>
+  <text x="600" y="650" text-anchor="middle" class="muted">Owner review → exact merge authorization → separately authorized deployment</text>
+</svg>
