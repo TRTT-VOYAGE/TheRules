@@ -25,14 +25,14 @@
     },
     {
       "date_italy": "2026-12-17",
-      "captured_at_utc": "2026-12-17T22:37:29.338Z",
-      "captured_at_italy": "17 Dec 2026, 23:37:29 CET",
-      "total_prs": 226,
+      "captured_at_utc": "2026-12-17T22:40:53.335Z",
+      "captured_at_italy": "17 Dec 2026, 23:40:53 CET",
+      "total_prs": 227,
       "open_prs": 0,
-      "merged_prs": 191,
+      "merged_prs": 192,
       "closed_without_merge": 35,
-      "opened_today": 17,
-      "merged_today": 17,
+      "opened_today": 18,
+      "merged_today": 18,
       "first_captured_at_utc": "2026-12-17T02:00:34.318Z"
     }
   ],
@@ -2746,6 +2746,18 @@
       "merged_at": "2026-12-17T22:37:20Z",
       "closed_at": "2026-12-17T22:37:20Z",
       "updated_at": "2026-12-17T22:37:25Z",
+      "created_date_italy": "2026-12-17",
+      "merged_date_italy": "2026-12-17"
+    },
+    {
+      "number": 228,
+      "title": "Add files via upload",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/228",
+      "state": "closed",
+      "created_at": "2026-12-17T22:39:37Z",
+      "merged_at": "2026-12-17T22:40:40Z",
+      "closed_at": "2026-12-17T22:40:40Z",
+      "updated_at": "2026-12-17T22:40:44Z",
       "created_date_italy": "2026-12-17",
       "merged_date_italy": "2026-12-17"
     }
