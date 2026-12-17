@@ -244,7 +244,7 @@ Never turn `DESIGNED` into `IMPLEMENTED`, `IMPLEMENTED` into `TESTED`, or `TESTE
 |---|---|---|
 | A — Single source | One canonical Owner-controlled Blueprint / registry | SPECIFIED |
 | B — Identity separation | Alias, command key, Trigger ID, PR, and execution are distinct | SPECIFIED |
-| C — Exact resolution | Alias resolves to one Owner-defined registry entry; no guessing | SPECIFIED; exact alias records must be read from Owner registry |
+| C — Exact resolution | Every listed numeric, text, and emoji alias resolves to one explicit command key; unlisted aliases are blocked | SPECIFIED for the aliases listed in Sections 2.1–2.2 |
 | D — Context inheritance | Active project/task context and precedence are explicit | SPECIFIED |
 | E — Permission model | Read-only, prepare, write-authorized, and Owner-only boundaries are explicit | SPECIFIED |
 | F — Deterministic lifecycle | Resolution through verification has explicit gates | SPECIFIED |
@@ -253,7 +253,7 @@ Never turn `DESIGNED` into `IMPLEMENTED`, `IMPLEMENTED` into `TESTED`, or `TESTE
 | I — Evidence protocol | Status vocabulary and completion proof are explicit | SPECIFIED |
 | J — Owner authority | Merge and other Owner-only actions remain with Abu Taher | SPECIFIED |
 
-**Important:** `SPECIFIED` means this contract defines the requirement. It does not claim that a runtime resolver, one-million-record registry, GUP scheduler, controller fleet, or live execution engine has been implemented or tested. The exact Owner-defined meanings for the aliases `১` and `২` must be read from the canonical command registry before those commands can be executed. That is a source-resolution requirement, not permission to guess.
+**Important:** `SPECIFIED` means this contract defines the requirement. It does not claim that a runtime resolver, one-million-record registry, GUP scheduler, controller fleet, or live execution engine has been implemented or tested. The aliases explicitly listed in Sections 2.1–2.2 are defined here as the current contract registry. Any unlisted alias or later change requires an Owner-approved contract update before execution.
 
 ## 11. Non-goals and truth boundaries
 
