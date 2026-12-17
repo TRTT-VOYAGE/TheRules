@@ -12,7 +12,7 @@
 
 ## MASTER ARCHITECTURE — OWNER-GOVERNED SPIDER WEB + GUP
 
-**Canonical references:** [Master Architecture Blueprint](docs/architecture/MASTER-SPIDER-WEB-GUP-GITOPS-BLUEPRINT.md) · [Master Trigger Contract — commands, emoji, GITOPS, GUP, NPU and Spider Web rules](docs/architecture/MASTER-TRIGGER-CONTRACT.md) · [Open Architecture SVG](assets/architecture/master-spider-web-gup-blueprint.svg)
+**Canonical references:** [Master Architecture Blueprint](docs/architecture/MASTER-SPIDER-WEB-GUP-GITOPS-BLUEPRINT.md) · [Master Trigger Contract — commands, emoji, GITOPS, GUP, NPU and Spider Web rules](docs/architecture/MASTER-TRIGGER-CONTRACT.md) · [Open Architecture SVG](assets/architecture/master-spider-web-gup-blueprint.svg) · [Architecture Terminology Map — GUP, Spider Web, GPU Style and NPU](docs/architecture/ARCHITECTURE-TERMINOLOGY-MAP.md)
 
 ![Master Architecture and Trigger Contract — Owner-Governed Spider Web + GUP](assets/architecture/master-spider-web-gup-blueprint.svg)
 
