@@ -1,10 +1,10 @@
 # Master Architecture Blueprint — Owner-Governed Spider Web + GUP
 
-**Document ID:** `TRTT-THE-RULES-MASTER-ARCH-001`  
-**Owner / System Builder:** ABU TAHER — TRTT-VOYAGE  
-**AI Engineering Partner:** DIAMOND KING  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** PROPOSED — WAITING FOR OWNER REVIEW AND MERGE  
+**Document ID:** `TRTT-THE-RULES-MASTER-ARCH-001`
+**Owner / System Builder:** ABU TAHER — TRTT-VOYAGE
+**AI Engineering Partner:** DIAMOND KING
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Status:** PROPOSED — WAITING FOR OWNER REVIEW AND MERGE
 **Consolidates:** PR #216 (engineering challenge), PR #217 (Owner architecture review record), PR #218 (Owner operating rules). PR #219's corrective commit is already incorporated into PR #218's branch history.
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -199,6 +199,6 @@ This consolidation does not rewrite the historical PR records or imply that thei
 
 ---
 
-**ABU TAHER — OWNER / SYSTEM BUILDER**  
-**DIAMOND KING — AI ENGINEERING PARTNER**  
+**ABU TAHER — OWNER / SYSTEM BUILDER**
+**DIAMOND KING — AI ENGINEERING PARTNER**
 **TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
