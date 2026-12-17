@@ -28,7 +28,7 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Prepare Owner-review branch with fast-forward-only push
+      - name: Prepare Owner-review branch without losing current main content
         shell: bash
         run: |
           set -euo pipefail
@@ -39,7 +39,10 @@ jobs:
           if git ls-remote --exit-code --heads origin automation/readme-live-metrics >/dev/null 2>&1; then
             git fetch origin automation/readme-live-metrics
             git switch --force-create automation/readme-live-metrics origin/automation/readme-live-metrics
-            git merge --no-edit origin/main
+            # The automation branch only carries generated README/history output. Resolve overlapping edits
+            # in favor of current main, then regenerate the metrics from the GitHub API below.
+            # This avoids stale-branch conflicts without force-pushing or discarding main's README.
+            git merge --no-edit -X theirs origin/main
           else
             git switch --create automation/readme-live-metrics origin/main
           fi
