@@ -27,17 +27,88 @@ The Blueprint is the canonical source of command meaning, identity, ownership, r
 
 These layers MUST NOT be conflated. A short command is not automatically a Trigger ID. A Trigger ID is not a GitHub PR. A PR is not a Trigger execution.
 
+
+## 2.1 Owner-defined numeric short-command registry
+
+The following meanings are explicitly defined by the Owner in the command brief for this contract. They are command aliases, not Trigger IDs.
+
+| Exact shortcut | Canonical command key | Meaning | Required behavior |
+|---|---|---|---|
+| `১` / `1` | `NOTE_IMAGE_1` | Note Image 1 — save as context | Inspect the first image attached or explicitly referenced in the active task; record only relevant visible context. If no such image is available, report `BLOCKED`; never invent image contents. |
+| `২` / `2` | `NOTE_IMAGE_2` | Note Image 2 — save as context | Same rule for the second image. |
+| `৩` / `3` | `NOTE_IMAGE_3` | Note Image 3 — save as context | Same rule for the third image. |
+| `৪` / `4` | `NOTE_IMAGE_4` | Note Image 4 — save as context | Same rule for the fourth image. |
+| `৫` / `5` | `NOTE_IMAGE_5` | Note Image 5 — save as context | Same rule for the fifth image. |
+| `রিভিউ দাও` | `OWNER_REVIEW_BN_MIX` | Give Owner Review in Bangla Mix | Return a concise Bangla-mixed review with findings, evidence, risks, and Owner action. |
+| `Merge করো` | `OWNER_MERGE_STEPS` | Give merge steps; Owner clicks Merge | Inspect readiness and provide steps only. AI MUST NOT merge or click the merge control. |
+| `দাও` | `COPY_READY_ARTIFACT` | Give a copy-paste-ready file | Return the complete requested artifact; do not publish or write it to GitHub unless separately authorized. |
+| `সত্যি নাকি ডেমো?` | `VERIFY_REAL_VS_DEMO` | Verify real vs demo with proof | Separate implemented/live evidence from mock, sample, design-only, or unverified claims. |
+| `বুঝছো?` | `CONFIRM_IN_SIMPLE_BANGLA` | Confirm in simple Bangla | Briefly restate the interpreted task and important boundary; do not claim execution. |
+
+For the numeric image commands, image position is scoped to the current user-supplied image set in the active task. A missing image, uncertain ordering, or inaccessible attachment is `BLOCKED`, not permission to guess. “Save as context” means use relevant information in the current task context; it does not claim permanent memory storage.
+
+## 2.2 Emoji command registry
+
+| Emoji | Canonical command key | Meaning | Action and boundary |
+|---|---|---|---|
+| 🔥 | `ACTIVATE` | Activate / start | Begin the already-defined, authorized task. It does not grant write or publish permission. |
+| 👁️ | `INSPECT` | Inspect / check | Inspect available source, files, evidence, or user-supplied screenshots; state what is and is not accessible. |
+| 🛠️ | `BUILD_PREPARE` | Build / create | Prepare the requested file, code, or PR-ready change within the current authorization. A PR or repository write is not implied by the emoji alone. |
+| 🛡️ | `PROTECT` | Protect / security | Check scope, permissions, secrets, safety, duplication, and evidence integrity; stop on a blocker. |
+| 💎 | `DIAMOND_KING_QUALITY` | Diamond King mode | Apply high-quality, truth-first work and evidence reporting; this grants no additional authority. |
+| 👑 | `OWNER_AUTHORITY_MARKER` | Owner authority | Identifies Abu Taher as final decision-maker. It is not, by itself, an approval, authorization, or instruction to perform an Owner-only action. |
+| ✅ | `PASS_EVIDENCE_MARKER` | PASS with proof | Use only after the defined check has actually passed and its evidence is available. The symbol alone never creates a PASS. |
+| ⛔ | `STOP_BLOCKED` | Stop / blocked | Stop the affected action and report the blocker and the precise Owner decision or input needed. |
+| ⚡💎 | `DIAMOND_TRIGGER_MODE` | Diamond Trigger | Activate this contract's context-driven command mode: resolve the active task from this Blueprint and inherited context, then follow permission and evidence gates. If no unique task can be resolved, ask one focused question. It does not bypass authorization. |
+
+The Bengali digit `১` remains the numeric command `NOTE_IMAGE_1`; it is not a second, competing emoji command. Emoji are command tokens only where this table defines them.
+
+## 2.3 Combined-command grammar
+
+When multiple registered tokens appear together, interpret them as a sequence of modifiers for one active task, not as unrelated tasks:
+
+1. Resolve the active task and its target from the latest Owner instruction and inherited context.
+2. Apply `🔥` as activation, `👁️` as inspection, `🛡️` as protection, `🛠️` as preparation/build, and `💎` as quality/evidence requirements.
+3. Apply the system trigger contracts in Section 2.4 when their names are present.
+4. Enforce all permission gates before any write or external action.
+5. If the sequence contains contradictory instructions, an unresolved target, or an absent required attachment, stop and ask one focused question.
+
+Examples:
+- `🔥 🛠️` = start preparing/building the already-authorized active task.
+- `👁️ 🛡️` = inspect the active task and apply safety/evidence checks.
+- `🔥 🛠️ GITOPS GUP` = prepare the authorized task under GitOps evidence rules, with GUP treated as the proposed scheduling concept—not as a running service.
+- `👑 ✅` does **not** mean Owner approval or task completion. It is only an Owner-authority marker plus a proof-required status marker; actual approval and PASS each require their own evidence.
+
+## 2.4 System trigger contracts
+
+### GITOPS — GitHub as the evidence source
+
+`GITOPS` selects the GitHub-governed delivery mode. Changes are proposed through a focused feature branch and PR when repository changes are authorized. Record the actual commit SHA, PR URL/number, required checks, review state, and read-back evidence. Chat messages or screenshots alone are not GitHub proof. A PR is not a merge, and a merge is not deployment proof. Owner review and merge authority remain with Abu Taher; under this active project instruction, DIAMOND KING does not merge.
+
+### GUP — proposed Master Scheduler / Driver concept
+
+`GUP` selects the proposed logical scheduler/coordinator model for assigning work across controller partitions. The arithmetic examples `200 × 5,000 = 1,000,000` and `500 × 2,000 = 1,000,000` describe possible logical-ID partitioning only. They do not prove that 200–500 controllers exist, are running, or can process those IDs. GUP is not asserted to be an implemented GPU driver or live scheduler. Runtime execution, throughput, recovery, and capacity remain `NOT TESTED` unless separately measured.
+
+### NPU — fast triage / pattern-check role
+
+`NPU` selects a fast reasoning/triage pass for checking whether evidence appears real or demo, whether a pattern repeats, and whether a known issue may recur. It is a conceptual role in this Blueprint, not a claim that dedicated NPU hardware or a separate NPU runtime is connected. It may recommend; it cannot approve, merge, or override the Owner.
+
+### SPIDER WEB — Trigger registry graph
+
+`SPIDER WEB` selects the registry-graph model. A node represents a Trigger record with at least Trigger ID, Owner, Shard, State, and Proof Hash; an edge represents an explicitly defined dependency or coordination link. The graph records namespace and relationships; it is not, by itself, a live execution engine. Creating a Trigger ID means creating a registry record, not opening a GitHub PR. One million logical rows do not imply one million PRs or live executions.
+
+
 ## 3. Canonical source and command resolution
 
 ### 3.1 Source of truth
 
-1. Resolve the Owner's exact command alias against the canonical, Owner-defined Master Trigger command registry.
+1. Resolve the Owner's exact command alias against this versioned contract registry and any explicitly linked Owner-approved registry extension. The tables in Sections 2.1–2.4 are the canonical definitions for the commands listed there.
 2. Preserve the alias exactly as supplied, including Bengali digits and Bengali/English wording. Normalize only equivalent representation where the registry explicitly permits it.
 3. Load the command's definition, required context, target, dependencies, permission level, preconditions, and expected evidence.
 4. Resolve the target against the active project and task context only when that context is unambiguous.
 5. Execute only the action described by the resolved registry entry and only within its authorization boundary.
 
-The Owner's existing Blueprint remains authoritative for the meanings of `১` and `২`. This contract does not guess, rename, or silently replace those meanings. The resolver must retrieve their exact Owner-defined registry entries before acting. If the canonical entry is unavailable, conflicting, or incomplete, mark the command `BLOCKED — REGISTRY RESOLUTION REQUIRED`; do not infer an action from the number alone.
+The numeric and emoji meanings explicitly listed in Sections 2.1–2.2 are Owner-provided definitions recorded in this contract. Do not invent meanings for unlisted aliases. If a command is absent, conflicting, or incomplete, mark it `BLOCKED — REGISTRY RESOLUTION REQUIRED`; do not infer an action.
 
 ### 3.2 Required command registry record
 
@@ -71,11 +142,13 @@ A short command inherits context; it does not erase it. Before acting, the coord
 
 Apply this precedence when instructions conflict:
 
-1. The Owner's latest explicit instruction in the current task;
+1. The Owner's latest explicit instruction in the current task, subject to non-overridable safety and platform constraints;
 2. The latest explicit Owner decision for the same active work item;
 3. The canonical Owner-approved Blueprint and command registry;
 4. Earlier conversation context that remains applicable;
 5. General defaults.
+
+A short command avoids repeating the full task only when its registry entry and active context resolve the task uniquely. The AI must not demand the full prompt again when the contract already supplies it; it must ask one focused question only for a genuinely missing essential input, conflict, unavailable attachment, or authorization gate.
 
 A lower-priority source MUST NOT override a higher-priority instruction. Do not carry context across unrelated projects or repositories merely because a short command was used. If two equally authoritative instructions conflict, stop and ask one focused question.
 
