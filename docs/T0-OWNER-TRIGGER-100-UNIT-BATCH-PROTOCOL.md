@@ -64,7 +64,7 @@ Every Owner Trigger batch and its report must include a current evidence row for
 3. `TRTT-VOYAGE/TRTT-CLIENTFLOW`
 4. `TRTT-VOYAGE/TheRules`
 5. `TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS`
-6. `TRTT-VOYAGE/GitHub-SEO-Spider-Web-`
+6. `TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB` (repository ID `1491147427`; renamed from `GitHub-SEO-Spider-Web-`)
 
 For each of the six, record repository identity/visibility, inspected commit SHA and timestamp, trigger-relevant task or `NO CHANGE REQUIRED`, dependencies, evidence link, and a truthful status (`PASS`, `FAIL`, `NOT TESTED`, `NOT VERIFIED`, `BLOCKED`, or `NOT APPLICABLE` with reason). If inaccessible, mark `INACCESSIBLE`; never silently omit it or infer a pass.
 
