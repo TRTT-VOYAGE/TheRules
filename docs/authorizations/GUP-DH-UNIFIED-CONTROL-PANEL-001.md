@@ -9,6 +9,8 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+![GUP control-panel authorization and security boundary preview](../../assets/brand/security-boundary-map.svg)
+
 ## 1. Decision requested
 
 Authorize one integrated, bounded **GUP Unified Control Panel** Child PR. The requested outcome is one coherent panel and one connected local control-plane implementation—not a sequence of disconnected prototype PRs.
