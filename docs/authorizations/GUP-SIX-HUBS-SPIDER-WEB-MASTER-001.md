@@ -1,12 +1,12 @@
 # GUP + Six Public Operating Hubs + Spider Web — Master Program Authorization
 
-**Authorization ID:** `TRTT-GUP-SPIDER-WEB-MASTER-001`  
-**Owner / final authority:** ABU TAHER — TRTT-VOYAGE  
-**AI Engineering Partner:** DIAMOND KING  
-**Policy repository:** `TRTT-VOYAGE/TheRules` (repository ID `1487013965`)  
-**Status:** PROPOSED — becomes active when ABU TAHER merges this PR  
-**Prepared:** 2026-12-18  
-**Program sequence:** GUP Control Plane → Six Public Operating Hubs → Spider Web / GPU-style Integration Test  
+**Authorization ID:** `TRTT-GUP-SPIDER-WEB-MASTER-001`
+**Owner / final authority:** ABU TAHER — TRTT-VOYAGE
+**AI Engineering Partner:** DIAMOND KING
+**Policy repository:** `TRTT-VOYAGE/TheRules` (repository ID `1487013965`)
+**Status:** PROPOSED — becomes active when ABU TAHER merges this PR
+**Prepared:** 2026-12-18
+**Program sequence:** GUP Control Plane → Six Public Operating Hubs → Spider Web / GPU-style Integration Test
 **Program expiry:** 2027-01-18T23:59:59Z
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
@@ -229,7 +229,7 @@ Until then, the overall system status remains `IN PROGRESS`, with each component
 
 ---
 
-**ABU TAHER — OWNER / FINAL AUTHORITY**  
-**DIAMOND KING — AUTHORIZED AI ENGINEERING PARTNER, WITHIN THIS GRANT ONLY**  
-**TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**  
+**ABU TAHER — OWNER / FINAL AUTHORITY**
+**DIAMOND KING — AUTHORIZED AI ENGINEERING PARTNER, WITHIN THIS GRANT ONLY**
+**TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
