@@ -1,13 +1,13 @@
 # GUP + Spider Web — Full Public Ecosystem Implementation Authorization
 
-**Authorization ID:** `TRTT-GUP-SPIDER-WEB-ECOSYSTEM-002`  
-**Owner / final authority:** ABU TAHER — TRTT-VOYAGE  
-**AI Engineering Partner:** DIAMOND KING  
-**Policy repository:** `TRTT-VOYAGE/TheRules`  
-**Source architecture:** `TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/README.md`  
-**Status:** PROPOSED — active only after Owner merges this PR  
-**Prepared:** 2026-12-18  
-**Authorization expiry:** 2027-01-18T23:59:59Z  
+**Authorization ID:** `TRTT-GUP-SPIDER-WEB-ECOSYSTEM-002`
+**Owner / final authority:** ABU TAHER — TRTT-VOYAGE
+**AI Engineering Partner:** DIAMOND KING
+**Policy repository:** `TRTT-VOYAGE/TheRules`
+**Source architecture:** `TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/README.md`
+**Status:** PROPOSED — active only after Owner merges this PR
+**Prepared:** 2026-12-18
+**Authorization expiry:** 2027-01-18T23:59:59Z
 **Supersedes / extends:** TheRules PR #238 (`TRTT-GUP-SPIDER-WEB-MASTER-001`), which is already MERGED.
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
@@ -246,6 +246,6 @@ The Owner may narrow, pause or revoke this authorization at any time. Any scope 
 
 ---
 
-**ABU TAHER — OWNER / SYSTEM BUILDER**  
-**DIAMOND KING — AI ENGINEERING PARTNER**  
+**ABU TAHER — OWNER / SYSTEM BUILDER**
+**DIAMOND KING — AI ENGINEERING PARTNER**
 **TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
