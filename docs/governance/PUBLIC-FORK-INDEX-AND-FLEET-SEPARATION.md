@@ -1,11 +1,11 @@
 # Public Fork Index and Spider Web Fleet Separation
 
-**Policy ID:** `TRTT-GOV-PUBLIC-FORK-INDEX-001`  
-**Owner / final authority:** ABU TAHER — TRTT-VOYAGE  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Status:** PROPOSED — WAITING FOR OWNER REVIEW AND MERGE  
-**Canonical public fork index:** [PR #34 — Public Fork Repository Name Index](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/pull/34)  
-**Machine-readable index:** [`config/public_fork_repository_index.json`](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/config/public_fork_repository_index.json)  
+**Policy ID:** `TRTT-GOV-PUBLIC-FORK-INDEX-001`
+**Owner / final authority:** ABU TAHER — TRTT-VOYAGE
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Status:** PROPOSED — WAITING FOR OWNER REVIEW AND MERGE
+**Canonical public fork index:** [PR #34 — Public Fork Repository Name Index](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/pull/34)
+**Machine-readable index:** [`config/public_fork_repository_index.json`](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/config/public_fork_repository_index.json)
 **Human-readable index:** [`docs/public-fork-repository-index.md`](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/docs/public-fork-repository-index.md)
 
 ## Architecture preview
