@@ -8,6 +8,9 @@
 
 ## 1. Purpose
 
+![Six public operating hubs and governed GUP delivery](../../assets/architecture/six-hub-delivery-boundary.svg)
+
+
 This addendum reconciles the older single-control-plane / single-PR wording in the historical Spider Web execution blueprint with the later Owner-approved full public-ecosystem authorization.
 
 The later authorization explicitly permits scoped feature branches, commits and repository-specific pull requests in eligible public target repositories. Therefore, the earlier one-PR-only restriction is superseded **only for work that satisfies the exact scope and safeguards of authorization `TRTT-GUP-SPIDER-WEB-ECOSYSTEM-002`**.
