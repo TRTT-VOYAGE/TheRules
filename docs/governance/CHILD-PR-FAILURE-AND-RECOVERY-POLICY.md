@@ -1,9 +1,9 @@
 # Child PR Failure and Recovery Policy
 
-**Document ID:** `TRTT-CHILD-PR-RECOVERY-001`  
-**Status:** Proposed — Owner review required  
-**Owner / final authority:** ABU TAHER — TRTT-VOYAGE  
-**AI Engineering Partner:** DIAMOND KING  
+**Document ID:** `TRTT-CHILD-PR-RECOVERY-001`
+**Status:** Proposed — Owner review required
+**Owner / final authority:** ABU TAHER — TRTT-VOYAGE
+**AI Engineering Partner:** DIAMOND KING
 **Applies to:** Master PR orchestration and independently reviewable Child PRs across an authorized repository batch.
 
 > **ONE CHILD FAILURE DOES NOT MEAN THE WHOLE BATCH FAILED. ISOLATE, DIAGNOSE, REPAIR, RETRY, VERIFY.**
