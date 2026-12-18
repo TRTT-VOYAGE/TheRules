@@ -22,7 +22,7 @@
     "crm_product": "TRTT-VOYAGE/TRTT-CLIENTFLOW",
     "publishing": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
     "presentation": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
-    "discovery": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+    "discovery": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
     "governance": "TRTT-VOYAGE/TheRules"
   },
   "nodes": [
@@ -749,7 +749,10 @@
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-DEALS-HUB",
         "basis": "Current public GitHub repository metadata; public non-fork search result."
-      }
+      },
+      "aliases": [
+        "TRTT-VOYAGE/trtt-deals-hub"
+      ]
     },
     {
       "id": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
@@ -1824,7 +1827,10 @@
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
         "basis": "Current public GitHub repository metadata; public non-fork search result."
-      }
+      },
+      "aliases": [
+        "TRTT-VOYAGE/GitHub-SEO-Spider-Web-"
+      ]
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
@@ -2164,616 +2170,616 @@
   ],
   "edges": [
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/ABU-TAHER",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/DR-DK-CORE-KERNEL",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/DR-DK-SAAS-NEW",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/news-automation",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/potential-octo-computing-machine",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/Privacy-Ownership-Controls",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TheRules",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-ai-model-framework",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-blogger-publishing-automation",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-BUSINESS-OS",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-CLIENTFLOW",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
-      "target": "TRTT-VOYAGE/trtt-deals-hub",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-DEALS-HUB",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-erp-crm-business-platform",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-EvidenceLedger",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-free-api-directory",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-free-programming-books-library",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-free-programming-learning-platform",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-github-gitops-pr-governance",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-GitHub-Studio",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-gitops-evidence-ledger",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-google-search-console-insights",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-legacy",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-local-ai-model-runner",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-motherbox-survival",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-proofdesk",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Python-100",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-python-django-backend-framework",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-react-ui-component-library",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-schema-markup-generator",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-seo-technical-audit-engine",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-Agent-Engine",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-API-Directory",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-GitHub-Insights",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-Graph-Engine",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-Project-Directory",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Spider-Web-Framework",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-tailwind-css-design-framework",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-CRM",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VoyageKit-",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTTcontributions",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTTVOYAGE",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
     },
     {
-      "source": "TRTT-VOYAGE/GitHub-SEO-Spider-Web-",
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
