@@ -37,14 +37,14 @@
     },
     {
       "date_italy": "2026-12-18",
-      "captured_at_utc": "2026-12-18T00:29:16.925Z",
-      "captured_at_italy": "18 Dec 2026, 01:29:16 CET",
-      "total_prs": 229,
+      "captured_at_utc": "2026-12-18T01:15:56.209Z",
+      "captured_at_italy": "18 Dec 2026, 02:15:56 CET",
+      "total_prs": 230,
       "open_prs": 0,
-      "merged_prs": 194,
+      "merged_prs": 195,
       "closed_without_merge": 35,
-      "opened_today": 1,
-      "merged_today": 1,
+      "opened_today": 2,
+      "merged_today": 2,
       "first_captured_at_utc": "2026-12-18T00:29:16.925Z"
     }
   ],
@@ -2793,7 +2793,19 @@
       "created_at": "2026-12-18T00:21:24Z",
       "merged_at": "2026-12-18T00:28:43Z",
       "closed_at": "2026-12-18T00:28:43Z",
-      "updated_at": "2026-12-18T00:28:48Z",
+      "updated_at": "2026-12-18T00:48:55Z",
+      "created_date_italy": "2026-12-18",
+      "merged_date_italy": "2026-12-18"
+    },
+    {
+      "number": 231,
+      "title": "docs(governance): define isolated Child PR failure recovery",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/231",
+      "state": "closed",
+      "created_at": "2026-12-18T00:58:03Z",
+      "merged_at": "2026-12-18T01:15:46Z",
+      "closed_at": "2026-12-18T01:15:46Z",
+      "updated_at": "2026-12-18T01:15:52Z",
       "created_date_italy": "2026-12-18",
       "merged_date_italy": "2026-12-18"
     }
