@@ -8,6 +8,8 @@
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
+![Fleet-wide Spider Web governance architecture](assets/fleet-wide-spider-web-unification.svg)
+
 ## 1. Owner request and intended outcome
 
 This proposal requests an Owner decision to unify the TRTT-VOYAGE repository portfolio through the existing Spider Web + GUP architecture, with **TRTT-CLIENTFLOW as a product/navigation hub** and **TheRules as the canonical governance authority**.
