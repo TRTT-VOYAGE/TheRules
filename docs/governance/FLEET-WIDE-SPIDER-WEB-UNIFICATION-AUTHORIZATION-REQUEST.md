@@ -1,9 +1,9 @@
 # Fleet-Wide Spider Web Unification — Owner Authorization Request
 
-**Document ID:** `TRTT-FLEET-SPIDER-WEB-AUTH-REQUEST-001`  
-**Owner / final authority:** ABU TAHER — TRTT-VOYAGE  
-**AI Engineering Partner:** DIAMOND KING  
-**Status:** PROPOSED — WAITING FOR OWNER REVIEW  
+**Document ID:** `TRTT-FLEET-SPIDER-WEB-AUTH-REQUEST-001`
+**Owner / final authority:** ABU TAHER — TRTT-VOYAGE
+**AI Engineering Partner:** DIAMOND KING
+**Status:** PROPOSED — WAITING FOR OWNER REVIEW
 **Requested outcome:** One governed Spider Web directory and traceable PR-to-repository-to-website navigation across the complete Owner-approved repository portfolio.
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -229,6 +229,6 @@ Please review this proposal and decide whether to adopt the fleet-wide Spider We
 
 If approved, the next deliverable is the **complete exact repository inventory and public/private-safe connection map**, followed by the Owner-reviewed per-repository grant envelope and one-repository pilot. No additional repository writes begin merely because this PR is opened or merged.
 
-**ABU TAHER — OWNER / SYSTEM BUILDER**  
-**DIAMOND KING — AI ENGINEERING PARTNER**  
+**ABU TAHER — OWNER / SYSTEM BUILDER**
+**DIAMOND KING — AI ENGINEERING PARTNER**
 **TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
