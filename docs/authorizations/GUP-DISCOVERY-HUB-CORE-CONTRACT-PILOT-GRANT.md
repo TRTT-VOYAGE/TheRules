@@ -8,6 +8,10 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+![GUP Spider Web control-plane architecture preview](../../assets/architecture/master-spider-web-gup-blueprint.svg)
+
+*Context diagram: the wider GUP Spider Web architecture. This grant authorizes only the exact Core Contract pilot described below.*
+
 ## 1. Decision requested
 
 Approve one narrowly scoped implementation pilot for the GUP Core Contract in the Discovery Hub. This is not a fleet-wide grant, not a standing authorization for future Child PRs, and not permission to modify other repositories.
