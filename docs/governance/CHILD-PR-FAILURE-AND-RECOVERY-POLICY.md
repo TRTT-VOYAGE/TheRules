@@ -8,6 +8,8 @@
 
 > **ONE CHILD FAILURE DOES NOT MEAN THE WHOLE BATCH FAILED. ISOLATE, DIAGNOSE, REPAIR, RETRY, VERIFY.**
 
+![Child PR failure recovery flow](../../assets/architecture/child-pr-failure-recovery.svg)
+
 ## 1. Decision
 
 When one Child PR fails, the default response is **targeted recovery of that Child PR**, not rollback of the Master PR and not a blind rerun of the entire batch.
