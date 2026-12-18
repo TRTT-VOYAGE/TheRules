@@ -8,6 +8,12 @@
 **Machine-readable index:** [`config/public_fork_repository_index.json`](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/config/public_fork_repository_index.json)  
 **Human-readable index:** [`docs/public-fork-repository-index.md`](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/docs/public-fork-repository-index.md)
 
+## Architecture preview
+
+The diagram below shows the separation between the public fork-name index, the Spider Web public non-fork fleet, and opaque-only private inventory. Counts are the recorded PR #34 snapshot, not live totals or runtime evidence.
+
+![Public fork index and Spider Web fleet separation](../../assets/architecture/public-fork-index-fleet-separation.svg)
+
 ## 1. Purpose
 
 This policy keeps two different repository collections separate:
