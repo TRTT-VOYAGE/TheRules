@@ -34,6 +34,18 @@
       "opened_today": 19,
       "merged_today": 19,
       "first_captured_at_utc": "2026-12-17T02:00:34.318Z"
+    },
+    {
+      "date_italy": "2026-12-18",
+      "captured_at_utc": "2026-12-18T00:29:16.925Z",
+      "captured_at_italy": "18 Dec 2026, 01:29:16 CET",
+      "total_prs": 229,
+      "open_prs": 0,
+      "merged_prs": 194,
+      "closed_without_merge": 35,
+      "opened_today": 1,
+      "merged_today": 1,
+      "first_captured_at_utc": "2026-12-18T00:29:16.925Z"
     }
   ],
   "pull_requests": [
@@ -2772,6 +2784,18 @@
       "updated_at": "2026-12-17T22:43:14Z",
       "created_date_italy": "2026-12-17",
       "merged_date_italy": "2026-12-17"
+    },
+    {
+      "number": 230,
+      "title": "docs(governance): preserve public fork index and fleet separation rules",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/230",
+      "state": "closed",
+      "created_at": "2026-12-18T00:21:24Z",
+      "merged_at": "2026-12-18T00:28:43Z",
+      "closed_at": "2026-12-18T00:28:43Z",
+      "updated_at": "2026-12-18T00:28:48Z",
+      "created_date_italy": "2026-12-18",
+      "merged_date_italy": "2026-12-18"
     }
   ]
 }
