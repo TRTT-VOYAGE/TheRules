@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Child PR failure recovery flow</title>
+  <desc id="desc">Isolate a failed child pull request, diagnose the cause, repair it, retry only that child, verify evidence, and report status. Master orchestration is paused only for a master-level defect.</desc>
+  <defs>
+    <style>
+      .bg{fill:#11152D}.node{fill:#202744;stroke:#67E8F9;stroke-width:2}.warn{fill:#34263A;stroke:#E98BAF;stroke-width:2}.owner{fill:#3B321D;stroke:#D6A542;stroke-width:2}
+      .t{font:600 22px Arial,sans-serif;fill:#fff}.s{font:16px Arial,sans-serif;fill:#DCE7F4}.a{stroke:#67E8F9;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L8 3L0 6" fill="none" stroke="#67E8F9" stroke-width="1.5"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="420" rx="24"/>
+  <text x="52" y="58" class="t" font-size="28">CHILD PR FAILURE — TARGETED RECOVERY</text>
+  <text x="52" y="88" class="s">One failed child does not roll back successful siblings or the Master PR.</text>
+  <g>
+    <rect class="warn" x="48" y="150" width="165" height="112" rx="14"/><text class="t" x="130" y="195" text-anchor="middle">ISOLATE</text><text class="s" x="130" y="224" text-anchor="middle">Failed child only</text>
+    <path class="a" d="M213 206H248" marker-end="url(#arrow)"/>
+    <rect class="node" x="255" y="150" width="165" height="112" rx="14"/><text class="t" x="337" y="195" text-anchor="middle">DIAGNOSE</text><text class="s" x="337" y="224" text-anchor="middle">Classify root cause</text>
+    <path class="a" d="M420 206H455" marker-end="url(#arrow)"/>
+    <rect class="node" x="462" y="150" width="165" height="112" rx="14"/><text class="t" x="544" y="195" text-anchor="middle">REPAIR</text><text class="s" x="544" y="224" text-anchor="middle">Fix before retry</text>
+    <path class="a" d="M627 206H662" marker-end="url(#arrow)"/>
+    <rect class="node" x="669" y="150" width="165" height="112" rx="14"/><text class="t" x="751" y="195" text-anchor="middle">RETRY</text><text class="s" x="751" y="224" text-anchor="middle">Targeted, bounded</text>
+    <path class="a" d="M834 206H869" marker-end="url(#arrow)"/>
+    <rect class="node" x="876" y="150" width="145" height="112" rx="14"/><text class="t" x="948" y="195" text-anchor="middle">VERIFY</text><text class="s" x="948" y="224" text-anchor="middle">Read-back checks</text>
+    <path class="a" d="M1021 206H1056" marker-end="url(#arrow)"/>
+    <rect class="owner" x="1063" y="150" width="105" height="112" rx="14"/><text class="t" x="1115" y="195" text-anchor="middle">REPORT</text><text class="s" x="1115" y="224" text-anchor="middle">Owner</text>
+  </g>
+  <rect class="warn" x="255" y="310" width="765" height="62" rx="12"/>
+  <text class="t" x="637" y="337" text-anchor="middle">MASTER-LEVEL DEFECT?</text>
+  <text class="s" x="637" y="360" text-anchor="middle">Pause new dispatches • preserve evidence • Owner-approved corrective action only</text>
+</svg>
