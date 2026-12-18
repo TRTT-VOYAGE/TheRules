@@ -10,7 +10,7 @@
 
 ![Fleet-wide Spider Web governance architecture](assets/fleet-wide-spider-web-unification.svg)
 
-## 1. Owner request and intended outcome
+## 1. Owner-approved outcome and intended experience
 
 This document records the Owner-approved target to unify the TRTT-VOYAGE repository portfolio through the existing Spider Web + GUP architecture, with **TRTT-CLIENTFLOW as a product/navigation hub** and **TheRules as the canonical governance authority**. Approval is evidenced by the merge of [TheRules PR #232](https://github.com/TRTT-VOYAGE/TheRules/pull/232) on 2026-12-18.
 
@@ -26,7 +26,7 @@ The goal is to make every eligible repository discoverable, classify its role, c
 
 **Unification means coordinated discovery, navigation, evidence and governed change. It does not mean merging separate repositories into one codebase, copying all code into ClientFlow, combining customer/private data, or claiming every project is one technical application.** Each repository keeps its own source of truth, licence, runtime, release lifecycle, data boundary and owner-approved scope.
 
-## 2. Requested policy decision
+## 2. Adopted target operating model
 
 The Owner-approved target operating model is recorded below. PR #232's merge does not grant GitHub App permissions or bypass the staged gates that follow:
 
