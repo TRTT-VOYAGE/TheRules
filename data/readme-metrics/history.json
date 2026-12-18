@@ -37,14 +37,14 @@
     },
     {
       "date_italy": "2026-12-18",
-      "captured_at_utc": "2026-12-18T08:21:52.692Z",
-      "captured_at_italy": "18 Dec 2026, 09:21:52 CET",
-      "total_prs": 231,
+      "captured_at_utc": "2026-12-18T09:18:28.398Z",
+      "captured_at_italy": "18 Dec 2026, 10:18:28 CET",
+      "total_prs": 232,
       "open_prs": 0,
-      "merged_prs": 196,
+      "merged_prs": 197,
       "closed_without_merge": 35,
-      "opened_today": 3,
-      "merged_today": 3,
+      "opened_today": 4,
+      "merged_today": 4,
       "first_captured_at_utc": "2026-12-18T00:29:16.925Z"
     }
   ],
@@ -2818,6 +2818,18 @@
       "merged_at": "2026-12-18T08:21:36Z",
       "closed_at": "2026-12-18T08:21:36Z",
       "updated_at": "2026-12-18T08:21:36Z",
+      "created_date_italy": "2026-12-18",
+      "merged_date_italy": "2026-12-18"
+    },
+    {
+      "number": 233,
+      "title": "docs: refresh post-merge Spider Web inventory baseline",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/233",
+      "state": "closed",
+      "created_at": "2026-12-18T08:36:23Z",
+      "merged_at": "2026-12-18T09:17:59Z",
+      "closed_at": "2026-12-18T09:17:59Z",
+      "updated_at": "2026-12-18T09:18:04Z",
       "created_date_italy": "2026-12-18",
       "merged_date_italy": "2026-12-18"
     }
