@@ -1,9 +1,9 @@
 # GUP Discovery Hub — Core Contract Pilot Authorization
 
-**Grant ID:** `GUP-DH-CORE-001`  
-**Policy basis:** TheRules Owner-Governed GitOps Pipeline; T-0 Fleet Write Authorization Activation Checklist  
-**Owner:** ABU TAHER — TRTT-VOYAGE  
-**Status:** PROPOSED — NOT ACTIVE UNTIL OWNER MERGES THIS PR AND CONFIRMS THE ACTIVATION CHECKS  
+**Grant ID:** `GUP-DH-CORE-001`
+**Policy basis:** TheRules Owner-Governed GitOps Pipeline; T-0 Fleet Write Authorization Activation Checklist
+**Owner:** ABU TAHER — TRTT-VOYAGE
+**Status:** PROPOSED — NOT ACTIVE UNTIL OWNER MERGES THIS PR AND CONFIRMS THE ACTIVATION CHECKS
 **Prepared:** 2026-12-18
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
@@ -125,5 +125,5 @@ If any check fails or cannot be verified, the pilot remains BLOCKED. The assista
 
 ---
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
