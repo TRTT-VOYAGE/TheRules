@@ -1,8 +1,8 @@
 # GUP-DH-CORE-001 — Single-Commit Git Data API Amendment
 
-**Status:** PROPOSED — NOT ACTIVE UNTIL OWNER MERGES THIS PR  
-**Owner:** ABU TAHER — TRTT-VOYAGE  
-**Parent grant:** [TheRules PR #235](https://github.com/TRTT-VOYAGE/TheRules/pull/235) (merged)  
+**Status:** PROPOSED — NOT ACTIVE UNTIL OWNER MERGES THIS PR
+**Owner:** ABU TAHER — TRTT-VOYAGE
+**Parent grant:** [TheRules PR #235](https://github.com/TRTT-VOYAGE/TheRules/pull/235) (merged)
 **Implementation target:** [Discovery Hub Mother PR #41](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB/pull/41)
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
