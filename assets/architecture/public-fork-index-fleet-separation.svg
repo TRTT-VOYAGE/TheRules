@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Public Fork Index and Spider Web Fleet Separation</title>
+<desc id="desc">The public fork index is a separate inventory containing 263 public forks. The Spider Web operational fleet contains 89 verified public non-forks. Fifteen private non-fork repositories are represented only by opaque placeholders. GitHub classification snapshots do not prove live operation or personal authorship.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#20284A"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#67E8F9" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="760" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="760" rx="28" fill="url(#grid)"/>
+<g font-family="Inter,Arial,sans-serif" text-anchor="middle">
+ <text x="600" y="58" fill="#FFD700" font-size="27" font-weight="800" letter-spacing="2">TRTT VOYAGE · THE RULES</text>
+ <text x="600" y="94" fill="#FFFFFF" font-size="20" font-weight="700">PUBLIC FORK INDEX ≠ SPIDER WEB OPERATIONAL FLEET</text>
+ <rect x="60" y="145" width="500" height="265" rx="20" fill="#151B35" stroke="#E98BAF" stroke-width="2.5"/>
+ <text x="310" y="190" fill="#E98BAF" font-size="24" font-weight="800">PUBLIC FORK INDEX</text>
+ <text x="310" y="250" fill="#FFFFFF" font-size="58" font-weight="800">263</text>
+ <text x="310" y="285" fill="#E98BAF" font-size="19" font-weight="700">PUBLIC FORKS · SNAPSHOT</text>
+ <text x="310" y="335" fill="#FFFFFF" font-size="16">Dedicated name inventory · PR #34</text>
+ <text x="310" y="365" fill="#67E8F9" font-size="15">Not operational fleet membership</text>
+ <rect x="640" y="145" width="500" height="265" rx="20" fill="#151B35" stroke="#67E8F9" stroke-width="2.5"/>
+ <text x="890" y="190" fill="#67E8F9" font-size="24" font-weight="800">SPIDER WEB FLEET</text>
+ <text x="890" y="250" fill="#FFFFFF" font-size="58" font-weight="800">89</text>
+ <text x="890" y="285" fill="#67E8F9" font-size="19" font-weight="700">PUBLIC NON-FORKS · SNAPSHOT</text>
+ <text x="890" y="335" fill="#FFFFFF" font-size="16">Explicit fork:false classification</text>
+ <text x="890" y="365" fill="#FFD700" font-size="15">Pilot status ≠ live agent proof</text>
+ <path d="M560 278H640" stroke="url(#gold)" stroke-width="3" stroke-dasharray="8 8"/>
+ <path d="M625 268L640 278L625 288" fill="none" stroke="#FFD700" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="210" y="455" width="780" height="105" rx="18" fill="#11152D" stroke="#D6A542" stroke-width="2"/>
+ <text x="600" y="495" fill="#FFD700" font-size="23" font-weight="800">15 PRIVATE NON-FORKS</text>
+ <text x="600" y="528" fill="#FFFFFF" font-size="17">Opaque placeholders only · No names, IDs, URLs, branches or code exposed</text>
+ <rect x="60" y="600" width="1080" height="105" rx="18" fill="#20284A" stroke="#D6A542" stroke-width="1.5"/>
+ <text x="600" y="642" fill="#FFD700" font-size="20" font-weight="800">GITHUB SEARCH METADATA · NOT RUNTIME EVIDENCE</text>
+ <text x="600" y="675" fill="#FFFFFF" font-size="16">Classification does not prove authorship, maintenance, deployment, agent capability or live status.</text>
+</g>
+</svg>
