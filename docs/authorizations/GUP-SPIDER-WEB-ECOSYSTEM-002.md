@@ -12,6 +12,8 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+![GUP + Spider Web master architecture preview](../../assets/architecture/master-spider-web-gup-blueprint.svg)
+
 ## 1. Owner decision requested
 
 Authorize DIAMOND KING to prepare and implement the **GUP Control Plane + Spider Web System** as one coordinated, public-repository engineering program, using the Discovery Hub README and its linked architecture/code contracts as the canonical technical source.
