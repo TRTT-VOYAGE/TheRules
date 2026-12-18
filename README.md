@@ -153,6 +153,7 @@
 ## GITHUB STANDARD
 
 - [Owner-Governed GitOps Pipeline — canonical ten rules and delivery gates](docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md)
+- [Public Fork Index and Spider Web Fleet Separation — canonical classification, privacy and update rules](docs/governance/PUBLIC-FORK-INDEX-AND-FLEET-SEPARATION.md)
 - [Architecture and delivery standard](docs/PR-185-VISUAL-FIRST-DELIVERY-STANDARD.md)
 - [Repository Operational README Standard](104-REPOSITORY-OPERATIONAL-README-STANDARD.md)
 - [Governance documentation](docs/)
