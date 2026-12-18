@@ -37,14 +37,14 @@
     },
     {
       "date_italy": "2026-12-18",
-      "captured_at_utc": "2026-12-18T14:39:35.789Z",
-      "captured_at_italy": "18 Dec 2026, 15:39:35 CET",
-      "total_prs": 232,
+      "captured_at_utc": "2026-12-18T16:09:56.801Z",
+      "captured_at_italy": "18 Dec 2026, 17:09:56 CET",
+      "total_prs": 234,
       "open_prs": 0,
-      "merged_prs": 197,
-      "closed_without_merge": 35,
-      "opened_today": 4,
-      "merged_today": 4,
+      "merged_prs": 198,
+      "closed_without_merge": 36,
+      "opened_today": 6,
+      "merged_today": 5,
       "first_captured_at_utc": "2026-12-18T00:29:16.925Z"
     }
   ],
@@ -2830,6 +2830,30 @@
       "merged_at": "2026-12-18T09:17:59Z",
       "closed_at": "2026-12-18T09:17:59Z",
       "updated_at": "2026-12-18T09:18:04Z",
+      "created_date_italy": "2026-12-18",
+      "merged_date_italy": "2026-12-18"
+    },
+    {
+      "number": 234,
+      "title": "feat(gup): establish the Spider Web Mother Control Plane",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/234",
+      "state": "closed",
+      "created_at": "2026-12-18T15:25:55Z",
+      "merged_at": null,
+      "closed_at": "2026-12-18T15:29:36Z",
+      "updated_at": "2026-12-18T15:29:46Z",
+      "created_date_italy": "2026-12-18",
+      "merged_date_italy": null
+    },
+    {
+      "number": 235,
+      "title": "governance(gup): authorize exact-scope Discovery Hub Core Contract pilot",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/235",
+      "state": "closed",
+      "created_at": "2026-12-18T16:02:54Z",
+      "merged_at": "2026-12-18T16:09:39Z",
+      "closed_at": "2026-12-18T16:09:39Z",
+      "updated_at": "2026-12-18T16:09:43Z",
       "created_date_italy": "2026-12-18",
       "merged_date_italy": "2026-12-18"
     }
