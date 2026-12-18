@@ -1,15 +1,18 @@
 # Six-Hub Delivery Boundary Addendum
 
-**Authorization:** `TRTT-GUP-SPIDER-WEB-ECOSYSTEM-002`  
-**Owner:** ABU TAHER — TRTT-VOYAGE  
-**Policy source:** TheRules  
-**Effective basis:** Owner-merged TheRules PR #239, merge commit `c420e47db6bfadaa0cf7e4857e471dcb1c7a9120`  
+**Authorization:** `TRTT-GUP-SPIDER-WEB-ECOSYSTEM-002`
+
+**Owner:** ABU TAHER — TRTT-VOYAGE
+
+**Policy source:** TheRules
+
+**Effective basis:** Owner-merged TheRules PR #239, merge commit `c420e47db6bfadaa0cf7e4857e471dcb1c7a9120`
+
 **Status:** Documentation clarification; no runtime behavior changed.
 
 ## 1. Purpose
 
 ![Six public operating hubs and governed GUP delivery](../../assets/architecture/six-hub-delivery-boundary.svg)
-
 
 This addendum reconciles the older single-control-plane / single-PR wording in the historical Spider Web execution blueprint with the later Owner-approved full public-ecosystem authorization.
 
