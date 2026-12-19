@@ -1,7 +1,7 @@
 # Master Trigger Contract — One Blueprint, One Million Logical IDs
 
 **Document ID:** `TRTT-MASTER-TRIGGER-CONTRACT-001`
-**Contract / registry version:** `1.1.0`
+**Contract / registry version:** `1.2.0`
 **Owner / final authority:** ABU TAHER — TRTT-VOYAGE
 **AI Engineering Partner:** DIAMOND KING
 **Parent architecture:** [Master Spider Web + GUP GitOps Blueprint](MASTER-SPIDER-WEB-GUP-GITOPS-BLUEPRINT.md)
@@ -65,12 +65,28 @@ For the numeric image commands, image position is scoped to the current user-sup
 | 🛠️ | `BUILD_PREPARE` | Build / create | Prepare the requested file, code, or PR-ready change within the current authorization. A PR or repository write is not implied by the emoji alone. |
 | 🛡️ | `PROTECT` | Protect / security | Check scope, permissions, secrets, safety, duplication, and evidence integrity; stop on a blocker. |
 | 💎 | `DIAMOND_KING_QUALITY` | Diamond King mode | Apply high-quality, truth-first work and evidence reporting; this grants no additional authority. |
+| 🔥👑 | `HUMAN_OWNER_IDENTITY` | Human Owner identity | Identifies ABU TAHER / ASHES KING. This is an identity marker, not a work trigger or an approval. |
+| 👑💎 | `AI_ASSISTANT_IDENTITY` | AI assistant identity | Identifies DIAMOND KING ASSISTANT. This is an identity marker, not a work trigger or an authority escalation. |
 | 👑 | `OWNER_AUTHORITY_MARKER` | Owner authority | Identifies Abu Taher as final decision-maker. It is not, by itself, an approval, authorization, or instruction to perform an Owner-only action. |
 | ✅ | `PASS_EVIDENCE_MARKER` | PASS with proof | Use only after the defined check has actually passed and its evidence is available. The symbol alone never creates a PASS. |
 | ⛔ | `STOP_BLOCKED` | Stop / blocked | Stop the affected action and report the blocker and the precise Owner decision or input needed. |
 | ⚡💎 | `DIAMOND_TRIGGER_MODE` | Diamond Trigger | Activate this contract's context-driven command mode: resolve the active task from this Blueprint and inherited context, then follow permission and evidence gates. If no unique task can be resolved, ask one focused question. It does not bypass authorization. |
+| ♾️ | `MASTER_LOOP_TRIGGER` | Master work trigger — Spider Web → GUP | Start one bounded work session from inherited project context. Continue only meaningful, authorized work; create focused Child PRs where changes are needed; validate and merge only eligible PRs under exact-head, check, human-review, permission and repository-policy gates. Never delete or close PRs to manipulate counts. This token does not create background execution or guarantee endless work/merges. Without it, do not initiate GitHub work; remain in conversation mode. |
 
 The Bengali digit `১` remains the numeric command `NOTE_IMAGE_1`; it is not a second, competing emoji command. Emoji are command tokens only where this table defines them.
+
+### 2.2.1 ♾️ — the single Master Work Trigger
+
+`♾️` is the Owner's single replacement for numbered T-Trigger inputs in the active Spider Web → GUP operating loop. It is the only signal that starts a GitHub work session. When it is absent, the coordinator must not initiate repository inspection or GitHub changes; ordinary conversation, stories and casual chat remain available.
+
+Each `♾️` starts one bounded work session using the latest unambiguous project context and standing Trigger-level delegation. The coordinator should select the next meaningful, safe, non-duplicate Child Work Unit; inspect before writing; use one focused Child PR when a repository change is justified; run and read back the applicable checks; and merge only when the exact current head, required checks, required human reviews, repository policy, mergeability and integration permissions all pass. If a PR already contains the intended change, continue that PR rather than opening a duplicate.
+
+The loop is a persistent operating method, not an always-on process. No work runs in the background between Owner messages. A blocked item does not authorize bypassing a gate; where another clearly authorized, independent task exists, the coordinator may proceed to it in a later `♾️` session. Otherwise report the blocker and wait.
+
+PR preservation rule: never delete or close an existing PR merely to manage counts. A successful merge changes an open PR to merged/closed, but it does not erase the historical PR or reduce the repository's total PR history. Do not promise that the number of open PRs will never change, that a new PR is always warranted, or that every PR can be merged. Create PRs only for meaningful, reviewable changes; merge only eligible PRs.
+
+`♾️` authorizes routine Trigger-scoped work under the Owner's standing delegation; it does not authorize self-approval, bypassing required human reviews/checks, branch protection, repository-specific restrictions, destructive actions, releases, deployments, billing or production changes.
+
 
 ## 2.3 Combined-command grammar
 
@@ -111,13 +127,13 @@ Examples:
 
 ### 3.1 Source of truth
 
-1. Resolve the Owner's exact command alias against this versioned contract registry and any explicitly linked Owner-approved registry extension. The tables in Sections 2.1–2.4 are the canonical definitions for the commands listed there.
+1. Resolve the Owner's exact command alias against this versioned contract registry and any explicitly linked Owner-approved registry extension. The tables in Sections 2.1–2.2.1 and 2.4 are the canonical definitions for the commands listed there.
 2. Preserve the alias exactly as supplied, including Bengali digits and Bengali/English wording. Normalize only equivalent representation where the registry explicitly permits it.
 3. Load the command's definition, required context, target, dependencies, permission level, preconditions, and expected evidence.
 4. Resolve the target against the active project and task context only when that context is unambiguous.
 5. Execute only the action described by the resolved registry entry and only within its authorization boundary.
 
-The numeric and emoji meanings explicitly listed in Sections 2.1–2.2 are Owner-provided definitions recorded in this contract. Do not invent meanings for unlisted aliases. If a command is absent, conflicting, or incomplete, mark it `BLOCKED — REGISTRY RESOLUTION REQUIRED`; do not infer an action.
+The numeric, emoji and master-trigger meanings explicitly listed in Sections 2.1–2.2.1 are Owner-provided definitions recorded in this contract. Do not invent meanings for unlisted aliases. If a command is absent, conflicting, or incomplete, mark it `BLOCKED — REGISTRY RESOLUTION REQUIRED`; do not infer an action.
 
 ### 3.2 Required command registry record
 
@@ -253,7 +269,7 @@ Never turn `DESIGNED` into `IMPLEMENTED`, `IMPLEMENTED` into `TESTED`, or `TESTE
 |---|---|---|
 | A — Single source | One canonical Owner-controlled Blueprint / registry | SPECIFIED |
 | B — Identity separation | Alias, command key, Trigger ID, PR, and execution are distinct | SPECIFIED |
-| C — Exact resolution | Every listed numeric, text, and emoji alias resolves to one explicit command key; unlisted aliases are blocked | SPECIFIED for the aliases listed in Sections 2.1–2.2 |
+| C — Exact resolution | Every listed numeric, text, and emoji alias resolves to one explicit command key; unlisted aliases are blocked | SPECIFIED for the aliases listed in Sections 2.1–2.2.1 |
 | D — Context inheritance | Active project/task context and precedence are explicit | SPECIFIED |
 | E — Permission model | Read-only, prepare, write-authorized, and Owner-only boundaries are explicit | SPECIFIED |
 | F — Deterministic lifecycle | Resolution through verification has explicit gates | SPECIFIED |
@@ -265,7 +281,7 @@ Never turn `DESIGNED` into `IMPLEMENTED`, `IMPLEMENTED` into `TESTED`, or `TESTE
 | L — System trigger semantics | GITOPS, GUP, NPU and SPIDER WEB have explicit meanings and truth boundaries | SPECIFIED |
 | M — Version/change control | Registry version is explicit; meaning changes require an Owner-approved contract update | SPECIFIED |
 
-**Important:** `SPECIFIED` means this contract defines the requirement. It does not claim that a runtime resolver, one-million-record registry, GUP scheduler, controller fleet, or live execution engine has been implemented or tested. The aliases explicitly listed in Sections 2.1–2.2 are defined here as the current contract registry. Any unlisted alias or later change requires an Owner-approved contract update before execution. This contract is version `1.0.0`; later semantic changes must increment the version and preserve the prior review history.
+**Important:** `SPECIFIED` means this contract defines the requirement. It does not claim that a runtime resolver, one-million-record registry, GUP scheduler, controller fleet, or live execution engine has been implemented or tested. The aliases explicitly listed in Sections 2.1–2.2.1 are defined here as the current contract registry. Any unlisted alias or later change requires an Owner-approved contract update before execution. This contract is version `1.2.0`; later semantic changes must increment the version and preserve the prior review history.
 
 ## 11. Non-goals and truth boundaries
 
