@@ -12,6 +12,8 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+![GUP Child PR merge delegation and security boundary preview](../../assets/brand/security-boundary-map.svg)
+
 ## 1. Owner decision requested
 
 ABU TAHER authorizes DIAMOND KING ASSISTANT to perform the merge operation for **eligible GUP Child PRs** during an explicitly triggered `♾️` work session, without asking for a separate Owner merge instruction on each Child PR.
