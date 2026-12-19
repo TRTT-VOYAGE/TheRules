@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">T-41 controlled repository batch loop</title>
+  <desc id="desc">Inspect and classify up to ten repositories, build and test, open a pull request, obtain owner review and exact delegation, merge, verify, then prepare the next child pull request.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#252C50"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#D6A542"/></marker>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#g)"/>
+  <text x="56" y="58" fill="#FFD700" font-family="Arial,sans-serif" font-size="24" font-weight="700">T-41 · CONTROLLED BATCH LOOP</text>
+  <text x="56" y="91" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="16">Maximum 10 repositories per batch · evidence-led · fail-closed</text>
+  <g font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <g fill="#FFFFFF">
+      <rect x="48" y="145" width="150" height="72" rx="12" fill="#30395F"/><text x="123" y="188">INSPECT</text>
+      <rect x="238" y="145" width="150" height="72" rx="12" fill="#30395F"/><text x="313" y="188">CLASSIFY</text>
+      <rect x="428" y="145" width="150" height="72" rx="12" fill="#30395F"/><text x="503" y="188">BUILD + TEST</text>
+      <rect x="618" y="145" width="150" height="72" rx="12" fill="#30395F"/><text x="693" y="188">OPEN PR</text>
+      <rect x="808" y="145" width="170" height="72" rx="12" fill="#6A4D22"/><text x="893" y="177">OWNER REVIEW</text><text x="893" y="198" font-size="12">EXACT DELEGATION</text>
+      <rect x="1018" y="145" width="134" height="72" rx="12" fill="#24584E"/><text x="1085" y="188">MERGE</text>
+    </g>
+    <g stroke="#D6A542" stroke-width="3" fill="none" marker-end="url(#arrow)">
+      <path d="M198 181 H232"/><path d="M388 181 H422"/><path d="M578 181 H612"/><path d="M768 181 H802"/><path d="M978 181 H1012"/>
+      <path d="M1085 217 V280 H123 V223"/>
+    </g>
+    <text x="600" y="316" fill="#FFD700" font-size="17">VERIFY → CHILD PR → NEXT BUILD · NEXT BATCH ONLY AFTER PASS</text>
+  </g>
+</svg>
