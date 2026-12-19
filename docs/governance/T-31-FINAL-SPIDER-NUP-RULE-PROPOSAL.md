@@ -5,6 +5,8 @@
 **AI operating identity:** DIAMOND KING
 **Status:** PROPOSAL — OWNER REVIEW AND MERGE REQUIRED
 **Scope:** Trigger-driven Spider Web, NUP and GUP repository work
+
+![FINAL SPIDER-NUP operating loop](../../assets/T-31-final-spider-nup-loop.svg)
 **Change type:** Governance addendum; no runtime or repository settings changed
 
 ## 1. Owner instruction and intent
