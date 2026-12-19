@@ -70,9 +70,29 @@ export function buildRegistry(existing, repositories, observedDate = new Date().
   if (nodes.length === 0) throw new Error("Public repository discovery returned no eligible repositories.");
   if (ids.size !== nodes.length) throw new Error("Duplicate repository identifiers were returned.");
 
-  const edges = Array.isArray(existing.edges)
-    ? existing.edges.filter((edge) => ids.has(edge.source) && ids.has(edge.target))
-    : [];
+  const edgeMap = new Map();
+  for (const edge of Array.isArray(existing.edges) ? existing.edges : []) {
+    if (ids.has(edge.source) && ids.has(edge.target)) {
+      edgeMap.set([edge.source, edge.target, edge.relationship].join("|"), edge);
+    }
+  }
+  const discoveryHub = `${OWNER}/TRTT-VOYAGE-DISCOVERY-HUB`;
+  if (ids.has(discoveryHub)) {
+    for (const node of nodes) {
+      if (node.id === discoveryHub) continue;
+      const key = [discoveryHub, node.id, "public_portfolio_listing"].join("|");
+      if (!edgeMap.has(key)) {
+        edgeMap.set(key, {
+          source: discoveryHub,
+          target: node.id,
+          relationship: "public_portfolio_listing",
+          status: "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+          dependency: false,
+        });
+      }
+    }
+  }
+  const edges = [...edgeMap.values()].sort((a, b) => a.target.localeCompare(b.target));
 
   const registry = {
     schema_version: existing.schema_version || "1.0.0",

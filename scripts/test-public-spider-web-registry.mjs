@@ -48,6 +48,24 @@ test("builds a public-only registry and preserves reviewed labels", () => {
   assert.equal(validateRegistry(registry), true);
 });
 
+test("adds a public directory edge from Discovery Hub to every other public node", () => {
+  const discoveryExisting = {
+    ...existing,
+    nodes: [{ id: "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB" }, { id: "TRTT-VOYAGE/Alpha" }],
+    edges: [],
+  };
+  const discoveryRepos = [
+    { name: "TRTT-VOYAGE-DISCOVERY-HUB", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
+    { name: "Alpha", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
+    { name: "Beta", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
+  ];
+  const registry = buildRegistry(discoveryExisting, discoveryRepos, "2026-12-19", 1);
+  assert.equal(registry.nodes.length, 3);
+  assert.equal(registry.edges.length, 2);
+  assert.deepEqual(registry.edges.map((edge) => edge.target), ["TRTT-VOYAGE/Alpha", "TRTT-VOYAGE/Beta"]);
+  assert.ok(registry.edges.every((edge) => edge.source === "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB" && edge.dependency === false));
+});
+
 test("rejects malformed or non-public records", () => {
   const registry = buildRegistry(existing, repos, "2026-12-17", 1);
   registry.nodes[0].visibility = "private";
