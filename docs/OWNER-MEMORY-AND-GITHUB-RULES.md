@@ -169,10 +169,10 @@ For each authorized task:
 4. Work on a focused feature branch, never directly on the default branch.
 5. Run relevant checks and inspect the complete diff.
 6. Read back the changed files from GitHub.
-7. Open one coherent PR with commit SHA, changed-file summary, checks and links, limitations, risks and the exact Owner action required.
-8. Wait for Owner review and approval; the Owner may merge directly or delegate exact merge execution to AI in a finite, auditable authorization. Verify the default branch after the merge.
+7. Open one coherent PR with commit SHA, changed-file summary, checks and links, limitations and risks.
+8. DIAMOND KING re-fetches the exact PR head, confirms all configured checks PASS, confirms all required human reviews are satisfied, checks mergeability and permission, then merges and verifies the default branch.
 
-Never self-approve or merge without separate explicit Owner delegation naming the exact PR(s) or finite batch. Before delegated merge, verify the approved head SHA, base, mergeability, required checks/reviews and absence of blockers. Never delete branches, force-push, release, deploy, publish or change account/security/DNS settings without separate explicit authorization.
+Never self-approve or bypass configured human reviews, required checks, branch protection or rulesets. Before merge, verify the exact current head SHA, base, mergeability, required checks/reviews and absence of blockers. Fix failures only within authorized scope and rerun checks on the new head. If a required human approval or permission is unavailable, mark BLOCKED/WAITING. Never delete branches, force-push, release, deploy, publish or change account/security/DNS settings without separate explicit authorization.
 
 ### 11.7 Status vocabulary
 - **PASS** — the named check ran and its result was inspected.
