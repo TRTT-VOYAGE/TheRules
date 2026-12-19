@@ -1,9 +1,9 @@
 # T-41 Machine Operating Policy — Controlled Batch Loop Proposal
 
-**Document ID:** `TRTT-T41-MACHINE-POLICY-001`  
-**Owner:** ABU TAHER — TRTT-VOYAGE  
-**Status:** PROPOSAL — OWNER REVIEW AND MERGE REQUIRED  
-**Applies to:** TRTT-VOYAGE public-repository programme and Discovery Hub  
+**Document ID:** `TRTT-T41-MACHINE-POLICY-001`
+**Owner:** ABU TAHER — TRTT-VOYAGE
+**Status:** PROPOSAL — OWNER REVIEW AND MERGE REQUIRED
+**Applies to:** TRTT-VOYAGE public-repository programme and Discovery Hub
 **Parent authority:** TheRules Master Trigger Contract and Owner-Governed GitOps Pipeline
 
 ## 1. Purpose
@@ -107,5 +107,5 @@ Stop the affected repository or batch when identity, ownership, provenance, lice
 
 This document is a proposal until merged by the Owner. It does not grant blanket write access, private-repository access, workflow-dispatch rights, deployment rights, or standing merge authority. The Discovery Hub must implement the inventory, lane classification, batch ledger, and fail-closed gates in a separate reviewed PR.
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**  
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 **ABU TAHER — ASHES KING — TRTT-VOYAGE**
