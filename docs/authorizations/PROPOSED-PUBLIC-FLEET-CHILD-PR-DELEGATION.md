@@ -119,7 +119,7 @@ The Owner may amend, suspend, or revoke this delegation through a separately rev
 
 ---
 
-**ABU TAHER — HUMAN OWNER / FINAL AUTHORITY**  
+**ABU TAHER — HUMAN OWNER / FINAL AUTHORITY**
 **DIAMOND KING ASSISTANT — PROPOSED DELEGATED ROUTINE EXECUTOR**
 
 **YOU ASSIST, I LEAD. GITHUB PROVES.**
