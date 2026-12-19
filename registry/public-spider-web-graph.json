@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
   "graph_id": "trtt-voyage-public-spider-web",
-  "observed_date": "2026-12-18",
+  "observed_date": "2026-12-19",
   "source": {
-    "type": "GitHub Search Repositories API — public non-fork results",
-    "query": "user:TRTT-VOYAGE fork:false; retain visibility=public only",
+    "type": "GitHub Search Repositories API — exact public non-fork owner query",
+    "query": "user:TRTT-VOYAGE is:public fork:false",
     "pages": 2,
-    "public_records_included": 89,
+    "public_records_included": 102,
     "private_records": "EXCLUDED_WITHOUT_PUBLIC_IDENTIFIERS_OR_COUNTS"
   },
   "privacy": {
@@ -45,10 +45,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 529331693,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/ABU-TAHER",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -70,10 +70,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478677966,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/Affiliate-Offer-Truth-Verifier",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -95,10 +95,50 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478668145,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "name": "DK-IDEAS-GODOWN",
+      "url": "https://github.com/TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1474891277,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/DK-IDEAS-GODOWN",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "name": "DR-DK-AGENT-REGISTRY",
+      "url": "https://github.com/TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1479155018,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
       }
     },
     {
@@ -120,10 +160,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1479153224,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/DR-DK-CORE-KERNEL",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -145,10 +185,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1479154211,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/DR-DK-MEMORY-VAULT",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -170,10 +210,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1475402329,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/DR-DK-SAAS-NEW",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -195,10 +235,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1475803227,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -220,10 +260,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478671792,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/Immutable-Audit-Trail-Changelog-Vault",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -245,10 +285,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478633785,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/Mobile-GitHub-Trigger-Console",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -270,10 +310,30 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1390863032,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/news-automation",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+      "name": "Personal-AI-Governance-Memory-Vault",
+      "url": "https://github.com/TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1478688388,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
       }
     },
     {
@@ -295,10 +355,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478675071,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/potential-octo-computing-machine",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -320,10 +380,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478643095,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/Privacy-Ownership-Controls",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -345,10 +405,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478704611,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/Private-Algorithm-Free-Utility-Hub",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -370,10 +430,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1487013965,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TheRules",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -395,10 +455,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478557585,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -420,10 +480,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492915907,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-ai-model-framework",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -445,10 +505,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492916067,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-ai-web-crawler-data-extractor",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -470,10 +530,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1474962096,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-BLUEPRINT-ENGINE",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -495,10 +555,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1494880993,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-FACTORY-CONTROL-PLANE",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -520,10 +580,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1431484065,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-GITOPS-ENGINE",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -545,10 +605,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1495001237,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-QUALITY-GATES",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -570,10 +630,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1494908001,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-AIOS-REPOSITORY-REGISTRY",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -595,10 +655,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492868363,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-ASHEN-TOKEN-PROOF",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -620,10 +680,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1493194202,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-BANGLADESH-PAYMENT-HUB",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -645,10 +705,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492950579,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-blogger-publishing-automation",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -670,10 +730,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492916857,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-bootstrap-responsive-web-framework",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -695,10 +755,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1493249507,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-BUSINESS-OS",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -720,10 +780,10 @@
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1491620746,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-CLIENTFLOW",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -745,10 +805,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1427566231,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-DEALS-HUB",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       },
       "aliases": [
         "TRTT-VOYAGE/trtt-deals-hub"
@@ -773,10 +833,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492950828,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-erp-crm-business-platform",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -798,10 +858,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478664834,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-EvidenceLedger",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -823,10 +883,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492917138,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-free-api-directory",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -848,10 +908,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492917291,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-free-programming-books-library",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -873,10 +933,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492917004,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-free-programming-learning-platform",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -898,10 +958,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492951089,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-github-gitops-pr-governance",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -918,10 +978,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1440896045,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-GitHub-Studio",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -943,10 +1003,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1493000382,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-gitops-evidence-ledger",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -968,10 +1028,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492950049,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-google-search-console-insights",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -993,10 +1053,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492950446,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-headless-content-publishing-pipeline",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1018,10 +1078,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1431449132,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-legacy",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1043,10 +1103,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492915769,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-local-ai-model-runner",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1063,10 +1123,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1425494979,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-motherbox-survival",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1088,10 +1148,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492916183,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-nextjs-web-application-framework",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1108,10 +1168,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1491611357,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-proofdesk",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1133,10 +1193,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1487214107,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Python-100",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1158,10 +1218,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492916322,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-python-django-backend-framework",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1183,10 +1243,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492916592,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-react-ui-component-library",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1208,10 +1268,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492950304,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-schema-markup-generator",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1233,10 +1293,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492949916,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-seo-technical-audit-engine",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1253,10 +1313,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492811942,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-Agent-Engine",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1273,10 +1333,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492817118,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-API-Directory",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1293,10 +1353,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492812857,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-DOM-Parser",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1313,10 +1373,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492815704,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-GitHub-Insights",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1333,10 +1393,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492814947,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-Graph-Engine",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1353,10 +1413,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492818082,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-Knowledge-Library",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1373,10 +1433,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492818842,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-Project-Directory",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1393,10 +1453,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492819695,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-Repo-Standards",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1413,10 +1473,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492814258,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-SEO-Portal",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1433,10 +1493,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1492813588,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Spider-Web-Framework",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1458,10 +1518,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492916465,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-tailwind-css-design-framework",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1483,10 +1543,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492950940,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-telegram-bot-miniapp-platform",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1508,10 +1568,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492916719,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-text-to-diagram-flowchart-engine",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1533,10 +1593,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492950701,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-travel-affiliate-link-manager",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1558,10 +1618,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1474706490,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-AFFILIATE-COMPASS",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1583,10 +1643,30 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1484102275,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-AGENT-WORK",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "name": "TRTT-VOYAGE-ALL-BACK-UP",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1471725091,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
       }
     },
     {
@@ -1608,10 +1688,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1475127144,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1633,10 +1713,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1483324464,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-animated-computing-machine",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1653,10 +1733,70 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1477186110,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-APPS",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "name": "TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1436342111,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "name": "TRTT-VOYAGE-CODE-BACK-UP",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1478641858,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "name": "TRTT-VOYAGE-CODE-CENTER",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1478679146,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
       }
     },
     {
@@ -1673,10 +1813,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1477188030,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-CRM",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1698,10 +1838,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478638989,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-Decision-Evidence-Logs",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1723,10 +1863,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1471727658,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1748,10 +1888,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1472071347,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-GIFT-STUDIO",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1773,10 +1913,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1473153477,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING---TRTT-MAGIC-HTML",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1798,10 +1938,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1472089172,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1823,14 +1963,114 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1491147427,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       },
       "aliases": [
         "TRTT-VOYAGE/GitHub-SEO-Spider-Web-"
       ]
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1478443083,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1478441238,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1476503542,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1478433475,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "name": "TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1476504754,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
@@ -1851,10 +2091,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1474749756,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1871,10 +2111,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1432104320,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-NEWS-BOT-BACKUP-787950",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1896,10 +2136,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1397647593,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-OPEN-SOURCE-CONTRIBUTION",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1921,10 +2161,10 @@
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1397728099,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1941,10 +2181,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1477187579,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1966,10 +2206,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1475080101,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-Travelpayout",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -1991,10 +2231,30 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478676715,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
+      }
+    },
+    {
+      "id": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "name": "TRTT-VOYAGE-VOLT-OS",
+      "url": "https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "fork": false,
+      "hub": null,
+      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "project_category": null,
+      "readme_review_status": "NOT_REVIEWED",
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "github_repository_id": 1421274277,
+      "metadata_observed_date": "2026-12-19",
+      "metadata_evidence": {
+        "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search; README and source not reviewed for hub classification."
       }
     },
     {
@@ -2011,10 +2271,10 @@
       "project_category": null,
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1477186766,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VOYAGE-WEBSITE",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -2036,10 +2296,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478644849,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTT-VoyageKit-",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -2061,10 +2321,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1492950169,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/trtt-website-sitemap-robots-manager",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -2086,10 +2346,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1493941707,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTTcontributions",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -2111,10 +2371,10 @@
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "readme_review_status": "NOT_REVIEWED",
       "github_repository_id": 1475148501,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -2136,10 +2396,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1490541442,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/TRTTVOYAGE",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     },
     {
@@ -2161,10 +2421,10 @@
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "github_repository_id": 1478701901,
-      "metadata_observed_date": "2026-12-18",
+      "metadata_observed_date": "2026-12-19",
       "metadata_evidence": {
         "source_url": "https://api.github.com/repos/TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian",
-        "basis": "Current public GitHub repository metadata; public non-fork search result."
+        "basis": "Public GitHub repository metadata returned by exact owner/public/non-fork search."
       }
     }
   ],
@@ -2186,6 +2446,20 @@
     {
       "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/AI-Hallucination-Fact-Check-Gatekeeper",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
@@ -2235,6 +2509,13 @@
     {
       "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/news-automation",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
@@ -2626,6 +2907,13 @@
     },
     {
       "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-AMAZON",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
@@ -2641,6 +2929,27 @@
     {
       "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-APPS",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
@@ -2683,6 +2992,41 @@
     {
       "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-MEMORY-DIARY",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
@@ -2732,6 +3076,13 @@
     {
       "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
       "target": "TRTT-VOYAGE/TRTT-VOYAGE-urban-octo-lamp",
+      "relationship": "public_portfolio_listing",
+      "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
+      "dependency": false
+    },
+    {
+      "source": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+      "target": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
       "relationship": "public_portfolio_listing",
       "status": "VERIFIED_FROM_PUBLIC_GITHUB_REPOSITORY_METADATA",
       "dependency": false
