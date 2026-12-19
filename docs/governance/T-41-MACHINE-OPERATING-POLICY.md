@@ -8,6 +8,8 @@
 
 ## 1. Purpose
 
+![T-41 controlled repository batch loop](../../assets/T-41-machine-batch-loop.svg)
+
 This addendum proposes a repeatable, evidence-led operating loop for the Owner's repository programme. It does not silently amend existing authority, repository protections, or the Owner-only merge boundary. It becomes operative only after Owner review and merge into TheRules and the corresponding Discovery Hub implementation PR is also reviewed and merged.
 
 **Target operating loop:**
