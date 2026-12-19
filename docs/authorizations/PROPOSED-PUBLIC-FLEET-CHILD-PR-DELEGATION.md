@@ -10,6 +10,9 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+![Public-fleet Child PR delegation flow](../../assets/architecture/public-fleet-child-pr-delegation.svg)
+
+
 ## 1. Decision requested
 
 ABU TAHER is asked to approve a consistent routine Child-PR lifecycle delegation for eligible, Owner-controlled public repositories in the TRTT-VOYAGE public Spider Web registry.
