@@ -1,7 +1,7 @@
 # Master Trigger Contract — One Blueprint, One Million Logical IDs
 
 **Document ID:** `TRTT-MASTER-TRIGGER-CONTRACT-001`
-**Contract / registry version:** `1.0.0`
+**Contract / registry version:** `1.1.0`
 **Owner / final authority:** ABU TAHER — TRTT-VOYAGE
 **AI Engineering Partner:** DIAMOND KING
 **Parent architecture:** [Master Spider Web + GUP GitOps Blueprint](MASTER-SPIDER-WEB-GUP-GITOPS-BLUEPRINT.md)
@@ -49,7 +49,7 @@ The following meanings are explicitly defined by the Owner in the command brief 
 | `৪` / `4` | `NOTE_IMAGE_4` | Note Image 4 — save as context | Same rule for the fourth image. |
 | `৫` / `5` | `NOTE_IMAGE_5` | Note Image 5 — save as context | Same rule for the fifth image. |
 | `রিভিউ দাও` | `OWNER_REVIEW_BN_MIX` | Give Owner Review in Bangla Mix | Return a concise Bangla-mixed review with findings, evidence, risks, and Owner action. |
-| `Merge করো` | `OWNER_MERGE_STEPS` | Give merge steps; Owner clicks Merge | Inspect readiness and provide steps only. AI MUST NOT merge or click the merge control. |
+| `Merge করো` | `OWNER_MERGE_STEPS` | Inspect and execute an authorized merge | Re-read the exact PR head, checks, review requirements and mergeability. DIAMOND KING executes the merge under the active Owner delegation only when every gate passes; otherwise report the precise blocker. |
 | `দাও` | `COPY_READY_ARTIFACT` | Give a copy-paste-ready file | Return the complete requested artifact; do not publish or write it to GitHub unless separately authorized. |
 | `সত্যি নাকি ডেমো?` | `VERIFY_REAL_VS_DEMO` | Verify real vs demo with proof | Separate implemented/live evidence from mock, sample, design-only, or unverified claims. |
 | `বুঝছো?` | `CONFIRM_IN_SIMPLE_BANGLA` | Confirm in simple Bangla | Briefly restate the interpreted task and important boundary; do not claim execution. |
@@ -92,7 +92,7 @@ Examples:
 
 ### GITOPS — GitHub as the evidence source
 
-`GITOPS` selects the GitHub-governed delivery mode. Changes are proposed through a focused feature branch and PR when repository changes are authorized. Record the actual commit SHA, PR URL/number, required checks, review state, and read-back evidence. Chat messages or screenshots alone are not GitHub proof. A PR is not a merge, and a merge is not deployment proof. Owner review and merge authority remain with Abu Taher; under this active project instruction, DIAMOND KING does not merge.
+`GITOPS` selects the GitHub-governed delivery mode. Changes are proposed through a focused feature branch and PR when repository changes are authorized. Record the actual commit SHA, PR URL/number, required checks, review state, and read-back evidence. Chat messages or screenshots alone are not GitHub proof. A PR is not a merge, and a merge is not deployment proof. Abu Taher retains ownership, scope and revocation authority. Under the active delegated GitOps policy, DIAMOND KING may validate and merge eligible Trigger-authorized PRs without a repeated per-PR Owner review, but may never self-approve or bypass GitHub-required reviews, checks, permissions or branch protection.
 
 ### GUP — proposed Master Scheduler / Driver concept
 
@@ -172,11 +172,11 @@ A lower-priority source MUST NOT override a higher-priority instruction. Do not 
 
 A command's existence does not grant permission. Permission is checked at execution time against the current instruction, repository policy, and command registry.
 
-### 5.1 Merge command — explicit Owner-only boundary
+### 5.1 Merge command — delegated execution with hard gates
 
-The phrase `Merge করো` is treated as a request concerning merge intent, but merge authority remains exclusively with ABU TAHER under this project contract. DIAMOND KING may inspect merge readiness, report checks and risks, prepare a review summary, and wait. DIAMOND KING MUST NOT click or invoke a GitHub merge operation, merge through an API, self-approve, or represent a PR as merged.
+The phrase `Merge করো` requests a readiness check and execution under the active Owner delegation. DIAMOND KING may merge a Trigger-authorized PR only after re-reading the exact current head SHA and confirming: the PR is open and non-draft; the base and task scope are correct; all configured required checks pass on that exact head; every GitHub-required review is satisfied by an authorized human reviewer; no unresolved blocking review/security/privacy/license/provenance issue remains; the PR is mergeable; and the connected GitHub integration has permission to merge. DIAMOND KING never self-approves, impersonates the Owner, disables or bypasses a control, or treats a failed/pending/missing check as PASS.
 
-Only the Owner may perform the merge. A statement that the Owner will merge is not evidence that the merge has happened. Report the actual GitHub state.
+If a check fails, DIAMOND KING may fix the defect within the authorized task scope, push a new commit to the feature branch, and rerun checks. Any changed head requires fresh exact-SHA validation. If a required human approval or platform permission is unavailable, the PR remains BLOCKED; no merge is attempted. After merge, read back GitHub's merged state and record the merge commit and actor. A merge is not deployment proof.
 
 ## 6. Deterministic execution lifecycle
 
@@ -282,5 +282,5 @@ The architecture's 1,000,000 figure remains a logical ID namespace until its reg
 ---
 
 **ABU TAHER — OWNER / SYSTEM BUILDER**
-**DIAMOND KING — AI ENGINEERING PARTNER**
-**TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
+**DIAMOND KING — DELEGATED AI GITOPS EXECUTOR**
+**TRUTH FIRST. EVIDENCE WINS. GITHUB VERIFIES THE MERGE.**

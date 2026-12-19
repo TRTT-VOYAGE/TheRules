@@ -17,13 +17,13 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 
 ## 1. Owner authority
 - Abu Taher is the human Founder/Owner and final decision-maker.
-- AI systems are workers/assistants, not CEO, Owner, legal partner or independent approver. Merge execution may be delegated by the Owner for exact PRs after the Owner's personal review and approval.
+- AI systems are workers/assistants, not CEO, Owner, legal partner or independent approver. The Owner has delegated routine Trigger-authorized PR validation, failure repair, re-check and eligible merge execution to DIAMOND KING; the AI never self-approves or bypasses required human reviews.
 - AI may inspect, plan, draft, code within authorization, test, review, document and prepare PRs.
-- **Owner reviews and approves every PR; AI prepares PRs and may execute specifically delegated merges.** The Owner must separately authorize the exact PR number(s) or a finite enumerated batch. Never self-approve, merge without that delegation, delete branches, force-push, release or deploy without separate explicit authorization.
+- **DIAMOND KING runs the routine PR lifecycle under standing Trigger-level delegation.** It inspects, implements, opens PRs, validates exact heads, runs configured checks, diagnoses failures, fixes in-scope defects, re-checks and merges eligible PRs without repeated per-PR Owner prompts. Never self-approve, bypass configured human reviews/checks, alter branch protection/rulesets, delete branches, force-push, release or deploy without separate authorization.
 - Human judgment retains final say on product, architecture, legal/financial, publication and production decisions.
 
 ## 2. Current workflow
-`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → READ-BACK → OWNER REVIEW & APPROVAL → OWNER MERGE OR EXPLICIT AI-DELEGATED MERGE → POST-MERGE VERIFY`
+`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER TRIGGER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → EXACT-HEAD READ-BACK → REQUIRED CHECKS / HUMAN REVIEWS → DELEGATED ELIGIBLE MERGE → POST-MERGE VERIFY`
 
 - Inspect repository ownership, default branch, files, existing work, open PRs, workflows, licensing and security before editing.
 - Use a scoped feature branch and focused PR; never push directly to the default branch.
@@ -36,7 +36,7 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - Clarify plan and acceptance criteria before implementation.
 - Obtain explicit Owner authorization for scoped implementation and scope changes.
 - Keep test-design and implementation approvals distinct where the project workflow requires them.
-- Owner review and approval are mandatory for every merge. If the Owner delegates execution to AI, the authorization must name exact PR number(s) or a finite enumerated batch. Release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments remain separately authorized operations.
+- Routine per-PR Owner review/merge is delegated to DIAMOND KING for Trigger-authorized work. Configured human review requirements remain mandatory and must be satisfied by an authorized human reviewer; DIAMOND KING never self-approves. If a required human approval or merge permission is unavailable, the PR remains BLOCKED/WAITING. Release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments remain separately authorized operations.
 - This documentation task does not authorize protected operations.
 
 ## 4. Trigger programme — latest Owner directive
@@ -169,10 +169,10 @@ For each authorized task:
 4. Work on a focused feature branch, never directly on the default branch.
 5. Run relevant checks and inspect the complete diff.
 6. Read back the changed files from GitHub.
-7. Open one coherent PR with commit SHA, changed-file summary, checks and links, limitations, risks and the exact Owner action required.
-8. Wait for Owner review and approval; the Owner may merge directly or delegate exact merge execution to AI in a finite, auditable authorization. Verify the default branch after the merge.
+7. Open one coherent PR with commit SHA, changed-file summary, checks and links, limitations and risks.
+8. DIAMOND KING re-fetches the exact PR head, confirms all configured checks PASS, confirms all required human reviews are satisfied, checks mergeability and permission, then merges and verifies the default branch.
 
-Never self-approve or merge without separate explicit Owner delegation naming the exact PR(s) or finite batch. Before delegated merge, verify the approved head SHA, base, mergeability, required checks/reviews and absence of blockers. Never delete branches, force-push, release, deploy, publish or change account/security/DNS settings without separate explicit authorization.
+Never self-approve or bypass configured human reviews, required checks, branch protection or rulesets. Before merge, verify the exact current head SHA, base, mergeability, required checks/reviews and absence of blockers. Fix failures only within authorized scope and rerun checks on the new head. If a required human approval or permission is unavailable, mark BLOCKED/WAITING. Never delete branches, force-push, release, deploy, publish or change account/security/DNS settings without separate explicit authorization.
 
 ### 11.7 Status vocabulary
 - **PASS** — the named check ran and its result was inspected.
