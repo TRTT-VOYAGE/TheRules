@@ -1,14 +1,14 @@
 # GUP Child PR — Delegated Merge Amendment
 
-**Amendment ID:** `TRTT-GUP-CHILD-MERGE-DELEGATION-001`  
-**Owner / final authority:** ABU TAHER — TRTT-VOYAGE  
-**Delegated executor:** DIAMOND KING ASSISTANT  
-**Policy repository:** `TRTT-VOYAGE/TheRules`  
-**Parent authorization:** TheRules PR #238 — `TRTT-GUP-SPIDER-WEB-MASTER-001`  
-**Delegation policy:** TheRules PR #244 — delegated routine PR lifecycle  
-**Master work trigger:** TheRules PR #245 — `♾️`  
-**Effective condition:** This amendment takes effect only after ABU TAHER merges this PR.  
-**Expiry:** No later than the parent GUP authorization expiry, `2027-01-18T23:59:59Z`, unless revoked earlier.
+- **Amendment ID:** `TRTT-GUP-CHILD-MERGE-DELEGATION-001`
+- **Owner / final authority:** ABU TAHER — TRTT-VOYAGE
+- **Delegated executor:** DIAMOND KING ASSISTANT
+- **Policy repository:** `TRTT-VOYAGE/TheRules`
+- **Parent authorization:** TheRules PR #238 — `TRTT-GUP-SPIDER-WEB-MASTER-001`
+- **Delegation policy:** TheRules PR #244 — delegated routine PR lifecycle
+- **Master work trigger:** TheRules PR #245 — `♾️`
+- **Effective condition:** This amendment takes effect only after ABU TAHER merges this PR.
+- **Expiry:** No later than the parent GUP authorization expiry, `2027-01-18T23:59:59Z`, unless revoked earlier.
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
@@ -101,6 +101,7 @@ All non-conflicting provisions of PR #238 remain in force.
 
 ---
 
-**ABU TAHER — OWNER / FINAL AUTHORITY**  
-**DIAMOND KING ASSISTANT — DELEGATED GUP CHILD-PR MERGE EXECUTOR**  
+- **ABU TAHER — OWNER / FINAL AUTHORITY**
+- **DIAMOND KING ASSISTANT — DELEGATED GUP CHILD-PR MERGE EXECUTOR**
+
 **YOU ASSIST, I LEAD. GITHUB PROVES.**
