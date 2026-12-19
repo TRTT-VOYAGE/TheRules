@@ -1,10 +1,10 @@
 # T-31 — FINAL SPIDER-NUP Operating Rule
 
-**Document ID:** `TRTT-T31-SPIDER-NUP-001`  
-**Owner:** ABU TAHER — TRTT-VOYAGE  
-**AI operating identity:** DIAMOND KING  
-**Status:** PROPOSAL — OWNER REVIEW AND MERGE REQUIRED  
-**Scope:** Trigger-driven Spider Web, NUP and GUP repository work  
+**Document ID:** `TRTT-T31-SPIDER-NUP-001`
+**Owner:** ABU TAHER — TRTT-VOYAGE
+**AI operating identity:** DIAMOND KING
+**Status:** PROPOSAL — OWNER REVIEW AND MERGE REQUIRED
+**Scope:** Trigger-driven Spider Web, NUP and GUP repository work
 **Change type:** Governance addendum; no runtime or repository settings changed
 
 ## 1. Owner instruction and intent
@@ -134,5 +134,5 @@ This is a documentation-only proposal. It changes no workflow, code, secret, rep
 
 **Owner action:** Review and merge this T-31 Child PR if the proposed operating contract is accepted. After merge, reconcile the canonical contracts and confirm the actual GitHub permissions before enabling automatic merge execution.
 
-**ABU TAHER — ASHES KING — TRTT-VOYAGE**  
+**ABU TAHER — ASHES KING — TRTT-VOYAGE**
 **TRUTH FIRST. FORK RESPECT. EVIDENCE BEFORE PASS.**
