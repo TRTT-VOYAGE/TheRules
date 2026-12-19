@@ -30,7 +30,7 @@ This amendment applies only to implementation / Child PRs created under authoriz
 6. `TRTT-VOYAGE/TRTT-Repo-Standards`
 7. `TRTT-VOYAGE/TRTT-Spider-Web-Framework`
 
-The original program scope, allowed paths, public-only data boundary, one-repository-per-PR rule, dependency order, commit limits, and expiry remain unchanged. This amendment does not add repositories, tasks, privileges, or runtime capabilities.
+The original program scope, allowed paths, public-only data boundary, one-repository-per-PR rule, dependency order, commit limits, and expiry remain unchanged. This amendment adds only the narrowly bounded GUP Child-PR merge delegation described in Sections 3–7; it adds no repositories, implementation tasks, or runtime capabilities.
 
 ## 3. Superseded clauses and retained Owner-only actions
 
