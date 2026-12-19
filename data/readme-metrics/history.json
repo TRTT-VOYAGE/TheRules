@@ -46,6 +46,18 @@
       "opened_today": 11,
       "merged_today": 10,
       "first_captured_at_utc": "2026-12-18T00:29:16.925Z"
+    },
+    {
+      "date_italy": "2026-12-19",
+      "captured_at_utc": "2026-12-19T01:56:28.147Z",
+      "captured_at_italy": "19 Dec 2026, 02:56:28 CET",
+      "total_prs": 240,
+      "open_prs": 0,
+      "merged_prs": 203,
+      "closed_without_merge": 37,
+      "opened_today": 1,
+      "merged_today": 0,
+      "first_captured_at_utc": "2026-12-19T01:56:28.147Z"
     }
   ],
   "pull_requests": [
@@ -2916,6 +2928,18 @@
       "updated_at": "2026-12-18T21:11:30Z",
       "created_date_italy": "2026-12-18",
       "merged_date_italy": "2026-12-18"
+    },
+    {
+      "number": 241,
+      "title": "feat(ops): establish DIAMOND KING OPS Mother Control Plane",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/241",
+      "state": "closed",
+      "created_at": "2026-12-18T23:25:56Z",
+      "merged_at": null,
+      "closed_at": "2026-12-18T23:33:42Z",
+      "updated_at": "2026-12-18T23:33:49Z",
+      "created_date_italy": "2026-12-19",
+      "merged_date_italy": null
     }
   ]
 }
