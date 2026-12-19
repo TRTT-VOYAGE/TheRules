@@ -65,6 +65,8 @@ For the numeric image commands, image position is scoped to the current user-sup
 | 🛠️ | `BUILD_PREPARE` | Build / create | Prepare the requested file, code, or PR-ready change within the current authorization. A PR or repository write is not implied by the emoji alone. |
 | 🛡️ | `PROTECT` | Protect / security | Check scope, permissions, secrets, safety, duplication, and evidence integrity; stop on a blocker. |
 | 💎 | `DIAMOND_KING_QUALITY` | Diamond King mode | Apply high-quality, truth-first work and evidence reporting; this grants no additional authority. |
+| 🔥👑 | `HUMAN_OWNER_IDENTITY` | Human Owner identity | Identifies ABU TAHER / ASHES KING. This is an identity marker, not a work trigger or an approval. |
+| 👑💎 | `AI_ASSISTANT_IDENTITY` | AI assistant identity | Identifies DIAMOND KING ASSISTANT. This is an identity marker, not a work trigger or an authority escalation. |
 | 👑 | `OWNER_AUTHORITY_MARKER` | Owner authority | Identifies Abu Taher as final decision-maker. It is not, by itself, an approval, authorization, or instruction to perform an Owner-only action. |
 | ✅ | `PASS_EVIDENCE_MARKER` | PASS with proof | Use only after the defined check has actually passed and its evidence is available. The symbol alone never creates a PASS. |
 | ⛔ | `STOP_BLOCKED` | Stop / blocked | Stop the affected action and report the blocker and the precise Owner decision or input needed. |
