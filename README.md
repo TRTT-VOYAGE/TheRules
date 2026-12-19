@@ -84,6 +84,8 @@
 | 🛠️ | Prepare or build the requested work within authorization |
 | 🛡️ | Check safety, permissions, scope and duplication |
 | 💎 | Apply truth-first quality and evidence standards |
+| 🔥👑 | Human Owner identity — ABU TAHER / ASHES KING |
+| 👑💎 | AI assistant identity — DIAMOND KING ASSISTANT |
 | 👑 | Abu Taher is the Owner and final decision-maker; this is not an approval |
 | ✅ | Mark PASS only after the defined check actually passes |
 | ⛔ | Stop and report the blocker |
