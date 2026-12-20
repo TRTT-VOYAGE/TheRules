@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">T-26 batch retirement proposal</title>
+  <desc id="desc">The historical batch is proposed for retirement. Its 80 pinned pull requests are closed: 63 merged and 17 closed without merge. The manifest remains immutable, and future work requires fresh bounded Owner authorization.</desc>
+  <defs>
+    <style>
+      .bg{fill:#11152D}.panel{fill:#20294B;stroke:#67E8F9;stroke-width:2}.gold{fill:#342A36;stroke:#FFD700;stroke-width:2}
+      .t{font:700 27px Arial,sans-serif;fill:#FFFFFF}.s{font:17px Arial,sans-serif;fill:#DCE7F4}
+      .n{font:700 34px Arial,sans-serif;fill:#FFD700}.line{stroke:#67E8F9;stroke-width:3;fill:none}.arrow{fill:#67E8F9}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="480" rx="24"/>
+  <text class="t" x="56" y="58">T-26 BATCH RETIREMENT</text>
+  <text class="s" x="56" y="90">PROPOSAL ONLY • historical authorization must not be revived</text>
+  <rect class="gold" x="56" y="142" width="250" height="150" rx="18"/>
+  <text class="t" x="181" y="188" text-anchor="middle">RETIRE</text>
+  <text class="s" x="181" y="222" text-anchor="middle">T26-2026-12-19</text>
+  <text class="s" x="181" y="252" text-anchor="middle">No further merges</text>
+  <path class="line" d="M306 217 H356"/><path class="arrow" d="M356 217 l-13 -8 v16 z"/>
+  <rect class="panel" x="370" y="142" width="450" height="150" rx="18"/>
+  <text class="t" x="595" y="180" text-anchor="middle">CLOSURE SNAPSHOT • 80 PRs</text>
+  <text class="n" x="470" y="235" text-anchor="middle">63</text>
+  <text class="s" x="470" y="263" text-anchor="middle">Merged</text>
+  <text class="n" x="595" y="235" text-anchor="middle">17</text>
+  <text class="s" x="595" y="263" text-anchor="middle">Closed unmerged</text>
+  <text class="n" x="735" y="235" text-anchor="middle">0</text>
+  <text class="s" x="735" y="263" text-anchor="middle">Open</text>
+  <path class="line" d="M820 217 H870"/><path class="arrow" d="M870 217 l-13 -8 v16 z"/>
+  <rect class="panel" x="884" y="142" width="260" height="150" rx="18"/>
+  <text class="t" x="1014" y="188" text-anchor="middle">PRESERVE</text>
+  <text class="s" x="1014" y="222" text-anchor="middle">Manifest stays</text>
+  <text class="s" x="1014" y="252" text-anchor="middle">unchanged</text>
+  <path class="line" d="M595 292 V342"/><path class="arrow" d="M595 342 l-8 -13 h16 z"/>
+  <rect class="gold" x="280" y="356" width="640" height="76" rx="16"/>
+  <text class="t" x="600" y="389" text-anchor="middle">FUTURE WORK = NEW OWNER AUTHORIZATION</text>
+  <text class="s" x="600" y="415" text-anchor="middle">Exact repo • PR • branch • SHA • base • expiry • evidence</text>
+</svg>
