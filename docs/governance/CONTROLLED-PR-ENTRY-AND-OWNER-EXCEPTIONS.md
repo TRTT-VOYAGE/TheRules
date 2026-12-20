@@ -1,9 +1,9 @@
 # Governance Amendment — Controlled PR Entry and Owner Exceptions
 
-**Policy repository:** `TRTT-VOYAGE/TheRules`  
-**Human Owner / final authority:** ABU TAHER  
-**AI engineering partner:** DIAMOND KING ASSISTANT  
-**Status:** PROPOSED — effective only after Owner review and merge  
+**Policy repository:** `TRTT-VOYAGE/TheRules`
+**Human Owner / final authority:** ABU TAHER
+**AI engineering partner:** DIAMOND KING ASSISTANT
+**Status:** PROPOSED — effective only after Owner review and merge
 **Prepared:** 2026-12-20
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
@@ -122,6 +122,6 @@ This amendment does not authorize:
 
 ---
 
-**ABU TAHER — HUMAN OWNER / FINAL AUTHORITY**  
-**DIAMOND KING ASSISTANT — AI ENGINEERING PARTNER**  
+**ABU TAHER — HUMAN OWNER / FINAL AUTHORITY**
+**DIAMOND KING ASSISTANT — AI ENGINEERING PARTNER**
 **TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
