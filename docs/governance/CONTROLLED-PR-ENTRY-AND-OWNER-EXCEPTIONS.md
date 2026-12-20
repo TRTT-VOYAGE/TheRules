@@ -8,6 +8,10 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+## Controlled PR entry flow
+
+![Controlled pull request entry workflow](assets/controlled-pr-entry.svg)
+
 ## 1. Purpose
 
 Clarify how documentation and implementation pull requests may be prepared when repository workflows, existing governance instructions, or automated checks could otherwise block safe progress.
