@@ -2,11 +2,11 @@
 
 ![T-26 batch retirement proposal: 63 merged, 17 closed without merge, zero open; historical manifest preserved.](assets/t26-batch-retirement.svg)
 
-**Record status:** PROPOSED — pending repository review and merge  
-**Batch ID:** `T26-2026-12-19`  
-**Observed:** 2026-12-20  
-**Historical repository identifier:** `TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB`  
-**Canonical repository:** `TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY`  
+**Record status:** PROPOSED — pending repository review and merge
+**Batch ID:** `T26-2026-12-19`
+**Observed:** 2026-12-20
+**Historical repository identifier:** `TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB`
+**Canonical repository:** `TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY`
 **Canonical repository ID:** `1491147427`
 
 ## 1. Retirement decision
