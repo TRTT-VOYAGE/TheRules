@@ -1,5 +1,7 @@
 # T-26 Batch Retirement Record
 
+![T-26 batch retirement proposal: 63 merged, 17 closed without merge, zero open; historical manifest preserved.](assets/t26-batch-retirement.svg)
+
 **Record status:** PROPOSED — pending repository review and merge  
 **Batch ID:** `T26-2026-12-19`  
 **Observed:** 2026-12-20  
@@ -49,7 +51,7 @@ No controller code, workflow, repository setting, permission, branch protection,
 
 The closure figures are a point-in-time audit of the 80 PR entries in the original manifest. They do not establish current branch protection, runtime correctness, or the safety of future controller executions.
 
-No tests or manual workflow dispatches were run for this record. The separate Owner-approved PR exception permits the automatic `Repository Quality` workflow (`.github/workflows/quality.yml`) associated with this documentation PR only. It does not authorize any other workflow, manual dispatch, controller change, merge, or production action.
+No tests or manual workflow dispatches were run by the assistant. The Owner-approved exception permits the automatic `Repository Quality` workflow (`.github/workflows/quality.yml`) on this PR's open event and the single synchronize event caused by adding this SVG preview. No other workflow, manual dispatch, controller change, merge, or production action is authorized by this exception.
 
 ## 6. Historical references
 
