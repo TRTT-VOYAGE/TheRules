@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Controlled pull request entry workflow</title>
+  <desc id="desc">Six stages: Owner request, inspect repository and workflow triggers, disclose automation risk, record a bounded exception, prepare a scoped pull request, and Owner review and merge.</desc>
+  <defs>
+    <style>
+      .bg{fill:#11152D}.node{fill:#20294B;stroke:#67E8F9;stroke-width:2}.owner{fill:#342A36;stroke:#FFD700;stroke-width:2}
+      .t{font:600 22px Arial,sans-serif;fill:#FFFFFF}.s{font:16px Arial,sans-serif;fill:#DCE7F4}
+      .line{stroke:#67E8F9;stroke-width:3;fill:none}.arrow{fill:#67E8F9}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="520" rx="24"/>
+  <text class="t" x="56" y="58">CONTROLLED PR ENTRY</text>
+  <text class="s" x="56" y="88">Human authority • evidence-first • bounded automation</text>
+  <rect class="owner" x="56" y="145" width="300" height="112" rx="16"/>
+  <text class="t" x="206" y="188" text-anchor="middle">1. OWNER REQUEST</text>
+  <text class="s" x="206" y="220" text-anchor="middle">Exact task and scope</text>
+  <path class="line" d="M356 201 H408"/><path class="arrow" d="M408 201 l-12 -8 v16 z"/>
+  <rect class="node" x="420" y="145" width="330" height="112" rx="16"/>
+  <text class="t" x="585" y="188" text-anchor="middle">2. INSPECT</text>
+  <text class="s" x="585" y="220" text-anchor="middle">Repo, policy, branch, triggers</text>
+  <path class="line" d="M750 201 H802"/><path class="arrow" d="M802 201 l-12 -8 v16 z"/>
+  <rect class="node" x="814" y="145" width="330" height="112" rx="16"/>
+  <text class="t" x="979" y="188" text-anchor="middle">3. DISCLOSE</text>
+  <text class="s" x="979" y="220" text-anchor="middle">Automatic workflow risk</text>
+  <path class="line" d="M979 257 V310 H750"/><path class="arrow" d="M750 310 l12 -8 v16 z"/>
+  <rect class="node" x="420" y="326" width="330" height="112" rx="16"/>
+  <text class="t" x="585" y="369" text-anchor="middle">4. BOUNDED EXCEPTION</text>
+  <text class="s" x="585" y="401" text-anchor="middle">Task-specific; no blanket grant</text>
+  <path class="line" d="M420 382 H368"/><path class="arrow" d="M368 382 l12 -8 v16 z"/>
+  <rect class="node" x="56" y="326" width="300" height="112" rx="16"/>
+  <text class="t" x="206" y="369" text-anchor="middle">5. PREPARE PR</text>
+  <text class="s" x="206" y="401" text-anchor="middle">Scoped branch + evidence</text>
+  <path class="line" d="M206 326 V286 H979 V270"/><path class="arrow" d="M979 270 l-8 12 h16 z"/>
+  <text class="s" x="600" y="485" text-anchor="middle">6. OWNER REVIEWS AND MERGES — assistant never self-approves or merges</text>
+</svg>
