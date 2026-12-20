@@ -61,8 +61,8 @@
     },
     {
       "date_italy": "2026-12-20",
-      "captured_at_utc": "2026-12-20T19:29:00.620Z",
-      "captured_at_italy": "20 Dec 2026, 20:29:00 CET",
+      "captured_at_utc": "2026-12-20T22:20:59.766Z",
+      "captured_at_italy": "20 Dec 2026, 23:20:59 CET",
       "total_prs": 249,
       "open_prs": 0,
       "merged_prs": 212,
@@ -3057,7 +3057,7 @@
       "created_at": "2026-12-20T19:07:28Z",
       "merged_at": "2026-12-20T19:28:47Z",
       "closed_at": "2026-12-20T19:28:47Z",
-      "updated_at": "2026-12-20T19:28:47Z",
+      "updated_at": "2026-12-20T19:29:01Z",
       "created_date_italy": "2026-12-20",
       "merged_date_italy": "2026-12-20"
     }
