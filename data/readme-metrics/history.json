@@ -73,14 +73,14 @@
     },
     {
       "date_italy": "2026-12-21",
-      "captured_at_utc": "2026-12-21T19:55:19.631Z",
-      "captured_at_italy": "21 Dec 2026, 20:55:19 CET",
+      "captured_at_utc": "2026-12-21T21:04:36.688Z",
+      "captured_at_italy": "21 Dec 2026, 22:04:36 CET",
       "total_prs": 253,
-      "open_prs": 1,
-      "merged_prs": 215,
+      "open_prs": 0,
+      "merged_prs": 216,
       "closed_without_merge": 37,
       "opened_today": 4,
-      "merged_today": 3,
+      "merged_today": 4,
       "first_captured_at_utc": "2026-12-21T01:26:48.687Z"
     }
   ],
@@ -3101,13 +3101,13 @@
       "number": 253,
       "title": "docs: add the six-field TheRules identity caption",
       "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/253",
-      "state": "open",
+      "state": "closed",
       "created_at": "2026-12-21T13:09:35Z",
-      "merged_at": null,
-      "closed_at": null,
-      "updated_at": "2026-12-21T13:10:49Z",
+      "merged_at": "2026-12-21T21:04:24Z",
+      "closed_at": "2026-12-21T21:04:24Z",
+      "updated_at": "2026-12-21T21:04:24Z",
       "created_date_italy": "2026-12-21",
-      "merged_date_italy": null
+      "merged_date_italy": "2026-12-21"
     },
     {
       "number": 254,
