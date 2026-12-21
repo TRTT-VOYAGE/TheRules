@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Spider Web Child 02 — Governance Hub</title>
+  <desc id="desc">TheRules governance hub records policy, scope, evidence and delegated GitOps boundaries. Abu Taher owns authorization; Diamond King performs delegated engineering validation and eligible PR lifecycle work; GitHub records commits, checks and pull requests.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#20294A"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D6A542"/><stop offset="1" stop-color="#FFD700"/></linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect x="14" y="14" width="1172" height="392" rx="18" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <text x="600" y="72" fill="#FFD700" font-family="Arial,sans-serif" font-size="32" font-weight="700" text-anchor="middle">SPIDER WEB · CHILD 02</text>
+  <text x="600" y="112" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="22" text-anchor="middle">THE RULES — GOVERNANCE HUB</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="55" y="160" width="320" height="150" rx="16" fill="#171E3A" stroke="#D6A542" stroke-width="2"/>
+    <text x="215" y="204" fill="#FFD700" font-size="23" font-weight="700">ABU TAHER</text>
+    <text x="215" y="244" fill="#FFFFFF" font-size="18">Human Owner</text>
+    <text x="215" y="276" fill="#E98BAF" font-size="16">Defines scope · Authorizes</text>
+    <rect x="440" y="160" width="320" height="150" rx="16" fill="#171E3A" stroke="#67E8F9" stroke-width="2"/>
+    <text x="600" y="204" fill="#67E8F9" font-size="23" font-weight="700">DIAMOND KING</text>
+    <text x="600" y="244" fill="#FFFFFF" font-size="18">AI Engineering Partner</text>
+    <text x="600" y="276" fill="#E98BAF" font-size="16">Validates · Repairs · Executes</text>
+    <rect x="825" y="160" width="320" height="150" rx="16" fill="#171E3A" stroke="#E98BAF" stroke-width="2"/>
+    <text x="985" y="204" fill="#E98BAF" font-size="23" font-weight="700">GITHUB</text>
+    <text x="985" y="244" fill="#FFFFFF" font-size="18">Evidence Record</text>
+    <text x="985" y="276" fill="#67E8F9" font-size="16">Commits · Checks · PRs</text>
+  </g>
+  <g stroke="#D6A542" stroke-width="3" fill="none"><path d="M375 235H440M760 235H825"/><path d="M428 225L440 235L428 245M813 225L825 235L813 245"/></g>
+  <text x="600" y="360" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">HUMAN LEADS · AI ASSISTS · GITHUB PROVES</text>
+</svg>
