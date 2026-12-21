@@ -1,12 +1,12 @@
 # Spider Web Child 02 — Governance Repository Registration
 
-**Human Owner:** ABU TAHER  
-**AI engineering partner:** DIAMOND KING ASSISTANT  
-**Repository:** TRTT-VOYAGE/TheRules  
-**Repository ID:** 1487013965  
-**Default branch:** main  
-**Visibility:** public  
-**Golden Child reference:** [TRTT-LOOP-BOSS-CORE PR #622](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/622)  
+**Human Owner:** ABU TAHER
+**AI engineering partner:** DIAMOND KING ASSISTANT
+**Repository:** TRTT-VOYAGE/TheRules
+**Repository ID:** 1487013965
+**Default branch:** main
+**Visibility:** public
+**Golden Child reference:** [TRTT-LOOP-BOSS-CORE PR #622](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/622)
 **Mother Control Hub:** [TRTT-LOOP-BOSS-CORE PR #616](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/616)
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
