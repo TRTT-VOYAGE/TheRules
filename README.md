@@ -16,7 +16,7 @@
 
 ![Master Architecture and Trigger Contract — Owner-Governed Spider Web + GUP](assets/architecture/master-spider-web-gup-blueprint.svg)
 
-**ABU TAHER owns and directs. DIAMOND KING coordinates only authorized work. GUP is the proposed scheduler / Master Controller layer. Spider Web is the Trigger registry graph. GitHub PRs carry reviewable evidence—not one PR per Trigger.** The one-million figure is a logical Trigger ID namespace, not one million simultaneous executions or measured runtime capacity. Controller arithmetic is a design assumption until tested. Owner review and merge remain mandatory.
+**ABU TAHER owns and directs. DIAMOND KING coordinates only authorized work. GUP is the proposed scheduler / Master Controller layer. Spider Web is the Trigger registry graph. GitHub PRs carry reviewable evidence—not one PR per Trigger.** The one-million figure is a logical Trigger ID namespace, not one million simultaneous executions or measured runtime capacity. Controller arithmetic is a design assumption until tested. The Owner retains final authority; routine Trigger-authorized PR validation and merge may be delegated, while GitHub-enforced human reviews and required checks remain hard blockers and are never bypassed.
 
 ---
 
@@ -24,6 +24,13 @@
 **TRUTH · CODE · RESPECT · LOVE · CONTRIBUTION**
 
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+> **Repo Name:** `TRTT-VOYAGE/TheRules`
+> **Job:** Canonical TRTT Voyage constitution and governance portal for ownership, policy, privacy, security, GitOps and evidence.
+> **Connects To:** Public documentation/navigation references only; no runtime, API, shared-data or deployment dependency is verified by these links.
+> **Input:** Owner-authored principles and decisions, proposed governance changes, and public repository evidence.
+> **Output:** Public governance documentation, policies, schemas, tests and evidence records; not a production service.
+> **Rule:** [AGENTS.md](AGENTS.md) · [Owner-Governed GitOps Pipeline](docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md) · [Owner Memory & GitHub Rules](docs/OWNER-MEMORY-AND-GITHUB-RULES.md).
 
 <a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/Rules.jpeg">
   <img src="Rules.jpeg" alt="TheRules — Truth, Code, Respect, Love, Contribution" width="100%" />
