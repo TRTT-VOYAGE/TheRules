@@ -11,6 +11,8 @@
 
 > HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
+![Spider Web Child 02 — Governance Hub](assets/spider-web-child-02-governance.svg)
+
 ## Purpose
 
 Register TheRules as the governance hub in the Spider Web portfolio using an append-only, repository-local evidence record.
