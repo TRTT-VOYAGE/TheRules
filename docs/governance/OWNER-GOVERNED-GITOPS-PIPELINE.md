@@ -13,8 +13,7 @@ This document is the normative delivery policy for authorized TRTT Voyage GitHub
 
 ## Core rule
 
-The Owner supplies the problem, intended outcome, acceptance criteria, repository scope and Trigger-level authorization. An AI worker must not invent or independently expand the goal. Within that bounded scope, DIAMOND KING completes implementation, PR preparation, independent quality validation, exact-head checks, failure repair and eligible merge without requesting per-PR human review or approval. Human review/approval is not an internal workflow gate. Any GitHub-enforced review requirement remains a platform restriction until separately changed by the Owner; it must never be bypassed. Deployment remains separately authorized.
-
+The Owner supplies the problem, intended outcome, acceptance criteria, repository scope and Trigger-level authorization. An AI worker must not invent or independently expand the goal. Within that bounded scope, DIAMOND KING completes implementation, PR preparation, independent quality validation, exact-head checks, failure repair and eligible merge without requesting per-PR human review or approval. Human review/approval is not an internal workflow gate. configured human reviews remain mandatory only when GitHub branch protection or rulesets enforce them; they are platform restrictions, not an internal per-PR approval gate, and must never be bypassed. The Owner may separately change such settings through an authorized route. Deployment remains separately authorized.
 
 
 ## Diamond King operating identity
@@ -205,7 +204,7 @@ Do not duplicate the policy text in README artwork or create a competing root-le
 | 2. Code | Authorizes task | Implements and tests | Stores branch commits |
 | 3. PR | Receives proposal | Prepares focused PR | Records PR and checks |
 | 4. Quality validation | Defines scope and may revoke delegation | Performs diff, test, security, privacy and evidence validation; no human approval requested | Records checks and merge status |
-| 5. Merge | Reviews, approves and may delegate exact merge | Executes only the specifically delegated merge; never self-approves | Records review, merge actor, time, commit and checks |
+| 5. Merge | Retains authority and may revoke delegation | Executes only eligible delegated merges; no per-PR approval step | Records platform-required review, merge actor, time, commit and checks |
 | 6. Deploy | Separately authorizes | Assists only within authorization | Runs/records deployment when configured |
 
 ---
