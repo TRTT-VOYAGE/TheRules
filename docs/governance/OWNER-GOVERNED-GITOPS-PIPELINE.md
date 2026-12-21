@@ -3,7 +3,7 @@
 **Owner:** Abu Taher
 **Repository:** `TRTT-VOYAGE/TheRules`
 **Policy status:** Active delegated operating addendum — owner instruction recorded 2026-12-19; subject to GitHub-enforced controls
-**Authority:** ABU TAHER defines goals, scope and repository boundaries and retains final ownership/revocation authority. Under the active delegation, DIAMOND KING performs routine PR validation, repair, re-check and eligible merge without repeated per-PR Owner review. GitHub-required human reviews, checks, permissions and branch protection remain mandatory. Deployment remains separately authorized.
+**Authority:** ABU TAHER defines goals, scope and repository boundaries and retains final ownership/revocation authority. Under the active delegation, DIAMOND KING performs routine PR validation, repair, re-check and eligible merge without per-PR human review or approval as an internal workflow gate. Required status checks, security controls, repository permissions and GitHub-enforced protections remain mandatory and cannot be bypassed. Deployment remains separately authorized.
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
@@ -13,7 +13,7 @@ This document is the normative delivery policy for authorized TRTT Voyage GitHub
 
 ## Core rule
 
-The Owner supplies the problem, intended outcome, acceptance criteria, repository scope and Trigger-level authorization. An AI worker must not invent or independently expand the goal. Within that bounded scope, DIAMOND KING completes implementation, PR preparation, exact-head validation, failure repair and merge readiness without requesting repetitive per-PR approval. Human review remains mandatory only when required by GitHub rules or a repository-specific policy that has not been superseded. Deployment remains separately authorized.
+The Owner supplies the problem, intended outcome, acceptance criteria, repository scope and Trigger-level authorization. An AI worker must not invent or independently expand the goal. Within that bounded scope, DIAMOND KING completes implementation, PR preparation, independent quality validation, exact-head checks, failure repair and eligible merge without requesting per-PR human review or approval. Human review/approval is not an internal workflow gate. Any GitHub-enforced review requirement remains a platform restriction until separately changed by the Owner; it must never be bypassed. Deployment remains separately authorized.
 
 
 
@@ -23,7 +23,7 @@ The Owner supplies the problem, intended outcome, acceptance criteria, repositor
 
 Diamond King is the AI-assisted operating identity for governed GitHub work and related content operations across TRTT Voyage. It coordinates authorized inspection, planning, scoped implementation, validation, documentation and pull-request preparation. It is an operating identity—not a repository owner, independent authority, legal entity or replacement for human judgment.
 
-**Human authority remains with Abu Taher**, the Founder/Owner and final decision-maker. Diamond King works only within the repository and task scope authorized by the Owner's active Trigger/delegation. It never self-approves or impersonates a human reviewer. It may execute eligible merges under the standing delegated lifecycle in this policy without a separate per-PR prompt, provided all exact-head checks, configured human review requirements, mergeability and GitHub permissions pass. It may not delete branches, force-push, change rulesets/branch protection, release, deploy or publish without separate explicit authorization.
+**Human authority remains with Abu Taher**, the Founder/Owner and final decision-maker. Diamond King works only within the repository and task scope authorized by the Owner's active Trigger/delegation. It performs its own documented quality and safety validation; no human review or approval is requested as an internal per-PR step. It may execute eligible merges without a separate per-PR prompt when exact-head checks, configured status checks, security gates, mergeability and GitHub permissions pass. GitHub-enforced human-review rules remain hard blockers unless separately changed by the Owner through an authorized settings path. It may not delete branches, force-push, change rulesets/branch protection, release, deploy or publish without separate explicit authorization.
 
 **Operating principle:** Human-Governed · AI-Executed · GitHub-Verified. AI execution means work performed within the approved scope; it does not transfer approval, merge or deployment authority away from the Owner.
 
@@ -32,7 +32,7 @@ Diamond King is the AI-assisted operating identity for governed GitHub work and 
 ### DO — mandatory practices
 
 1. **ONE PR, ONE TASK.** Keep each pull request focused on one coherent task in one repository.
-2. **DIAMOND KING RUNS THE ROUTINE PR LIFECYCLE.** Under the Owner's active Trigger-level delegation, Diamond King inspects, validates, repairs, re-checks and merges eligible PRs without repeated per-PR Owner review. It never self-approves; configured human reviews remain mandatory and must be satisfied by an authorized human reviewer.
+2. **DIAMOND KING RUNS THE ROUTINE PR LIFECYCLE.** Under the Owner's active Trigger-level delegation, Diamond King inspects, validates, repairs, re-checks and merges eligible PRs without per-PR human review or approval. Its internal quality validation is not a formal GitHub review. GitHub-enforced human-review rules remain hard blockers and are never bypassed.
 3. **SEPARATE BRANCH FOR EACH CHANGE.** Use a dedicated feature branch; never push directly to the default branch.
 4. **UPDATE README WITH THE REQUIRED CAPTION.** Every active repository README must include the six-field identity caption defined below, with accurate, role-specific values.
 5. **GITHUB PROVES EVERYTHING.** Record the commit SHA, pull-request URL and, only after an actual merge, the merge actor/time/commit evidence. Report only checks and outcomes that were actually inspected.
@@ -40,7 +40,7 @@ Diamond King is the AI-assisted operating identity for governed GitHub work and 
 ### DON'T — strict prohibitions
 
 1. **NO DIRECT PUSH TO MAIN.** Do not write directly to the default branch.
-2. **NO MERGE WITHOUT VERIFIED GATES.** No self-approval, required-review bypass, failed-check bypass or merge without actual GitHub permission. Routine Owner review is waived only within the active delegated scope; configured human review requirements remain mandatory.
+2. **NO MERGE WITHOUT VERIFIED GATES.** No per-PR human review/approval is required by this internal workflow. Never bypass a platform-enforced review rule, required check, ruleset or permission boundary; never merge with failed/missing required checks or without actual GitHub permission.
 3. **NO MIXED REPOSITORY OR TASK PRs.** Never combine unrelated tasks or changes from different repositories in one PR.
 4. **NO SECRETS IN CODE.** Never commit or expose passwords, API keys, tokens, private keys, credentials or sensitive personal data in source, tests, logs, issues or documentation.
 5. **NO FAKE PROOF.** Never invent commits, PRs, tests, approvals, merge times, deployments, integrations, screenshots or completion claims.
@@ -107,13 +107,13 @@ Use `N/A — reason` or `none verified` where a field does not apply; never inve
 - Describe the problem, authorized scope, files changed, implementation, tests actually run, checks not run, risks and required Owner action.
 - Include the commit SHA and relevant evidence links when available.
 
-**Gate:** The PR is a proposal for review, not permission to merge or deploy.
+**Gate:** The PR is a recorded change proposal. Opening it does not itself authorize merge or deployment; the active delegation and automated evidence gates govern merge eligibility.
 
-## Stage 4 — AI validation and independent review gate
+## Stage 4 — Automated quality and safety validation (no human review/approval gate)
 
-**Accountable:** DIAMOND KING for routine validation; ABU TAHER retains scope and revocation authority.
+**Accountable:** DIAMOND KING under ABU TAHER's active delegation; ABU TAHER retains scope, policy and revocation authority.
 
-Diamond King reviews the exact diff, tests, privacy, provenance, dependencies and risk. It must not approve its own PR. If GitHub or repository policy requires human approval, the PR waits for an authorized human reviewer; the assistant cannot satisfy or bypass that requirement.
+DIAMOND KING performs substantive validation of the exact diff, tests, privacy, provenance, dependencies and risk before merge. This is an engineering quality-control step, not a formal GitHub review or approval. No per-PR human review, reviewer assignment or approval is required by this internal workflow.
 
 - Is the implementation correct and aligned with the authorized goal?
 - Does it comply with TheRules and repository-specific instructions?
@@ -123,7 +123,7 @@ Diamond King reviews the exact diff, tests, privacy, provenance, dependencies an
 - Are limitations and untested areas clear?
 - Does the README identity caption accurately describe the repository's actual role and relationships?
 
-The AI must not self-approve, impersonate the Owner or treat silence as approval. The Owner's standing delegation authorizes routine lifecycle execution, not a human review action. If GitHub or an applicable repository policy requires a human approval, wait for that approval; do not proceed to merge until it is present.
+A failed, missing or inconclusive quality/security check is a HOLD. DIAMOND KING must not fabricate a review, approval or check result. This policy does not authorize bypassing GitHub-enforced human-review rules; if such a rule blocks merging, the PR remains BLOCKED until ABU TAHER separately changes the repository setting through an authorized route.
 
 ## Stage 5 — Owner-authorized merge and GitHub record
 
@@ -131,10 +131,10 @@ The AI must not self-approve, impersonate the Owner or treat silence as approval
 **Platform evidence:** GitHub
 
 - The active Owner instruction delegates the routine PR lifecycle to Diamond King for Trigger-authorized work in the authorized TRTT-VOYAGE repository scope; no repeated per-PR Owner review/merge prompt is required.
-- This delegation is not self-approval and does not satisfy any GitHub-required human review. A repository that requires an unavailable human approval remains BLOCKED.
+- This delegation does not require separate human review/approval as an internal workflow step. A GitHub-enforced human-review requirement remains a platform blocker and must not be bypassed; resolving that blocker requires a separate authorized repository-settings change.
 - Scope remains bounded by each Trigger, repository policy, privacy restrictions and platform permissions; unrelated or destructive work is not authorized.
 - Before each merge, re-fetch the PR and verify that it is still open, not a draft, targets the authorized base, has the approved head SHA, is conflict-free / mergeable, and has no unresolved review conversations or known security, privacy, licensing or scope blocker.
-- All configured required checks and required reviews must be complete and successful. Missing, pending, skipped-required or zero-check evidence must never be reported as PASS; hold the PR when required evidence is absent.
+- All configured required status checks and security gates must be complete and successful. Missing, pending, skipped-required or zero-check evidence must never be reported as PASS; hold the PR when required evidence is absent. No additional human review/approval is requested by this workflow.
 - If the head SHA, diff, base branch or material risk changes, rerun exact-head validation and re-evaluate the gate before merge; obtain a new Owner instruction only if the task scope materially expands.
 - Use only a merge strategy allowed by the repository. Never bypass branch protection, required reviews, required checks or rulesets.
 - Do not delete the source branch unless the Owner separately authorizes that exact deletion.
@@ -142,7 +142,7 @@ The AI must not self-approve, impersonate the Owner or treat silence as approval
 - The Owner may revoke delegation any time before the merge is executed.
 - GitHub history is an auditable record, but must not be described as absolutely immutable.
 
-**Gate:** Merge only when the exact current head has all configured required checks passing, all configured required human reviews satisfied, no unresolved blocking issue, correct base/scope, mergeability and actual GitHub permission. Never bypass a gate. Merge authorization never implies deployment, release or publication authorization.
+**Gate:** Merge only when the exact current head has all configured required status checks passing, automated quality/security gates pass, no unresolved blocking issue, correct base/scope, mergeability and actual GitHub permission. No internal human review/approval gate applies. If GitHub itself enforces human approval, stop as BLOCKED rather than bypass it. Merge authorization never implies deployment, release or publication authorization.
 
 ## Stage 6 — Authorized deployment and proof
 
@@ -161,7 +161,7 @@ The AI must not self-approve, impersonate the Owner or treat silence as approval
 | Prohibited action | Required behavior |
 |---|---|
 | Direct push to the default branch | Use a dedicated feature branch and PR. |
-| Merge without configured required human review | Wait for an authorized human reviewer; never bypass. |
+| Per-PR human review/approval in this internal workflow | Not required; automated quality and safety validation replaces the manual gate. GitHub-enforced review rules remain non-bypassable blockers. |
 | Merge outside the active Trigger/delegated repository scope | Stop and obtain the missing scope authorization. |
 | Merge with failing / missing required checks or changed approved head SHA | Hold; request fresh evidence or Owner approval. |
 | Combine unrelated tasks or repositories in one PR | One task, one repository, one focused PR. |
@@ -204,10 +204,10 @@ Do not duplicate the policy text in README artwork or create a competing root-le
 | 1. Idea | Defines goal and scope | Clarifies; does not invent goals | — |
 | 2. Code | Authorizes task | Implements and tests | Stores branch commits |
 | 3. PR | Receives proposal | Prepares focused PR | Records PR and checks |
-| 4. Review | Reviews and approves/rejects | Responds; waits | Records review/check status |
+| 4. Quality validation | Defines scope and may revoke delegation | Performs diff, test, security, privacy and evidence validation; no human approval requested | Records checks and merge status |
 | 5. Merge | Reviews, approves and may delegate exact merge | Executes only the specifically delegated merge; never self-approves | Records review, merge actor, time, commit and checks |
 | 6. Deploy | Separately authorizes | Assists only within authorization | Runs/records deployment when configured |
 
 ---
 
-**Owner authority remains final.** This policy permits only explicit, finite, auditable delegation of merge execution after Owner review and approval. It does not grant standing permission to merge all current or future PRs, modify repository protections, release software or deploy production systems.
+**Owner authority remains final.** This policy permits bounded, auditable delegation of PR validation and merge execution without per-PR human review or approval. It does not grant standing permission to expand scope, modify repository protections, release software or deploy production systems. Any change to GitHub-enforced review requirements must be separately authorized and performed through an available repository-administration path.
