@@ -73,13 +73,13 @@
     },
     {
       "date_italy": "2026-12-21",
-      "captured_at_utc": "2026-12-21T11:17:30.978Z",
-      "captured_at_italy": "21 Dec 2026, 12:17:30 CET",
-      "total_prs": 251,
-      "open_prs": 0,
+      "captured_at_utc": "2026-12-21T17:14:03.972Z",
+      "captured_at_italy": "21 Dec 2026, 18:14:03 CET",
+      "total_prs": 253,
+      "open_prs": 2,
       "merged_prs": 214,
       "closed_without_merge": 37,
-      "opened_today": 2,
+      "opened_today": 4,
       "merged_today": 2,
       "first_captured_at_utc": "2026-12-21T01:26:48.687Z"
     }
@@ -3081,7 +3081,7 @@
       "created_at": "2026-12-21T09:56:21Z",
       "merged_at": "2026-12-21T11:17:16Z",
       "closed_at": "2026-12-21T11:17:17Z",
-      "updated_at": "2026-12-21T11:17:17Z",
+      "updated_at": "2026-12-21T11:18:03Z",
       "created_date_italy": "2026-12-21",
       "merged_date_italy": "2026-12-21"
     },
@@ -3096,6 +3096,30 @@
       "updated_at": "2026-12-21T11:09:33Z",
       "created_date_italy": "2026-12-21",
       "merged_date_italy": "2026-12-21"
+    },
+    {
+      "number": 253,
+      "title": "docs: add the six-field TheRules identity caption",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/253",
+      "state": "open",
+      "created_at": "2026-12-21T13:09:35Z",
+      "merged_at": null,
+      "closed_at": null,
+      "updated_at": "2026-12-21T13:10:49Z",
+      "created_date_italy": "2026-12-21",
+      "merged_date_italy": null
+    },
+    {
+      "number": 254,
+      "title": "[TheRules] Refresh public Spider Web registry",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/254",
+      "state": "open",
+      "created_at": "2026-12-21T15:19:35Z",
+      "merged_at": null,
+      "closed_at": null,
+      "updated_at": "2026-12-21T15:19:36Z",
+      "created_date_italy": "2026-12-21",
+      "merged_date_italy": null
     }
   ]
 }
