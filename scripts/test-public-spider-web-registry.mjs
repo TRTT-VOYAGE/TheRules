@@ -147,3 +147,21 @@ test("six-hub freshness scan remains bound to its exact public README revisions"
   assert.equal(registry.privacy.public_registry_only, true);
   assert.equal(registry.source.private_records, "EXCLUDED_WITHOUT_PUBLIC_IDENTIFIERS_OR_COUNTS");
 });
+
+
+test("public Spider Web snapshot retains one unique stable numeric ID per node", () => {
+  const registry = JSON.parse(readFileSync(new URL("../registry/public-spider-web-graph.json", import.meta.url), "utf8"));
+  const scan = registry.source.repository_id_scan;
+  assert.ok(scan, "public repository ID scan record must exist");
+  assert.match(scan.query, /user:TRTT-VOYAGE fork:false/);
+  assert.equal(scan.public_non_fork_repositories, registry.nodes.length);
+  assert.equal(scan.registry_nodes_matched, registry.nodes.length);
+  assert.equal(scan.stable_numeric_ids_added, registry.nodes.length);
+  assert.equal(scan.unmatched_public_records, 0);
+  assert.equal(scan.unmatched_registry_nodes, 0);
+
+  const ids = registry.nodes.map((node) => node.repository_id);
+  assert.ok(ids.every((id) => Number.isSafeInteger(id) && id > 0));
+  assert.equal(new Set(ids).size, ids.length, "stable repository IDs must be unique");
+  assert.equal(validateRegistry(registry), true);
+});
