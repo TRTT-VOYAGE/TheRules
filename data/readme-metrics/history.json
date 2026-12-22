@@ -85,14 +85,14 @@
     },
     {
       "date_italy": "2026-12-22",
-      "captured_at_utc": "2026-12-22T16:17:32.301Z",
-      "captured_at_italy": "22 Dec 2026, 17:17:32 CET",
-      "total_prs": 259,
+      "captured_at_utc": "2026-12-22T16:23:51.016Z",
+      "captured_at_italy": "22 Dec 2026, 17:23:51 CET",
+      "total_prs": 260,
       "open_prs": 1,
-      "merged_prs": 221,
+      "merged_prs": 222,
       "closed_without_merge": 37,
-      "opened_today": 2,
-      "merged_today": 5,
+      "opened_today": 3,
+      "merged_today": 6,
       "first_captured_at_utc": "2026-12-21T23:36:43.008Z"
     }
   ],
@@ -3202,6 +3202,18 @@
       "merged_at": "2026-12-22T16:17:15Z",
       "closed_at": "2026-12-22T16:17:15Z",
       "updated_at": "2026-12-22T16:17:15Z",
+      "created_date_italy": "2026-12-22",
+      "merged_date_italy": "2026-12-22"
+    },
+    {
+      "number": 261,
+      "title": "fix(spider-web): make registry refresh rename-aware and evidence-preserving",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/261",
+      "state": "closed",
+      "created_at": "2026-12-22T16:21:29Z",
+      "merged_at": "2026-12-22T16:23:33Z",
+      "closed_at": "2026-12-22T16:23:34Z",
+      "updated_at": "2026-12-22T16:23:34Z",
       "created_date_italy": "2026-12-22",
       "merged_date_italy": "2026-12-22"
     }
