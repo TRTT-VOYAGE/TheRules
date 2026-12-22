@@ -41,7 +41,7 @@ jobs:
         run: |
           node --check scripts/refresh-public-spider-web-registry.mjs
           node --check scripts/test-public-spider-web-registry.mjs
-          node --test scripts/test-public-spider-web-registry.mjs scripts/test-public-spider-web-workflow.mjs scripts/test-public-spider-web-workflow.mjs
+          node --test scripts/test-public-spider-web-registry.mjs scripts/test-public-spider-web-workflow.mjs
 
   refresh:
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'refresh')
