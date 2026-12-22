@@ -141,5 +141,9 @@ test("six-hub freshness scan remains bound to its exact public README revisions"
     assert.equal(edge.relationship, "portfolio_reference");
   }
 
-  assert.equal(validateRegistry(registry), true);
+  const nodeIds = new Set(registry.nodes.map((node) => node.id));
+  assert.ok(registry.edges.every((edge) => nodeIds.has(edge.from) && nodeIds.has(edge.to)));
+  assert.ok(registry.edges.every((edge) => edge.relationship === "portfolio_reference"));
+  assert.equal(registry.privacy.public_registry_only, true);
+  assert.equal(registry.source.private_records, "EXCLUDED_WITHOUT_PUBLIC_IDENTIFIERS_OR_COUNTS");
 });
