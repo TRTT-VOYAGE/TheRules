@@ -85,14 +85,14 @@
     },
     {
       "date_italy": "2026-12-22",
-      "captured_at_utc": "2026-12-22T16:42:04.937Z",
-      "captured_at_italy": "22 Dec 2026, 17:42:04 CET",
-      "total_prs": 262,
+      "captured_at_utc": "2026-12-22T17:03:08.507Z",
+      "captured_at_italy": "22 Dec 2026, 18:03:08 CET",
+      "total_prs": 263,
       "open_prs": 1,
-      "merged_prs": 224,
+      "merged_prs": 225,
       "closed_without_merge": 37,
-      "opened_today": 5,
-      "merged_today": 8,
+      "opened_today": 6,
+      "merged_today": 9,
       "first_captured_at_utc": "2026-12-21T23:36:43.008Z"
     }
   ],
@@ -3238,6 +3238,18 @@
       "merged_at": "2026-12-22T16:41:50Z",
       "closed_at": "2026-12-22T16:41:50Z",
       "updated_at": "2026-12-22T16:41:50Z",
+      "created_date_italy": "2026-12-22",
+      "merged_date_italy": "2026-12-22"
+    },
+    {
+      "number": 264,
+      "title": "docs(spider-web): refresh six-hub README evidence provenance",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/264",
+      "state": "closed",
+      "created_at": "2026-12-22T17:01:24Z",
+      "merged_at": "2026-12-22T17:02:50Z",
+      "closed_at": "2026-12-22T17:02:50Z",
+      "updated_at": "2026-12-22T17:02:51Z",
       "created_date_italy": "2026-12-22",
       "merged_date_italy": "2026-12-22"
     }
