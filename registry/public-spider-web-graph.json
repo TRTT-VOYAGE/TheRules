@@ -309,6 +309,42 @@
           }
         ],
         "classification": "portfolio_reference only; references with targets outside the 104-node graph were not added"
+      },
+      {
+        "scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09",
+        "observed_at": "2026-12-22",
+        "repositories_scanned": 5,
+        "readmes_read_ok": 5,
+        "portfolio_reference_edges": 38,
+        "distinct_directed_repository_pairs": 18,
+        "repositories": [
+          {
+            "full_name": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+            "readme_sha": "a491bc8b836bb1234fcdbe300bdac459d21a27f0",
+            "status": "READ_OK"
+          },
+          {
+            "full_name": "TRTT-VOYAGE/trtt-proofdesk",
+            "readme_sha": "ee4f766c8e01e2d313f2b4ed86fdc65138861a90",
+            "status": "READ_OK"
+          },
+          {
+            "full_name": "TRTT-VOYAGE/TRTT-Python-100",
+            "readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+            "status": "READ_OK"
+          },
+          {
+            "full_name": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+            "readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+            "status": "READ_OK"
+          },
+          {
+            "full_name": "TRTT-VOYAGE/trtt-react-ui-component-library",
+            "readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+            "status": "READ_OK"
+          }
+        ],
+        "classification": "portfolio_reference only; references with targets outside the 104-node graph were not added"
       }
     ]
   },
@@ -6441,6 +6477,424 @@
       "source_readme_sha": "c075c4e0e31fe388aaed38ca111b2dea00d5d107",
       "observed_at": "2026-12-22",
       "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-08"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 32,
+      "relationship": "portfolio_reference",
+      "evidence": "| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Ownership, policy, privacy, security and evidence |",
+      "source_readme_sha": "a491bc8b836bb1234fcdbe300bdac459d21a27f0",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 35,
+      "relationship": "portfolio_reference",
+      "evidence": "| Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |",
+      "source_readme_sha": "a491bc8b836bb1234fcdbe300bdac459d21a27f0",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 36,
+      "relationship": "portfolio_reference",
+      "evidence": "| Blogger Theme | [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |",
+      "source_readme_sha": "a491bc8b836bb1234fcdbe300bdac459d21a27f0",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 50,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg\" alt=\"TheRules — Governance README\" width=\"180\"></a><br><sub>GOVERNANCE · TheRules</sub></td>",
+      "source_readme_sha": "a491bc8b836bb1234fcdbe300bdac459d21a27f0",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 55,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg\" alt=\"TRTT Voyage Publishing — Publishing README\" width=\"180\"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>",
+      "source_readme_sha": "a491bc8b836bb1234fcdbe300bdac459d21a27f0",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 56,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg\" alt=\"Blogger Theme Design Center — Presentation README\" width=\"180\"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>",
+      "source_readme_sha": "a491bc8b836bb1234fcdbe300bdac459d21a27f0",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-nextjs-web-application-framework",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 73,
+      "relationship": "portfolio_reference",
+      "evidence": "- **Canonical public registry:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json).",
+      "source_readme_sha": "a491bc8b836bb1234fcdbe300bdac459d21a27f0",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-proofdesk",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 16,
+      "relationship": "portfolio_reference",
+      "evidence": "| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Ownership, policy, privacy, security and evidence |",
+      "source_readme_sha": "ee4f766c8e01e2d313f2b4ed86fdc65138861a90",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-proofdesk",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 19,
+      "relationship": "portfolio_reference",
+      "evidence": "| Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |",
+      "source_readme_sha": "ee4f766c8e01e2d313f2b4ed86fdc65138861a90",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-proofdesk",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 20,
+      "relationship": "portfolio_reference",
+      "evidence": "| Blogger Theme | [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |",
+      "source_readme_sha": "ee4f766c8e01e2d313f2b4ed86fdc65138861a90",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-proofdesk",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 34,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg\" alt=\"TheRules — Governance README\" width=\"180\"></a><br><sub>GOVERNANCE · TheRules</sub></td>",
+      "source_readme_sha": "ee4f766c8e01e2d313f2b4ed86fdc65138861a90",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-proofdesk",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 39,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg\" alt=\"TRTT Voyage Publishing — Publishing README\" width=\"180\"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>",
+      "source_readme_sha": "ee4f766c8e01e2d313f2b4ed86fdc65138861a90",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-proofdesk",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 40,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg\" alt=\"Blogger Theme Design Center — Presentation README\" width=\"180\"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>",
+      "source_readme_sha": "ee4f766c8e01e2d313f2b4ed86fdc65138861a90",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-proofdesk",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 57,
+      "relationship": "portfolio_reference",
+      "evidence": "- **Canonical public registry:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json).",
+      "source_readme_sha": "ee4f766c8e01e2d313f2b4ed86fdc65138861a90",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-Python-100",
+      "to": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "source_path": "README.md",
+      "source_line": 14,
+      "relationship": "portfolio_reference",
+      "evidence": "[Collaboration Charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)",
+      "source_readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-Python-100",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 68,
+      "relationship": "portfolio_reference",
+      "evidence": "| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Ownership, policy, privacy, security and evidence |",
+      "source_readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-Python-100",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 71,
+      "relationship": "portfolio_reference",
+      "evidence": "| Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |",
+      "source_readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-Python-100",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 72,
+      "relationship": "portfolio_reference",
+      "evidence": "| Blogger Theme | [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |",
+      "source_readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-Python-100",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 86,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg\" alt=\"TheRules — Governance README\" width=\"180\"></a><br><sub>GOVERNANCE · TheRules</sub></td>",
+      "source_readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-Python-100",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 91,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg\" alt=\"TRTT Voyage Publishing — Publishing README\" width=\"180\"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>",
+      "source_readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-Python-100",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 92,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg\" alt=\"Blogger Theme Design Center — Presentation README\" width=\"180\"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>",
+      "source_readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-Python-100",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 111,
+      "relationship": "portfolio_reference",
+      "evidence": "- **Registry source:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json)",
+      "source_readme_sha": "22e8fa8b6614d9845122e103b85c6f150fd1f41c",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "to": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "source_path": "README.md",
+      "source_line": 15,
+      "relationship": "portfolio_reference",
+      "evidence": "[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)",
+      "source_readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 49,
+      "relationship": "portfolio_reference",
+      "evidence": "| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Ownership, policy, privacy, security and evidence |",
+      "source_readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 52,
+      "relationship": "portfolio_reference",
+      "evidence": "| Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |",
+      "source_readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 53,
+      "relationship": "portfolio_reference",
+      "evidence": "| Blogger Theme | [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |",
+      "source_readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 67,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg\" alt=\"TheRules — Governance README\" width=\"180\"></a><br><sub>GOVERNANCE · TheRules</sub></td>",
+      "source_readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 72,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg\" alt=\"TRTT Voyage Publishing — Publishing README\" width=\"180\"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>",
+      "source_readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 73,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg\" alt=\"Blogger Theme Design Center — Presentation README\" width=\"180\"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>",
+      "source_readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-python-django-backend-framework",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 90,
+      "relationship": "portfolio_reference",
+      "evidence": "- **Canonical public registry:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json).",
+      "source_readme_sha": "d91a32d03dad31be3b2182bf0642ea4e4ab05cd1",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "to": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "source_path": "README.md",
+      "source_line": 15,
+      "relationship": "portfolio_reference",
+      "evidence": "[Collaboration charter and working boundaries](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)",
+      "source_readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 49,
+      "relationship": "portfolio_reference",
+      "evidence": "| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Ownership, policy, privacy, security and evidence |",
+      "source_readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 52,
+      "relationship": "portfolio_reference",
+      "evidence": "| Publishing | [TRTT-Voyage-Publishing-Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing handoff |",
+      "source_readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 53,
+      "relationship": "portfolio_reference",
+      "evidence": "| Blogger Theme | [TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, design system, responsive layout and assets |",
+      "source_readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 67,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg\" alt=\"TheRules — Governance README\" width=\"180\"></a><br><sub>GOVERNANCE · TheRules</sub></td>",
+      "source_readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "to": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
+      "source_path": "README.md",
+      "source_line": 72,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg\" alt=\"TRTT Voyage Publishing — Publishing README\" width=\"180\"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>",
+      "source_readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "to": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
+      "source_path": "README.md",
+      "source_line": 73,
+      "relationship": "portfolio_reference",
+      "evidence": "<td align=\"center\"><a href=\"https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md\"><img src=\"https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg\" alt=\"Blogger Theme Design Center — Presentation README\" width=\"180\"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>",
+      "source_readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
+    },
+    {
+      "from": "TRTT-VOYAGE/trtt-react-ui-component-library",
+      "to": "TRTT-VOYAGE/TheRules",
+      "source_path": "README.md",
+      "source_line": 90,
+      "relationship": "portfolio_reference",
+      "evidence": "- **Canonical public registry:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json).",
+      "source_readme_sha": "63f9ed1a4e2f3e6244fd7cfbef5b2bc8b0be9363",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-09"
     }
   ]
 }
