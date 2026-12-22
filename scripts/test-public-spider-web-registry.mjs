@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { buildRegistry, validateRegistry, fetchPublicRepositories } from "./refresh-public-spider-web-registry.mjs";
 
 const existing = {
@@ -111,4 +112,38 @@ test("queries only the public endpoint and returns a bounded page result", async
 test("fails closed on GitHub API errors and malformed payloads", async () => {
   await assert.rejects(fetchPublicRepositories(async () => ({ ok: false, status: 403 })), /HTTP 403/);
   await assert.rejects(fetchPublicRepositories(async () => ({ ok: true, json: async () => ({ repositories: [] }) })), /unexpected repository payload/);
+});
+
+
+test("six-hub freshness scan remains bound to its exact public README revisions", () => {
+  const registry = JSON.parse(readFileSync(new URL("../registry/public-spider-web-graph.json", import.meta.url), "utf8"));
+  const scanId = "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-20";
+  const scan = registry.source.readme_reference_scans.find((item) => item.scan_id === scanId);
+  assert.ok(scan, "six-hub freshness scan record must exist");
+  assert.equal(scan.repositories_scanned, 6);
+  assert.equal(scan.readmes_read_ok, 6);
+  assert.equal(scan.repositories.length, 6);
+  assert.ok(scan.repositories.every((item) => item.status === "READ_OK" && /^[a-f0-9]{40}$/.test(item.readme_sha)));
+
+  const hubRepositories = new Set(Object.values(registry.hub_roles));
+  assert.deepEqual(new Set(scan.repositories.map((item) => item.full_name)), hubRepositories);
+
+  const shaByRepository = Object.fromEntries(scan.repositories.map((item) => [item.full_name, item.readme_sha]));
+  const refreshedEdges = registry.edges.filter((edge) => edge.evidence_scan_id === scanId);
+  assert.equal(refreshedEdges.length, scan.portfolio_reference_edges);
+  assert.equal(new Set(refreshedEdges.map((edge) => `${edge.from}|${edge.to}`)).size, scan.distinct_directed_repository_pairs);
+
+  for (const edge of refreshedEdges) {
+    assert.equal(edge.source_readme_sha, shaByRepository[edge.from], `stale source SHA for ${edge.from}`);
+    assert.equal(edge.source_path, "README.md");
+    assert.ok(Number.isInteger(edge.source_line) && edge.source_line > 0);
+    assert.ok(typeof edge.evidence === "string" && edge.evidence.length > 0);
+    assert.equal(edge.relationship, "portfolio_reference");
+  }
+
+  const nodeIds = new Set(registry.nodes.map((node) => node.id));
+  assert.ok(registry.edges.every((edge) => nodeIds.has(edge.from) && nodeIds.has(edge.to)));
+  assert.ok(registry.edges.every((edge) => edge.relationship === "portfolio_reference"));
+  assert.equal(registry.privacy.public_registry_only, true);
+  assert.equal(registry.source.private_records, "EXCLUDED_WITHOUT_PUBLIC_IDENTIFIERS_OR_COUNTS");
 });
