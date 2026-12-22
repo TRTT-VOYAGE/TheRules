@@ -1,5 +1,9 @@
 # TRTT VOYAGE — Ecosystem, Brand & Operating Context
 
+![TRTT VOYAGE — Owner-governed collaboration model](../assets/brand/diamond-king-sovereign-gitops.svg)
+
+<sub>Illustrative governance visual; this document and TheRules remain the source of truth.</sub>
+
 **Document type:** Owner-provided project context  
 **Founder:** ABU TAHER  
 **Vision:** Build with Truth. Grow with Purpose.  
@@ -28,7 +32,7 @@ The Owner identifies four technology pillars used as tools in the TRTT VOYAGE wo
 | GitHub — The Foundation | Code, repositories, history, and evidence |
 | Google — The Capability | Search, Maps, Cloud, and tools |
 | OpenAI — The Intelligence | Research, planning, and thinking |
-| Meta — The Connection | Communication and communities |
+| Meta — The Connection | Communication, communities |
 
 These descriptions explain intended tool roles only. They do not establish sponsorship, endorsement, partnership, affiliation, special access, or a formal integration.
 
