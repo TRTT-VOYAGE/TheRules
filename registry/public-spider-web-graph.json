@@ -19,11 +19,11 @@
     "unclassified_nodes": "Require repository README/source inspection before assigning a hub or dependency relationship."
   },
   "hub_roles": {
-    "factory": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
-    "crm_product": "TRTT-VOYAGE/TRTT-CLIENTFLOW",
+    "factory": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+    "crm_product": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
     "publishing": "TRTT-VOYAGE/TRTT-Voyage-Publishing-Website",
     "presentation": "TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER",
-    "discovery": "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB",
+    "discovery": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
     "governance": "TRTT-VOYAGE/TheRules"
   },
   "nodes": [
@@ -314,7 +314,8 @@
         "reviewed_at": "2026-12-16",
         "basis": "README links governance rules, validators, schemas, registry, evidence, and Spider Web architecture."
       },
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "repository_id": 1487013965
     },
     {
       "id": "TRTT-VOYAGE/THINKING-ROOM---TRTT-VOYAGE",
@@ -839,10 +840,17 @@
       "visibility": "public",
       "archived": false,
       "fork": false,
-      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
-      "project_category": null,
-      "readme_review_status": "NOT_REVIEWED"
+      "project_category": "control_plane",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "repository_id": 1475803227,
+      "hub": "factory",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/blob/main/README.md",
+        "reviewed_at": "2026-12-22",
+        "basis": "Current canonical Factory / LOOP BOSS identity verified in the 2026-12-20 repository identity audit and current README."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM",
@@ -852,10 +860,17 @@
       "visibility": "public",
       "archived": false,
       "fork": false,
-      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
-      "project_category": null,
-      "readme_review_status": "NOT_REVIEWED"
+      "project_category": "crm_product",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "repository_id": 1491620746,
+      "hub": "crm_product",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM/blob/main/README.md",
+        "reviewed_at": "2026-12-22",
+        "basis": "Current canonical CRM Product identity verified in the 2026-12-20 repository identity audit and current README."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY",
@@ -865,10 +880,17 @@
       "visibility": "public",
       "archived": false,
       "fork": false,
-      "classification": "UNCLASSIFIED_AUTOMATED_DISCOVERY",
+      "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
-      "project_category": null,
-      "readme_review_status": "NOT_REVIEWED"
+      "project_category": "repository_discovery",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
+      "repository_id": 1491147427,
+      "hub": "discovery",
+      "category_evidence": {
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY/blob/main/README.md",
+        "reviewed_at": "2026-12-22",
+        "basis": "Current canonical Discovery / Spider Web identity verified in the 2026-12-20 repository identity audit and current README."
+      }
     },
     {
       "id": "TRTT-VOYAGE/TRTT-LOOP-BOSS-FRAMEWORK",
@@ -1611,13 +1633,14 @@
       "hub": "publishing",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
       "project_category": "publishing_platform",
-      "readme_review_status": "NOT_REVIEWED",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
-        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
-        "reviewed_at": "2026-12-16",
-        "basis": "Existing six-hub documentation identifies this repository as the Publishing hub."
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md",
+        "reviewed_at": "2026-12-22",
+        "basis": "Current README identifies this repository as the Publishing hub and explicitly records its public Spider Web navigation role; no technical dependency is claimed."
       },
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "repository_id": 1397728099
     },
     {
       "id": "TRTT-VOYAGE/TRTT-VOYAGE-SOFTWEAR",
@@ -1767,13 +1790,14 @@
       "hub": "presentation",
       "classification": "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION",
       "project_category": "presentation_theme",
-      "readme_review_status": "NOT_REVIEWED",
+      "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
-        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
-        "reviewed_at": "2026-12-16",
-        "basis": "Existing six-hub documentation identifies this repository as the Presentation hub."
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md",
+        "reviewed_at": "2026-12-22",
+        "basis": "Current README identifies this repository as the Presentation hub and explicitly records its public Spider Web navigation role; no technical dependency is claimed."
       },
-      "audit_status": "METADATA_ONLY_NOT_AUDITED"
+      "audit_status": "METADATA_ONLY_NOT_AUDITED",
+      "repository_id": 1475148501
     },
     {
       "id": "TRTT-VOYAGE/TRTTVOYAGE",
