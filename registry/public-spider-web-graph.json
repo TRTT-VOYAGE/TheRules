@@ -664,6 +664,22 @@
           }
         ],
         "classification": "portfolio_reference only; references with targets outside the 104-node graph were not added"
+      },
+      {
+        "scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-19",
+        "observed_at": "2026-12-22",
+        "repositories_scanned": 1,
+        "readmes_read_ok": 1,
+        "portfolio_reference_edges": 1,
+        "distinct_directed_repository_pairs": 1,
+        "repositories": [
+          {
+            "full_name": "TRTT-VOYAGE/TRTT-LOOP-BOSS-WORKFLOW-ENGINE",
+            "readme_sha": "768f687d19d8e86154d93399a9b296e8d57d5b3d",
+            "status": "READ_OK"
+          }
+        ],
+        "classification": "portfolio_reference only; one explicit canonical repository link was recorded after main-branch readback"
       }
     ]
   },
@@ -10965,6 +10981,17 @@
       "source_readme_sha": "36b64f413d0deb9eb1f831ed3f276caa78939f45",
       "observed_at": "2026-12-22",
       "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-18"
+    },
+    {
+      "from": "TRTT-VOYAGE/TRTT-LOOP-BOSS-WORKFLOW-ENGINE",
+      "to": "TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE",
+      "relationship": "portfolio_reference",
+      "source_path": "README.md",
+      "source_line": 17,
+      "evidence": "**Related repository:** [TRTT-LOOP-BOSS-CORE](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE) — the core operations repository referenced by this collaboration charter.",
+      "source_readme_sha": "768f687d19d8e86154d93399a9b296e8d57d5b3d",
+      "observed_at": "2026-12-22",
+      "evidence_scan_id": "TRTT-SPIDER-WEB-README-REFERENCE-SCAN-20261222-BATCH-19"
     }
   ]
 }
