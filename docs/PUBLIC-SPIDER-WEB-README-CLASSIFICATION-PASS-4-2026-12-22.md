@@ -2,10 +2,10 @@
 
 ![Public Spider Web — 104-repository graph](../assets/brand/104-repository-spider-web.svg)
 
-**Observed:** 2026-12-22  
-**Owner:** ABU TAHER  
-**Coordinator:** DIAMOND KING ASSISTANT  
-**Repository changed:** `TRTT-VOYAGE/TheRules` only  
+**Observed:** 2026-12-22
+**Owner:** ABU TAHER
+**Coordinator:** DIAMOND KING ASSISTANT
+**Repository changed:** `TRTT-VOYAGE/TheRules` only
 **Base commit:** `8f8a026c35eee469f2fd0bded932fd7f182a7521`
 
 ## Parent outcome
