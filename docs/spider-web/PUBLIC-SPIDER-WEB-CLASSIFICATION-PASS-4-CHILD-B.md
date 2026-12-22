@@ -1,5 +1,7 @@
 # Child B — Unclassified Exceptions, Privacy Conflicts & Mandatory Evidence
 
+![Public Spider Web — exception and privacy review](../../assets/brand/104-repository-spider-web.svg)
+
 **Parent:** [Public Spider Web Classification Pass 4](../PUBLIC-SPIDER-WEB-README-CLASSIFICATION-PASS-4-2026-12-22.md)  
 **Observed:** 2026-12-22  
 **Rule:** Do not infer a category from a repository name alone. Keep uncertain records `NOT_CLASSIFIED`.
