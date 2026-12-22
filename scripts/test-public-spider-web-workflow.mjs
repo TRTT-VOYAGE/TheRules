@@ -44,6 +44,6 @@ test("workflow never merges, pushes directly to main, or deletes GitHub history"
 test("documentation states the public-only boundary and delegated authority guardrails", () => {
   assert.match(docs, /Never queries the private repositories endpoint/i);
   assert.match(docs, /does not write to `main`/i);
-  assert.match(docs, /Owner retains final authority/i);
+  assert.match(docs, /Abu Taher retains final authority/i);
   assert.match(docs, /delegated merge/i);
 });
