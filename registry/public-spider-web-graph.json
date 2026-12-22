@@ -1635,9 +1635,9 @@
       "project_category": "publishing_platform",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
-        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
-        "reviewed_at": "2026-12-16",
-        "basis": "Existing six-hub documentation identifies this repository as the Publishing hub."
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md",
+        "reviewed_at": "2026-12-22",
+        "basis": "Current README identifies this repository as the Publishing hub and explicitly records its public Spider Web navigation role; no technical dependency is claimed."
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "repository_id": 1397728099
@@ -1792,9 +1792,9 @@
       "project_category": "presentation_theme",
       "readme_review_status": "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
       "category_evidence": {
-        "source_url": "https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md",
-        "reviewed_at": "2026-12-16",
-        "basis": "Existing six-hub documentation identifies this repository as the Presentation hub."
+        "source_url": "https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md",
+        "reviewed_at": "2026-12-22",
+        "basis": "Current README identifies this repository as the Presentation hub and explicitly records its public Spider Web navigation role; no technical dependency is claimed."
       },
       "audit_status": "METADATA_ONLY_NOT_AUDITED",
       "repository_id": 1475148501
