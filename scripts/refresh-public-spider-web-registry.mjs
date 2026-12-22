@@ -68,7 +68,7 @@ export function buildRegistry(existing, repositories, observedDate = new Date().
       id: identity.id,
       repository_id: identity.repository_id,
       name: repo.name,
-      url: `https://github.com/\${identity.id}`,
+      url: `https://github.com/${identity.id}`,
       default_branch: typeof repo.default_branch === "string" ? repo.default_branch : null,
       visibility: "public",
       archived: repo.archived === true,
@@ -80,6 +80,8 @@ export function buildRegistry(existing, repositories, observedDate = new Date().
       readme_review_status: previous.readme_review_status || "NOT_REVIEWED",
     };
   }).sort((a, b) => a.id.localeCompare(b.id));
+
+  if (nodes.length === 0) throw new Error("Public repository discovery returned no eligible repositories.");
 
   const currentIds = new Set(nodes.map((node) => node.id));
   const oldIdByRepositoryId = new Map(
@@ -127,7 +129,7 @@ export function buildRegistry(existing, repositories, observedDate = new Date().
     source: {
       ...priorSource,
       type: "GitHub public user repositories REST API",
-      query: `GET /users/\${OWNER}/repos?type=public&sort=updated&per_page=\${PER_PAGE}`,
+      query: `GET /users/${OWNER}/repos?type=public&sort=updated&per_page=${PER_PAGE}`,
       pages,
       returned_non_fork_records: nodes.length,
       public_records_included: nodes.length,
@@ -155,13 +157,13 @@ export function validateRegistry(registry) {
   const repositoryIds = new Set();
   for (const node of registry.nodes) {
     if (node.visibility !== "public" || node.fork !== false) throw new Error("Registry contains a non-public or fork record.");
-    if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(node.id || "") || !node.id.startsWith(`\${OWNER}/`)) {
+    if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(node.id || "") || !node.id.startsWith(`${OWNER}/`)) {
       throw new Error("Registry contains an invalid repository identifier.");
     }
     if (!Number.isSafeInteger(node.repository_id) || node.repository_id <= 0) {
       throw new Error("Registry node is missing a stable numeric repository ID.");
     }
-    if (node.url !== `https://github.com/\${node.id}`) throw new Error("Registry URL does not match its canonical repository identifier.");
+    if (node.url !== `https://github.com/${node.id}`) throw new Error("Registry URL does not match its canonical repository identifier.");
     if (ids.has(node.id)) throw new Error("Registry contains duplicate repository identifiers.");
     if (repositoryIds.has(node.repository_id)) throw new Error("Registry contains duplicate stable repository IDs.");
     ids.add(node.id);
@@ -184,16 +186,16 @@ export function validateRegistry(registry) {
 export async function fetchPublicRepositories(fetchImpl = fetch) {
   const all = [];
   for (let page = 1; page <= MAX_PAGES; page += 1) {
-    const url = new URL(`\${API_URL}/users/\${encodeURIComponent(OWNER)}/repos`);
+    const url = new URL(`${API_URL}/users/${encodeURIComponent(OWNER)}/repos`);
     url.search = new URLSearchParams({ type: "public", sort: "updated", per_page: String(PER_PAGE), page: String(page) }).toString();
     const headers = {
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
       "User-Agent": "TRTT-Public-Registry-Refresh",
     };
-    if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer \${process.env.GITHUB_TOKEN}`;
+    if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
     const response = await fetchImpl(url, { headers });
-    if (!response.ok) throw new Error(`GitHub public repository request failed: HTTP \${response.status}`);
+    if (!response.ok) throw new Error(`GitHub public repository request failed: HTTP ${response.status}`);
     const batch = await response.json();
     if (!Array.isArray(batch)) throw new Error("GitHub returned an unexpected repository payload.");
     all.push(...batch.filter((repo) => repo?.private === false && repo?.fork !== true));
@@ -206,13 +208,13 @@ async function main() {
   const existing = JSON.parse(await readFile(OUTPUT_FILE, "utf8"));
   const { repositories, pages } = await fetchPublicRepositories();
   const registry = buildRegistry(existing, repositories, new Date().toISOString().slice(0, 10), pages);
-  await writeFile(OUTPUT_FILE, `\${JSON.stringify(registry, null, 2)}\\n`, "utf8");
-  console.log(`PASS: generated \${registry.nodes.length} public non-fork records; preserved \${registry.edges.length} evidence edges; private records excluded.`);
+  await writeFile(OUTPUT_FILE, `${JSON.stringify(registry, null, 2)}\\n`, "utf8");
+  console.log(`PASS: generated ${registry.nodes.length} public non-fork records; preserved ${registry.edges.length} evidence edges; private records excluded.`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   main().catch((error) => {
-    console.error(`FAIL: \${error.message}`);
+    console.error(`FAIL: ${error.message}`);
     process.exitCode = 1;
   });
 }
