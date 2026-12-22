@@ -85,14 +85,14 @@
     },
     {
       "date_italy": "2026-12-22",
-      "captured_at_utc": "2026-12-22T19:59:21.248Z",
-      "captured_at_italy": "22 Dec 2026, 20:59:21 CET",
-      "total_prs": 266,
+      "captured_at_utc": "2026-12-22T20:22:57.020Z",
+      "captured_at_italy": "22 Dec 2026, 21:22:57 CET",
+      "total_prs": 267,
       "open_prs": 0,
-      "merged_prs": 229,
+      "merged_prs": 230,
       "closed_without_merge": 37,
-      "opened_today": 9,
-      "merged_today": 13,
+      "opened_today": 10,
+      "merged_today": 14,
       "first_captured_at_utc": "2026-12-21T23:36:43.008Z"
     }
   ],
@@ -3286,6 +3286,18 @@
       "merged_at": "2026-12-22T17:09:35Z",
       "closed_at": "2026-12-22T17:09:35Z",
       "updated_at": "2026-12-22T17:09:35Z",
+      "created_date_italy": "2026-12-22",
+      "merged_date_italy": "2026-12-22"
+    },
+    {
+      "number": 268,
+      "title": "[TheRules] Spider Web — classify remaining README-backed public nodes",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/268",
+      "state": "closed",
+      "created_at": "2026-12-22T20:18:41Z",
+      "merged_at": "2026-12-22T20:22:39Z",
+      "closed_at": "2026-12-22T20:22:39Z",
+      "updated_at": "2026-12-22T20:22:47Z",
       "created_date_italy": "2026-12-22",
       "merged_date_italy": "2026-12-22"
     }
