@@ -2,8 +2,8 @@
 
 ![Public Spider Web — README classification evidence](../../assets/brand/104-repository-spider-web.svg)
 
-**Parent:** [Public Spider Web Classification Pass 4](../PUBLIC-SPIDER-WEB-README-CLASSIFICATION-PASS-4-2026-12-22.md)  
-**Observed:** 2026-12-22  
+**Parent:** [Public Spider Web Classification Pass 4](../PUBLIC-SPIDER-WEB-README-CLASSIFICATION-PASS-4-2026-12-22.md)
+**Observed:** 2026-12-22
 **Method:** Read the public repository's `README.md` on `main`; record the exact README commit SHA; classify the stated purpose only.
 
 | Repository | Category | README commit SHA | Evidence basis |
