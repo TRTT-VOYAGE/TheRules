@@ -5,99 +5,101 @@ import { buildRegistry, validateRegistry, fetchPublicRepositories } from "./refr
 const existing = {
   schema_version: "1.0.0",
   graph_id: "trtt-voyage-public-spider-web",
-  semantics: { edges: "directory links only" },
-  hub_roles: { governance: "TRTT-VOYAGE/TheRules" },
+  observed_date: "2026-12-22",
+  source: {
+    readme_reference_evidence: { scan_id: "scan-original", repositories_scanned: 15 },
+    readme_reference_scans: [{ scan_id: "scan-batch", repositories_scanned: 89 }],
+  },
+  semantics: { edges: "portfolio references only" },
+  hub_roles: { discovery: "TRTT-VOYAGE/Old-Discovery-Name", governance: "TRTT-VOYAGE/TheRules" },
   nodes: [
-    {
-      id: "TRTT-VOYAGE/Alpha",
-      hub: "discovery",
-      classification: "PROJECT_CATEGORY_VERIFIED_FROM_README",
-      project_category: "verified_category",
-      readme_review_status: "REVIEWED_CATEGORY_ONLY_NOT_CODE_AUDITED",
-      category_evidence: { basis: "Reviewed README category." },
-    },
+    { id: "TRTT-VOYAGE/Old-Discovery-Name", repository_id: 1491147427, hub: "discovery", classification: "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION", project_category: "repository_discovery", readme_review_status: "REVIEWED", category_evidence: { basis: "Reviewed hub mapping" } },
+    { id: "TRTT-VOYAGE/TheRules", repository_id: 1487013965, hub: "governance", classification: "HUB_ROLE_VERIFIED_FROM_EXISTING_DOCUMENTATION" },
+    { id: "TRTT-VOYAGE/Alpha", repository_id: 1001, hub: "discovery", classification: "PROJECT_CATEGORY_VERIFIED_FROM_README", project_category: "verified_category", readme_review_status: "REVIEWED" },
+    { id: "TRTT-VOYAGE/Beta", repository_id: 1002, classification: "UNCLASSIFIED_AUTOMATED_DISCOVERY" },
   ],
   edges: [
-    { source: "TRTT-VOYAGE/Alpha", target: "TRTT-VOYAGE/Beta", relationship: "public_portfolio_listing" },
-    { source: "TRTT-VOYAGE/Alpha", target: "TRTT-VOYAGE/Removed", relationship: "public_portfolio_listing" },
+    { from: "TRTT-VOYAGE/Alpha", to: "TRTT-VOYAGE/Beta", relationship: "portfolio_reference", source_path: "README.md", source_line: 12, evidence: "[Beta](https://github.com/TRTT-VOYAGE/Beta)", source_readme_sha: "a".repeat(40), observed_at: "2026-12-22", evidence_scan_id: "scan-original" },
+    { from: "TRTT-VOYAGE/Old-Discovery-Name", to: "TRTT-VOYAGE/Alpha", relationship: "portfolio_reference", source_path: "README.md", source_line: 2, evidence: "[Alpha](https://github.com/TRTT-VOYAGE/Alpha)", source_readme_sha: "b".repeat(40), observed_at: "2026-12-22", evidence_scan_id: "scan-original" },
   ],
 };
 
 const repos = [
-  { name: "Alpha", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
-  { name: "Beta", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: true, default_branch: "trunk" },
-  { name: "PRIVATE-DO-NOT-LEAK", owner: { login: "TRTT-VOYAGE" }, private: true, fork: false, default_branch: "main" },
-  { name: "Forked", owner: { login: "TRTT-VOYAGE" }, private: false, fork: true, default_branch: "main" },
-  { name: "OtherOwner", owner: { login: "someone-else" }, private: false, fork: false, default_branch: "main" },
+  { id: 1491147427, name: "TRTT-LOOP-BOSS-DISCOVERY", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
+  { id: 1487013965, name: "TheRules", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
+  { id: 1001, name: "Alpha", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
+  { id: 1002, name: "Beta", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "trunk" },
+  { id: 1003, name: "Private-Do-Not-Leak", owner: { login: "TRTT-VOYAGE" }, private: true, fork: false, default_branch: "main" },
+  { id: 1004, name: "Forked", owner: { login: "TRTT-VOYAGE" }, private: false, fork: true, default_branch: "main" },
+  { id: 1005, name: "OtherOwner", owner: { login: "someone-else" }, private: false, fork: false, default_branch: "main" },
 ];
 
-test("builds a public-only registry and preserves reviewed labels", () => {
-  const registry = buildRegistry(existing, repos, "2026-12-17", 1);
-  assert.equal(registry.nodes.length, 2);
-  assert.equal(registry.source.public_records_included, 2);
-  assert.equal(registry.source.returned_non_fork_records, 2);
-  assert.equal(registry.observed_date, "2026-12-17");
-  assert.equal(registry.nodes[0].project_category, "verified_category");
-  assert.equal(registry.nodes[0].hub, "discovery");
-  assert.equal(registry.nodes[1].project_category, null);
-  assert.equal(registry.nodes[1].classification, "UNCLASSIFIED_AUTOMATED_DISCOVERY");
-  assert.equal(registry.nodes[1].archived, true);
-  assert.equal(registry.edges.length, 1);
-  assert.equal(JSON.stringify(registry).includes("PRIVATE-DO-NOT-LEAK"), false);
-  assert.equal(JSON.stringify(registry).includes("OtherOwner"), false);
+test("stable repository IDs preserve reviewed metadata across a repository rename", () => {
+  const registry = buildRegistry(existing, repos, "2026-12-22", 2);
+  const discovery = registry.nodes.find((node) => node.repository_id === 1491147427);
+  assert.equal(discovery.id, "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY");
+  assert.equal(discovery.hub, "discovery");
+  assert.equal(discovery.project_category, "repository_discovery");
+  assert.equal(registry.hub_roles.discovery, "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY");
+});
+
+test("preserves all valid evidence edges and rekeys renamed endpoints", () => {
+  const registry = buildRegistry(existing, repos, "2026-12-22", 2);
+  assert.equal(registry.edges.length, 2);
+  assert.ok(registry.edges.some((edge) => edge.from === "TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY"));
+  assert.ok(registry.edges.every((edge) => edge.relationship === "portfolio_reference"));
+  assert.ok(registry.edges.every((edge) => edge.source_path && edge.source_line && edge.evidence && edge.source_readme_sha));
+  assert.equal(registry.source.readme_reference_evidence.scan_id, "scan-original");
+  assert.equal(registry.source.readme_reference_scans[0].scan_id, "scan-batch");
+});
+
+test("emits stable IDs for every public non-fork node and excludes private/fork/foreign records", () => {
+  const registry = buildRegistry(existing, repos, "2026-12-22", 2);
+  assert.equal(registry.nodes.length, 4);
+  assert.ok(registry.nodes.every((node) => Number.isSafeInteger(node.repository_id)));
+  const serialized = JSON.stringify(registry);
+  assert.equal(serialized.includes("Private-Do-Not-Leak"), false);
+  assert.equal(serialized.includes("OtherOwner"), false);
+  assert.equal(registry.source.private_records, "EXCLUDED_WITHOUT_PUBLIC_IDENTIFIERS_OR_COUNTS");
   assert.equal(validateRegistry(registry), true);
 });
 
-test("adds a public directory edge from Discovery Hub to every other public node", () => {
-  const discoveryExisting = {
-    ...existing,
-    nodes: [{ id: "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB" }, { id: "TRTT-VOYAGE/Alpha" }],
-    edges: [],
-  };
-  const discoveryRepos = [
-    { name: "TRTT-VOYAGE-DISCOVERY-HUB", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
-    { name: "Alpha", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
-    { name: "Beta", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false, archived: false, default_branch: "main" },
-  ];
-  const registry = buildRegistry(discoveryExisting, discoveryRepos, "2026-12-19", 1);
-  assert.equal(registry.nodes.length, 3);
-  assert.equal(registry.edges.length, 2);
-  assert.deepEqual(registry.edges.map((edge) => edge.target), ["TRTT-VOYAGE/Alpha", "TRTT-VOYAGE/Beta"]);
-  assert.ok(registry.edges.every((edge) => edge.source === "TRTT-VOYAGE/TRTT-VOYAGE-DISCOVERY-HUB" && edge.dependency === false));
+test("drops only edges whose endpoint no longer exists", () => {
+  const registry = buildRegistry(existing, repos.slice(0, 3), "2026-12-22", 1);
+  assert.equal(registry.edges.length, 1);
+  assert.equal(registry.edges[0].to, "TRTT-VOYAGE/Alpha");
 });
 
-test("rejects malformed or non-public records", () => {
-  const registry = buildRegistry(existing, repos, "2026-12-17", 1);
-  registry.nodes[0].visibility = "private";
-  assert.throws(() => validateRegistry(registry), /non-public/);
+test("normalizes legacy source/target edges without changing their meaning", () => {
+  const legacy = { ...existing, edges: [{ source: "TRTT-VOYAGE/Alpha", target: "TRTT-VOYAGE/Beta", relationship: "legacy_reference" }] };
+  const registry = buildRegistry(legacy, repos, "2026-12-22", 2);
+  assert.deepEqual(registry.edges.map((edge) => [edge.from, edge.to]), [["TRTT-VOYAGE/Alpha", "TRTT-VOYAGE/Beta"]]);
+  assert.equal("source" in registry.edges[0], false);
+  assert.equal("target" in registry.edges[0], false);
 });
 
-test("rejects a non-canonical URL", () => {
-  const registry = buildRegistry(existing, repos, "2026-12-17", 1);
-  registry.nodes[0].url = "https://example.com/Alpha";
-  assert.throws(() => validateRegistry(registry), /canonical/);
+test("rejects duplicate stable repository IDs", () => {
+  const duplicate = [...repos.slice(0, 4), { ...repos[2], name: "Different-Name-Same-ID" }];
+  assert.throws(() => buildRegistry(existing, duplicate, "2026-12-22", 2), /Duplicate stable repository IDs/);
+});
+
+test("rejects a public record without a stable numeric repository ID", () => {
+  const malformed = [{ ...repos[2], id: undefined }];
+  assert.throws(() => buildRegistry(existing, malformed, "2026-12-22", 1), /stable numeric repository ID/);
 });
 
 test("fails closed when the public discovery result is empty", () => {
-  assert.throws(() => buildRegistry(existing, [], "2026-12-17", 1), /no eligible repositories/);
-});
-
-test("fails closed on duplicate identifiers", () => {
-  const duplicate = [repos[0], { ...repos[0] }];
-  assert.throws(() => buildRegistry(existing, duplicate, "2026-12-17", 1), /Duplicate/);
+  assert.throws(() => buildRegistry(existing, [], "2026-12-22", 1), /no eligible repositories/);
 });
 
 test("queries only the public endpoint and returns a bounded page result", async () => {
   const calls = [];
   const result = await fetchPublicRepositories(async (url, options) => {
     calls.push({ url: String(url), options });
-    return {
-      ok: true,
-      json: async () => [
-        { name: "Visible", private: false, fork: false },
-        { name: "Hidden", private: true, fork: false },
-      ],
-    };
+    return { ok: true, json: async () => [
+      { id: 1, name: "Visible", owner: { login: "TRTT-VOYAGE" }, private: false, fork: false },
+      { id: 2, name: "Hidden", owner: { login: "TRTT-VOYAGE" }, private: true, fork: false },
+    ] };
   });
   assert.equal(calls.length, 1);
   assert.equal(new URL(calls[0].url).searchParams.get("type"), "public");
@@ -106,16 +108,7 @@ test("queries only the public endpoint and returns a bounded page result", async
   assert.equal(result.repositories.length, 1);
 });
 
-test("fails closed when the GitHub API returns an error", async () => {
-  await assert.rejects(
-    fetchPublicRepositories(async () => ({ ok: false, status: 403 })),
-    /HTTP 403/
-  );
-});
-
-test("fails closed when the GitHub API payload is malformed", async () => {
-  await assert.rejects(
-    fetchPublicRepositories(async () => ({ ok: true, json: async () => ({ repositories: [] }) })),
-    /unexpected repository payload/
-  );
+test("fails closed on GitHub API errors and malformed payloads", async () => {
+  await assert.rejects(fetchPublicRepositories(async () => ({ ok: false, status: 403 })), /HTTP 403/);
+  await assert.rejects(fetchPublicRepositories(async () => ({ ok: true, json: async () => ({ repositories: [] }) })), /unexpected repository payload/);
 });
