@@ -1,5 +1,7 @@
 # Public Spider Web — README Classification Pass 4
 
+![Public Spider Web — 104-repository graph](../assets/brand/104-repository-spider-web.svg)
+
 **Observed:** 2026-12-22  
 **Owner:** ABU TAHER  
 **Coordinator:** DIAMOND KING ASSISTANT  
