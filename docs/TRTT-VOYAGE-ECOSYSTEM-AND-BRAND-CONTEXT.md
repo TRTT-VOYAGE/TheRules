@@ -4,13 +4,13 @@
 
 <sub>Illustrative governance visual; this document and TheRules remain the source of truth.</sub>
 
-**Document type:** Owner-provided project context  
-**Founder:** ABU TAHER  
-**Vision:** Build with Truth. Grow with Purpose.  
-**Core values:** Truth • Technology • People • Progress  
+**Document type:** Owner-provided project context
+**Founder:** ABU TAHER
+**Vision:** Build with Truth. Grow with Purpose.
+**Core values:** Truth • Technology • People • Progress
 **Status:** Context and positioning reference; it does not certify product readiness, commercial availability, platform affiliation, or live integration.
 
-> We don't just use technology. We build our own future.  
+> We don't just use technology. We build our own future.
 > **Technology for Everyone. Business with Dignity.**
 
 This document records the Owner-provided context for consistent project communication, documentation, and planning. It supplements the canonical rules in [TheRules](../README.md); it does not override repository security, privacy, licensing, approval, or change-control requirements.
@@ -118,5 +118,5 @@ A repository link, mock-up, document, branch, or open pull request is not proof 
 
 ---
 
-**TRTT VOYAGE — Build with Truth. Grow with Purpose.**  
+**TRTT VOYAGE — Build with Truth. Grow with Purpose.**
 **Founder & Owner: ABU TAHER**
