@@ -94,6 +94,18 @@
       "opened_today": 10,
       "merged_today": 14,
       "first_captured_at_utc": "2026-12-21T23:36:43.008Z"
+    },
+    {
+      "date_italy": "2026-12-23",
+      "captured_at_utc": "2026-12-22T23:39:28.444Z",
+      "captured_at_italy": "23 Dec 2026, 00:39:28 CET",
+      "total_prs": 267,
+      "open_prs": 0,
+      "merged_prs": 230,
+      "closed_without_merge": 37,
+      "opened_today": 0,
+      "merged_today": 0,
+      "first_captured_at_utc": "2026-12-22T23:39:28.444Z"
     }
   ],
   "pull_requests": [
