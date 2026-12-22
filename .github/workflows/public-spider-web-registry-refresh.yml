@@ -41,7 +41,7 @@ jobs:
         run: |
           node --check scripts/refresh-public-spider-web-registry.mjs
           node --check scripts/test-public-spider-web-registry.mjs
-          node --test scripts/test-public-spider-web-registry.mjs
+          node --test scripts/test-public-spider-web-registry.mjs scripts/test-public-spider-web-workflow.mjs
 
   refresh:
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'refresh')
@@ -61,7 +61,7 @@ jobs:
       - name: Validate generator and tests
         run: |
           node --check scripts/refresh-public-spider-web-registry.mjs
-          node --test scripts/test-public-spider-web-registry.mjs
+          node --test scripts/test-public-spider-web-registry.mjs scripts/test-public-spider-web-workflow.mjs
       - name: Prepare a dedicated proposal branch
         id: proposal
         shell: bash
@@ -90,7 +90,7 @@ jobs:
           OUTPUT_FILE: registry/public-spider-web-graph.json
         run: |
           node scripts/refresh-public-spider-web-registry.mjs
-          node --test scripts/test-public-spider-web-registry.mjs
+          node --test scripts/test-public-spider-web-registry.mjs scripts/test-public-spider-web-workflow.mjs
       - name: Commit and push proposal branch
         id: proposal_commit
         shell: bash
