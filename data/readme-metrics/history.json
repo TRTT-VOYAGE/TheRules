@@ -85,14 +85,14 @@
     },
     {
       "date_italy": "2026-12-22",
-      "captured_at_utc": "2026-12-22T17:05:38.820Z",
-      "captured_at_italy": "22 Dec 2026, 18:05:38 CET",
-      "total_prs": 264,
+      "captured_at_utc": "2026-12-22T17:08:17.071Z",
+      "captured_at_italy": "22 Dec 2026, 18:08:17 CET",
+      "total_prs": 265,
       "open_prs": 1,
-      "merged_prs": 226,
+      "merged_prs": 227,
       "closed_without_merge": 37,
-      "opened_today": 7,
-      "merged_today": 10,
+      "opened_today": 8,
+      "merged_today": 11,
       "first_captured_at_utc": "2026-12-21T23:36:43.008Z"
     }
   ],
@@ -3262,6 +3262,18 @@
       "merged_at": "2026-12-22T17:05:20Z",
       "closed_at": "2026-12-22T17:05:20Z",
       "updated_at": "2026-12-22T17:05:20Z",
+      "created_date_italy": "2026-12-22",
+      "merged_date_italy": "2026-12-22"
+    },
+    {
+      "number": 266,
+      "title": "audit(spider-web): add stable public repository IDs",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/266",
+      "state": "closed",
+      "created_at": "2026-12-22T17:06:49Z",
+      "merged_at": "2026-12-22T17:08:01Z",
+      "closed_at": "2026-12-22T17:08:01Z",
+      "updated_at": "2026-12-22T17:08:01Z",
       "created_date_italy": "2026-12-22",
       "merged_date_italy": "2026-12-22"
     }
