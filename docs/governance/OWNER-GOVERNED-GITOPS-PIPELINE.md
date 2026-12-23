@@ -2,14 +2,25 @@
 
 **Owner:** Abu Taher
 **Repository:** `TRTT-VOYAGE/TheRules`
-**Policy status:** Active delegated operating addendum — owner instruction recorded 2026-12-19; subject to GitHub-enforced controls
+**Policy status:** Active portfolio-wide delegated operating policy — Owner directive recorded 2026-12-23; subject to GitHub-enforced controls
 **Authority:** ABU TAHER defines goals, scope and repository boundaries and retains final ownership/revocation authority. Under the active delegation, DIAMOND KING performs routine PR validation, repair, re-check and eligible merge without per-PR human review or approval as an internal workflow gate. Required status checks, security controls, repository permissions and GitHub-enforced protections remain mandatory and cannot be bypassed. Deployment remains separately authorized.
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
 ![Diamond King — Sovereign GitOps Command](../../assets/brand/diamond-king-sovereign-gitops.svg)
 
-This document is the normative delivery policy for authorized TRTT Voyage GitHub work. It consolidates the Owner's ten operational rules with the six-stage GitOps pipeline. It supplements existing repository governance and the [Repository Operational README Standard](../../104-REPOSITORY-OPERATIONAL-README-STANDARD.md); it does not replace repository-specific instructions or grant standing write permission.
+This document is the normative delivery policy for Owner-authorized TRTT Voyage GitHub work. It consolidates the Owner's ten operational rules with the six-stage GitOps pipeline. The 2026-12-23 Owner directive grants bounded portfolio-wide PR lifecycle delegation as described below and supersedes earlier internal per-PR Owner-review or separate per-PR authorization clauses within that scope. It does not override GitHub-enforced reviews, checks, permissions or protections.
+
+## Portfolio scope — Owner directive 2026-12-23
+
+The Owner has explicitly authorized routine PR creation, validation, repair, re-check and eligible merge execution across the Owner-declared portfolio of **104 public repositories plus 2 private repositories**. This is an Owner-stated scope; the live inventory, exact repository membership and access to every repository are **NOT VERIFIED** by this document.
+
+- No separate internal Owner review or prompt is required for each routine PR within this scope.
+- This supersedes earlier internal repository instructions that required per-PR Owner review or a separate per-PR authorization for routine Trigger-authorized work, unless the Owner later narrows or revokes the delegation.
+- This does not bypass GitHub-enforced human review, required status checks, branch protection, rulesets, security controls or permissions. If a platform gate blocks an action, stop and report BLOCKED.
+- Keep one task per PR and one repository per PR. No filler, duplicate, empty or artificial contribution PRs.
+- Public records may mention the scope count but must not reveal private repository names, URLs, contents or metadata.
+- No default-branch push, branch deletion, force-push, ruleset/branch-protection change, release, deployment, live publication, DNS/account/security change, paid commitment or destructive migration is authorized here.
 
 ## Core rule
 
@@ -44,7 +55,7 @@ Diamond King is the AI-assisted operating identity for governed GitHub work and 
 4. **NO SECRETS IN CODE.** Never commit or expose passwords, API keys, tokens, private keys, credentials or sensitive personal data in source, tests, logs, issues or documentation.
 5. **NO FAKE PROOF.** Never invent commits, PRs, tests, approvals, merge times, deployments, integrations, screenshots or completion claims.
 
-These ten rules are mandatory. Repository-specific rules may add stricter controls but may not weaken them.
+These ten rules are mandatory. The Owner's 2026-12-23 directive supersedes earlier internal repository clauses requiring per-PR Owner review or separate per-PR authorization for routine work within the declared portfolio. Repository-specific GitHub-enforced controls remain mandatory and may not be bypassed.
 
 ## Required six-field README identity caption
 
@@ -129,7 +140,7 @@ A failed, missing or inconclusive quality/security check is a HOLD. DIAMOND KING
 **Accountable:** DIAMOND KING as delegated executor; ABU TAHER retains ownership and may revoke the delegation.
 **Platform evidence:** GitHub
 
-- The active Owner instruction delegates the routine PR lifecycle to Diamond King for Trigger-authorized work in the authorized TRTT-VOYAGE repository scope; no repeated per-PR Owner review/merge prompt is required.
+- The active Owner instruction delegates the routine PR lifecycle to Diamond King for bounded Trigger-authorized work across the Owner-declared portfolio of 104 public repositories plus 2 private repositories; no repeated per-PR Owner review/merge prompt is required. The exact live inventory and access to every repository are NOT VERIFIED.
 - This delegation does not require separate human review/approval as an internal workflow step. A GitHub-enforced human-review requirement remains a platform blocker and must not be bypassed; resolving that blocker requires a separate authorized repository-settings change.
 - Scope remains bounded by each Trigger, repository policy, privacy restrictions and platform permissions; unrelated or destructive work is not authorized.
 - Before each merge, re-fetch the PR and verify that it is still open, not a draft, targets the authorized base, has the approved head SHA, is conflict-free / mergeable, and has no unresolved review conversations or known security, privacy, licensing or scope blocker.
