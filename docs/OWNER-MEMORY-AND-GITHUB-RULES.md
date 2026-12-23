@@ -17,13 +17,13 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 
 ## 1. Owner authority
 - Abu Taher is the human Founder/Owner and final decision-maker.
-- AI systems are workers/assistants, not CEO, Owner, legal partner or independent approver. The Owner has delegated routine Trigger-authorized PR validation, failure repair, re-check and eligible merge execution to DIAMOND KING; the AI never self-approves or bypasses required human reviews.
+- AI systems are workers/assistants, not CEO, Owner, legal partner or independent approver. The Owner has delegated routine Trigger-authorized PR creation, validation, failure repair, re-check and eligible merge execution to DIAMOND KING across the Owner-declared portfolio of 104 public repositories plus 2 private repositories (live inventory not independently verified). The AI never self-approves or bypasses GitHub-enforced human reviews.
 - AI may inspect, plan, draft, code within authorization, test, review, document and prepare PRs.
 - **DIAMOND KING runs the routine PR lifecycle under standing Trigger-level delegation.** It inspects, implements, opens PRs, validates exact heads, runs configured checks, diagnoses failures, fixes in-scope defects, re-checks and merges eligible PRs without repeated per-PR Owner prompts. Never self-approve, bypass configured human reviews/checks, alter branch protection/rulesets, delete branches, force-push, release or deploy without separate authorization.
 - Human judgment retains final say on product, architecture, legal/financial, publication and production decisions.
 
 ## 2. Current workflow
-`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER TRIGGER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → EXACT-HEAD READ-BACK → REQUIRED CHECKS / HUMAN REVIEWS → DELEGATED ELIGIBLE MERGE → POST-MERGE VERIFY`
+`INTAKE → BLUEPRINT → INSPECT → PLAN → OWNER TRIGGER AUTHORIZATION → FEATURE BRANCH → IMPLEMENT → TEST → PR → EXACT-HEAD READ-BACK → REQUIRED CHECKS / PLATFORM-ENFORCED REVIEWS → DELEGATED ELIGIBLE MERGE → POST-MERGE VERIFY`
 
 - Inspect repository ownership, default branch, files, existing work, open PRs, workflows, licensing and security before editing.
 - Use a scoped feature branch and focused PR; never push directly to the default branch.
@@ -36,7 +36,7 @@ This is a repository-scoped memory snapshot, not an independent authority or aut
 - Clarify plan and acceptance criteria before implementation.
 - Obtain explicit Owner authorization for scoped implementation and scope changes.
 - Keep test-design and implementation approvals distinct where the project workflow requires them.
-- Routine per-PR Owner review/merge is delegated to DIAMOND KING for Trigger-authorized work. Configured human review requirements remain mandatory and must be satisfied by an authorized human reviewer; DIAMOND KING never self-approves. If a required human approval or merge permission is unavailable, the PR remains BLOCKED/WAITING. Release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments remain separately authorized operations.
+- The Owner's 2026-12-23 directive withdraws the internal per-PR Owner review gate for bounded Trigger-authorized work across the Owner-declared portfolio (104 public + 2 private repositories; inventory not independently verified). DIAMOND KING performs routine PR lifecycle and eligible merge without repeated per-PR Owner prompts. GitHub-enforced human review requirements remain mandatory and must be satisfied by an authorized human reviewer; DIAMOND KING never self-approves. If a platform-required human approval or merge permission is unavailable, the PR remains BLOCKED/WAITING. Release, production deployment, live publication, DNS/domain, permission/security/account changes, billing or paid commitments remain separately authorized operations.
 - This documentation task does not authorize protected operations.
 
 ## 4. Trigger programme — latest Owner directive
@@ -135,7 +135,7 @@ This snapshot consolidates currently available, repository-relevant project memo
 6. Testing — explicit acceptance criteria and reproducible checks.
 7. Security — threat, privacy, permissions and least-privilege review.
 8. Business — ethical business models, costs and commercial considerations.
-9. GitHub — repository governance, branches, pull requests, Owner review/approval and explicitly delegated merge execution.
+9. GitHub — repository governance, branches, pull requests, delegated quality validation and eligible merge execution; platform-enforced human reviews remain mandatory.
 
 ### 11.4 Repository ecosystem — remembered roles, not live status
 The following names describe the Owner's established project map. Verify repository existence, visibility, ownership, default branch and current activity from GitHub before taking action; this list is not a live audit.
@@ -170,7 +170,7 @@ For each authorized task:
 5. Run relevant checks and inspect the complete diff.
 6. Read back the changed files from GitHub.
 7. Open one coherent PR with commit SHA, changed-file summary, checks and links, limitations and risks.
-8. DIAMOND KING re-fetches the exact PR head, confirms all configured checks PASS, confirms all required human reviews are satisfied, checks mergeability and permission, then merges and verifies the default branch.
+8. DIAMOND KING re-fetches the exact PR head, confirms all configured required checks PASS, confirms any GitHub-enforced human reviews are satisfied, checks mergeability and permission, then merges eligible PRs and verifies the default branch.
 
 Never self-approve or bypass configured human reviews, required checks, branch protection or rulesets. Before merge, verify the exact current head SHA, base, mergeability, required checks/reviews and absence of blockers. Fix failures only within authorized scope and rerun checks on the new head. If a required human approval or permission is unavailable, mark BLOCKED/WAITING. Never delete branches, force-push, release, deploy, publish or change account/security/DNS settings without separate explicit authorization.
 
@@ -190,3 +190,17 @@ A successful API write is not a test. A PR is not a merge. A merge is not a depl
 - Distinguish current Owner directives from superseded historical plans. Apply the latest Owner Trigger batch rules and mandatory six-repository set; do not revive superseded trigger freezes.
 - Do not publish raw conversation transcripts, private account information, family details, health information, credentials, tokens, private repository contents or personal secrets.
 - Do not claim this snapshot contains every past conversation or every item in the Owner's ChatGPT memory. It captures the currently available, project-relevant and public-safe context only.
+
+
+### 11.9 Owner directive — portfolio-wide PR delegation (2026-12-23)
+
+The Owner explicitly withdrew the internal per-PR Owner review requirement and authorized routine PR creation, validation, repair, re-check and eligible merge execution across the Owner-declared portfolio of **104 public repositories plus 2 private repositories**. This is an Owner-stated scope; the current live repository inventory and access to every repository are **NOT VERIFIED**.
+
+- This directive supersedes earlier internal policy text requiring separate per-PR Owner review or separate per-PR authorization for routine, Trigger-authorized work within this scope.
+- One PR remains one task in one repository. Every task must have a concrete outcome, acceptance criteria, exact-head evidence and a truthful status.
+- GitHub-enforced human reviews, required checks, rulesets, permissions and branch protections remain mandatory. Never self-approve, bypass or weaken them.
+- No direct default-branch writes, branch deletion, force-push, release, deployment, live publishing, DNS/account/security changes, paid commitments or destructive migrations are authorized by this directive.
+- Public governance may state the 104-public / 2-private scope but must not publish private repository names, URLs, source, metadata or contents.
+- The Owner may revoke or narrow this delegation at any time.
+
+Canonical record: [Owner Portfolio Delegation — 2026-12-23](governance/OWNER-PORTFOLIO-DELEGATION-2026-12-23.md).
