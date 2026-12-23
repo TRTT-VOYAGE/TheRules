@@ -1,5 +1,9 @@
 # Owner Portfolio Delegation — 2026-12-23
 
+> **Governance visual:** Diamond King sovereign GitOps authority model.
+
+![Diamond King sovereign GitOps authority model](../../assets/brand/diamond-king-sovereign-gitops.svg)
+
 **Owner:** Abu Taher  
 **Scope declared by Owner:** 104 public repositories plus 2 private repositories  
 **Status:** Active delegation, subject to GitHub-enforced controls  
