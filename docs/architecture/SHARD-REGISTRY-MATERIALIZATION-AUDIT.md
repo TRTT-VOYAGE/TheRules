@@ -6,6 +6,10 @@
 **Base commit:** `473311147e33b7ad8bd42d311ad561ca046be540`  
 **Result:** **BLOCKED — no shard index/materialization contract was found in the inspected default-branch paths.**
 
+## Audit decision diagram
+
+![Shard registry materialization audit decision flow](SHARD-REGISTRY-MATERIALIZATION-AUDIT.svg)
+
 ## Scope and method
 
 This is a read-only evidence audit recorded as documentation. It does not create shard records, invent shard ranges, or claim runtime readiness.
