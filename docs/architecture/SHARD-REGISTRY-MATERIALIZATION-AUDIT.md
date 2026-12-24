@@ -1,9 +1,9 @@
 # Shard Registry and Materialization Audit
 
-**Task:** `DKLP-0006`  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Audit date:** 2026-12-24  
-**Base commit:** `473311147e33b7ad8bd42d311ad561ca046be540`  
+**Task:** `DKLP-0006`
+**Repository:** `TRTT-VOYAGE/TheRules`
+**Audit date:** 2026-12-24
+**Base commit:** `473311147e33b7ad8bd42d311ad561ca046be540`
 **Result:** **BLOCKED — no shard index/materialization contract was found in the inspected default-branch paths.**
 
 ## Audit decision diagram
