@@ -141,7 +141,7 @@ Each checkpoint must record its stage ID, acceptance criteria, evidence referenc
 - The chain is resumable across Owner Promotions, not an always-on background worker. No activity between active sessions is implied. Platform restrictions or the absence of a valid task can pause execution; they do not erase the ledger or prior verified progress.
 - A PR opening is not a merge; a merge is not a deployment; a registry edge is not proof of a running integration. Report each status separately.
 
-### 4.3 Coordinated Batch definitions
+### 4.5 Coordinated Batch definitions
 
 - **Batch:** a finite group of related work items.
 - **Work item:** a bounded, independently reviewable task.
