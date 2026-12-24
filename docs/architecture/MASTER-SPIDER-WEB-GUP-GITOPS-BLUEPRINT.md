@@ -4,7 +4,7 @@
 **Owner / System Builder:** ABU TAHER — TRTT-VOYAGE
 **AI Engineering Partner:** DIAMOND KING
 **Repository:** `TRTT-VOYAGE/TheRules`
-**Status:** PROPOSED — WAITING FOR OWNER REVIEW AND MERGE
+**Status:** APPROVED — MERGED IN PR #220 (2026-12-17). This approval covers the architecture proposal; runtime and capacity gates below remain independently NOT TESTED / BLOCKED.
 **Consolidates:** PR #216 (engineering challenge), PR #217 (Owner architecture review record), PR #218 (Owner operating rules). PR #219's corrective commit is already incorporated into PR #218's branch history.
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
@@ -99,7 +99,7 @@ The architecture is accepted only when the relevant gates have reproducible evid
 2. Abu Taher directs the work, teaches the intended model and retains final authority.
 3. Preserve the Owner's intent; ask only when an essential decision is missing.
 4. Never invent approval, architecture decisions, test results or completion.
-5. Existing repository security and review gates remain in force; this document grants no blanket write or deployment authorization.
+5. Existing repository security and review gates remain in force. Routine, bounded PR creation, validation, repair, re-check and eligible merge are governed by the later Owner Portfolio Delegation (merged PR #271); this blueprint grants no additional repository scope, platform permission, release, deployment or publication authority.
 
 ### 4.2 One focused task, one PR
 
@@ -151,7 +151,7 @@ Each checkpoint must record its stage ID, acceptance criteria, evidence referenc
 
 Suggested lifecycle:
 
-`OWNER BRIEF → INSPECT → PLAN → IMPLEMENT → VALIDATE → ONE COMMIT → PR → OWNER REVIEW → OWNER MERGE`
+`OWNER BRIEF → INSPECT → PLAN → IMPLEMENT → VALIDATE → ONE COMMIT → PR → EXACT-HEAD / PLATFORM GATES → DELEGATED ELIGIBLE MERGE (or WAITING FOR HUMAN REVIEW) → DEFAULT-BRANCH READ-BACK`
 
 A batch coordinates related work without hiding the state of individual items. Each work item must remain independently understandable. A blocked item must not silently contaminate unrelated work.
 
@@ -191,7 +191,7 @@ Every PR prepared under this model should record:
 
 ## 8. Authority, security and execution boundaries
 
-- Abu Taher retains ownership, direction, review and merge authority.
+- Abu Taher retains ownership, direction, final policy authority and the right to revoke delegation. Routine eligible Child-PR merge execution follows the active Owner Portfolio Delegation; any GitHub-enforced human review remains mandatory and cannot be bypassed.
 - No direct default-branch write, AI self-approval, unauthorized merge, branch deletion, force-push, secret exposure, release, deployment or production activation.
 - Use synthetic data for scale tests unless separately authorized.
 - Do not create one million placeholder records merely to make a count appear complete.
@@ -217,17 +217,17 @@ This consolidation does not rewrite the historical PR records or imply that thei
 | Item | Status |
 |---|---|
 | Consolidated architecture and governance document | DESIGNED — proposed in this PR |
-| README master entry | PROPOSED — awaiting Owner merge |
+| README master entry | MERGED — published through PR #220 |
 | Architecture SVG | PROPOSED — awaiting Owner merge |
 | 1M logical namespace runtime | NOT TESTED |
 | 200/500 controller execution | NOT TESTED |
 | Measured live capacity | NOT TESTED |
 | Shard registry integrity | BLOCKED — contract reconciliation |
 | Production readiness | NOT VERIFIED |
-| Owner review and merge | WAITING FOR OWNER |
+| Owner review and merge of this blueprint | APPROVED / MERGED through PR #220; runtime acceptance gates remain separate |
 
 ---
 
 **ABU TAHER — OWNER / SYSTEM BUILDER**
 **DIAMOND KING — AI ENGINEERING PARTNER**
-**TRUTH FIRST. EVIDENCE WINS. OWNER MERGES.**
+**TRUTH FIRST. EVIDENCE WINS. OWNER AUTHORIZES; DELEGATED EXECUTION RESPECTS ALL PLATFORM GATES.**
