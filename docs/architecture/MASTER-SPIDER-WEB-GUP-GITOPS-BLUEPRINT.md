@@ -101,18 +101,47 @@ The architecture is accepted only when the relevant gates have reproducible evid
 4. Never invent approval, architecture decisions, test results or completion.
 5. Existing repository security and review gates remain in force; this document grants no blanket write or deployment authorization.
 
-### 4.2 One focused task, one PR, one commit
+### 4.2 One focused task, one PR
 
-1. One focused repository task per PR.
-2. Prepare the complete scoped change, validate it, then create one commit.
-3. Do not amend, force-push or rewrite committed PR history.
-4. Do not split one coherent task into multiple PRs merely for convenience.
+1. Keep one bounded, independently reviewable task in one repository per PR.
+2. One PR may pass through multiple ordered Bridge and Stair checkpoints. Do not create a separate PR merely to represent each internal checkpoint.
+3. Keep the complete change coherent. Append corrective commits to the same feature branch when needed; never amend, force-push or rewrite committed history.
+4. Do not split one coherent task into multiple PRs merely to increase counts or simplify labels.
 5. Do not bundle unrelated repositories or unrelated future work.
-6. Inspect existing branches and open PRs before creating new work; avoid duplicates.
-7. Owner reviews and merges. AI prepares and reports; it does not self-approve or merge.
-8. If a post-commit correction is required, stop and follow the Owner's explicit correction instruction. Do not automatically create another PR without approval.
+6. Inspect existing branches, open PRs and prior chain lineage before creating new work; reuse a qualifying open PR and avoid duplicates.
+7. Routine PR validation, in-scope repair, re-check and eligible merge follow the active 2026-12-23 Owner Portfolio Delegation. No separate internal per-PR Owner review is required; GitHub-enforced human reviews, required checks, permissions, branch protections and rulesets remain mandatory and must never be bypassed.
+8. Before merge, validate the exact current head and every applicable gate. After merge, read back the default branch and record the merge SHA before opening a dependent Child PR.
+9. If a correction is needed, repair within the existing PR scope, append a commit, and re-run every affected gate. A materially different task requires its own admission and PR.
 
-### 4.3 Coordinated Batch definitions
+### 4.3 Stage-gated PR chain — Bridge → Stair → Spider Web → Loop
+
+A PR is a work item that advances through an evidence-backed chain; it is not itself proof that the chain has completed. The Owner's requested model permits one PR to cross as many sequential checkpoints as its task requires—including ten or more—before it reaches the Loop. The checkpoint count is variable: never invent steps to hit a number and never skip a required step to reach the Loop sooner.
+
+The canonical proposed sequence is:
+
+`FIRST-STEP GATE → BRIDGE[1…N] → STAIR[1…N] → SPIDER WEB → QUALITY / MERGE GATE → MERGE → DEFAULT-BRANCH READ-BACK → LOOP HANDOFF`
+
+- **First-Step Gate:** identify the source and Owner idea; pair it with one distinct DIAMOND KING engineering idea; verify repository, task boundary, permission, existing work, dependencies, risk, acceptance criteria and required evidence. The related First-Step Gate contract is tracked in [TRTT-LOOP-BOSS-CORE PR #678](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/678).
+- **Bridge checkpoints:** establish the contracts, interfaces, prerequisites and verified dependencies needed by the next step. A Bridge passes only when its named acceptance criteria and evidence are recorded.
+- **Stair checkpoints:** implement the next bounded capability on top of the passed Bridge evidence. A Stair cannot pass by documentation claims alone when working code or an executable check is required by its acceptance criteria.
+- **Spider Web checkpoint:** record only verified nodes and typed edges. Distinguish portfolio-reference, code-dependency, API, workflow and runtime relationships; a directory link or planned connection is not a technical integration.
+- **Quality / merge gate:** inspect the complete diff, provenance, security, privacy, licence, exact head SHA, configured checks, required human reviews, mergeability and permissions. A failed, missing or inconclusive mandatory gate blocks the transition.
+- **Merge and read-back:** merge only when delegated authority and all repository/platform gates permit it. Then read back the default branch and record the resulting merge commit SHA.
+- **Loop handoff:** only after successful merge and default-branch read-back may the completed PR produce a next-generation Child work item. The next Child must have a distinct outcome, its own First-Step Gate and an explicit parent PR / merge-SHA reference.
+
+Each checkpoint must record its stage ID, acceptance criteria, evidence reference, status and timestamp. The proposed stage vocabulary is `NOT_STARTED`, `IN_PROGRESS`, `PASS`, `FAIL`, `BLOCKED`, `WAITING_FOR_PLATFORM` and `NOT_VERIFIED`. A downstream stage may start only when every required predecessor is `PASS`. A changed PR head invalidates affected exact-head evidence and requires revalidation.
+
+### 4.4 Compounding continuity, recovery and stop conditions
+
+- Preserve an append-only chain/evidence ledger containing the chain ID, work-unit ID, repository, PR URL/number, parent PR, parent merge SHA, current head SHA, completed checkpoints, evidence, blockers and next justified task.
+- After a PR is merged and its default-branch content is read back, inspect the new state and prepare the next distinct Child only when a real dependency or improvement is evidenced. Continue Parent → Child → Grandchild across generations under the same gates.
+- A parent may produce zero, one or multiple justified children. No fixed multiplier, automatic fan-out, filler PR or guaranteed exponential count is permitted. Compounding means evidence-backed continuation, not PR-count inflation.
+- A failed check, unavailable permission, required human review, conflict, outage or missing dependency places the current stage in `BLOCKED` or `WAITING_FOR_PLATFORM`; retain the work and evidence, repair the cause, then resume from the last verified checkpoint. Revalidate downstream evidence whenever the head, scope or dependency changes.
+- Do not silently discard, reset or relabel an incomplete chain as complete. If no eligible next task exists, retain the chain as `PAUSED_NO_ELIGIBLE_TASK` with its reason; never manufacture work to keep a counter moving.
+- The chain is resumable across Owner Promotions, not an always-on background worker. No activity between active sessions is implied. Platform restrictions or the absence of a valid task can pause execution; they do not erase the ledger or prior verified progress.
+- A PR opening is not a merge; a merge is not a deployment; a registry edge is not proof of a running integration. Report each status separately.
+
+### 4.5 Coordinated Batch definitions
 
 - **Batch:** a finite group of related work items.
 - **Work item:** a bounded, independently reviewable task.
