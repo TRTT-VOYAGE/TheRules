@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Shard registry materialization audit decision flow</title>
+<desc id="desc">The audit distinguishes the 104-node, 771-edge public repository graph from a Trigger shard registry. No canonical shard index or materialization contract was identified in the inspected paths. Owner governance must define the contract before implementation. Materialization and runtime validation remain blocked or not tested.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11152D"/><stop offset="1" stop-color="#20284A"/></linearGradient>
+ <style>
+ .h{font:700 25px Inter,Arial,sans-serif;fill:#FFD700}.t{font:700 18px Inter,Arial,sans-serif;fill:#FFF}.s{font:15px Inter,Arial,sans-serif;fill:#E5E7EB}.muted{font:14px Inter,Arial,sans-serif;fill:#CBD5E1}.line{stroke:#67E8F9;stroke-width:3;fill:none}
+ </style>
+</defs>
+<rect width="1200" height="560" rx="24" fill="url(#bg)"/>
+<text x="600" y="48" text-anchor="middle" class="h">SHARD REGISTRY · MATERIALIZATION AUDIT</text>
+<text x="600" y="78" text-anchor="middle" class="muted">DKLP-0006 · Documentation evidence only · No shard records created</text>
+<rect x="45" y="125" width="320" height="150" rx="16" fill="#263454" stroke="#67E8F9" stroke-width="2"/>
+<text x="205" y="160" text-anchor="middle" class="t">PUBLIC REPOSITORY GRAPH</text>
+<text x="205" y="198" text-anchor="middle" class="h">104 nodes · 771 edges</text>
+<text x="205" y="228" text-anchor="middle" class="s">portfolio_reference relationships</text>
+<text x="205" y="251" text-anchor="middle" class="muted">Not a Trigger shard registry</text>
+<path d="M365 200 H425" class="line"/>
+<path d="M415 190 L425 200 L415 210" class="line"/>
+<rect x="430" y="125" width="340" height="150" rx="16" fill="#3B2A38" stroke="#F59E0B" stroke-width="2"/>
+<text x="600" y="160" text-anchor="middle" class="t">CANONICAL CONTRACT SEARCH</text>
+<text x="600" y="198" text-anchor="middle" class="h" fill="#FBBF24">NOT IDENTIFIED</text>
+<text x="600" y="228" text-anchor="middle" class="s">Index path · ranges · file layout</text>
+<text x="600" y="251" text-anchor="middle" class="muted">Inspected candidate paths returned 404</text>
+<path d="M770 200 H830" class="line"/>
+<path d="M820 190 L830 200 L820 210" class="line"/>
+<rect x="835" y="125" width="320" height="150" rx="16" fill="#3B2A38" stroke="#F87171" stroke-width="2"/>
+<text x="995" y="160" text-anchor="middle" class="t">IMPLEMENTATION GATE</text>
+<text x="995" y="198" text-anchor="middle" class="h" fill="#FCA5A5">BLOCKED</text>
+<text x="995" y="228" text-anchor="middle" class="s">No fabricated placeholder shards</text>
+<text x="995" y="251" text-anchor="middle" class="muted">No 1M materialization claim</text>
+<path d="M995 275 V345 H600 V380" class="line"/>
+<rect x="250" y="385" width="700" height="115" rx="16" fill="#172B3D" stroke="#A78BFA" stroke-width="2"/>
+<text x="600" y="420" text-anchor="middle" class="t">REQUIRED OWNER / GOVERNANCE DECISION</text>
+<text x="600" y="451" text-anchor="middle" class="s">Approve ID ranges · index schema/path · shard naming · hashes · read-back</text>
+<text x="600" y="478" text-anchor="middle" class="muted">After approval: implement and validate separately; runtime/capacity remain NOT TESTED</text>
+</svg>
