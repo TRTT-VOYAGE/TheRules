@@ -109,14 +109,14 @@
     },
     {
       "date_italy": "2026-12-24",
-      "captured_at_utc": "2026-12-24T09:25:05.932Z",
-      "captured_at_italy": "24 Dec 2026, 10:25:05 CET",
-      "total_prs": 271,
+      "captured_at_utc": "2026-12-24T13:11:56.333Z",
+      "captured_at_italy": "24 Dec 2026, 14:11:56 CET",
+      "total_prs": 272,
       "open_prs": 0,
-      "merged_prs": 234,
+      "merged_prs": 235,
       "closed_without_merge": 37,
-      "opened_today": 1,
-      "merged_today": 1,
+      "opened_today": 2,
+      "merged_today": 2,
       "first_captured_at_utc": "2026-12-24T01:19:22.531Z"
     }
   ],
@@ -3370,6 +3370,18 @@
       "merged_at": "2026-12-24T01:19:10Z",
       "closed_at": "2026-12-24T01:19:10Z",
       "updated_at": "2026-12-24T01:22:36Z",
+      "created_date_italy": "2026-12-24",
+      "merged_date_italy": "2026-12-24"
+    },
+    {
+      "number": 273,
+      "title": "[TheRules] Define stage-gated compounding PR chain and recovery",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/273",
+      "state": "closed",
+      "created_at": "2026-12-24T13:09:57Z",
+      "merged_at": "2026-12-24T13:11:41Z",
+      "closed_at": "2026-12-24T13:11:41Z",
+      "updated_at": "2026-12-24T13:11:41Z",
       "created_date_italy": "2026-12-24",
       "merged_date_italy": "2026-12-24"
     }
