@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">TheRules Spider Web repository node</title>
+  <desc id="desc">A documentation-only repository node connected to the Mother v2 index and its declared parent repository. Runtime integration is not represented.</desc>
+  <rect x="24" y="24" width="912" height="232" rx="18" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <rect x="64" y="88" width="250" height="104" rx="12" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+  <text x="189" y="130" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#0f172a">Mother v2</text>
+  <text x="189" y="160" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#334155">Index reference</text>
+  <path d="M314 140 H390" stroke="#334155" stroke-width="3" fill="none"/>
+  <path d="M378 128 L390 140 L378 152" stroke="#334155" stroke-width="3" fill="none"/>
+  <rect x="390" y="88" width="500" height="104" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="640" y="130" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#1e3a8a">TRTT-VOYAGE/TheRules</text>
+  <text x="640" y="160" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1e40af">Documentation-only repository node</text>
+  <text x="480" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#334155">Declared lineage only • No runtime integration claimed</text>
+</svg>
