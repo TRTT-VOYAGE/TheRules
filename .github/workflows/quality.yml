@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  statuses: write
 
 concurrency:
   group: rules-quality-${{ github.workflow }}-${{ github.ref }}
@@ -84,3 +85,17 @@ jobs:
           else
             git diff --check "$BEFORE_SHA" "$HEAD_SHA"
           fi
+
+      - name: Publish required legacy commit status
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JOB_STATUS: ${{ job.status }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$JOB_STATUS" == "success" ]]; then STATE=success; else STATE=failure; fi
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" \\
+            -f state="$STATE" \\
+            -f context="Required policy files and patch whitespace" \\
+            -f description="Policy and patch checks: $JOB_STATUS"
