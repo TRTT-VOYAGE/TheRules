@@ -121,13 +121,13 @@
     },
     {
       "date_italy": "2026-12-25",
-      "captured_at_utc": "2026-12-25T01:50:19.301Z",
-      "captured_at_italy": "25 Dec 2026, 02:50:19 CET",
-      "total_prs": 274,
-      "open_prs": 0,
+      "captured_at_utc": "2026-12-25T08:31:45.556Z",
+      "captured_at_italy": "25 Dec 2026, 09:31:45 CET",
+      "total_prs": 276,
+      "open_prs": 2,
       "merged_prs": 237,
       "closed_without_merge": 37,
-      "opened_today": 0,
+      "opened_today": 2,
       "merged_today": 0,
       "first_captured_at_utc": "2026-12-25T01:50:19.301Z"
     }
@@ -3420,6 +3420,30 @@
       "updated_at": "2026-12-24T16:54:04Z",
       "created_date_italy": "2026-12-24",
       "merged_date_italy": "2026-12-24"
+    },
+    {
+      "number": 276,
+      "title": "fix(security): cover DSA and encrypted private-key redaction",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/276",
+      "state": "open",
+      "created_at": "2026-12-25T07:36:34Z",
+      "merged_at": null,
+      "closed_at": null,
+      "updated_at": "2026-12-25T07:36:34Z",
+      "created_date_italy": "2026-12-25",
+      "merged_date_italy": null
+    },
+    {
+      "number": 277,
+      "title": "docs(spider-web): register Mother v2 child node",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/277",
+      "state": "open",
+      "created_at": "2026-12-25T08:29:40Z",
+      "merged_at": null,
+      "closed_at": null,
+      "updated_at": "2026-12-25T08:29:40Z",
+      "created_date_italy": "2026-12-25",
+      "merged_date_italy": null
     }
   ]
 }

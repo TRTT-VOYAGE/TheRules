@@ -297,7 +297,7 @@ For every work item, record: canonical repository URL, default branch, inspected
 
 | CONTRIBUTION INTELLIGENCE | PR OPERATIONS | DATA FRESHNESS |
 |:---:|:---:|:---:|
-| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **25 Dec 2026, 02:50:19 CET**<br>Europe/Rome · auto-refresh |
+| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **25 Dec 2026, 09:31:45 CET**<br>Europe/Rome · auto-refresh |
 
 ### 📈 Account activity · rolling 12 months
 
@@ -309,24 +309,24 @@ For every work item, record: canonical repository URL, default branch, inspected
 
 | TOTAL PRs | OPEN | MERGED | CLOSED · NOT MERGED |
 |---:|---:|---:|---:|
-| **274** | **0** | **237** | **37** |
+| **276** | **2** | **237** | **37** |
 
 | LATEST PR | LATEST MERGE | TODAY · OPENED | TODAY · MERGED |
 |:---|:---|---:|---:|
-| [#275](https://github.com/TRTT-VOYAGE/TheRules/pull/275) | [#275](https://github.com/TRTT-VOYAGE/TheRules/pull/275) · 24 Dec 2026, 17:54:04 CET | **0** | **0** |
+| [#277](https://github.com/TRTT-VOYAGE/TheRules/pull/277) | [#275](https://github.com/TRTT-VOYAGE/TheRules/pull/275) · 24 Dec 2026, 17:54:04 CET | **2** | **0** |
 
 ### 🧾 Recent PR activity · Italy time
 
 | PR | OPENED | MERGED | STATE |
 |:---|:---|:---|:---:|
+| [#277](https://github.com/TRTT-VOYAGE/TheRules/pull/277) | 25 Dec 2026, 09:29:40 CET | — | OPEN |
+| [#276](https://github.com/TRTT-VOYAGE/TheRules/pull/276) | 25 Dec 2026, 08:36:34 CET | — | OPEN |
 | [#275](https://github.com/TRTT-VOYAGE/TheRules/pull/275) | 24 Dec 2026, 16:09:12 CET | 24 Dec 2026, 17:54:04 CET | MERGED |
 | [#274](https://github.com/TRTT-VOYAGE/TheRules/pull/274) | 24 Dec 2026, 16:03:01 CET | 24 Dec 2026, 17:14:11 CET | MERGED |
 | [#273](https://github.com/TRTT-VOYAGE/TheRules/pull/273) | 24 Dec 2026, 14:09:57 CET | 24 Dec 2026, 14:11:41 CET | MERGED |
 | [#272](https://github.com/TRTT-VOYAGE/TheRules/pull/272) | 24 Dec 2026, 02:18:07 CET | 24 Dec 2026, 02:19:10 CET | MERGED |
 | [#271](https://github.com/TRTT-VOYAGE/TheRules/pull/271) | 23 Dec 2026, 16:17:31 CET | 23 Dec 2026, 16:29:34 CET | MERGED |
 | [#270](https://github.com/TRTT-VOYAGE/TheRules/pull/270) | 23 Dec 2026, 14:22:46 CET | 23 Dec 2026, 16:12:38 CET | MERGED |
-| [#269](https://github.com/TRTT-VOYAGE/TheRules/pull/269) | 23 Dec 2026, 03:51:58 CET | 23 Dec 2026, 11:18:22 CET | MERGED |
-| [#268](https://github.com/TRTT-VOYAGE/TheRules/pull/268) | 22 Dec 2026, 21:18:41 CET | 22 Dec 2026, 21:22:39 CET | MERGED |
 
 **History:** 10 daily snapshot(s) · [Machine-readable PR history](data/readme-metrics/history.json) · [Workflow](.github/workflows/readme-live-metrics.yml)
 
