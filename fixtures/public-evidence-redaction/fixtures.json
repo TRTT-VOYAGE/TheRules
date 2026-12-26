@@ -38,5 +38,15 @@
     "id": "mixed-safe-and-sensitive",
     "input": "PR https://github.com/TRTT-VOYAGE/TheRules/pull/194 token=SYNTHETIC_TOKEN_987654 status=PASS",
     "expected": "PR https://github.com/TRTT-VOYAGE/TheRules/pull/194 token=[REDACTED] status=PASS"
+  },
+  {
+    "id": "dsa-private-key-block",
+    "input": "-----BEGIN DSA PRIVATE KEY-----\nSYNTHETIC_DSA_KEY_MATERIAL\n-----END DSA PRIVATE KEY-----",
+    "expected": "[REDACTED_PRIVATE_KEY_BLOCK]"
+  },
+  {
+    "id": "encrypted-private-key-block",
+    "input": "-----BEGIN ENCRYPTED PRIVATE KEY-----\nSYNTHETIC_ENCRYPTED_KEY_MATERIAL\n-----END ENCRYPTED PRIVATE KEY-----",
+    "expected": "[REDACTED_PRIVATE_KEY_BLOCK]"
   }
 ]
