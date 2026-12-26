@@ -92,8 +92,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           JOB_STATUS: ${{ job.status }}
           STATUS_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          MERGE_SHA: ${{ github.sha }}
         shell: bash
         run: |
           set -euo pipefail
           if [[ "$JOB_STATUS" == "success" ]]; then STATE=success; else STATE=failure; fi
           gh api "repos/$GITHUB_REPOSITORY/statuses/$STATUS_SHA" -f state="$STATE" -f context="Required policy files and patch whitespace" -f description="Policy and patch checks: $JOB_STATUS"
+          if [[ "$MERGE_SHA" != "$STATUS_SHA" ]]; then
+            gh api "repos/$GITHUB_REPOSITORY/statuses/$MERGE_SHA" -f state="$STATE" -f context="Required policy files and patch whitespace" -f description="Policy and patch checks: $JOB_STATUS"
+          fi
