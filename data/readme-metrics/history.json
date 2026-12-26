@@ -133,14 +133,14 @@
     },
     {
       "date_italy": "2026-12-26",
-      "captured_at_utc": "2026-12-26T07:19:01.344Z",
-      "captured_at_italy": "26 Dec 2026, 08:19:01 CET",
-      "total_prs": 277,
+      "captured_at_utc": "2026-12-26T11:00:17.418Z",
+      "captured_at_italy": "26 Dec 2026, 12:00:17 CET",
+      "total_prs": 278,
       "open_prs": 0,
-      "merged_prs": 240,
+      "merged_prs": 241,
       "closed_without_merge": 37,
-      "opened_today": 0,
-      "merged_today": 2,
+      "opened_today": 1,
+      "merged_today": 3,
       "first_captured_at_utc": "2026-12-26T00:17:25.520Z"
     }
   ],
@@ -3468,6 +3468,18 @@
       "updated_at": "2026-12-25T09:36:12Z",
       "created_date_italy": "2026-12-25",
       "merged_date_italy": "2026-12-25"
+    },
+    {
+      "number": 279,
+      "title": "docs: add TRTT Voyage governance and operations directory",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/279",
+      "state": "closed",
+      "created_at": "2026-12-26T10:53:24Z",
+      "merged_at": "2026-12-26T11:00:04Z",
+      "closed_at": "2026-12-26T11:00:04Z",
+      "updated_at": "2026-12-26T11:00:09Z",
+      "created_date_italy": "2026-12-26",
+      "merged_date_italy": "2026-12-26"
     }
   ]
 }
