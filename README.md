@@ -392,3 +392,16 @@ For every work item, record: canonical repository URL, default branch, inspected
 
 <sub><strong>Scope truth:</strong> This is a live, single-account GitHub README dashboard with an expansion-ready SaaS presentation—not a deployed multi-user SaaS application. OAuth onboarding, tenant database isolation, subscriptions and billing are NOT IMPLEMENTED here. Repository PR totals are not account-wide contribution totals; do not combine them. Metrics are metadata, not proof of code quality or production readiness.</sub>
 <!-- README-LIVE-METRICS:END -->
+
+## TRTT VOYAGE — Governance & Operations Directory
+
+This directory connects the Owner profile, governance source, orchestration core, CRM product, repository discovery, and open-source continuation workspaces. Links are navigation references only; they do not imply a live integration, deployment, or automatic authority.
+
+- **Owner profile & operations entry point:** [TRTT-VOYAGE/ABU-TAHER](https://github.com/TRTT-VOYAGE/ABU-TAHER)
+- **Governance source of truth:** [TRTT-VOYAGE/TheRules](https://github.com/TRTT-VOYAGE/TheRules)
+- **Orchestration and GitOps core:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE)
+- **CRM product workspace:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CRM)
+- **Repository discovery and Spider Web:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY)
+- **Open-source continuation and independent builds:** [TRTT-VOYAGE/TRTT-OPEN-SOURCE-CONTINUATION](https://github.com/TRTT-VOYAGE/TRTT-OPEN-SOURCE-CONTINUATION)
+
+**Operating boundary:** HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING. Draft-only work; every test result must be evidenced. Untested checks stay NOT TESTED. Only the human Owner may merge.
