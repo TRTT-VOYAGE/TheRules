@@ -96,7 +96,4 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "$JOB_STATUS" == "success" ]]; then STATE=success; else STATE=failure; fi
-          gh api "repos/$GITHUB_REPOSITORY/statuses/$STATUS_SHA" \\
-            -f state="$STATE" \\
-            -f context="Required policy files and patch whitespace" \\
-            -f description="Policy and patch checks: $JOB_STATUS"
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$STATUS_SHA" -f state="$STATE" -f context="Required policy files and patch whitespace" -f description="Policy and patch checks: $JOB_STATUS"
