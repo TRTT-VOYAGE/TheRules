@@ -8,6 +8,8 @@ on:
       - ".github/CODEOWNERS"
       - ".github/dependabot.yml"
       - ".github/workflows/security-policy-validation.yml"
+      - "scripts/test_public_evidence_redaction.py"
+      - "fixtures/public-evidence-redaction/fixtures.json"
   push:
     branches: [main]
   workflow_dispatch:
@@ -62,6 +64,9 @@ jobs:
           end
           puts "PASS: Dependabot configuration and paths validated."
           RUBY
+      - name: Validate public-evidence redaction fixtures
+        run: python scripts/test_public_evidence_redaction.py
+
       - name: Validate pull-request patch whitespace
         if: github.event_name == 'pull_request'
         env:
