@@ -4,7 +4,7 @@
 **Repository:** `TRTT-VOYAGE/TheRules`  
 **Hub role:** Constitution and policy hub: shared governance, safety boundaries, repository admission rules, and the Owner's human-led approval model. This bridge does not create shard-index files or claim that the blocked shard registry is materialized.
 
-![Diamond King sovereign GitOps authority model](../../assets/brand/diamond-king-sovereign-gitops.svg)
+![Owner-governed Spider Web and GUP master architecture](../../assets/architecture/master-spider-web-gup-blueprint.svg)
 
 ## Bridge contract
 
