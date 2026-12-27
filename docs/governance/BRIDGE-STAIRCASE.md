@@ -1,5 +1,7 @@
 # Governance / TheRules — Bridge Staircase
 
+![Diamond King sovereign GitOps authority model](../../assets/brand/diamond-king-sovereign-gitops.svg)
+
 **Blueprint:** BRIDGE STAIRCASE v1.0  
 **Hub:** Governance / TheRules  
 **Role:** Repository policy, preflight and acceptance controls  
