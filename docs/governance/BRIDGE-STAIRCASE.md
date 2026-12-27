@@ -9,7 +9,7 @@
 **Direct Parent:** [CORE #772](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/772) — lineage/navigation only  
 **Permanent Mother:** [CORE #682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682) — OPEN / DRAFT / UNMERGED  
 **Implementation mode:** documentation-only; no runtime or deployment claim  
-**Initial Health State:** ACTIVE — implementation and validation in progress
+**Current Health State:** RECOVERY
 
 ## Purpose
 
@@ -58,7 +58,9 @@ Documentation-only. Do not create or infer shard/materialization paths, edit the
 
 ## Evidence record
 
-- This commit's exact SHA: recorded after GitHub read-back.
-- Applicable automated checks: pending exact-head workflow read-back.
+- Current head: `08724b532dafd9a14ac9386cbf096ccd7f78daa4`.
+- RED/FAIL evidence: Repository Quality run `52167655144` failed because the changed Markdown page lacked the required embedded SVG preview.
+- Fix: reused the existing `assets/brand/diamond-king-sovereign-gitops.svg` with a correct relative image path.
+- Retest on the corrected exact head: NOT VERIFIED yet; no new run or status has appeared. Do not mark PASS until read-back of a new exact-head result.
 - Runtime/API/deployment integration: NOT CLAIMED.
 - ONBOARDED status: NOT CLAIMED.
