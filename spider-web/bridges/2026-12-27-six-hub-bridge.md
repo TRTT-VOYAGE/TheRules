@@ -1,7 +1,7 @@
 # Spider Web Hub Bridge — RULES
 
-**Owner authorization:** Mother #682, Section 15 — six-hub Child batch, 2026-12-27  
-**Repository:** `TRTT-VOYAGE/TheRules`  
+**Owner authorization:** Mother #682, Section 15 — six-hub Child batch, 2026-12-27
+**Repository:** `TRTT-VOYAGE/TheRules`
 **Hub role:** Constitution and policy hub: shared governance, safety boundaries, repository admission rules, and the Owner's human-led approval model. This bridge does not create shard-index files or claim that the blocked shard registry is materialized.
 
 ![Owner-governed Spider Web and GUP master architecture](../../assets/architecture/master-spider-web-gup-blueprint.svg)
