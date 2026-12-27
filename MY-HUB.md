@@ -1,3 +1,5 @@
+![Diamond King sovereign GitOps model](assets/brand/diamond-king-sovereign-gitops.svg)
+
 # My Hub — T05
 
 - **Team:** Repository Preflight & Policy Check
