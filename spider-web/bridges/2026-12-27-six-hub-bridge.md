@@ -4,6 +4,8 @@
 **Repository:** `TRTT-VOYAGE/TheRules`  
 **Hub role:** Constitution and policy hub: shared governance, safety boundaries, repository admission rules, and the Owner's human-led approval model. This bridge does not create shard-index files or claim that the blocked shard registry is materialized.
 
+![Diamond King sovereign GitOps authority model](../../assets/brand/diamond-king-sovereign-gitops.svg)
+
 ## Bridge contract
 
 - **Permanent Mother:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE#682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682) — OPEN / DRAFT / NEVER MERGE / NEVER CLOSE.
@@ -18,7 +20,7 @@
 2. Mother #682 and the merged direct Parent #761 are linked explicitly.
 3. Private data, credentials, and unverified operational claims are excluded.
 4. Repository-local safety and publishing/security boundaries remain in force.
-5. The PR remains OPEN / READY FOR REVIEW (not Draft) for authorized human review; merge remains exclusively Owner-controlled.
+5. The PR remains OPEN / READY FOR REVIEW (not Draft) for Owner review; merge remains exclusively Owner-controlled.
 
 ## Verification
 
