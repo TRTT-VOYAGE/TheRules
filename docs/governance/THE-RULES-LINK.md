@@ -1,3 +1,5 @@
+![Diamond King sovereign GitOps model](../../assets/brand/diamond-king-sovereign-gitops.svg)
+
 # Spider Web / THE RULES — Repository Connection Record
 
 - **Repository:** `TRTT-VOYAGE/TheRules`
