@@ -2,13 +2,13 @@
 
 ![Diamond King sovereign GitOps authority model](../../assets/brand/diamond-king-sovereign-gitops.svg)
 
-**Blueprint:** BRIDGE STAIRCASE v1.0  
-**Hub:** Governance / TheRules  
-**Role:** Repository policy, preflight and acceptance controls  
-**Hub Bridge PR:** [#281](https://github.com/TRTT-VOYAGE/TheRules/pull/281)  
-**Direct Parent:** [CORE #772](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/772) — lineage/navigation only  
-**Permanent Mother:** [CORE #682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682) — OPEN / DRAFT / UNMERGED  
-**Implementation mode:** documentation-only; no runtime or deployment claim  
+**Blueprint:** BRIDGE STAIRCASE v1.0
+**Hub:** Governance / TheRules
+**Role:** Repository policy, preflight and acceptance controls
+**Hub Bridge PR:** [#281](https://github.com/TRTT-VOYAGE/TheRules/pull/281)
+**Direct Parent:** [CORE #772](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/772) — lineage/navigation only
+**Permanent Mother:** [CORE #682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682) — OPEN / DRAFT / UNMERGED
+**Implementation mode:** documentation-only; no runtime or deployment claim
 **Current Health State:** RECOVERY
 
 ## Purpose
