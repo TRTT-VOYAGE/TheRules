@@ -1,3 +1,5 @@
+![Diamond King sovereign GitOps model](assets/brand/diamond-king-sovereign-gitops.svg)
+
 # Hub Teams — Governance
 
 Canonical rules, repository preflight, policy checks and acceptance contracts.
