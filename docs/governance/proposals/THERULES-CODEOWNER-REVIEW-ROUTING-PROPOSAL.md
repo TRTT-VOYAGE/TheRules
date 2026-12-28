@@ -1,9 +1,9 @@
 # Proposal — Repair TheRules Code-Owner Review Routing
 
-**Status:** PROPOSAL ONLY — awaiting Owner decision  
-**Date:** 2026-12-28  
-**Repository:** `TRTT-VOYAGE/TheRules`  
-**Parent / Mother:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE #682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682)
+- **Status:** PROPOSAL ONLY — awaiting Owner decision
+- **Date:** 2026-12-28
+- **Repository:** `TRTT-VOYAGE/TheRules`
+- **Parent / Mother:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE #682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682)
 
 ## Observed issue
 
