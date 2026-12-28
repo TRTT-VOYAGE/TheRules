@@ -351,7 +351,7 @@ For every work item, record: canonical repository URL, default branch, inspected
 
 | CONTRIBUTION INTELLIGENCE | PR OPERATIONS | DATA FRESHNESS |
 |:---:|:---:|:---:|
-| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **28 Dec 2026, 02:13:26 CET**<br>Europe/Rome · auto-refresh |
+| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **28 Dec 2026, 04:09:23 CET**<br>Europe/Rome · auto-refresh |
 
 ### 📈 Account activity · rolling 12 months
 
