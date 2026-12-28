@@ -157,14 +157,14 @@
     },
     {
       "date_italy": "2026-12-28",
-      "captured_at_utc": "2026-12-28T03:09:23.428Z",
-      "captured_at_italy": "28 Dec 2026, 04:09:23 CET",
-      "total_prs": 281,
+      "captured_at_utc": "2026-12-28T08:07:18.163Z",
+      "captured_at_italy": "28 Dec 2026, 09:07:18 CET",
+      "total_prs": 282,
       "open_prs": 0,
-      "merged_prs": 244,
+      "merged_prs": 245,
       "closed_without_merge": 37,
-      "opened_today": 0,
-      "merged_today": 1,
+      "opened_today": 1,
+      "merged_today": 2,
       "first_captured_at_utc": "2026-12-27T23:28:53.580Z"
     }
   ],
@@ -3539,6 +3539,18 @@
       "closed_at": "2026-12-28T01:13:10Z",
       "updated_at": "2026-12-28T01:13:15Z",
       "created_date_italy": "2026-12-27",
+      "merged_date_italy": "2026-12-28"
+    },
+    {
+      "number": 283,
+      "title": "Add mandatory Co-authored-by trailer law for ChatGPT squash merges",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/283",
+      "state": "closed",
+      "created_at": "2026-12-28T08:03:48Z",
+      "merged_at": "2026-12-28T08:07:04Z",
+      "closed_at": "2026-12-28T08:07:04Z",
+      "updated_at": "2026-12-28T08:07:04Z",
+      "created_date_italy": "2026-12-28",
       "merged_date_italy": "2026-12-28"
     }
   ]
