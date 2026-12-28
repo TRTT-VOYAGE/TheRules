@@ -64,8 +64,8 @@ TRTT-OPEN-SOURCE-CONTINUATION হইলো
 
 ## 🕸️ Spider Web Hub Map — GOVERNANCE HUB
 
-**Hub role:** GOVERNANCE HUB. 
-**Recorded Team lanes:** T05 — TheRules · T06 — Framework · T09 — Governance Memory Vault · T10 — Zero Trust. 
+**Hub role:** GOVERNANCE HUB.
+**Recorded Team lanes:** T05 — TheRules · T06 — Framework · T09 — Governance Memory Vault · T10 — Zero Trust.
 **PNG asset path (Owner artwork pending):** `assets/brand/spider-web-hub-map.png`
 
 The PNG is not uploaded yet, so this README intentionally contains no broken image embed or placeholder URL. After the Owner adds the PNG at the exact path above, the visual will be embedded here with descriptive alt text and a full-size link.
