@@ -157,14 +157,14 @@
     },
     {
       "date_italy": "2026-12-28",
-      "captured_at_utc": "2026-12-28T09:00:45.952Z",
-      "captured_at_italy": "28 Dec 2026, 10:00:45 CET",
-      "total_prs": 283,
-      "open_prs": 0,
-      "merged_prs": 246,
+      "captured_at_utc": "2026-12-28T09:48:44.144Z",
+      "captured_at_italy": "28 Dec 2026, 10:48:44 CET",
+      "total_prs": 285,
+      "open_prs": 1,
+      "merged_prs": 247,
       "closed_without_merge": 37,
-      "opened_today": 2,
-      "merged_today": 3,
+      "opened_today": 4,
+      "merged_today": 4,
       "first_captured_at_utc": "2026-12-27T23:28:53.580Z"
     }
   ],
@@ -3562,6 +3562,30 @@
       "merged_at": "2026-12-28T09:00:34Z",
       "closed_at": "2026-12-28T09:00:34Z",
       "updated_at": "2026-12-28T09:00:34Z",
+      "created_date_italy": "2026-12-28",
+      "merged_date_italy": "2026-12-28"
+    },
+    {
+      "number": 285,
+      "title": "Proposal only: repair TheRules code-owner review routing",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/285",
+      "state": "open",
+      "created_at": "2026-12-28T09:01:28Z",
+      "merged_at": null,
+      "closed_at": null,
+      "updated_at": "2026-12-28T09:33:56Z",
+      "created_date_italy": "2026-12-28",
+      "merged_date_italy": null
+    },
+    {
+      "number": 286,
+      "title": "TheRules: compounding same-wave Child PR law and README showroom",
+      "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/286",
+      "state": "closed",
+      "created_at": "2026-12-28T09:17:10Z",
+      "merged_at": "2026-12-28T09:48:31Z",
+      "closed_at": "2026-12-28T09:48:31Z",
+      "updated_at": "2026-12-28T09:48:32Z",
       "created_date_italy": "2026-12-28",
       "merged_date_italy": "2026-12-28"
     }
