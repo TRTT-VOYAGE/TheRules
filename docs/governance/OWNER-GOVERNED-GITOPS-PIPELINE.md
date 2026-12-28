@@ -46,6 +46,7 @@ Diamond King is the AI-assisted operating identity for governed GitHub work and 
 3. **SEPARATE BRANCH FOR EACH CHANGE.** Use a dedicated feature branch; never push directly to the default branch.
 4. **UPDATE README WITH THE REQUIRED CAPTION.** Every active repository README must include the six-field identity caption defined below, with accurate, role-specific values.
 5. **GITHUB PROVES EVERYTHING.** Record the commit SHA, pull-request URL and, only after an actual merge, the merge actor/time/commit evidence. Report only checks and outcomes that were actually inspected.
+6. **CO-AUTHOR EVERY CHATGPT SQUASH MERGE.** Every squash-merge commit created by ChatGPT for TRTT Voyage must end with a blank line followed by the exact trailer `Co-authored-by: Abu Taher <112194363+TRTT-VOYAGE@users.noreply.github.com>`. Verify the trailer in the resulting GitHub commit after merge. A ChatGPT squash merge without this exact trailer is a **LAW VIOLATION** and must be explicitly identified as such in the Owner Report; never silently omit or claim compliance without read-back.
 
 ### DON'T — strict prohibitions
 
@@ -147,6 +148,7 @@ A failed, missing or inconclusive quality/security check is a HOLD. DIAMOND KING
 - All configured required status checks and security gates must be complete and successful. Missing, pending, skipped-required or zero-check evidence must never be reported as PASS; hold the PR when required evidence is absent. No additional human review/approval is requested by this workflow.
 - If the head SHA, diff, base branch or material risk changes, rerun exact-head validation and re-evaluate the gate before merge; obtain a new Owner instruction only if the task scope materially expands.
 - Use only a merge strategy allowed by the repository. Never bypass branch protection, required reviews, required checks or rulesets.
+- **Squash-merge attribution is mandatory:** before executing a ChatGPT squash merge, supply a commit message ending with a blank line and the exact trailer `Co-authored-by: Abu Taher <112194363+TRTT-VOYAGE@users.noreply.github.com>`. After merge, read back the commit message and verify the exact trailer. If the merge tool or platform cannot preserve the trailer, do not squash-merge; stop and report the blocker. If a ChatGPT squash merge is nevertheless recorded without the trailer, report **LAW VIOLATION** in the Owner Report and link the commit. This rule records attribution only; it does not grant merge authority or bypass any existing gate.
 - Do not delete the source branch unless the Owner separately authorizes that exact deletion.
 - Record the Owner authorization reference, PR number, approved head SHA, merge strategy, merge actor, timestamp and resulting merge commit in the PR / audit record.
 - The Owner may revoke delegation any time before the merge is executed.
@@ -177,6 +179,7 @@ A failed, missing or inconclusive quality/security check is a HOLD. DIAMOND KING
 | Combine unrelated tasks or repositories in one PR | One task, one repository, one focused PR. |
 | Commit secrets or sensitive personal data | Use approved secret-management mechanisms; never expose credentials or private data. |
 | Deploy without separate authorization | Wait for explicit Owner authorization. |
+| ChatGPT squash merge without the exact Co-authored-by trailer | Treat as a **LAW VIOLATION**; record it explicitly in the Owner Report and link the merge commit. |
 | Claim unrun tests, unverified merges or fictional deployments | Report evidence-backed status only. |
 
 ## Required PR evidence
