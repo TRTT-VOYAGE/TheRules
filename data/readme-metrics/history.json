@@ -157,14 +157,14 @@
     },
     {
       "date_italy": "2026-12-28",
-      "captured_at_utc": "2026-12-28T11:25:18.361Z",
-      "captured_at_italy": "28 Dec 2026, 12:25:18 CET",
+      "captured_at_utc": "2026-12-28T13:40:52.958Z",
+      "captured_at_italy": "28 Dec 2026, 14:40:52 CET",
       "total_prs": 285,
-      "open_prs": 1,
-      "merged_prs": 247,
+      "open_prs": 0,
+      "merged_prs": 248,
       "closed_without_merge": 37,
       "opened_today": 4,
-      "merged_today": 4,
+      "merged_today": 5,
       "first_captured_at_utc": "2026-12-27T23:28:53.580Z"
     }
   ],
@@ -3569,13 +3569,13 @@
       "number": 285,
       "title": "Proposal only: repair TheRules code-owner review routing",
       "url": "https://github.com/TRTT-VOYAGE/TheRules/pull/285",
-      "state": "open",
+      "state": "closed",
       "created_at": "2026-12-28T09:01:28Z",
-      "merged_at": null,
-      "closed_at": null,
-      "updated_at": "2026-12-28T09:33:56Z",
+      "merged_at": "2026-12-28T13:40:39Z",
+      "closed_at": "2026-12-28T13:40:39Z",
+      "updated_at": "2026-12-28T13:40:39Z",
       "created_date_italy": "2026-12-28",
-      "merged_date_italy": null
+      "merged_date_italy": "2026-12-28"
     },
     {
       "number": 286,
