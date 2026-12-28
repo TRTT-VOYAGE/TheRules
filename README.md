@@ -328,6 +328,16 @@ Use the canonical DIAMOND KING / SOVEREIGN GITOPS COMMAND System Map artwork mai
 - A repeated branch name is only a naming proposal; confirm whether it already exists and use a safe repository-specific branch if necessary.
 - Each repository must have its own accurate caption describing its role. Keep the shared map artwork consistent, but do not imply every repository has identical capabilities or integrations.
 
+### ♾️ Compounding Child PR Loop — the work showroom
+
+Every bounded task travels in a new Child PR linked to [Mother #682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682). Each Child shows one useful repository-facing item, records its **NEXT SEED** (next task · target repository · reason), and carries evidence-backed checks. After a verified merge, the next seed may open automatically only inside the same Owner-authorized wave. A wave transition always returns to the Owner.
+
+- **Canonical execution law:** [Compounding Child PR Law](docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md#child-pr-law--compounding-same-wave-execution)
+- **Mother index:** [TRTT-LOOP-BOSS-CORE #682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682)
+- **Showroom promise:** one task · one Child PR · one visible improvement · one next seed.
+
+This is a navigation and governance statement, not proof of a live integration or deployment.
+
 ### Execution and evidence gates
 
 For every work item, record: canonical repository URL, default branch, inspected head SHA, feature branch, actual GitHub PR URL/number, changed README path, map asset source, caption read-back, checks run, untested items and Owner review status.
@@ -404,4 +414,4 @@ This directory connects the Owner profile, governance source, orchestration core
 - **Repository discovery and Spider Web:** [TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-DISCOVERY)
 - **Open-source continuation and independent builds:** [TRTT-VOYAGE/TRTT-OPEN-SOURCE-CONTINUATION](https://github.com/TRTT-VOYAGE/TRTT-OPEN-SOURCE-CONTINUATION)
 
-**Operating boundary:** HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING. Draft-only work; every test result must be evidenced. Untested checks stay NOT TESTED. Only the human Owner may merge.
+**Operating boundary:** HUMAN LEADS. AI ASSISTS. GITHUB PROVES. NO CHEATING. Child PR-only work; every task carries a next seed and a visible showroom item. Same-wave continuation follows the recorded seed only after a verified merge and all platform gates. Wave transitions remain Owner-controlled; the Mother #682 remains OPEN / DRAFT / UNMERGED.
