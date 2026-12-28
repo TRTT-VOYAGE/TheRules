@@ -17,6 +17,12 @@ The active `Protect Main Branch` ruleset requires code-owner review. A PR author
 
 Child PR #284 was merged after the Owner's explicit one-PR waiver; that event does not repair the underlying CODEOWNERS/ruleset design and must not be treated as evidence that the routing problem is resolved.
 
+## Review routing — acceptance model
+
+![Protected PR code-owner review routing](../../assets/brand/therules-codeowner-review-routing.svg)
+
+A pull request must resolve to an independent, eligible human reviewer. Exact-head required checks and the GitHub-enforced review must both pass before merge. If ownership cannot be resolved, keep the PR blocked and obtain the Owner's decision; do not self-approve, bypass or weaken the gate.
+
 ## Proposed remediation options — Owner decision required
 
 ### Option A — Independent maintainer team
