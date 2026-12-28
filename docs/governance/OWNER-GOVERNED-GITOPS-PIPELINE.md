@@ -120,6 +120,21 @@ Use `N/A — reason` or `none verified` where a field does not apply; never inve
 
 **Gate:** The PR is a recorded change proposal. Opening it does not itself authorize merge or deployment; the active delegation and automated evidence gates govern merge eligibility.
 
+## Child PR Law — Wave 1.5 through Wave 4
+
+**Owner directive: 2026-12-28.** This section governs every work unit and every slice in Waves 1.5, 2, 3 and 4. It is an execution and evidence rule, not permission to bypass platform controls.
+
+1. **ONE TASK = ONE NEW CHILD PR.** Every distinct task or slice gets a newly created Child PR in its own dedicated branch. One Child PR contains one coherent task in one repository. Do not accumulate later work in an older Child PR, and do not update a previous Child PR to carry a new task. After one task is complete, start the next task in a new Child PR.
+2. **DIRECT PARENT LINEAGE.** Every Child PR body must identify Mother #682 as its Parent and link to [TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE#682](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/682). Preserve the Parent → Child relationship in the PR description and verify it by GitHub read-back.
+3. **MOTHER IS THE INDEX; CHILD IS THE WORKSPACE.** Do implementation, evidence and detailed task records in the Child PR. Mother #682 receives exactly one concise summary comment for each completed Child PR task: Child PR number, what was done, PASS or FAIL (or an explicit BLOCKED qualifier when a platform gate prevents merge), and the Child PR link. Do not put implementation payloads or detailed task work into Mother comments. Do not combine multiple Child PR tasks in one Mother comment.
+4. **MERGE BEFORE THE NEXT TASK, WHEN ELIGIBLE.** Complete, validate and read back one Child PR before moving to the next task. Merge an eligible Child PR before beginning the next task, using only an allowed merge method and only after exact-head, scope, security, provenance, permission, review and all configured required-check gates pass. If any gate is missing, pending, skipped-required, failing or unverifiable, leave the Child PR unmerged and report the precise blocker; never bypass a gate. The Mother #682 itself remains permanently OPEN / DRAFT / UNMERGED and is never merged or closed by the AI.
+5. **SQUASH ATTRIBUTION.** Every ChatGPT squash merge must end with a blank line and the exact trailer `Co-authored-by: Abu Taher <112194363+TRTT-VOYAGE@users.noreply.github.com>`. Read the resulting commit message back from GitHub and verify the exact trailer. If the platform cannot preserve it, do not squash-merge.
+6. **NO ARTIFICIAL GROWTH.** No empty, duplicate, filler, count-only or artificially split PRs. A split is valid only when each Child PR has an independently reviewable task/outcome. Never delete, archive, rename or rewrite history to manipulate counts.
+7. **WAVE CONTROL.** This law applies to Waves 1.5 through 4. Wave 2 and later work starts only when the Owner explicitly orders that wave. The current Saffron selection does not assign a Hub role; Hub designation remains undecided until the Owner decides.
+8. **READ-BACK AND REPORT.** After creating or merging a Child PR, read back its PR body, Parent link, changed paths, exact head, checks and state. Record only verified results. An opened PR is not a merge; a merge is not a deployment or runtime activation.
+
+**Authority note:** The Owner's explicit 2026-12-28 Child PR instruction authorizes this new-Child-PR workflow and eligible non-Mother merges within its scope, superseding an earlier internal Draft-only restriction for these scoped Child PRs. It does not change the permanent Mother #682 OPEN / DRAFT / UNMERGED lock, grant deployment/publication authority, or override GitHub protections, required reviews, checks, rulesets or permissions.
+
 ## Stage 4 — Automated quality and safety validation (no human review/approval gate)
 
 **Accountable:** DIAMOND KING under ABU TAHER's active delegation; ABU TAHER retains scope, policy and revocation authority.
