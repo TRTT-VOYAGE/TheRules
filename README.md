@@ -375,7 +375,7 @@ For every work item, record: canonical repository URL, default branch, inspected
 
 | CONTRIBUTION INTELLIGENCE | PR OPERATIONS | DATA FRESHNESS |
 |:---:|:---:|:---:|
-| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **28 Dec 2026, 23:18:27 CET**<br>Europe/Rome · auto-refresh |
+| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **29 Dec 2026, 05:00:52 CET**<br>Europe/Rome · auto-refresh |
 
 ### 📈 Account activity · rolling 12 months
 
@@ -391,7 +391,7 @@ For every work item, record: canonical repository URL, default branch, inspected
 
 | LATEST PR | LATEST MERGE | TODAY · OPENED | TODAY · MERGED |
 |:---|:---|---:|---:|
-| [#287](https://github.com/TRTT-VOYAGE/TheRules/pull/287) | [#287](https://github.com/TRTT-VOYAGE/TheRules/pull/287) · 28 Dec 2026, 23:18:13 CET | **5** | **6** |
+| [#287](https://github.com/TRTT-VOYAGE/TheRules/pull/287) | [#287](https://github.com/TRTT-VOYAGE/TheRules/pull/287) · 28 Dec 2026, 23:18:13 CET | **0** | **0** |
 
 ### 🧾 Recent PR activity · Italy time
 
@@ -406,7 +406,7 @@ For every work item, record: canonical repository URL, default branch, inspected
 | [#281](https://github.com/TRTT-VOYAGE/TheRules/pull/281) | 27 Dec 2026, 18:31:51 CET | 27 Dec 2026, 23:41:26 CET | MERGED |
 | [#280](https://github.com/TRTT-VOYAGE/TheRules/pull/280) | 27 Dec 2026, 16:55:56 CET | 27 Dec 2026, 17:41:53 CET | MERGED |
 
-**History:** 13 daily snapshot(s) · [Machine-readable PR history](data/readme-metrics/history.json) · [Workflow](.github/workflows/readme-live-metrics.yml)
+**History:** 14 daily snapshot(s) · [Machine-readable PR history](data/readme-metrics/history.json) · [Workflow](.github/workflows/readme-live-metrics.yml)
 
 ### 🧩 SaaS tenant architecture · expansion-ready
 
