@@ -375,7 +375,7 @@ For every work item, record: canonical repository URL, default branch, inspected
 
 | CONTRIBUTION INTELLIGENCE | PR OPERATIONS | DATA FRESHNESS |
 |:---:|:---:|:---:|
-| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **31 Dec 2026, 18:53:07 CET**<br>Europe/Rome · auto-refresh |
+| **Rolling 12 months**<br>GitHub GraphQL calendar | **Repository-wide**<br>GitHub Pull Requests API | **01 Jan 2027, 00:06:34 CET**<br>Europe/Rome · auto-refresh |
 
 ### 📈 Account activity · rolling 12 months
 
@@ -406,7 +406,7 @@ For every work item, record: canonical repository URL, default branch, inspected
 | [#281](https://github.com/TRTT-VOYAGE/TheRules/pull/281) | 27 Dec 2026, 18:31:51 CET | 27 Dec 2026, 23:41:26 CET | MERGED |
 | [#280](https://github.com/TRTT-VOYAGE/TheRules/pull/280) | 27 Dec 2026, 16:55:56 CET | 27 Dec 2026, 17:41:53 CET | MERGED |
 
-**History:** 16 daily snapshot(s) · [Machine-readable PR history](data/readme-metrics/history.json) · [Workflow](.github/workflows/readme-live-metrics.yml)
+**History:** 17 daily snapshot(s) · [Machine-readable PR history](data/readme-metrics/history.json) · [Workflow](.github/workflows/readme-live-metrics.yml)
 
 ### 🧩 SaaS tenant architecture · expansion-ready
 
