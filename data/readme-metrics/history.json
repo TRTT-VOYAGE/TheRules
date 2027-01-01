@@ -205,8 +205,8 @@
     },
     {
       "date_italy": "2027-01-01",
-      "captured_at_utc": "2027-01-01T12:07:09.795Z",
-      "captured_at_italy": "01 Jan 2027, 13:07:09 CET",
+      "captured_at_utc": "2027-01-01T19:50:02.871Z",
+      "captured_at_italy": "01 Jan 2027, 20:50:02 CET",
       "total_prs": 286,
       "open_prs": 0,
       "merged_prs": 249,
